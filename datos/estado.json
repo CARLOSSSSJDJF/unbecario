@@ -959,7 +959,8 @@
   "6f542ce3d463": 1796332596.455189,
   "2dc7c9b81101": 1796332596.4556677,
   "a80fe944aba1": 1796332596.4566228,
-  "79871d605e78": 1796332596.4570382
+  "79871d605e78": 1796332596.4570382,
+  "940d567ab468": 1796333465.2313356
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4311,6 +4312,19 @@
    "estado": "pendiente",
    "creada": 1796332599.7355912,
    "mensaje": 295
+  },
+  "940d567ab468": {
+   "id": "940d567ab468",
+   "titulo": "Perdiguero carga contra Marlaska por desprestigiar a la UCO: \"A mí me da vergüenza que diga lo que está diciendo\"",
+   "resumen": "El portavoz policial carga contra el titular de Interior por arremeter contra los investigadores de la Guardia Civil que destapan la corrupción.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/perdiguero-critica-las-descalificaciones-de-marlaska-a-la-uco-y-defiende-la-solidez-de-su-informe-7501807/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796332881.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796333466.266064,
+   "mensaje": 296
   }
  },
  "esperando_edicion": {},
@@ -4396,5 +4410,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796332600.4954653
+ "ultima_busqueda": 1796333467.140064
 }
