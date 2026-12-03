@@ -3718,9 +3718,10 @@
    "fecha": 1796323736.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796324498.8715403,
-   "mensaje": 240
+   "mensaje": 240,
+   "aprobada": 1796328263.900345
   },
   "1a26d04f044d": {
    "id": "1a26d04f044d",
@@ -3757,9 +3758,10 @@
    "fecha": 1796325155.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796325418.3973112,
-   "mensaje": 243
+   "mensaje": 243,
+   "aprobada": 1796328264.5529697
   },
   "69bdbeb3f3c8": {
    "id": "69bdbeb3f3c8",
@@ -3932,7 +3934,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110703,
+ "ultimo_update": 763110705,
  "publicadas": [
   "7994c71b99c6",
   "fb0cc02e212f",
