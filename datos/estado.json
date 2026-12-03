@@ -907,7 +907,17 @@
   "e8c2f4a21fd2": 1796324490.840964,
   "067f7e00d95c": 1796324491.076968,
   "28d0aa81f6bb": 1796324491.0771203,
-  "3b09d1b4b6e8": 1796324491.0773547
+  "3b09d1b4b6e8": 1796324491.0773547,
+  "1a26d04f044d": 1796325411.0621727,
+  "0a0e71c32ca2": 1796325411.0700374,
+  "797f68ea9eab": 1796325414.0959828,
+  "fa0289401819": 1796325414.096425,
+  "69bdbeb3f3c8": 1796325414.0971076,
+  "74e46b729824": 1796325414.0973532,
+  "2b6872841716": 1796325414.371641,
+  "d8d042095a8b": 1796325414.3726103,
+  "218a78e5ca92": 1796325414.3728595,
+  "926b2a42163f": 1796325414.518751
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3677,6 +3687,110 @@
    "estado": "pendiente",
    "creada": 1796324498.8715403,
    "mensaje": 240
+  },
+  "1a26d04f044d": {
+   "id": "1a26d04f044d",
+   "titulo": "Ana Mestre defiende la moderación frente a las \"trincheras\" políticas en el Día de la Constitución",
+   "resumen": "La presidenta del Parlamento de Andalucía, Ana Mestre, ha protagonizado el acto oficial conmemorativo del Día de la Constitución Española en el Ayuntamiento de Motril (Granada), donde ha pronunciado una firme defensa de la moderación como pilar fundamental de la convivencia. Invitada por la alcaldesa del municipio, Luisa García Chamorro, Mestre ha criticado la política de \"trincheras\" y ha reivindicado la \"valentía serena\" y la \"sensatez\" para afrontar los tiempos actuales. Durante su intervención, Mestre ha alertado de que \"cuando nos posicionamos en una trinchera, uno se defiende, pero no avanza\". Ha argumentado que la concordia social no se puede pedir desde el atrincheramiento y ha señalado que el lugar de los cargos públicos es \"la calle\", porque es allí \"donde de verdad tomas el pulso\" y donde los ciudadanos claman \"moderación\". La presidenta de la cámara andaluza ha querido desvincular este concepto de la debilidad o la falta de ideas. \"La moderación no es la ausencia de ideología, ni mucho menos, ni tampoco la carencia de proyectos. La moderación es una forma de vida\", ha afirmado. Según Mestre, esta actitud \"otorga confianza\" y \"transmite serenidad\", a diferencia de \"lo estridente\", que \"desconcierta y genera inseguridad e inestabilidad\". Ha sentenciado que \"la moderación es la madre de la estabilidad\". En este sentido, ha lamentado que la polarización ha provocado que los valores democráticos se pierdan por el camino. \"Cuando lo radical se convierte en costumbre, co",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/noticias/ana-mestre-defiende-moderacion-frente-trincheras-politicas-dia-constitucion-20261203_3487675.html",
+   "fuente": "COPE",
+   "fecha": 1796324857.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796325415.8971486,
+   "mensaje": 241
+  },
+  "0a0e71c32ca2": {
+   "id": "0a0e71c32ca2",
+   "titulo": "El Tribunal Constitucional no admite el recurso contra las medidas antipiratería de LaLiga que afectan a webs legales de terceros",
+   "resumen": "El Tribunal Constitucional ha inadmitido el recurso de amparo presentado por la asociación RootedCON contra las medidas antipiratería de La Liga, centradas en los bloqueos de las direcciones IP desde las que se facilitan los partidos de LaLiga. Así, el Constitucional rechaza \"la pretendida vulneración de derechos fundamentales derivada de la ejecución voluntaria, por parte de los prestadores del servicio de acceso a internet españoles, de la sentencia firme que habilitaba a LaLiga y a Movistar a solicitar los bloqueos de las direcciones IP desde las que se facilitan ilícitamente los partidos de LaLiga\", informa la patronal de los clubes, citando a la web de RootedCON. \"El Tribunal Constitucional ha acordado la inadmisión por falta de especial trascendencia constitucional, un requisito imprescindible para la admisión a trámite de los recursos de amparo\", subraya LaLiga. En marzo de 2025, el Juzgado de lo Mercantil número 6 de Barcelona desestimó íntegramente las solicitudes de nulidad de actuaciones presentadas por Cloudflare y RootedCON, entre otros, contra dicha sentencia. LaLiga expresó este miércoles que continuará protegiendo sus derechos audiovisuales dentro del marco legal vigente. \"La lucha contra el fraude audiovisual es una prioridad para LaLiga por el perjuicio económico que causa a los clubes y por su impacto en la sostenibilidad y el crecimiento de la industria del fútbol\", afirma. Por su parte, la asociación RootedCON afirma además en su web que \"la inadmisión no",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/tribunal-constitucional-no-admite-recurso-medidas-antipirateria-laliga-afectan-webs-legales-terceros-20261203_3488056.html",
+   "fuente": "COPE",
+   "fecha": 1796324812.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796325417.0692477,
+   "mensaje": 242
+  },
+  "fa0289401819": {
+   "id": "fa0289401819",
+   "titulo": "Colau insta a la izquierda a «escuchar» el deseo de cambio y unirse para no repetir errores",
+   "resumen": "La candidata del Frente Amplio a las elecciones generales, Ada Colau, ha llamado a las fuerzas de izquierdas, y en particular a las del Frente Amplio, […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/colau-izquierda-deseo-cambio-errores/",
+   "fuente": "The Objective",
+   "fecha": 1796325155.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796325418.3973112,
+   "mensaje": 243
+  },
+  "69bdbeb3f3c8": {
+   "id": "69bdbeb3f3c8",
+   "titulo": "En Sumario de tarde: de la postura de Anticorrupción sobre Sánchez a la imputación de la ‘dos’ de Interior",
+   "resumen": "La Fiscalía Anticorrupción ya se ha pronunciado sobre el informe de la UCO que pide investigar a Pedro Sánchez. El Ministerio Público defiende que es prematuro […]",
+   "enlace": "https://theobjective.com/espana/2026-12-03/sumario-tarde-postura-anticorrupcion-imputacion-interior/",
+   "fuente": "The Objective",
+   "fecha": 1796324981.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796325419.5256803,
+   "mensaje": 244
+  },
+  "74e46b729824": {
+   "id": "74e46b729824",
+   "titulo": "Diez años, un millón de euros y el poder transformador de la sociedad civil",
+   "resumen": "Hay iniciativas que merecen ser celebradas no solo por lo que consiguen, sino por lo que enseñan. Solidarity Xmas Tree, que el pasado 30 de noviembre […]",
+   "enlace": "https://theobjective.com/sociedad/2026-12-03/diez-anos-solidarity-xmas-tree/",
+   "fuente": "The Objective",
+   "fecha": 1796324575.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796325420.7932172,
+   "mensaje": 245
+  },
+  "2b6872841716": {
+   "id": "2b6872841716",
+   "titulo": "Prisión sin fianza para el jefe de la Policía Local de Mijas en una causa que investiga cohecho y tráfico de influencias",
+   "resumen": "La jueza ha levantado el secreto de una causa abierta hace unos dos años que indaga en las oposiciones policiales y el servicio de grúa municipal.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/prision-sin-fianza-para-el-jefe-de-la-policia-local-de-mijas-en-una-causa-que-investiga-cohecho-y-trafico-de-influencias-7501682/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796324787.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796325422.085539,
+   "mensaje": 246
+  },
+  "d8d042095a8b": {
+   "id": "d8d042095a8b",
+   "titulo": "Huelga en los controles de seguridad del aeropuerto de Barcelona justo para el puente y las Navidades",
+   "resumen": "Los servicios mínimos serán del 90% y CSIF denuncia que algunos vigilantes llegan a trabajar hasta 260 horas al mes.",
+   "enlace": "https://www.libertaddigital.com/cataluna/2026-12-03/huelga-en-los-controles-de-seguridad-del-aeropuerto-de-barcelona-justo-para-el-puente-y-las-navidades-7501747/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796324690.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796325423.243251,
+   "mensaje": 247
+  },
+  "218a78e5ca92": {
+   "id": "218a78e5ca92",
+   "titulo": "Abelardo de la Espriella felicita a Alberto Núñez Feijóo y busca una \"nueva era\"",
+   "resumen": "El presidente de Colombia invita al líder del Partido Popular a Barranquilla para superar el distanciamiento vivido con Pedro Sánchez.",
+   "enlace": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-03/abelardo-de-la-espriella-felicita-a-alberto-nunez-feijoo-y-busca-una-nueva-era-7501751/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796324541.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796325424.4431741,
+   "mensaje": 248
   }
  },
  "esperando_edicion": {},
@@ -3743,5 +3857,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796324500.05128
+ "ultima_busqueda": 1796325425.6672523
 }
