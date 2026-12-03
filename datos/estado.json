@@ -854,7 +854,14 @@
   "eb3b9fe057a6": 1796318191.9090776,
   "7a8c614cc5c5": 1796318191.9096863,
   "896b1d01a8c2": 1796318192.3140786,
-  "55524c2b5386": 1796318192.5840523
+  "55524c2b5386": 1796318192.5840523,
+  "50e3f58a82bb": 1796319154.6050725,
+  "7bb4f6882b6b": 1796319154.6225083,
+  "212c70faf68f": 1796319154.6965072,
+  "0f837b6bb65a": 1796319154.6967816,
+  "583fa48bc104": 1796319154.6976726,
+  "18048d770783": 1796319154.6985793,
+  "b776fcb38257": 1796319155.8707566
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3197,6 +3204,77 @@
    },
    "intentos": 1,
    "publicada": 1796318526.9500883
+  },
+  "50e3f58a82bb": {
+   "id": "50e3f58a82bb",
+   "titulo": "De cuidar a mayores en domicilios a gerocultora con contrato indefinido: la inspiradora historia de Alexandra con Cáritas en Guadalajara",
+   "resumen": "En la provincia de Guadalajara, hay 12.426 personas desempleadas, según los datos del Servicio Público de Empleo Estatal (SEPE), a pesar de que el paro ha descendido en 327 personas durante el mes de noviembre, lo que supone un 2,56% menos con respecto a octubre. Por eso, en Mediodía COPE en Guadalajara, hemos contado un caso de inserción laboral de éxito que puede resultar inspirador, el de Alexandra. Llegó a Cáritas Diocesana de Sigüenza-Guadalajara para realizar un curso de Atención Sociosanitaria y, después de hacer, por elección propia, las prácticas en la Residencia de Mayores Juan Pablo II, en Alovera, ha entrado a formar parte de su equipo de trabajo. \"Llevo muchos años trabajando con personas mayores a domicilio, pero no se me daba el tiempo porque tengo un hijo con discapacidad y también trabajo desde hace muchos años con él y además me faltaba formación, entonces, utilicé mi paro para poder buscar un sitio donde formarme\" -ha contado Alexandra, que no desaprovechó la oportunidad que se le presentó cuando una amiga suya le facilitó \"la publicidad de la formación de Cáritas, que ella estaba haciendo\". No se lo pensó dos veces e hizo una llamada que marcó el comienzo de una nueva vida. \"Llamé, me pusieron en la lista, me recibieron la documentación, me llamaron e hice la formación y de ahí nos tocaban las prácticas y yo escogí la residencia de Cáritas de Alovera\" -ha recordado, sabiendo que tomó la mejor decisión, ya que \"ya estaba trabajando en esto\". Y es que, a pes",
+   "enlace": "https://www.cope.es/emisoras/castilla-la-mancha/guadalajara-provincia/guadalajara/noticias/cuidar-mayores-domicilios-gerocultora-contrato-indefinido-inspiradora-historia-alexandra-caritas-guadalajara-20261203_3487940.html",
+   "fuente": "COPE",
+   "fecha": 1796318515.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796319156.3418329,
+   "descripcion": "Alexandra ha conseguido un contrato laboral indefinido como gerocultora en la Residencia de Mayores Juan Pablo II de Alovera, tras completar su formación sociosanitaria con Cáritas Diocesana. A pesar de su experiencia previa en cuidados a domicilio, la trabajadora recurrió a esta entidad para obtener una titulación oficial. Tras superar el periodo de prácticas en el centro, donde residen 122 mayores, se ha integrado de manera estable en la plantilla.",
+   "resumen_ia": true,
+   "mensaje": 207
+  },
+  "7bb4f6882b6b": {
+   "id": "7bb4f6882b6b",
+   "titulo": "Sigue en directo 'El Cascabel' de hoy, 3 de diciembre: La UCO estrecha el cerco sobre Sánchez y sus conversaciones con Leire y Dolset",
+   "resumen": "El Cascabel centra su programa en las últimas novedades del caso que afecta a Pedro Sánchez y en las conversaciones de Leire Díez y Dolset recogidas en el informe de la UCO, que podrían acercar al presidente del Gobierno a una investigación judicial. El espacio analizará los indicios que señalan a Sánchez, la respuesta del Ejecutivo y la petición de la Fiscalía Anticorrupción para que declaren Santos Cerdán, Leire Díez y Dolset, con María Alonso, periodista especializada en información política, y Salvador Viada, exfiscal del Tribunal Supremo. También contaremos con Francisco París, exagente de la UCO, para profundizar en las conversaciones recogidas en el informe policial. Además, abordaremos la primera toma de contacto entre Alberto Núñez Feijóo y Santiago Abascal, así como el debate sobre la inmigración y el drama de los cayucos, con Ignacio Camacho, periodista de ABC, y Ana Muñoz, portavoz de Misiones Salesianas. Por otro lado, analizaremos la situación diplomática y de seguridad tras las declaraciones de Felipe VI en Bruselas sobre lo ocurrido en Ceuta, y el abordaje por parte de una fragata española de un petrolero de la flota fantasma rusa, con César Antonio Molina, exministro de Cultura, y Ángel Tafalla. También conoceremos las novedades sobre la salida de Beatriz Corredor de Red Eléctrica. A las puertas de un invierno político cargado de debates decisivos, con un panorama internacional marcado por conflictos y tensiones geopolíticas y coincidiendo con el arranque del",
+   "enlace": "https://www.cope.es/trecetv/programas/el-cascabel/noticias/sigue-directo-cascabel-hoy-3-diciembre-uco-estrecha-cerco-sobre-sanchez-conversaciones-leire-dolset-20261203_3487999.html",
+   "fuente": "COPE",
+   "fecha": 1796318126.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796319164.0761268,
+   "descripcion": "El programa televisivo El Cascabel aborda en su emisión de hoy el informe de la UCO sobre las conversaciones de Leire Díez y Dolset, un asunto vinculado al presidente del Gobierno, Pedro Sánchez. El espacio cuenta con la participación de diversos expertos para analizar estos indicios y la solicitud de la Fiscalía Anticorrupción para que varias personas presten declaración. Asimismo, el programa trata otros asuntos de actualidad como la inmigración, la situación diplomática y de seguridad, y los cambios en Red Eléctrica.",
+   "resumen_ia": true,
+   "mensaje": 208
+  },
+  "212c70faf68f": {
+   "id": "212c70faf68f",
+   "titulo": "Guardias civiles cargan contra Marlaska por «sembrar dudas» sobre el papel de la UCO",
+   "resumen": "La Asociación Unificada de Guardias Civiles (AUGC) y la asociación Jucil han arremetido este jueves contra el ministro del Interior en funciones, Fernando Grande-Marlaska, por «sembrar […]",
+   "enlace": "https://theobjective.com/espana/2026-12-03/guardias-civiles-marlaska-dudas-uco/",
+   "fuente": "The Objective",
+   "fecha": 1796318861.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796319175.7243917,
+   "descripcion": "Las asociaciones de guardias civiles AUGC y Jucil han criticado al ministro del Interior en funciones, Fernando Grande-Marlaska, por cuestionar la actuación de la Unidad Central Operativa (UCO). La reacción se produce después de que Marlaska señalara que espera que la investigación solicitada por la unidad sobre el presidente del Gobierno haya estado dirigida por la Fiscalía o la autoridad judicial y no de forma autónoma. Las organizaciones han defendido la profesionalidad de los agentes y han recordado que actúan como policía judicial bajo las órdenes de jueces y tribunales.",
+   "resumen_ia": true,
+   "mensaje": 209
+  },
+  "18048d770783": {
+   "id": "18048d770783",
+   "titulo": "Bilbao no retira su candidatura para el Mundial y negociará con la FIFA al menos cuatro partidos",
+   "resumen": "Bilbao no va a retirar su candidatura para ser una de las sedes del Mundial de Fútbol de 2030 y contactará con la FIFA para trasladar […]",
+   "enlace": "https://theobjective.com/deportes/futbol/mundial/2026-12-03/bilbao-no-retira-candidatura-mundial/",
+   "fuente": "The Objective",
+   "fecha": 1796318312.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796319181.6562781,
+   "mensaje": 210
+  },
+  "b776fcb38257": {
+   "id": "b776fcb38257",
+   "titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
+   "resumen": "La magistrada indica que no \"ha existido hostigamiento ni humillación Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/03/6b11a52afc6c8318558b45b7.html",
+   "fuente": "El Mundo",
+   "fecha": 1796318851.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796319182.3857372,
+   "mensaje": 211
   }
  },
  "esperando_edicion": {},
@@ -3258,7 +3336,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 117
+  "peticiones": 120
  },
- "ultima_busqueda": 1796318257.109801
+ "ultima_busqueda": 1796319183.140323
 }
