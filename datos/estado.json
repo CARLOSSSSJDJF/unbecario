@@ -811,7 +811,13 @@
   "c3b927b8b4c3": 1796313682.895617,
   "c88980b8db6e": 1796313682.8962872,
   "c82e8bbff218": 1796313682.896751,
-  "77d590196b80": 1796313683.6689951
+  "77d590196b80": 1796313683.6689951,
+  "ec5af7a69649": 1796314593.3578632,
+  "0e106f2eada4": 1796314593.360852,
+  "a4ea86feeb89": 1796314593.4386241,
+  "855d938ecf21": 1796314593.7152655,
+  "837a36a0e1a3": 1796314593.7154903,
+  "f96b0ddf2931": 1796314593.8260324
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2643,6 +2649,81 @@
    "descripcion": "Cabify ha anunciado un expediente de regulación de empleo en España que afectará a un máximo de 130 trabajadores, aproximadamente el diez por ciento de su plantilla. La medida busca recuperar la rentabilidad, asegurar la sostenibilidad a largo plazo y adaptar la estructura organizativa a la transformación tecnológica vinculada a la inteligencia artificial. La empresa ha comunicado esta decisión a los representantes de los empleados y abrirá un periodo de consultas para abordar el proceso de reestructuración.",
    "resumen_ia": true,
    "mensaje": 149
+  },
+  "ec5af7a69649": {
+   "id": "ec5af7a69649",
+   "titulo": "Antonio García Mates, profesor de gestión financiera, sobre el riesgo de la deuda juvenil y las compras compulsivas: \"Se ha perdido el miedo a endeudarse y no ven el sobrevalor que pagan\"",
+   "resumen": "En plena campaña de compras navideñas, los hábitos de consumo de los más jóvenes encienden las alarmas. Según los últimos datos, ocho de cada diez jóvenes de entre 18 y 24 años realizan compras online por impulso, influidos en gran medida por las redes sociales. De ellos, un 90% recurre a pagos aplazados, una cifra que se sitúa muy por encima de la media nacional del 39%. Para analizar este fenómeno, 'La Tarde de COPE' ha contado con la intervención de Antonio García Mates, profesor de gestión financiera de la Universidad Pontificia Comillas ICADE, quien advierte de que existe un \"problema cultural\". Según el experto, en esas edades tempranas \"se está perdiendo ese miedo a endeudarse\", una situación que puede acarrear graves problemas en el futuro. García Mates ha insistido en las consecuencias de acumular deudas impagadas, como \"el aumento de los tipos de interés, comisiones bancarias e incluso el formar parte de una lista de morosos\". El profesor subraya que esta situación repercutirá en su futuro acceso a una hipoteca o a un crédito al consumo, por lo que es fundamental entender que \"la deuda es una vía de consumo, pero que se debe de actuar de forma responsable\". El profesor identifica dos cuestiones principales que \"van al unísono a acrecentar el problema\". Por un lado, la falta de educación financiera y, por otro, \"la cantidad de facilidades que actualmente están dando todo tipo de compañías de crédito para realizar compras\". Esto se observa especialmente en la tecnolog",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/antonio-garcia-mates-profesor-gestion-financiera-sobre-riesgo-deuda-juvenil-compras-compulsivas-perdido-miedo-endeudarse-no-ven-sobrevalor-pagan-20261203_3487948.html",
+   "fuente": "COPE",
+   "fecha": 1796314333.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796314594.4248133,
+   "descripcion": "Los hábitos de consumo de los jóvenes de entre 18 y 24 años reflejan un incremento de las compras online por impulso fomentadas por las redes sociales. El 90% de quienes realizan estas adquisiciones utiliza métodos de pago aplazado y la tasa de impagos en este sector de la población alcanza casi el 55%. El profesor de gestión financiera Antonio García Mates advierte sobre la pérdida de miedo a endeudarse y señala que la falta de educación financiera, unida a las facilidades de crédito, provoca un sobrecoste que puede rondar el 20% TAE.",
+   "resumen_ia": true,
+   "mensaje": 158
+  },
+  "a4ea86feeb89": {
+   "id": "a4ea86feeb89",
+   "titulo": "Bruselas refuerza la ayuda a Ucrania ante los ataques rusos y la llegada del invierno",
+   "resumen": "La Unión Europea prepara el envío de más ayuda energética a Ucrania de cara a los próximos meses de invierno, ante el nuevo incremento de los […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/bruselas-ayuda-ucrania-ataques-rusos-invierno/",
+   "fuente": "The Objective",
+   "fecha": 1796313825.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796314603.9832811,
+   "descripcion": "La Unión Europea prepara un incremento de la asistencia energética para Ucrania de cara al invierno ante la intensificación de las ofensivas rusas contra las infraestructuras críticas del país. Kaja Kallas ha denunciado que los ataques del Kremlin contra estos suministros han aumentado un 78%. Para hacer frente a esta situación, la UE moviliza recursos adicionales que incluyen generadores eléctricos, autobuses y refugios de emergencia, priorizando la defensa aérea y el apoyo a las comunidades vulnerables.",
+   "resumen_ia": true,
+   "mensaje": 159
+  },
+  "855d938ecf21": {
+   "id": "855d938ecf21",
+   "titulo": "Vox siembra dudas en la Asamblea sobre el acuerdo con el PP de Feijóo",
+   "resumen": "La diputada de Vox carga contra unas cuentas madrileñas que tilda de \"obsoletas\" y reclama \"bajar impuestos, prioridad nacional y reemigración\".",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-03/vox-siembra-dudas-en-la-asamblea-sobre-el-acuerdo-con-el-pp-de-feijoo-7501634/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796314113.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796314606.1164186,
+   "descripcion": "Vox ha expresado recelos en la Asamblea en relación con el pacto alcanzado con el Partido Popular de Feijóo. La formación política ha mostrado dudas sobre los términos de dicho acuerdo parlamentario. Los detalles sobre esta postura se han manifestado durante la sesión institucional.",
+   "resumen_ia": true,
+   "mensaje": 160
+  },
+  "837a36a0e1a3": {
+   "id": "837a36a0e1a3",
+   "titulo": "La DGT prevé 7,5 millones de desplazamientos en el Constitución-Inmaculada",
+   "resumen": "Tráfico también ha unificado los colores y la nomenclatura de los estados de vialidad por nieve, niebla y viento con los de la Aemet.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/la-dgt-preve-75-millones-de-desplazamientos-en-el-constitucion-inmaculada-7501636/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796313899.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796314610.7962327,
+   "descripcion": "La Dirección General de Tráfico prevé 7,5 millones de desplazamientos de largo recorrido durante el puente de la Constitución-Inmaculada, lo que supone un 6% más que el año anterior. La operación especial se desarrollará desde el viernes 4 de diciembre hasta la medianoche del martes 8 de diciembre. Entre las medidas aplicadas, la DGT ha unificado los estados de vialidad invernal con la Aemet y recuerda la obligatoriedad de usar la luz V-16 conectada en caso de inmovilización.",
+   "resumen_ia": true,
+   "mensaje": 161
+  },
+  "f96b0ddf2931": {
+   "id": "f96b0ddf2931",
+   "titulo": "Marius Borg gana su último pulso a la Fiscalía: volverá a declarar en persona en el juicio de apelación el próximo febrero",
+   "resumen": "El Tribunal de Apelación noruego ha rechazado la petición del ministerio público de reproducir únicamente las grabaciones en vídeo del primer juicio. Más información : El fulminante despido del jefe de prensa del hospital de Oslo: realizó filtraciones a la prensa horas antes de morir Harald V",
+   "enlace": "https://www.elespanol.com/corazon/casas-reales/20261203/marius-borg-gana-ultimo-pulso-fiscalia-volvera-declarar-persona-juicio-apelacion-proximo-febrero/1003744482739_0.html",
+   "fuente": "El Español",
+   "fecha": 1796314397.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796314613.858891,
+   "descripcion": "El Tribunal de Apelación ha decidido que Marius Borg, hijo de la princesa Mette-Marit de Noruega, declare en persona durante su juicio de apelación fijado para febrero de 2027. Con esta resolución, el órgano judicial desestima la petición de la Fiscalía de limitar su testimonio a la proyección de grabaciones audiovisuales del primer juicio. La defensa ha celebrado la medida para garantizar la inmediación ante los magistrados. Esta decisión procesal también ha provocado que la acusación particular solicite una intervención presencial equivalente para una de las víctimas.",
+   "resumen_ia": true,
+   "mensaje": 162
   }
  },
  "esperando_edicion": {},
@@ -2691,7 +2772,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 88
+  "peticiones": 93
  },
- "ultima_busqueda": 1796313742.0899901
+ "ultima_busqueda": 1796314618.2196214
 }
