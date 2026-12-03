@@ -950,7 +950,16 @@
   "8dfc093ad129": 1796330795.4476967,
   "e13adda7a329": 1796330795.448509,
   "310bfd88e199": 1796330795.4496017,
-  "e05ea6b2e7c6": 1796330795.4497771
+  "e05ea6b2e7c6": 1796330795.4497771,
+  "e83cc7adc9bb": 1796332596.0915382,
+  "bfd632a8e16a": 1796332596.4517586,
+  "78f21ffef9de": 1796332596.453696,
+  "7c9bceaeed34": 1796332596.4538448,
+  "6ee5d6459902": 1796332596.4543962,
+  "6f542ce3d463": 1796332596.455189,
+  "2dc7c9b81101": 1796332596.4556677,
+  "a80fe944aba1": 1796332596.4566228,
+  "79871d605e78": 1796332596.4570382
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4250,6 +4259,58 @@
    "estado": "pendiente",
    "creada": 1796330800.4871411,
    "mensaje": 287
+  },
+  "e83cc7adc9bb": {
+   "id": "e83cc7adc9bb",
+   "titulo": "La Justicia europea da luz verde a la amnistía de dos diputados ERC acusados en el 1-O",
+   "resumen": "El Tribunal Superior de Justicia de la Unión Europea (TJUE) ha rechazado la cuestión prejudicial planteada por el Tribunal Superior de Justicia de Cataluña (TSJC) sobre […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/justicia-europea-verde-amnistia-jove-salvado/",
+   "fuente": "The Objective",
+   "fecha": 1796331747.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796332597.410042,
+   "mensaje": 292
+  },
+  "bfd632a8e16a": {
+   "id": "bfd632a8e16a",
+   "titulo": "Se van a matar",
+   "resumen": "Los sanchistas tienen todas las papeletas y su victoria sería la mejor noticia para Feijóo. Tener enfrente a un Óscar Puente garantizaría al PP conservar el poder durante lustros con solo abstenerse de cometer errores.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/emilio-campmany-se-van-a-matar-7501768/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796330219.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796332598.3310974,
+   "mensaje": 293
+  },
+  "78f21ffef9de": {
+   "id": "78f21ffef9de",
+   "titulo": "¿Te hago un bizum en la moneda de Bildu?",
+   "resumen": "Me pregunto qué ocurriría si se pudiera hacer una cata a ciegas de políticas y propuestas económicas. Si la ciudadanía tuviera la oportunidad de valorarlas sin saber si proceden de la derecha o de la izquierda.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/anna-grau-te-hago-un-bizum-en-la-moneda-de-bildu-7501770/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796330227.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796332598.9955003,
+   "mensaje": 294
+  },
+  "7c9bceaeed34": {
+   "id": "7c9bceaeed34",
+   "titulo": "España rechaza a la izquierda",
+   "resumen": "El gobierno nuevo ha recibido un mandato para realizar un cambio real. Debería inspirarse en la experiencia de la región de Madrid, que desde los noventa ha sido mayormente gobernada por el PP.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/ian-vasquez-espana-rechaza-a-la-izquierda-7501774/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796330238.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796332599.7355912,
+   "mensaje": 295
   }
  },
  "esperando_edicion": {},
@@ -4335,5 +4396,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796331687.6030302
+ "ultima_busqueda": 1796332600.4954653
 }
