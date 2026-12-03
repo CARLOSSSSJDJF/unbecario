@@ -29,6 +29,8 @@ def seccion_por_palabras(noticia):
 
 def boe_interesa(noticia):
     texto = normalizar(noticia["titulo"])
+    if noticia.get("boe_seccion") == "2A":
+        return texto.strip().startswith("real decreto")
     return any(contiene(texto, p) for p in config.BOE_PALABRAS)
 
 

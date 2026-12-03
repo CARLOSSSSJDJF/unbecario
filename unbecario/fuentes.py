@@ -12,6 +12,8 @@ from . import config, red
 
 ETIQUETAS_HTML = re.compile(r"<[^>]+>")
 ESPACIOS = re.compile(r"\s+")
+# El INE empieza sus titulares con la fecha ("2 Diciembre 26. Encuesta..."): se quita.
+FECHA_INICIAL = re.compile(r"^\d{1,2} [A-Za-zÁÉÍÓÚáéíóú]+ \d{2}\. ")
 
 
 def id_de(url):
@@ -66,7 +68,7 @@ def parsear_rss(xml_bytes, fuente):
     elementos = [e for e in raiz.iter() if e.tag.rsplit("}", 1)[-1] in ("item", "entry")]
     noticias = []
     for e in elementos:
-        titulo = limpiar_texto(_texto(e, "title"))
+        titulo = FECHA_INICIAL.sub("", limpiar_texto(_texto(e, "title")))
         enlace = _texto(e, "link")
         if not enlace:
             link = _hijo(e, "link")
@@ -114,6 +116,7 @@ def parsear_boe(datos):
                     noticias.append({
                         "id": id_de(url),
                         "titulo": titulo,
+                        "boe_seccion": str(seccion.get("codigo", "")),
                         "resumen": nombre_depto.title(),
                         "enlace": url,
                         "fuente": "BOE",

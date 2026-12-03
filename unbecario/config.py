@@ -78,16 +78,14 @@ FUENTES = [
      "seccion": "datos", "solo_con_palabras": False, "forzar_seccion": True},
     {"nombre": "BOE", "tipo": "boe", "url": "https://boe.es/datosabiertos/api/boe/sumario/{fecha}",
      "seccion": "boe", "solo_con_palabras": True, "forzar_seccion": True},
-    {"nombre": "COPE", "tipo": "rss", "url": "https://www.cope.es/rss",  # verificar
+    {"nombre": "COPE", "tipo": "rss", "url": "https://www.cope.es/api/es/news/rss.xml",
      "seccion": "politica", "solo_con_palabras": True},
-    {"nombre": "Vozpópuli", "tipo": "rss", "url": "https://www.vozpopuli.com/rss/",  # verificar
+    # Vozpópuli bloquea la lectura automática de su RSS (responde "Access Denied"), así que queda fuera.
+    {"nombre": "The Objective", "tipo": "rss", "url": "https://theobjective.com/feed/",
      "seccion": "politica", "solo_con_palabras": True},
-    {"nombre": "The Objective", "tipo": "rss", "url": "https://theobjective.com/feed/",  # verificar
+    {"nombre": "Libertad Digital", "tipo": "rss", "url": "https://www.libertaddigital.com/rss.xml",
      "seccion": "politica", "solo_con_palabras": True},
-    {"nombre": "Libertad Digital", "tipo": "rss",
-     "url": "https://rss.libertaddigital.com/libertaddigital/portada",  # verificar
-     "seccion": "politica", "solo_con_palabras": True},
-    {"nombre": "El Español", "tipo": "rss", "url": "https://www.elespanol.com/rss/",  # verificar
+    {"nombre": "El Español", "tipo": "rss", "url": "https://www.elespanol.com/rss/",
      "seccion": "politica", "solo_con_palabras": True},
     {"nombre": "El Mundo", "tipo": "rss", "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
      "seccion": "politica", "solo_con_palabras": True},
@@ -102,6 +100,7 @@ BOE_PALABRAS = [
     "tasa", "cotizacion", "salario minimo", "pensiones", "vivienda",
 ]
 # Secciones del BOE que se revisan: "1" disposiciones generales, "2A" nombramientos y ceses.
+# De la 2A solo llegan los nombramientos y ceses por Real Decreto (los de alto nivel).
 BOE_SECCIONES = ["1", "2A"]
 
 # --- Publicación --------------------------------------------------------------
