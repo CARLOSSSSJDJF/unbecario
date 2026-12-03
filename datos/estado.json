@@ -1609,11 +1609,12 @@
    "fecha": 1796306400.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796307074.866124,
    "descripcion": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, acudió al programa El hormiguero para presentar su libro Íntimo y abordar diferentes aspectos de su vida personal. Durante la entrevista, la dirigente compartió recuerdos de su infancia, como el apodo que utilizaba su abuelo, y trató cuestiones íntimas como sus dos abortos y su situación sentimental. Asimismo, se refirió a su ruptura y comentó las especulaciones sobre sus relaciones. Respecto a su trayectoria institucional, afirmó que mantiene su compromiso actual con Madrid y descartó centrarse en un cargo ministerial.",
    "resumen_ia": true,
-   "mensaje": 70
+   "mensaje": 70,
+   "aprobada": 1796307156.8188987
   },
   "751fea87c6c6": {
    "id": "751fea87c6c6",
@@ -1624,9 +1625,10 @@
    "fecha": 1796306993.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796307083.725931,
-   "mensaje": 71
+   "mensaje": 71,
+   "aprobada": 1796307157.796615
   },
   "f9a0a3787f5a": {
    "id": "f9a0a3787f5a",
@@ -1637,11 +1639,12 @@
    "fecha": 1796306584.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796307086.488745,
    "descripcion": "El bloque opositor en Israel afronta dificultades de última hora para constituir un ejecutivo alternativo al primer ministro Benjamin Netanyahu antes de que expire el plazo. Las negociaciones encabezadas por Gadi Eisenkot sufrieron un tropiezo cuando Naftali Bennett rechazó respaldar un gabinete que dependa de formaciones árabes. A pesar de este rechazo, seis diputados del sector de Bennett optaron por desmarcarse y continuar las conversaciones de manera independiente para materializar el cambio de gobierno. El mandato asignado a Eisenkot concluye el domingo, aunque el presidente del país, Isaac Herzog, valora la posibilidad de conceder una prórroga de dos semanas si observa opciones de pacto.",
    "resumen_ia": true,
-   "mensaje": 72
+   "mensaje": 72,
+   "aprobada": 1796307158.7714763
   },
   "081ec66472bf": {
    "id": "081ec66472bf",
@@ -1652,11 +1655,12 @@
    "fecha": 1796306429.0,
    "seccion_defecto": "politica",
    "seccion": "europa",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796307093.0843894,
    "descripcion": "El Servicio de Inmigración y Control de Aduanas de Estados Unidos ha arrestado en Washington a Mijaíl Akinchenko, corresponsal de la cadena pública rusa Canal Uno. La Embajada de Rusia en Washington ha exigido su puesta en libertad y ha enviado una nota oficial al Gobierno estadounidense. Por su parte, el Kremlin ha tildado el arresto de presión contra los informadores rusos y ha advertido con arrestar a un periodista estadounidense en territorio ruso en respuesta.",
    "resumen_ia": true,
-   "mensaje": 73
+   "mensaje": 73,
+   "aprobada": 1796307159.8679578
   },
   "3b84af2dbbe0": {
    "id": "3b84af2dbbe0",
@@ -1675,7 +1679,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110652,
+ "ultimo_update": 763110656,
  "publicadas": [
   "5d6b4eb4ffbc",
   "864a926d147b",
