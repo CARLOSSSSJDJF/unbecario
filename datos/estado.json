@@ -789,7 +789,17 @@
   "88a954cffca9": 1796311718.782137,
   "6581a40080ac": 1796311718.7824469,
   "7fea4db14d77": 1796311718.782584,
-  "c8c2520c0c8d": 1796311718.783681
+  "c8c2520c0c8d": 1796311718.783681,
+  "5b8aef484c5f": 1796312673.7687807,
+  "0063eb24db9e": 1796312673.778165,
+  "0a4e16afbd52": 1796312673.7792077,
+  "bca8dff9afd9": 1796312673.8930645,
+  "97bb66d64a14": 1796312673.8931198,
+  "aa29c38cd60c": 1796312673.893372,
+  "d7fea0adbf38": 1796312674.3127394,
+  "6fb1050b0c96": 1796312674.3134522,
+  "1f7ac79fce40": 1796312674.3136957,
+  "c702fc887c5c": 1796312674.5609496
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2379,6 +2389,122 @@
    "descripcion": "La Ertzaintza investiga la muerte de una mujer de 46 años cuyo cuerpo fue hallado con heridas de arma blanca en un portal de Algorta, en Getxo. Horas antes del suceso, la fallecida había comparecido en un juicio rápido por la ocupación de una vivienda en la misma zona. El juzgado no había dictado ninguna orden de desalojo ni medida cautelar sobre el inmueble. Diversos colectivos han convocado movilizaciones en la localidad a raíz de este acontecimiento.",
    "resumen_ia": true,
    "mensaje": 126
+  },
+  "0063eb24db9e": {
+   "id": "0063eb24db9e",
+   "titulo": "Fallece una mujer al volcar su coche en la A-67 a la altura de Villamuriel de Cerrato (Palencia)",
+   "resumen": "Una mujer ha fallecido este jueves, 3 de diciembre, en un accidente de tráfico registrado en la autovía A-67, a su paso por el término municipal de Villamuriel de Cerrato (Palencia). El siniestro ha tenido lugar sobre las 14:57 horas, según ha informado el Servicio de Emergencias Castilla y León 1-1-2. El suceso se ha producido en el kilómetro 2 de la A-67, en sentido Cantabria, cuando, por causas que se desconocen, un turismo se ha salido de la vía y ha dado varias vueltas de campana. Una llamada al centro de emergencias alertó de que una persona había resultado herida y se encontraba atrapada en el interior del vehículo. Inmediatamente, la sala de operaciones del 1-1-2 ha movilizado a la Guardia Civil de Tráfico de Palencia, a los Bomberos de la Diputación de Palencia y a Emergencias Sanitarias - Sacyl, que se han desplazado hasta el lugar de los hechos. Una vez allí, los bomberos de la Diputación de Palencia han procedido a excarcelar a la víctima, que era la conductora del turismo. A pesar de los esfuerzos, el personal sanitario desplazado solo ha podido confirmar el fallecimiento de la mujer.",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/palencia-provincia/palencia/noticias/fallece-mujer-volcar-turismo-67-altura-villamuriel-cerrato-palencia-20261203_3487931.html",
+   "fuente": "COPE",
+   "fecha": 1796311839.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796312675.2278416,
+   "descripcion": "Una mujer ha muerto este jueves tras sufrir un accidente de tráfico en la autovía A-67, a la altura de la localidad palentina de Villamuriel de Cerrato. El siniestro ocurrió sobre las 14:57 horas en el kilómetro 2 en dirección a Cantabria, cuando el turismo que conducía se salió de la carretera y volcó. Los servicios de emergencia acudieron al lugar tras recibir el aviso de que una persona estaba atrapada dentro del vehículo. Tras excarcelar a la víctima, los sanitarios únicamente pudieron certificar su fallecimiento.",
+   "resumen_ia": true,
+   "mensaje": 132
+  },
+  "0a4e16afbd52": {
+   "id": "0a4e16afbd52",
+   "titulo": "La Final Four de la BCL se presenta en Málaga",
+   "resumen": "El Martín Carpena volverá a coger la Final Four de la Basketball Champions Leaguedel 13 al 15 de mayo. De nuevo Unicaja volverá a tener la oportunidad de poder levantar levantar un título en Málaga, algo inédito hasta ahora en sus once entorchados. Málaga, como en 2023, vuelve a ser sede. En aquella ocasión el Telekom Baskets Bonn se proclamó campeón eliminado en semifinales al Unicaja. La celebración de la final a cuatro será uno de los puntos fuertes de los actos del 50 aniversario del Unicaja, que comienzan el próximo mes de enero. El acto de presentación fue este jueves en el museo Thyssen de Málaga y en él estuvieron presentes el CEO de la BCL, Patrick Comninos; el director de Eventos e Instalaciones Deportivas de la Junta de Andalucía, Gorka Lerchundi; el presidente de la Diputación Provincial, Francisco Salado, y el alcalde de Málaga, Francisco de la Torre. Francisco de la Torre destacó que la elección de Málaga para acoger la final a cuatro \"no es casualidad, sino más bien el resultado del arduo trabajo y entusiasmo de todas las instituciones, clubes y, por supuesto, aficionados al baloncesto\". Por su parte, Patrick Comninos agradeció a las autoridades la implicación por apostar por que Málaga sea sede de la final a cuatro. De momento se desconoce cuándo saldrán a la venta los abonos para acoger esta competición y cuál será su precio. \"Nuestra estrecha colaboración durante los últimos meses nos ha permitido anunciar con suficiente antelación al anfitrión de la final a",
+   "enlace": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/deportes-cope-malaga/noticias/final-four-bcl-presenta-malaga-20261203_3487791.html",
+   "fuente": "COPE",
+   "fecha": 1796311728.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796312677.3679438,
+   "descripcion": "El pabellón Martín Carpena de Málaga albergará la Final Four de la Basketball Champions League entre el 13 y el 15 de mayo. La ciudad repite como sede de este torneo, tal como ocurrió en el año 2023. El evento se enmarca dentro de las actividades programadas para conmemorar el cincuentenario del club Unicaja. Las autoridades locales y los representantes de la competición presentaron oficialmente este torneo en el museo Thyssen malagueño. Por el momento, los organizadores no han comunicado las fechas de comercialización ni los importes de los abonos.",
+   "resumen_ia": true,
+   "mensaje": 133
+  },
+  "bca8dff9afd9": {
+   "id": "bca8dff9afd9",
+   "titulo": "Trump excluye a los directores del FMI y del Banco Mundial de la cumbre del G-20 en Miami",
+   "resumen": "El Gobierno de Estados Unidos ha excluido a la directora gerente del Fondo Monetario Internacional (FMI), Kristalina Georgieva, y a su homólogo en el Banco Mundial, […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/trump-excluye-directores-fmi-banco-mundial-g-20/",
+   "fuente": "The Objective",
+   "fecha": 1796312588.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796312679.474214,
+   "descripcion": "El Gobierno estadounidense ha decidido no invitar a los máximos representantes del Fondo Monetario Internacional y del Banco Mundial a la próxima cumbre del G-20, prevista para mediados de diciembre en Florida. Con esta decisión, Estados Unidos rompe la costumbre de convocar a los líderes de ambas entidades multilaterales a este foro económico internacional. La medida responde al objetivo de la administración norteamericana de recortar la lista de asistentes a la cita por considerarla demasiado amplia.",
+   "resumen_ia": true,
+   "mensaje": 134
+  },
+  "97bb66d64a14": {
+   "id": "97bb66d64a14",
+   "titulo": "El incendio de Barcelona deja 17 desalojados, 9 en pisos públicos de emergencia",
+   "resumen": "Diecisiete vecinos del bloque de Sant Boi de Llobregat (Barcelona), donde este miércoles el incendio en un piso provocó la muerte de cuatro personas y trece […]",
+   "enlace": "https://theobjective.com/sociedad/2026-12-03/incendio-barcelona-17-desalojados-9-pisos-publicos-emergencia/",
+   "fuente": "The Objective",
+   "fecha": 1796312583.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796312683.402091,
+   "mensaje": 135
+  },
+  "aa29c38cd60c": {
+   "id": "aa29c38cd60c",
+   "titulo": "Ceuta registra la salida de 1.222 inmigrantes marroquíes tras los operativos policiales",
+   "resumen": "El delegado del Gobierno en Ceuta, David de la Encina, ha destacado este jueves que 1.222 inmigrantes marroquíes han abandonado esta semana la ciudad como consecuencia […]",
+   "enlace": "https://theobjective.com/sociedad/2026-12-03/ceuta-salida-1-222-inmigrantes-marroquies-policia/",
+   "fuente": "The Objective",
+   "fecha": 1796311967.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796312687.5021718,
+   "descripcion": "Un total de 1.222 inmigrantes marroquíes han abandonado Ceuta esta semana debido a los operativos policiales realizados en varios asentamientos de la ciudad. Las actuaciones se han llevado a cabo desde el lunes en zonas como Los Rosales, Loma Colmenar, Vicedo Martínez y Cuesta Pariana. Estas salidas hacia su país de origen se han producido mediante retornos voluntarios, expulsiones y denegaciones de asilo político.",
+   "resumen_ia": true,
+   "mensaje": 136
+  },
+  "d7fea0adbf38": {
+   "id": "d7fea0adbf38",
+   "titulo": "El calvario de una propietaria tras recuperar su piso: \"Todo destrozado en año y medio\"",
+   "resumen": "Una propietaria muestra cómo ha quedado una vivienda tras el alquiler: muebles rotos, colchones manchados, suciedad y dos meses de renta pendientes.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-03/el-calvario-de-una-propietaria-tras-recuperar-su-piso-todo-destrozado-en-ano-y-medio-7501397/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796311716.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796312689.494254,
+   "descripcion": "Una propietaria ha mostrado en un vídeo difundido en la red social TikTok cómo ha encontrado su vivienda tras ser abandonada por tres inquilinos. El inmueble, que había sido reformado un año y medio antes, presentaba acumulación de suciedad, mobiliario roto y colchones manchados. Además de los daños materiales en distintas estancias, la dueña del piso acumula una deuda de dos mensualidades de alquiler pendientes de pago.",
+   "resumen_ia": true,
+   "mensaje": 137
+  },
+  "6fb1050b0c96": {
+   "id": "6fb1050b0c96",
+   "titulo": "Una extrabajadora de Canal Red demanda a la empresa de Pablo Iglesias por \"abusos laborales y violencia de género\"",
+   "resumen": "Una extrabajadora de Canal Red México demanda por impagos, jornadas de 12 horas sin comer y trato discriminatorio \"por ser la única mujer\".",
+   "enlace": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-03/una-extrabajadora-de-canal-red-demanda-a-la-empresa-de-pablo-iglesias-por-abusos-laborales-y-violencia-de-genero-7501623/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796312077.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796312703.3541076,
+   "descripcion": "Una exempleada del proyecto audiovisual Canal Red América Latina en México ha demandado a la sociedad impulsada por Pablo Iglesias y a su gerente. La denunciante acusa a la empresa de abusos laborales, discriminación por género, impagos y jornadas de doce horas sin descanso. Según la documentación judicial, la afectada trabajó varios meses sin contrato y sufrió el rechazo de la dirección tras comunicar las irregularidades.",
+   "resumen_ia": true,
+   "mensaje": 138
+  },
+  "1f7ac79fce40": {
+   "id": "1f7ac79fce40",
+   "titulo": "LALIGA y Avery Dennison renuevan su acuerdo de licencia",
+   "resumen": "La alianza exclusiva abarca las camisetas de juego y las de venta al público.",
+   "enlace": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-03/laliga-y-avery-dennison-renuevan-su-acuerdo-de-licencia-7501625/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796312067.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796312706.0719798,
+   "mensaje": 139
   }
  },
  "esperando_edicion": {},
@@ -2421,7 +2547,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 74
+  "peticiones": 82
  },
- "ultima_busqueda": 1796311807.175634
+ "ultima_busqueda": 1796312718.5459077
 }
