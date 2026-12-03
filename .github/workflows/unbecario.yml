@@ -1,0 +1,62 @@
+name: UnBecario
+
+on:
+  schedule:
+    - cron: "*/15 5-23 * * *"   # cada 15 minutos de 6:00 a 00:00 (hora peninsular en invierno)
+  workflow_dispatch:            # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: unbecario
+  cancel-in-progress: false
+
+jobs:
+  pasada:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
+      TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+      INSTAGRAM_TOKEN_FECHA: ${{ secrets.INSTAGRAM_TOKEN_FECHA }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      THREADS_TOKEN_FECHA: ${{ secrets.THREADS_TOKEN_FECHA }}
+      MODO_PRUEBA: ${{ vars.MODO_PRUEBA || '1' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Leer botones y buscar noticias
+        run: python -m unbecario recoger
+
+      - name: Subir tarjetas nuevas
+        run: |
+          git config user.name "UnBecario bot"
+          git config user.email "bot@users.noreply.github.com"
+          mkdir -p datos tarjetas docs
+          git add datos tarjetas
+          git diff --cached --quiet || git commit -m "Pasada: noticias y tarjetas"
+          git push
+
+      - name: Publicar lo aprobado
+        run: python -m unbecario publicar
+
+      - name: Guardar estado
+        if: always()
+        run: |
+          mkdir -p datos tarjetas docs
+          git add datos tarjetas docs
+          git diff --cached --quiet || git commit -m "Pasada: publicadas"
+          git pull --rebase --autostash || true
+          git push
