@@ -12,7 +12,19 @@ class ErrorPublicar(Exception):
 
 # --- Textos -----------------------------------------------------------------
 
+def descripcion_briefing(b):
+    lineas = "\n".join(f"{i}. {it['titulo']} ({it['fuente']})" for i, it in enumerate(b["items"], 1))
+    partes = [f"☀️ Actualidad Exprés · {b['fecha_edicion'][8:10]}/{b['fecha_edicion'][5:7]}",
+              f"Lo que pasó ayer, en {len(b['items'])} noticias:", lineas,
+              b.get("cierre") or config.BRIEFING_CIERRE,
+              "Los enlaces a cada noticia, en la bio.",
+              f"#{config.NOMBRE_MEDIO} {config.HASHTAGS.get('expres', '')}".strip()]
+    return "\n\n".join(partes)[:2200]
+
+
 def descripcion_instagram(n):
+    if n.get("tipo") == "briefing":
+        return descripcion_briefing(n)
     cuerpo = n.get("descripcion") or n.get("resumen") or ""
     partes = [n["titulo"], cuerpo, f"Fuente: {n['fuente']}", "Enlace a la noticia en la bio.",
               f"#{config.NOMBRE_MEDIO} {config.HASHTAGS.get(n['seccion'], '')}".strip()]
@@ -63,19 +75,34 @@ def _esperar_contenedor(base, contenedor, token, intentos=12):
     raise ErrorPublicar("el contenedor no terminó a tiempo")
 
 
-def publicar_instagram(n, url_imagen):
-    if not (config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID):
-        raise ErrorPublicar("faltan INSTAGRAM_TOKEN o INSTAGRAM_USER_ID")
-    base = config.API_INSTAGRAM
-    _, r = red.post_form(f"{base}/{config.INSTAGRAM_USER_ID}/media", {
-        "image_url": url_imagen, "caption": descripcion_instagram(n),
-        "access_token": config.INSTAGRAM_TOKEN,
-    })
+def _crear(base, datos):
+    _, r = red.post_form(f"{base}/{config.INSTAGRAM_USER_ID}/media",
+                         {**datos, "access_token": config.INSTAGRAM_TOKEN})
     if "id" not in r:
         raise ErrorPublicar(f"Instagram: {r.get('error', r)}")
-    _esperar_contenedor(base, r["id"], config.INSTAGRAM_TOKEN)
+    return r["id"]
+
+
+def publicar_instagram(n, urls):
+    """Una imagen sola o un carrusel (2 a 10 imágenes)."""
+    if not (config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID):
+        raise ErrorPublicar("faltan INSTAGRAM_TOKEN o INSTAGRAM_USER_ID")
+    if isinstance(urls, str):
+        urls = [urls]
+    base = config.API_INSTAGRAM
+    pie = descripcion_instagram(n)
+    if len(urls) == 1:
+        contenedor = _crear(base, {"image_url": urls[0], "caption": pie})
+    else:
+        hijos = []
+        for url in urls[:10]:
+            hijo = _crear(base, {"image_url": url, "is_carousel_item": "true"})
+            _esperar_contenedor(base, hijo, config.INSTAGRAM_TOKEN)
+            hijos.append(hijo)
+        contenedor = _crear(base, {"media_type": "CAROUSEL", "children": ",".join(hijos), "caption": pie})
+    _esperar_contenedor(base, contenedor, config.INSTAGRAM_TOKEN)
     _, p = red.post_form(f"{base}/{config.INSTAGRAM_USER_ID}/media_publish", {
-        "creation_id": r["id"], "access_token": config.INSTAGRAM_TOKEN,
+        "creation_id": contenedor, "access_token": config.INSTAGRAM_TOKEN,
     })
     if "id" not in p:
         raise ErrorPublicar(f"Instagram: {p.get('error', p)}")
@@ -142,22 +169,26 @@ def redes_activas():
     return activas
 
 
-def publicar_todo(n, ruta_tarjeta):
+def publicar_todo(n, rutas):
     """Publica en cada red activa que falte y devuelve {red: 'ok' o el error}.
+    Instagram recibe el carrusel entero; Threads y el canal, la primera diapositiva.
     Las redes que ya salieron bien en una pasada anterior no se repiten."""
+    if isinstance(rutas, str):
+        rutas = [rutas]
     activas = redes_activas()
     if config.MODO_PRUEBA:
         return {red: "simulado" for red in activas} or {"ninguna red configurada": "simulado"}
     resultado = {k: v for k, v in n.get("redes", {}).items() if k in activas}
-    url = url_publica(os.path.basename(ruta_tarjeta))
-    lista = imagen_disponible(url) if ("instagram" in activas or "threads" in activas) else True
-    funciones = {"instagram": (publicar_instagram, url), "threads": (publicar_threads, url),
-                 "canal": (publicar_canal, ruta_tarjeta)}
+    urls = [url_publica(os.path.basename(r)) for r in rutas]
+    necesita_url = "instagram" in activas or "threads" in activas
+    lista = all(imagen_disponible(u) for u in urls) if necesita_url else True
+    funciones = {"instagram": (publicar_instagram, urls), "threads": (publicar_threads, urls[0]),
+                 "canal": (publicar_canal, rutas[0])}
     for nombre in activas:
         if resultado.get(nombre) == "ok":
             continue
         if nombre != "canal" and not lista:
-            resultado[nombre] = "la imagen aún no está en GitHub; se reintentará"
+            resultado[nombre] = "las imágenes aún no están en GitHub; se reintentará"
             continue
         funcion, arg = funciones[nombre]
         try:

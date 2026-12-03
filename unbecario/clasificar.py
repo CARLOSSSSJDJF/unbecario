@@ -37,7 +37,9 @@ def boe_interesa(noticia):
 def clasificar(noticia, fuente):
     """Devuelve la sección o None si la noticia no interesa."""
     if fuente["tipo"] == "boe":
-        return "boe" if boe_interesa(noticia) else None
+        if not boe_interesa(noticia):
+            return None
+        return seccion_por_palabras(noticia) or fuente["seccion"]
     if fuente.get("forzar_seccion"):
         return fuente["seccion"]
     seccion = seccion_por_palabras(noticia)

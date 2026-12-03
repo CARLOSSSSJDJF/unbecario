@@ -121,7 +121,7 @@ def parsear_boe(datos):
                         "enlace": url,
                         "fuente": "BOE",
                         "fecha": None,
-                        "seccion_defecto": "boe",
+                        "seccion_defecto": "politica",
                         "boe_id": item.get("identificador", ""),
                     })
     return noticias

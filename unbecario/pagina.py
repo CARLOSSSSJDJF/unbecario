@@ -52,13 +52,15 @@ def generar(estado, cuantas=40):
         n = estado["noticias"].get(nid)
         if not n:
             continue
-        sec = config.SECCIONES[n["seccion"]]
         fecha = dt.datetime.fromtimestamp(n.get("publicada", n.get("creada", 0))).strftime("%d/%m")
-        filas.append(FILA.format(
-            enlace=html.escape(n["enlace"], quote=True), color=sec["color"],
-            seccion=html.escape(sec["nombre"]), fuente=html.escape(n["fuente"]),
-            fecha=fecha, titulo=html.escape(n["titulo"]),
-        ))
+        # El briefing se despliega: una fila por noticia, cada una con su enlace original.
+        for x in (n["items"] if n.get("tipo") == "briefing" else [n]):
+            sec = config.SECCIONES.get(x["seccion"], config.SECCIONES["expres"])
+            filas.append(FILA.format(
+                enlace=html.escape(x["enlace"], quote=True), color=sec["color"],
+                seccion=html.escape(sec["nombre"]), fuente=html.escape(x["fuente"]),
+                fecha=fecha, titulo=html.escape(x["titulo"]),
+            ))
     if not filas:
         filas.append('<p>Todavía no hay noticias publicadas.</p>')
     contenido = PLANTILLA.format(

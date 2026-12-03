@@ -22,53 +22,92 @@ TINTA = "#2B2620"
 
 # Cada sección: nombre visible, etiqueta de la tarjeta, color, color del texto
 # y palabras clave (en minúsculas y sin tildes) para clasificar las noticias.
+# "manual": True = el sistema no la asigna solo (la eliges tú con el botón 🎨 o la hace el briefing).
 SECCIONES = {
+    "expres": {
+        "nombre": "Actualidad Exprés", "etiqueta": "ACTUALIDAD EXPRÉS", "color": CREMA, "texto": TINTA,
+        "palabras": [], "manual": True,
+    },
     "politica": {
         "nombre": "Política", "etiqueta": "POLÍTICA", "color": "#2F5D5A", "texto": CREMA,
-        "palabras": ["gobierno", "sanchez", "psoe", "pp", "feijoo", "vox", "sumar", "podemos",
+        "palabras": ["gobierno", "sanchez", "psoe", "pp", "feijoo", "vox", "abascal", "sumar", "podemos",
                      "congreso", "senado", "ministro", "ministra", "moncloa", "elecciones",
-                     "presupuestos", "parlamento", "diputado", "partido", "coalicion", "investidura"],
+                     "presupuestos", "parlamento", "diputado", "partido", "coalicion", "investidura",
+                     "ley", "real decreto", "decreto ley", "comunidad autonoma", "junta de", "generalitat",
+                     "xunta", "ayuso", "puigdemont", "junts", "pnv", "bildu", "erc", "pacto", "mocion",
+                     "fiscal general", "begona gomez", "uco", "amnistia", "tribunal constitucional"],
     },
-    "economia": {
-        "nombre": "Economía", "etiqueta": "ECONOMÍA", "color": "#C08A2E", "texto": TINTA,
-        "palabras": ["impuesto", "hacienda", "fiscal", "deuda", "deficit", "pib", "inflacion",
-                     "empleo", "paro", "salario", "pensiones", "vivienda", "alquiler", "ibex",
-                     "empresa", "banco", "economia", "precio", "irpf", "iva", "cotizacion"],
+    "europa": {
+        "nombre": "Europa", "etiqueta": "EUROPA", "color": "#3F5873", "texto": CREMA,
+        "palabras": ["union europea", "comision europea", "parlamento europeo", "von der leyen", "bruselas",
+                     "eurocamara", "francia", "macron", "alemania", "merz", "italia", "meloni",
+                     "reino unido", "starmer", "portugal", "polonia", "hungria", "orban", "paises bajos",
+                     "ucrania", "zelenski", "rusia", "putin", "otan", "elecciones europeas"],
     },
     "sucesos": {
         "nombre": "Sucesos", "etiqueta": "SUCESOS", "color": "#A8473A", "texto": CREMA,
-        "palabras": ["detenido", "asesinato", "muerto", "fallecido", "herido", "incendio",
-                     "accidente", "robo", "guardia civil", "policia nacional", "agresion", "okupa"],
+        "palabras": ["detenido", "detenida", "asesinato", "asesinada", "muerto", "fallecido", "herido",
+                     "incendio", "accidente", "robo", "guardia civil", "policia nacional", "mossos",
+                     "ertzaintza", "agresion", "okupa", "operacion policial", "desarticula", "juez", "jueza",
+                     "tribunal", "sentencia", "condena", "juicio", "huelga", "emergencias", "rescate",
+                     "desaparecido", "narcotrafico", "estafa"],
     },
-    "justicia": {
-        "nombre": "Justicia", "etiqueta": "JUSTICIA", "color": "#6B4E6E", "texto": CREMA,
-        "palabras": ["juez", "jueza", "tribunal", "supremo", "constitucional", "fiscalia", "fiscal general",
-                     "imputado", "investigado", "juicio", "sentencia", "audiencia nacional", "cgpj",
-                     "querella", "condena", "uco"],
+    "economia": {
+        "nombre": "Economía y Mercados", "etiqueta": "ECONOMÍA", "color": "#C08A2E", "texto": TINTA,
+        "palabras": ["impuesto", "hacienda", "fiscal", "deuda", "deficit", "pib", "inflacion", "ipc",
+                     "empleo", "paro", "salario", "pensiones", "vivienda", "alquiler", "hipoteca", "euribor",
+                     "bce", "tipos de interes", "ibex", "bolsa", "empresa", "banco", "economia", "precio",
+                     "irpf", "iva", "cotizacion", "autonomos", "factura", "luz", "gasolina", "afiliados"],
     },
-    "datos": {
-        "nombre": "Datos INE", "etiqueta": "DATOS · INE", "color": "#3F5873", "texto": CREMA,
-        "palabras": [],
+    "deportes": {
+        "nombre": "Deportes", "etiqueta": "DEPORTES", "color": "#5E6A3C", "texto": CREMA,
+        "palabras": ["futbol", "laliga", "champions", "mundial", "olimpic", "medalla", "record mundial",
+                     "real madrid", "fc barcelona", "barca", "atletico de madrid", "seleccion espanola",
+                     "la roja", "nadal", "alcaraz", "tenis", "baloncesto", "nba", "formula 1", "fernando alonso",
+                     "carlos sainz", "motogp", "marc marquez", "tour de francia", "vuelta a espana",
+                     "rfef", "federacion espanola", "copa del rey", "eurocopa", "campeon del mundo", "campeona del mundo"],
     },
-    "boe": {
-        "nombre": "BOE", "etiqueta": "PUBLICADO EN EL BOE", "color": "#7A5C3E", "texto": CREMA,
-        "palabras": [],
+    "ciencia": {
+        "nombre": "Ciencia, Salud y Clima", "etiqueta": "CIENCIA · SALUD · CLIMA", "color": "#7E9C8F",
+        "texto": TINTA,
+        "palabras": ["estudio", "cientific", "investigador", "nature", "the lancet", "sanidad", "salud",
+                     "vacuna", "virus", "gripe", "cancer", "medicamento", "hospital", "enfermedad",
+                     "salud mental", "cambio climatico", "clima", "sequia", "ola de calor", "temperatura",
+                     "aemet", "dana", "embalse", "renovable", "nasa", "csic"],
     },
-    "internacional": {
-        "nombre": "Internacional", "etiqueta": "INTERNACIONAL", "color": "#5E6A3C", "texto": CREMA,
-        "palabras": ["trump", "estados unidos", "eeuu", "rusia", "ucrania", "china", "israel",
-                     "gaza", "iran", "venezuela", "maduro", "milei", "argentina", "francia",
-                     "alemania", "bruselas", "union europea", "otan", "onu", "marruecos"],
+    "tecnologia": {
+        "nombre": "Tecnología e IA", "etiqueta": "TECNOLOGÍA · IA", "color": "#6B4E6E", "texto": CREMA,
+        "palabras": ["inteligencia artificial", "ia", "chatgpt", "openai", "gemini", "claude", "google",
+                     "apple", "microsoft", "nvidia", "algoritmo", "ciberataque", "ciberseguridad", "hacker",
+                     "phishing", "deepfake", "redes sociales", "tiktok", "instagram", "whatsapp", "musk",
+                     "robot", "privacidad", "datos personales", "movil", "smartphone", "app", "internet"],
     },
-    "sociedad": {
-        "nombre": "Sociedad", "etiqueta": "SOCIEDAD", "color": "#C9907F", "texto": TINTA,
-        "palabras": ["educacion", "sanidad", "universidad", "colegio", "inmigracion", "okupacion",
-                     "huelga", "manifestacion", "religion", "iglesia", "familia", "jovenes"],
+    "historias": {
+        "nombre": "Historias", "etiqueta": "HISTORIAS", "color": "#C9907F", "texto": TINTA,
+        "palabras": ["oficio", "solidari", "centenari", "testimonio", "artesan"],
     },
 }
 
 # Orden en que se prueban las secciones al clasificar (la primera que encaja gana).
-ORDEN_CLASIFICACION = ["justicia", "sucesos", "economia", "internacional", "politica", "sociedad"]
+# Las temáticas concretas van antes que Política para que, por ejemplo, una noticia de la
+# selección no acabe en Política solo porque sale un ministro.
+ORDEN_CLASIFICACION = ["deportes", "tecnologia", "ciencia", "europa", "economia", "politica",
+                       "sucesos", "historias"]
+
+# --- Carrusel -------------------------------------------------------------
+# Cada post es un carrusel: 1) el titular y 2) la diapositiva de «síguenos».
+# Cuando haya logo, guárdalo como marca/logo.png (fondo transparente) y saldrá solo.
+CUENTA = "@unbecario"
+SIGUENOS_TITULO = "SÍGUENOS"
+SIGUENOS_TEXTO = "Las noticias que importan, sin ruido y con la fuente siempre a la vista."
+SIGUENOS_PIE = "Activa las notificaciones para no perderte nada"
+
+# --- Actualidad Exprés (el briefing de cada mañana) -------------------------
+# A partir de esta hora (Madrid) el bot te manda el briefing con lo de ayer para que lo apruebes.
+BRIEFING_HORA = 7
+BRIEFING_MIN_NOTICIAS = 3     # con portada y cierre salen 5 diapositivas como mínimo
+BRIEFING_MAX_NOTICIAS = 8     # con portada y cierre salen 10 como máximo
+BRIEFING_CIERRE = "¿Cuál te parece la noticia más importante de ayer? Te leemos en comentarios."
 
 # --- Fuentes ----------------------------------------------------------------
 # tipo: "rss" o "boe". seccion: la que se usa si ninguna palabra clave encaja.
@@ -76,9 +115,9 @@ ORDEN_CLASIFICACION = ["justicia", "sucesos", "economia", "internacional", "poli
 # Las direcciones marcadas "verificar" se comprueban con:  python -m unbecario probar-fuentes
 FUENTES = [
     {"nombre": "INE", "tipo": "rss", "url": "https://www.ine.es/dyngs/Prensa/es/rssNovedades.xml",
-     "seccion": "datos", "solo_con_palabras": False, "forzar_seccion": True},
+     "seccion": "economia", "solo_con_palabras": False, "forzar_seccion": True},
     {"nombre": "BOE", "tipo": "boe", "url": "https://boe.es/datosabiertos/api/boe/sumario/{fecha}",
-     "seccion": "boe", "solo_con_palabras": True, "forzar_seccion": True},
+     "seccion": "politica", "solo_con_palabras": True},
     {"nombre": "COPE", "tipo": "rss", "url": "https://www.cope.es/api/es/news/rss.xml",
      "seccion": "politica", "solo_con_palabras": True},
     # Vozpópuli bloquea la lectura automática de su RSS (responde "Access Denied"), así que queda fuera.
@@ -108,9 +147,9 @@ BOE_SECCIONES = ["1", "2A"]
 API_INSTAGRAM = "https://graph.facebook.com/v25.0"   # con el token del usuario del sistema de Meta Business
 API_THREADS = "https://graph.threads.net/v1.0"
 HASHTAGS = {
-    "politica": "#política #España", "economia": "#economía #España", "sucesos": "#sucesos",
-    "justicia": "#justicia", "datos": "#INE #datos", "boe": "#BOE", "internacional": "#internacional",
-    "sociedad": "#sociedad",
+    "expres": "#actualidad #noticias #España", "politica": "#política #España", "europa": "#Europa",
+    "sucesos": "#sucesos #España", "economia": "#economía #bolsillo", "deportes": "#deportes",
+    "ciencia": "#ciencia #salud #clima", "tecnologia": "#tecnología #IA", "historias": "#historias",
 }
 
 # --- Secretos (se leen de GitHub Secrets) -------------------------------------

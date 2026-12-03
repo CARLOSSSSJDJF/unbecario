@@ -8,6 +8,10 @@ import time
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUTA = os.path.join(RAIZ, "datos", "estado.json")
 
+# Secciones antiguas -> temas nuevos (para las noticias que ya estaban guardadas).
+SECCIONES_ANTIGUAS = {"datos": "economia", "boe": "politica", "justicia": "sucesos",
+                      "internacional": "europa", "sociedad": "historias"}
+
 
 def vacio():
     return {
@@ -26,6 +30,8 @@ def cargar(ruta=RUTA):
         datos = json.load(f)
     base = vacio()
     base.update(datos)
+    for n in base["noticias"].values():
+        n["seccion"] = SECCIONES_ANTIGUAS.get(n.get("seccion"), n.get("seccion"))
     return base
 
 

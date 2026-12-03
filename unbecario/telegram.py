@@ -40,9 +40,19 @@ def teclado(noticia_id):
     ]}
 
 
+def teclado_briefing(briefing_id):
+    return {"inline_keyboard": [
+        [{"text": "✅ Publicar", "callback_data": f"pub:{briefing_id}"},
+         {"text": "✏️ Editar portada y cierre", "callback_data": f"edi:{briefing_id}"}],
+        [{"text": "❌ Descartar", "callback_data": f"des:{briefing_id}"}],
+    ]}
+
+
 def teclado_secciones(noticia_id):
     filas, fila = [], []
     for clave, sec in config.SECCIONES.items():
+        if sec.get("manual") and clave == "expres":
+            continue
         fila.append({"text": sec["nombre"], "callback_data": f"set:{noticia_id}:{clave}"})
         if len(fila) == 2:
             filas.append(fila)
@@ -53,6 +63,11 @@ def teclado_secciones(noticia_id):
 
 
 def texto_aviso(noticia):
+    if noticia.get("tipo") == "briefing":
+        lineas = "\n".join(f"{i}. {it['titulo']} ({it['fuente']})" for i, it in enumerate(noticia["items"], 1))
+        return (f"☀️ ACTUALIDAD EXPRÉS · {noticia['fecha_edicion']}\n\n"
+                f"Portada: {noticia['titulo']}\n\n{lineas}\n\n"
+                f"Cierre: {noticia.get('cierre') or config.BRIEFING_CIERRE}")
     sec = config.SECCIONES[noticia["seccion"]]["nombre"]
     resumen = noticia.get("descripcion") or noticia.get("resumen") or "(sin resumen)"
     if len(resumen) > 600:
@@ -71,10 +86,27 @@ def enviar_aviso(noticia, ruta_tarjeta):
     return msg["message_id"]
 
 
-def mensaje(texto, responder_a=None, forzar_respuesta=False, sin_vista_previa=True):
+def enviar_album(rutas, pie=""):
+    """Manda las diapositivas juntas (máximo 10) como álbum."""
+    media, archivos = [], {}
+    for i, ruta in enumerate(rutas[:10]):
+        media.append({"type": "photo", "media": f"attach://f{i}"})
+        archivos[f"f{i}"] = ruta
+    if pie:
+        media[0]["caption"] = pie[:1024]
+    return _llamar("sendMediaGroup", {"chat_id": config.TELEGRAM_ADMIN, "media": media}, archivos)
+
+
+def enviar_aviso_briefing(briefing, rutas):
+    """Álbum con todas las diapositivas y, debajo, el mensaje con los botones. Devuelve su id."""
+    enviar_album(rutas)
+    return mensaje(texto_aviso(briefing), teclado_botones=teclado_briefing(briefing["id"]))
+
+
+def mensaje(texto, responder_a=None, forzar_respuesta=False, sin_vista_previa=True, teclado_botones=None):
     datos = {"chat_id": config.TELEGRAM_ADMIN, "text": texto[:4096],
              "disable_web_page_preview": "true" if sin_vista_previa else None,
-             "reply_to_message_id": responder_a}
+             "reply_to_message_id": responder_a, "reply_markup": teclado_botones}
     if forzar_respuesta:
         datos["reply_markup"] = {"force_reply": True, "input_field_placeholder": "Titular en la 1.ª línea"}
     return _llamar("sendMessage", datos)["message_id"]
@@ -94,6 +126,17 @@ def cambiar_pie(message_id, texto, quitar_botones=True):
         if quitar_botones:
             datos["reply_markup"] = {"inline_keyboard": []}
         _llamar("editMessageCaption", datos)
+    except ErrorTelegram:
+        pass
+
+
+def cambiar_texto(message_id, texto, quitar_botones=True):
+    try:
+        datos = {"chat_id": config.TELEGRAM_ADMIN, "message_id": message_id, "text": texto[:4096],
+                 "disable_web_page_preview": "true"}
+        if quitar_botones:
+            datos["reply_markup"] = {"inline_keyboard": []}
+        _llamar("editMessageText", datos)
     except ErrorTelegram:
         pass
 

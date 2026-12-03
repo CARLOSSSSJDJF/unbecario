@@ -15,6 +15,9 @@ AYUDA = (
     "y el resumen extenso debajo. Si solo quieres cambiar el resumen, pon un guion (-) en la primera línea.\n"
     "🎨 Sección: cambia el color y la etiqueta.\n"
     "❌ Descartar: no se publica.\n\n"
+    "Cada post sale como carrusel: el titular y, detrás, la diapositiva de «síguenos».\n\n"
+    "☀️ Actualidad Exprés: cada mañana te mando el briefing con lo que aprobaste ayer. "
+    "Con Editar cambias el titular de la portada (línea 1) y el texto del cierre (debajo).\n\n"
     "Comandos: /estado para ver qué hay pendiente, /ayuda para ver esto."
 )
 
@@ -33,13 +36,30 @@ def _es_admin(chat):
     return str((chat or {}).get("id")) == str(config.TELEGRAM_ADMIN)
 
 
+def _cambiar(n, texto, mensaje=None):
+    """Cambia el texto del aviso: pie de foto en las noticias, mensaje normal en el briefing."""
+    mensaje = mensaje or n.get("mensaje")
+    if not mensaje:
+        return
+    if n.get("tipo") == "briefing":
+        telegram.cambiar_texto(mensaje, texto)
+    else:
+        telegram.cambiar_pie(mensaje, texto)
+
+
+def _enviar(n, rutas):
+    if n.get("tipo") == "briefing":
+        return telegram.enviar_aviso_briefing(n, rutas)
+    return telegram.enviar_aviso(n, rutas[0])
+
+
 def _reenviar_aviso(estado, n, motivo):
     n["version"] = n.get("version", 1) + 1
-    ruta = tarjetas.generar(n, fecha=ahora().date())
+    rutas = tarjetas.diapositivas(n, fecha=ahora().date(), rehacer=True)
     viejo = n.get("mensaje")
-    n["mensaje"] = telegram.enviar_aviso(n, ruta)
+    n["mensaje"] = _enviar(n, rutas)
     if viejo:
-        telegram.cambiar_pie(viejo, f"{motivo}: mira la tarjeta nueva más abajo.")
+        _cambiar(n, f"{motivo}: mira la versión nueva más abajo.", mensaje=viejo)
 
 
 def procesar_botones(estado):
@@ -72,23 +92,26 @@ def _boton(estado, cb):
     if accion == "pub":
         n["estado"] = "aprobada"
         n["aprobada"] = time.time()
-        telegram.cambiar_pie(n["mensaje"], telegram.texto_aviso(n)[:900] + "\n\n⏳ Aprobada. Sale en la próxima pasada.")
+        _cambiar(n, telegram.texto_aviso(n)[:900] + "\n\n⏳ Aprobada. Sale en la próxima pasada.")
         telegram.responder_boton(cb["id"], "Aprobada")
     elif accion == "des":
         n["estado"] = "descartada"
-        telegram.cambiar_pie(n["mensaje"], f"❌ Descartada: {n['titulo']}")
+        _cambiar(n, f"❌ Descartada: {n['titulo']}")
         telegram.responder_boton(cb["id"], "Descartada")
     elif accion == "edi":
         pedido = telegram.mensaje(
             "Respóndeme a ESTE mensaje con el texto nuevo:\n"
             "• Línea 1: el titular (o un guion - para dejar el actual).\n"
-            "• Debajo: el resumen extenso para la descripción.",
+            + ("• Debajo: el texto del cierre (pregunta, dato curioso o agenda de hoy)."
+               if n.get("tipo") == "briefing" else "• Debajo: el resumen extenso para la descripción."),
             responder_a=n["mensaje"], forzar_respuesta=True)
         estado["esperando_edicion"][str(pedido)] = nid
         telegram.responder_boton(cb["id"])
     elif accion == "sec":
         telegram.cambiar_botones(n["mensaje"], telegram.teclado_secciones(nid))
         telegram.responder_boton(cb["id"], "Elige la sección")
+    elif accion in ("sec", "set") and n.get("tipo") == "briefing":
+        telegram.responder_boton(cb["id"])
     elif accion == "set" and len(partes) == 3 and partes[2] in config.SECCIONES:
         n["seccion"] = partes[2]
         n["estado"] = "pendiente"
@@ -111,7 +134,7 @@ def _mensaje(estado, msg):
         if titular and titular != "-":
             n["titulo"] = titular
         if resto:
-            n["descripcion"] = resto
+            n["cierre" if n.get("tipo") == "briefing" else "descripcion"] = resto
         n["estado"] = "pendiente"
         _reenviar_aviso(estado, n, "Texto editado")
     elif texto.startswith("/estado"):
@@ -169,8 +192,8 @@ def buscar_noticias(estado):
     for n in candidatas[: config.MAX_AVISOS_POR_PASADA]:
         n.update({"estado": "pendiente", "creada": time.time()})
         try:
-            ruta = tarjetas.generar(n, fecha=ahora().date())
-            n["mensaje"] = telegram.enviar_aviso(n, ruta)
+            rutas = tarjetas.diapositivas(n, fecha=ahora().date())
+            n["mensaje"] = telegram.enviar_aviso(n, rutas[0])
             estado["noticias"][n["id"]] = n
         except telegram.ErrorTelegram as e:
             _log(f"No se pudo avisar de {n['id']}: {e}")
@@ -183,10 +206,8 @@ def publicar_aprobadas(estado):
     for n in list(estado["noticias"].values()):
         if n["estado"] != "aprobada":
             continue
-        ruta = os.path.join(tarjetas.CARPETA, tarjetas.nombre_archivo(n))
-        if not os.path.exists(ruta):
-            ruta = tarjetas.generar(n, fecha=ahora().date())
-        resultado = redes.publicar_todo(n, ruta)
+        rutas = tarjetas.diapositivas(n, fecha=ahora().date())
+        resultado = redes.publicar_todo(n, rutas)
         n["redes"] = resultado
         n["intentos"] = n.get("intentos", 0) + 1
         bien = all(v in ("ok", "simulado") for v in resultado.values())
@@ -195,8 +216,9 @@ def publicar_aprobadas(estado):
             n["publicada"] = time.time()
             estado["publicadas"].insert(0, n["id"])
             prueba = " (SIMULADO: estás en modo prueba)" if config.MODO_PRUEBA else ""
-            telegram.cambiar_pie(n["mensaje"], f"✅ Publicada{prueba}: {n['titulo']}")
-            telegram.mensaje("Para X (cópialo en Buffer):\n\n" + redes.texto_x(n))
+            _cambiar(n, f"✅ Publicada{prueba}: {n['titulo']}")
+            if n.get("tipo") != "briefing":
+                telegram.mensaje("Para X (cópialo en Buffer):\n\n" + redes.texto_x(n))
             _log(f"Publicada {n['id']}")
         elif n["intentos"] >= 3:
             n["estado"] = "fallida"
@@ -205,6 +227,55 @@ def publicar_aprobadas(estado):
             _log(f"Fallida {n['id']}: {resultado}")
         else:
             _log(f"Reintento pendiente {n['id']}: {resultado}")
+
+
+# --- Actualidad Exprés --------------------------------------------------------------
+
+def _dia(marca):
+    return dt.datetime.fromtimestamp(marca, ZoneInfo(config.ZONA_HORARIA)).date()
+
+
+def elegir_para_briefing(estado, ayer):
+    """Lo que aprobaste ayer (en el orden en que lo aprobaste). Si fue poco, se completa
+    con lo que quedó pendiente ayer, del más antiguo al más nuevo. Nunca entra lo descartado."""
+    de_ayer = [n for n in estado["noticias"].values()
+               if n.get("tipo") != "briefing" and n.get("creada") and _dia(n["creada"]) == ayer]
+    aprobadas = sorted((n for n in de_ayer if n["estado"] in ("aprobada", "publicada", "fallida")),
+                       key=lambda n: n.get("aprobada", n["creada"]))
+    elegidas = aprobadas[: config.BRIEFING_MAX_NOTICIAS]
+    if len(elegidas) < config.BRIEFING_MIN_NOTICIAS:
+        pendientes = sorted((n for n in de_ayer if n["estado"] == "pendiente"), key=lambda n: n["creada"])
+        elegidas += pendientes[: config.BRIEFING_MIN_NOTICIAS - len(elegidas)]
+    return elegidas
+
+
+def crear_briefing(estado):
+    hoy = ahora()
+    if hoy.hour < config.BRIEFING_HORA or estado.get("briefing_hecho") == hoy.date().isoformat():
+        return
+    estado["briefing_hecho"] = hoy.date().isoformat()
+    elegidas = elegir_para_briefing(estado, hoy.date() - dt.timedelta(days=1))
+    if len(elegidas) < config.BRIEFING_MIN_NOTICIAS:
+        _avisar(f"☀️ Hoy no hay Actualidad Exprés: ayer solo hubo {len(elegidas)} noticias "
+                f"y hacen falta {config.BRIEFING_MIN_NOTICIAS} como mínimo.")
+        return
+    b = {
+        "id": f"briefing-{hoy:%Y%m%d}", "tipo": "briefing", "seccion": "expres",
+        "titulo": elegidas[0]["titulo"], "fuente": "Varios medios",
+        "enlace": f"https://{config.REPOSITORIO.split('/')[0].lower()}.github.io/{config.REPOSITORIO.split('/')[-1]}/",
+        "fecha_edicion": hoy.date().isoformat(), "estado": "pendiente", "creada": time.time(),
+        "items": [{"titulo": n["titulo"], "texto": n.get("descripcion") or n.get("resumen") or "",
+                   "fuente": n["fuente"], "seccion": n["seccion"], "enlace": n["enlace"],
+                   "boe_id": n.get("boe_id")} for n in elegidas],
+    }
+    try:
+        rutas = tarjetas.diapositivas(b)
+        b["mensaje"] = _enviar(b, rutas)
+        estado["noticias"][b["id"]] = b
+        _log(f"Briefing con {len(elegidas)} noticias enviado")
+    except telegram.ErrorTelegram as e:
+        estado.pop("briefing_hecho", None)
+        _log(f"No se pudo mandar el briefing: {e}")
 
 
 def avisar_tokens(estado):
@@ -238,6 +309,7 @@ def recoger():
         procesar_botones(estado)
     except (telegram.ErrorTelegram, fuentes.red.ErrorRed) as e:
         _log(f"No se pudieron leer tus botones esta vez: {e}")
+    crear_briefing(estado)
     buscar_noticias(estado)
     avisar_tokens(estado)
     est.limpiar(estado, config.DIAS_CONSERVAR)
