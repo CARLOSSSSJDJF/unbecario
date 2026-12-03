@@ -896,7 +896,18 @@
   "999340edfbde": 1796323592.845461,
   "8e3914beeb34": 1796323592.958741,
   "8ad89e0cead6": 1796323593.5296106,
-  "a3ab54232d84": 1796323593.530725
+  "a3ab54232d84": 1796323593.530725,
+  "8f1ca6550536": 1796324486.7840774,
+  "b7dcd7ca0971": 1796324486.7915573,
+  "25ce7097abfb": 1796324486.7918758,
+  "6e79c315d6d3": 1796324486.7922657,
+  "1b2af058c842": 1796324486.7935798,
+  "36bc17699d61": 1796324486.793664,
+  "44a428fbb021": 1796324490.8401065,
+  "e8c2f4a21fd2": 1796324490.840964,
+  "067f7e00d95c": 1796324491.076968,
+  "28d0aa81f6bb": 1796324491.0771203,
+  "3b09d1b4b6e8": 1796324491.0773547
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3588,6 +3599,84 @@
    "estado": "pendiente",
    "creada": 1796323596.0118625,
    "mensaje": 234
+  },
+  "8f1ca6550536": {
+   "id": "8f1ca6550536",
+   "titulo": "Sergi Guilló asume la exigencia del Real Murcia: \"Tenemos que estar ahí dentro, no me escondo\"",
+   "resumen": "El entrenador del Real Murcia C.F., Sergi Guilló, ha comparecido este jueves para analizar la actualidad del equipo antes de visitar a la S.D. Huesca este domingo en El Alcoraz. El técnico ha puesto el foco en las dos expulsiones sufridas en los últimos partidos, que han mermado el potencial del equipo. \"Si queremos competir, no podemos cometer errores como esos, de quedarnos tan tan pronto con 10 jugadores\", ha lamentado. Pese a los resultados, Guilló ha pedido mantener la calma y el \"equilibrio mental\". Ha recordado que \"hace una semana éramos el Bayern de la categoría por ganar al Castilla, y ahora no somos el equipo más bajo de la categoría, ni mucho menos\". El técnico ha defendido que el guion de los partidos en casa habría sido muy diferente sin las expulsiones y ha negado que existan \"fantasmas de Condomina\". El preparador grana se muestra convencido de la línea de trabajo del equipo y asegura que lo que le da tranquilidad es \"ver a mis jugadores día a día\". Considera que, a pesar de los tropiezos, el equipo ha competido en todos los encuentros y que no es necesario cambiar demasiadas cosas para recuperar la senda de la victoria y volver a los puestos de playoff. En el capítulo de bajas, el club ha recibido una mala noticia con la lesión de Flakus, un jugador que el técnico considera \"superimportante\" y que se encontraba en su mejor momento. \"Es un mazazo para el grupo, pero vamos a tener que ser cuidadosos con la lesión. Yo creo que no va a jugar más en todo el año\", ",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/murcia-san-javier/deportes-cope-en-murcia/noticias/sergi-guillo-asume-exigencia-real-murcia-no-me-escondo-20261203_3487779.html",
+   "fuente": "COPE",
+   "fecha": 1796324400.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796324492.5941052,
+   "mensaje": 235
+  },
+  "b7dcd7ca0971": {
+   "id": "b7dcd7ca0971",
+   "titulo": "Juanma Lorente, abogado laboralista: \"La empresa no puede negarte la cesta de Navidad por estar de baja médica; podría tratarse de una discriminación y sería ilegal\"",
+   "resumen": "La llegada de la Navidad trae consigo una de las tradiciones más esperadas en el entorno laboral: la entrega de la cesta de Navidad. Sin embargo, para los trabajadores que se encuentran de baja médica, esta época puede generar incertidumbre. ¿Tienen derecho a recibirla? El abogado laboralista Juanma Lorente aclara en sus redes sociales @juanmalorentelaboralista que sí, y advierte sobre las prácticas ilegales de algunas empresas que la niegan. La clave, según explica el experto, reside en el concepto de \"condición más beneficiosa\". Si una empresa ha entregado la cesta de Navidad de forma regular y continuada a lo largo de los años, este acto se convierte en un derecho adquirido para toda la plantilla. \"Si la empresa da cesta de Navidad todos los años, este año también tiene que darlo\", señala Lorente. Por tanto, la compañía no puede decidir unilateralmente eliminar este beneficio. Este principio legal se refiere a cualquier ventaja o mejora de las condiciones laborales que una empresa concede a sus trabajadores de manera voluntaria y recurrente en el tiempo. Aunque no figure por escrito en el contrato de trabajo ni en el convenio colectivo, su entrega reiterada la consolida como una obligación para el empleador. El letrado es tajante al respecto: una empresa \"no puede dejar de dar la cesta de Navidad porque sí, ya que es una condición más beneficiosa\". Estar de baja médica no anula este derecho. El contrato de trabajo sigue vigente durante una incapacidad temporal, por lo que ",
+   "enlace": "https://www.cope.es/actualidad/economia/noticias/juanma-lorente-abogado-laboralista-empresa-no-negarte-cesta-navidad-baja-medica-tratarse-discriminacion-seria-ilegal-20261203_3488045.html",
+   "fuente": "COPE",
+   "fecha": 1796324059.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796324493.9130409,
+   "mensaje": 236
+  },
+  "25ce7097abfb": {
+   "id": "25ce7097abfb",
+   "titulo": "Medina Azahara enciende la Navidad de Córdoba en un emotivo homenaje tras su retirada",
+   "resumen": "La Navidad ha comenzado oficialmente en Córdoba con el tradicional encendido del alumbrado y el espectáculo de la calle Cruz Conde. Este año, los protagonistas del acto han sido los miembros del grupo de rock andaluz Medina Azahara, en lo que ha supuesto un homenaje de la ciudad a la banda tras su reciente retirada de los escenarios. Desde el Ayuntamiento de Córdoba han explicado que la elección del grupo es una forma de rendirles tributo más allá de la medalla de la ciudad que ya poseen, permitiéndoles despedirse de su público en una fecha tan señalada. La primera canción del espectáculo musical ha sido, de hecho, un tema de la propia banda. Los integrantes de la banda se han mostrado \"muy contentos\" y \"muy orgullosos\" por haber sido los elegidos para pulsar el botón del encendido. Han confesado que era algo que no esperaban: \"No pensábamos nunca que nos iba a tocar, y mira por dónde en la retirada nos ha tocado\". Además, han añadido que, aunque se sienten \"fuera de su zona de confort\", la oportunidad les \"ilusiona bastante\". Para Medina Azahara, ha sido un momento \"muy emotivo\" para compartir con todos los cordobeses después de su reciente despedida en la ciudad, mostrándose \"súper agradecidos\". El espectáculo, que incluye una versión del villancico 'El Tamborilero' grabada por el grupo en los años 90, vuelve a congregar a miles de personas. El alcalde ha destacado el gran ambiente y el poder de atracción del evento, que \"nunca defrauda\", compartiendo como anécdota que un g",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cordoba-provincia/cordoba/noticias/medina-azahara-enciende-navidad-cordoba-emotivo-homenaje-retirada-20261203_3488049.html",
+   "fuente": "COPE",
+   "fecha": 1796323995.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796324495.0753703,
+   "mensaje": 237
+  },
+  "e8c2f4a21fd2": {
+   "id": "e8c2f4a21fd2",
+   "titulo": "De la Espriella felicita a Feijóo y pide una «nueva etapa» en las relaciones entre Bogotá y Madrid",
+   "resumen": "El presidente de Colombia, Abelardo de la Espriella, ha felicitado al líder del Partido Popular, Alberto Núñez Feijóo, por su triunfo en las elecciones del pasado […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/de-la-espriella-felicita-feijoo-nueva-etapa-relaciones/",
+   "fuente": "The Objective",
+   "fecha": 1796324072.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796324496.4124637,
+   "mensaje": 238
+  },
+  "067f7e00d95c": {
+   "id": "067f7e00d95c",
+   "titulo": "Economía Para Quedarte Sin Amigos gana el Premio iVoox 2026",
+   "resumen": "La novena edición de los galardones del podcast en español ha superado los 1.700 participantes y vuelve a otorgar el premio al programa de esRadio.",
+   "enlace": "https://esradio.libertaddigital.com/2026-12-03/economia-para-quedarte-sin-amigos-gana-el-premio-ivoox-2026-7500676/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796324408.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796324497.6444485,
+   "mensaje": 239
+  },
+  "28d0aa81f6bb": {
+   "id": "28d0aa81f6bb",
+   "titulo": "Condenados a diez años de expulsión de España por asaltar y agredir a un guardia civil en Ceuta",
+   "resumen": "La Justicia conmuta la pena de prisión tras constatar la violencia ejercida en grupo junto a un menor y fija una indemnización para la víctima.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/condenados-a-diez-anos-de-expulsion-de-espana-por-asaltar-y-agredir-a-un-guardia-civil-en-ceuta-7501741/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796323736.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796324498.8715403,
+   "mensaje": 240
   }
  },
  "esperando_edicion": {},
@@ -3654,5 +3743,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796323596.731596
+ "ultima_busqueda": 1796324500.05128
 }
