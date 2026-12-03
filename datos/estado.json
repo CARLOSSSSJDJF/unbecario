@@ -962,7 +962,12 @@
   "79871d605e78": 1796332596.4570382,
   "940d567ab468": 1796333465.2313356,
   "b37ab40cee00": 1796334393.7016428,
-  "5c1c19d093a2": 1796334394.033254
+  "5c1c19d093a2": 1796334394.033254,
+  "a5f4a27a4be9": 1796335281.700121,
+  "161629ff6b75": 1796335281.704394,
+  "8f40807266a8": 1796335282.5748541,
+  "bb497ba65f8c": 1796335282.5750942,
+  "aff2c68a2b90": 1796335283.1328676
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4340,6 +4345,71 @@
    "estado": "pendiente",
    "creada": 1796334397.5290515,
    "mensaje": 297
+  },
+  "a5f4a27a4be9": {
+   "id": "a5f4a27a4be9",
+   "titulo": "Trump promulga una ley que reduce controles ambientales para acelerar proyectos de energía",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha firmado este jueves una ley aprobada por el Congreso que reduce los controles medioambientales para acelerar la aprobación […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/trump-promulga-ley-reduce-controles-ambientales-acelerar-proyectos-energia/",
+   "fuente": "The Objective",
+   "fecha": 1796334660.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796335284.2279584,
+   "mensaje": 298
+  },
+  "161629ff6b75": {
+   "id": "161629ff6b75",
+   "titulo": "Junqueras apuesta por un frente soberanista de 25 diputados ante la mayoría de PP y Vox",
+   "resumen": "El líder de ERC, Oriol Junqueras, ha reivindicado este jueves sus alianzas con otras fuerzas de izquierdas independentistas y soberanistas con presencia en el Congreso, al […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/junqueras-frente-soberanista-25-diputados-pp-vox/",
+   "fuente": "The Objective",
+   "fecha": 1796334541.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796335285.1136513,
+   "mensaje": 299
+  },
+  "8f40807266a8": {
+   "id": "8f40807266a8",
+   "titulo": "El TJUE da luz verde a la amnistía de Josel María Jové y Lluís Salvadó",
+   "resumen": "Luxemburgo descarta que el perdón penal a Josep Maria Jové y Lluís Salvadó por el 1-O dañe de forma directa las finanzas de la Unión Europea.",
+   "enlace": "https://www.libertaddigital.com/cataluna/2026-12-03/el-tjue-da-luz-verde-a-la-amnistia-de-josel-maria-jove-y-lluis-salvado-7501820/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796335085.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796335286.0015671,
+   "mensaje": 300
+  },
+  "bb497ba65f8c": {
+   "id": "bb497ba65f8c",
+   "titulo": "Otro Primera KO: batacazo del Getafe ante el Real Ávila en la Copa",
+   "resumen": "Mouhamed Ndiaye marcó en el minuto 53 el solitario tanto del cuadro abulense, de Segunda RFEF, para sellar el pase frente al conjunto de Bordalás.",
+   "enlace": "https://www.libertaddigital.com/deportes/futbol/2026-12-03/otro-primera-ko-batacazo-del-getafe-ante-el-real-avila-en-la-copa-7501823/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796335193.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796335286.8698342,
+   "mensaje": 301
+  },
+  "aff2c68a2b90": {
+   "id": "aff2c68a2b90",
+   "titulo": "El Real Madrid mantiene su hegemonía en los Clásicos con otra victoria ante el Barça en la noche de Luwawu-Cabarrot",
+   "resumen": "Los de Pedro Martínez dominaron el partido de principio a fin y el conjunto azulgrana solo amenazó con la remontada en el último cuarto cuando llegó a ponerse a nueve (89-77).",
+   "enlace": "https://www.elespanol.com/deportes/baloncesto/20261203/real-madrid-mantiene-hegemonia-clasicos-victoria-barca-noche-luwawu-cabarrot/1003744483314_0.html",
+   "fuente": "El Español",
+   "fecha": 1796334411.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796335287.7050114,
+   "mensaje": 302
   }
  },
  "esperando_edicion": {},
@@ -4425,5 +4495,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796334398.3036563
+ "ultima_busqueda": 1796335288.5738268
 }
