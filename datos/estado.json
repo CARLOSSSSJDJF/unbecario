@@ -2581,11 +2581,12 @@
    "fecha": 1796313441.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796313691.2601755,
    "descripcion": "La Fiscalía Anticorrupción ha pedido al juez de la Audiencia Nacional que cite a declarar a tres personas vinculadas al informe de la UCO sobre el presidente del Gobierno. El exfiscal del Tribunal Supremo Salvador Viada ha señalado que dicho documento contiene indicios sólidos que justifican la investigación en curso. Entre los datos destacados figuran la presencia de personal de Moncloa en reuniones y expresiones privadas que aluden al jefe del Ejecutivo.",
    "resumen_ia": true,
-   "mensaje": 146
+   "mensaje": 146,
+   "aprobada": 1796313897.5203063
   },
   "25205ccd5629": {
    "id": "25205ccd5629",
@@ -2634,7 +2635,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110679,
+ "ultimo_update": 763110680,
  "publicadas": [
   "d7fea0adbf38",
   "aa29c38cd60c",
