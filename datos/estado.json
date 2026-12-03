@@ -746,7 +746,20 @@
   "34007288e5f6": 1796307996.872473,
   "c534362a511e": 1796307996.8727503,
   "04852bdf9bc9": 1796307997.1351109,
-  "afb67bd89c0c": 1796307997.1355486
+  "afb67bd89c0c": 1796307997.1355486,
+  "0dbfbac60e19": 1796308956.8939772,
+  "b5c12f33690b": 1796308956.8987238,
+  "3eb6a379e3fb": 1796308956.898978,
+  "a8370131ff71": 1796308956.8995695,
+  "c71bdf305f2a": 1796308956.9037967,
+  "76037a426f4c": 1796308956.9084833,
+  "2a8bc1c5a444": 1796308956.9086628,
+  "cda81a1cbb86": 1796308956.9089768,
+  "346f907a00fb": 1796308960.4098449,
+  "2bdb3d859ff3": 1796308960.4100716,
+  "8dfc5c1be58f": 1796308960.4103642,
+  "3a73fbdb373c": 1796308961.5431235,
+  "104a560792a3": 1796308961.9318104
  },
  "noticias": {
   "97bc8db7067f": {
@@ -1874,6 +1887,126 @@
    "descripcion": "Los bomberos de A Coruña extinguieron esta pasada noche un incendio que afectó a un turismo en la calle Teresa Herrera, situada junto a la plaza de Lugo. La intervención se produjo alrededor de la medianoche tras recibir el aviso de la Policía Local. Una dotación del servicio de emergencias se desplazó al lugar de los hechos para sofocar las llamas.",
    "resumen_ia": true,
    "mensaje": 86
+  },
+  "0dbfbac60e19": {
+   "id": "0dbfbac60e19",
+   "titulo": "Jaca tiene listo su plan de de vialidad invernal para garantizar la seguridad ante la nieve y el hielo: \"Palas y sal a disposición de los ciudadanos y un amplio dispositivo\"",
+   "resumen": "El Ayuntamiento de Jaca ha presentado el Plan de Vialidad Invernal para la nueva temporada, un dispositivo que, según el alcalde Carlos Serrano, ya está \"consolidado\" y cuya eficacia quedó demostrada durante la nevada imprevista de los pasados 24 y 25 de noviembre. En la presentación, junto al concejal de Urbanismo, Keko Cajal, se han detallado las claves de un operativo que se activa automáticamente con las primeras heladas para garantizar la seguridad de peatones y conductores. El operativo se estructura en varias fases para modular la respuesta según la intensidad del temporal. La fase 0 se inicia con el aviso de la AEMET, mientras que la fase 1 arranca en cuanto la Policía Local detecta los primeros copos, activando al equipo de emergencia de las brigadas municipales y al servicio de limpieza de Grhusa. El concejal Keko Cajal ha explicado que \"la policía local realmente es la que nos va a ser nuestros ojos\" en el terreno. En caso de una gran nevada (fase 2), se movilizan todos los servicios municipales, como las brigadas de obras y jardines. Si la situación se complica con la formación de hielo (fase 3), el plan contempla recurrir a medios externos, incluido el Ejército. El objetivo principal es la retirada completa de la nieve de las calles, para lo cual se han designado zonas de acopio, como el parking del campo de fútbol. El concejal de Urbanismo ha destacado el esfuerzo por \"dotar a la mayoría de los servicios con medios mecánicos\", como cepillos, fresas y cuñas para ",
+   "enlace": "https://www.cope.es/emisoras/aragon/huesca-provincia/jaca/noticias/jaca-listo-plan-vialidad-invernal-garantizar-seguridad-nieve-hielo-palas-sal-disposicion-ciudadanos-amplio-dispositivo-20261203_3487872.html",
+   "fuente": "COPE",
+   "fecha": 1796308644.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796308962.6427336,
+   "descripcion": "El Ayuntamiento de Jaca ha presentado su Plan de Vialidad Invernal para garantizar la seguridad ante episodios de nieve y hielo. El dispositivo se divide en fases según la gravedad del temporal, activándose automáticamente con las primeras heladas o avisos de la AEMET. El plan incluye la movilización de brigadas municipales, medios mecánicos, la colaboración del Ejército si fuera necesario y la extensión del operativo a los núcleos rurales. Asimismo, el autobús urbano será gratuito durante las nevadas y se reparten sal y palas a los ciudadanos, quienes tienen la obligación de limpiar los accesos a sus viviendas y comercios.",
+   "resumen_ia": true,
+   "mensaje": 94
+  },
+  "b5c12f33690b": {
+   "id": "b5c12f33690b",
+   "titulo": "La juez imputa a la número dos de Marlaska por la gestión de la crisis de Ceuta",
+   "resumen": "Noticia en ampliación",
+   "enlace": "https://www.cope.es/emisoras/ceuta/noticias/juez-imputa-numero-dos-marlaska-gestion-crisis-ceuta-20261203_3487868.html",
+   "fuente": "COPE",
+   "fecha": 1796308587.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796308967.6725335,
+   "descripcion": "Un juzgado ha imputado a la número dos del Ministerio del Interior, dirigido por Fernando Grande-Marlaska, por su actuación en la crisis migratoria ocurrida en Ceuta. Esta decisión judicial surge en el marco de la investigación sobre los acontecimientos y la gestión llevada a cabo durante aquel episodio fronterizo. Las actuaciones procesales continúan para esclarecer las responsabilidades institucionales en los hechos investigados.",
+   "resumen_ia": true,
+   "mensaje": 95
+  },
+  "3eb6a379e3fb": {
+   "id": "3eb6a379e3fb",
+   "titulo": "Comentarios, sugerencias, peticiones... (Semana del 27 de noviembre al 03 de diciembre)",
+   "resumen": "¡Creo que tenéis que darle una vuelta al tema de esas rondas eternas! ¿A quién en su sano juicio le puede interesar el resultado del Brighton o de Italia o de la Bundesliga antes de escuchar el tremendo partidazo entre Barça y Atlético que casi decide una liga? No me entra en la cabeza, la verdad. Los tiempos cambian. La gente ahora mira los resultados en BeSoccer, hombre. Pero sin acritud os lo digo. Os quiero como a mi familia. Y no os dejaré de escuchar nunca. …..................................................................................................................................................................................... ¡Hola! Me gustaría sugerir, ya que ahora los partidos están más separados y por lo general no hay tanta premura como hace años, ¿por qué no dar las alineaciones de los partidos que se juegan en Segunda División? ¿E incluso también el árbitro y entrenadores? La Segunda en general no se sigue tanto, pero hay equipos (y ciudades) muy importantes, por ejemplo, mi Real Valladolid, y creo que estaría bien emplear un minuto o minuto y medio en dar la alineación de ese partido. Es una sugerencia para mejorar un programa que llevo escuchando muchas décadas y que forma parte de mi vida, ahora y en la otra etapa Un abrazo a todo el equipo Carlos …..................................................................................................................................................................................... Sinceramente, mientras ",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/cartas-al-director/noticias/comentarios-sugerencias-peticiones-semana-27-noviembre-03-diciembre-20261203_3487866.html",
+   "fuente": "COPE",
+   "fecha": 1796308499.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796308972.923411,
+   "descripcion": "Un oyente ha enviado una sugerencia al programa para solicitar que se incluyan las alineaciones, los árbitros y los entrenadores de los encuentros de Segunda División. El autor del mensaje argumenta que, aunque esta categoría cuenta con menor seguimiento general, participan equipos y ciudades muy relevantes. La propuesta plantea dedicar un breve espacio radiofónico a estos datos para mejorar el contenido de la emisión.",
+   "resumen_ia": true,
+   "mensaje": 96
+  },
+  "346f907a00fb": {
+   "id": "346f907a00fb",
+   "titulo": "El Tribunal de Cuentas rechaza validar las cuentas de Vox por falta de información",
+   "resumen": "El Tribunal de Cuentas ha suspendido a Vox por considerar que las limitaciones que afectan a la contabilidad presentada de los años 2021 y 2022 no […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/tribunal-cuentas-rechaza-validar-cuentas-vox-falta-informacion/",
+   "fuente": "The Objective",
+   "fecha": 1796308857.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796308975.8605678,
+   "descripcion": "El Tribunal de Cuentas ha rechazado validar la contabilidad presentada por Vox correspondiente a los ejercicios 2021 y 2022. La institución fiscalizadora señala que los datos aportados presentan limitaciones que impiden reflejar la imagen fiel de la situación financiera del partido. Esta decisión se ha tomado de forma no unánime, ya que se ha anunciado la emisión de un voto particular. En el mismo informe, el organismo tampoco ha aprobado las cuentas del Partit Demòcrata Europeu Català por no atender los requerimientos de documentación.",
+   "resumen_ia": true,
+   "mensaje": 97
+  },
+  "2bdb3d859ff3": {
+   "id": "2bdb3d859ff3",
+   "titulo": "Condenado a un año de cárcel un hombre que culpó al colectivo LGTBI de la viruela del mono",
+   "resumen": "El Tribunal Supremo ha condenado a 13 meses de cárcel a un hombre que publicó en la página oficial del partido político ultra España 2000 un […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/condenado-lgtbi-viruela-mono/",
+   "fuente": "The Objective",
+   "fecha": 1796308642.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796308984.9324195,
+   "descripcion": "El Tribunal Supremo ha condenado a trece meses de prisión a un hombre por un delito de incitación al odio tras publicar un artículo que vinculaba al colectivo LGTBI con el origen de la viruela del mono. El texto fue difundido en la página web del partido España 2000 y compartido en redes sociales con expresiones ofensivas contra este colectivo. La sala ha rebajado la pena inicial impuesta por la Audiencia Provincial de Valencia al suprimir la agravante de elevada difusión por considerar que la formación tiene escasa representatividad.",
+   "resumen_ia": true,
+   "mensaje": 98
+  },
+  "8dfc5c1be58f": {
+   "id": "8dfc5c1be58f",
+   "titulo": "La juez cita como investigada a la ‘número dos’ de Marlaska por el asalto masivo a Ceuta",
+   "resumen": "La número dos de Fernando Grande-Marlaska tendrá que declarar como investigada por el asalto a Ceuta. La juez de la Audiencia Nacional María Tardón ha citado […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/juez-imputa-numero-dos-marlaska-ceuta/",
+   "fuente": "The Objective",
+   "fecha": 1796308131.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796308987.2537982,
+   "descripcion": "La titular del Juzgado Central de Instrucción de la Audiencia Nacional ha citado como investigada a la secretaria de Estado de Seguridad, Aina Calvo. Su declaración tendrá lugar el próximo 9 de diciembre en relación con el asalto masivo registrado en Ceuta. La magistrada ha tomado esta decisión a petición de la Fiscalía tras la testifical del exdelegado del Gobierno en dicha ciudad autónoma. La instrucción busca esclarecer la información recibida, las decisiones adoptadas y la participación de la alto cargo en la gestión de los hechos.",
+   "resumen_ia": true,
+   "mensaje": 99
+  },
+  "3a73fbdb373c": {
+   "id": "3a73fbdb373c",
+   "titulo": "La juez Tardón imputa a la número 2 de Marlaska por la invasión en Ceuta",
+   "resumen": "La llama a declarar el próximo 9 de diciembre en calidad de investigada.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/la-juez-tardon-imputa-a-la-numero-2-de-marlaska-por-la-invasion-en-ceuta-7501576/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796308055.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796308991.426052,
+   "descripcion": "La magistrada de la Audiencia Nacional María Tardón ha imputado a la secretaria de Estado de Seguridad y número dos del Ministerio del Interior, Aina Calvo. La decisión se enmarca en la causa relacionada con la crisis por la entrada de personas en Ceuta. La instructora ha citado a la cargo público a declarar en calidad de investigada el próximo 9 de diciembre.",
+   "resumen_ia": true,
+   "mensaje": 100
+  },
+  "104a560792a3": {
+   "id": "104a560792a3",
+   "titulo": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre",
+   "resumen": "\"Las diligencias hasta ahora practicadas permiten considerar de forma indiciaria que recibió información continuada sobre el progresivo deterioro de la situación\", dice la magistrada Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
+   "fuente": "El Mundo",
+   "fecha": 1796308524.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796308993.6783795,
+   "descripcion": "La Audiencia Nacional ha citado a declarar como investigada a la secretaria de Estado de Seguridad, Aina Calvo, para el próximo 9 de diciembre en relación con la entrada masiva irregular en Ceuta. La decisión judicial responde a una petición de la Fiscalía tras las declaraciones del ex delegado del Gobierno en la ciudad autónoma. La magistrada señala que existen indicios de que la imputada recibió información continuada sobre el empeoramiento de la situación y participó en la valoración de medidas. Asimismo, el juzgado ha requerido al Ministerio de Política Territorial información sobre una reunión celebrada en julio de 2026.",
+   "resumen_ia": true,
+   "mensaje": 101
   }
  },
  "esperando_edicion": {},
@@ -1904,7 +2037,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 48
+  "peticiones": 56
  },
- "ultima_busqueda": 1796308041.1419337
+ "ultima_busqueda": 1796309002.353965
 }
