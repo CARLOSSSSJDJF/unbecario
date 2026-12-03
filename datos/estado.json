@@ -1912,11 +1912,12 @@
    "fecha": 1796308587.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796308967.6725335,
    "descripcion": "Un juzgado ha imputado a la número dos del Ministerio del Interior, dirigido por Fernando Grande-Marlaska, por su actuación en la crisis migratoria ocurrida en Ceuta. Esta decisión judicial surge en el marco de la investigación sobre los acontecimientos y la gestión llevada a cabo durante aquel episodio fronterizo. Las actuaciones procesales continúan para esclarecer las responsabilidades institucionales en los hechos investigados.",
    "resumen_ia": true,
-   "mensaje": 95
+   "mensaje": 95,
+   "aprobada": 1796309065.1372025
   },
   "3eb6a379e3fb": {
    "id": "3eb6a379e3fb",
@@ -1942,11 +1943,12 @@
    "fecha": 1796308857.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796308975.8605678,
    "descripcion": "El Tribunal de Cuentas ha rechazado validar la contabilidad presentada por Vox correspondiente a los ejercicios 2021 y 2022. La institución fiscalizadora señala que los datos aportados presentan limitaciones que impiden reflejar la imagen fiel de la situación financiera del partido. Esta decisión se ha tomado de forma no unánime, ya que se ha anunciado la emisión de un voto particular. En el mismo informe, el organismo tampoco ha aprobado las cuentas del Partit Demòcrata Europeu Català por no atender los requerimientos de documentación.",
    "resumen_ia": true,
-   "mensaje": 97
+   "mensaje": 97,
+   "aprobada": 1796309065.7541087
   },
   "2bdb3d859ff3": {
    "id": "2bdb3d859ff3",
@@ -2010,7 +2012,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110663,
+ "ultimo_update": 763110665,
  "publicadas": [
   "04852bdf9bc9",
   "c534362a511e",
