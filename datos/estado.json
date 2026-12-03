@@ -799,7 +799,19 @@
   "d7fea0adbf38": 1796312674.3127394,
   "6fb1050b0c96": 1796312674.3134522,
   "1f7ac79fce40": 1796312674.3136957,
-  "c702fc887c5c": 1796312674.5609496
+  "c702fc887c5c": 1796312674.5609496,
+  "bf2eb4dcc79d": 1796313678.9868095,
+  "7311b20c938f": 1796313679.0021362,
+  "e00173293965": 1796313679.0044553,
+  "99cf4f9e0ea2": 1796313679.0048182,
+  "57ec82ca7465": 1796313679.0051692,
+  "97d7d395f4d8": 1796313679.00556,
+  "40b1970a71be": 1796313679.0058465,
+  "25205ccd5629": 1796313682.8955328,
+  "c3b927b8b4c3": 1796313682.895617,
+  "c88980b8db6e": 1796313682.8962872,
+  "c82e8bbff218": 1796313682.896751,
+  "77d590196b80": 1796313683.6689951
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2529,6 +2541,96 @@
    "estado": "pendiente",
    "creada": 1796312706.0719798,
    "mensaje": 139
+  },
+  "bf2eb4dcc79d": {
+   "id": "bf2eb4dcc79d",
+   "titulo": "Almassora activa una nueva Policía Rural para proteger el campo contra los robos y vertidos ilegales",
+   "resumen": "La Policía Local de Almassora ha puesto en marcha la nueva Unidad Rural de Seguridad (URS) para reforzar la vigilancia y la prevención en el término agrícola durante los 12 meses del año. Este nuevo servicio, que responde a una demanda histórica de los agricultores, se centrará en proteger las explotaciones y prevenir delitos como robos de cosechas, herramientas, maquinaria o combustible. El concejal de Agricultura y primer teniente de alcalde, José Claramonte, ha explicado que la iniciativa busca \"atender una demanda continua del sector agrícola\", canalizada a través de la asociación de agricultores, el sindicato de riegos y la comunidad de regantes. Según Claramonte, el objetivo es \"dar un paso adelante para ayudarles tanto en la prevención como en la actuación frente a hechos consumados\". El concejal ha agradecido la colaboración de la concejalía de Seguridad Ciudadana y de la Policía Local para crear una unidad que patrullará el término municipal para controlar la seguridad de los caminos y de las personas que trabajan en el campo. El fin último, ha asegurado, es \"darles esa tranquilidad que se merecen, porque es una gente que trabaja muy duro durante todo el año\". La nueva unidad permitirá además afianzar la coordinación con la Guardia Civil y, especialmente, con los equipos ROCA, mediante la colaboración y el intercambio de información para mejorar la protección del ámbito rural y optimizar los recursos disponibles. Aunque la URS operará de forma ininterrumpida, prestar",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/castellon-provincia/castellon/noticias/almassora-activa-nueva-policia-rural-proteger-campo-robos-vertidos-ilegales-20261203_3487528.html",
+   "fuente": "COPE",
+   "fecha": 1796313600.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796313684.8179407,
+   "descripcion": "La Policía Local de Almassora ha creado la Unidad Rural de Seguridad para vigilar el término agrícola todo el año. Este servicio previene delitos como robos de maquinaria o cosechas, y combate los vertidos ilegales. La patrulla colabora con la Guardia Civil y se centrará especialmente en la campaña citrícola y en el control de recolectores.",
+   "resumen_ia": true,
+   "mensaje": 144
+  },
+  "7311b20c938f": {
+   "id": "7311b20c938f",
+   "titulo": "LAVA hace historia con la estrella Michelin más rápida de Canarias",
+   "resumen": "Una estrella que huele a brasa, a humo y a territorio. LAVA, el restaurante gastronómico del Gran Hotel Taoro, en el Puerto de la Cruz, ha hecho historia al convertirse en el establecimiento que más rápidamente ha conseguido una estrella Michelin en Canarias. El reconocimiento, otorgado durante la gala de presentación de la Guía Michelin España 2027, celebrada en Huesca, llega cuando todavía no se ha cumplido un año desde su apertura y supone la tercera estrella en la trayectoria profesional de Erlantz Gorostiza, que mantiene las dos de M.B de Martín Berasategui. Después de diecisiete años en Tenerife, el cocinero vasco encuentra en LAVA el escenario para desarrollar su proyecto más personal, con libertad creativa y un lenguaje gastronómico propio. «Esta estrella huele a brasa y a humo. Hace once meses encendimos el fuego en LAVA sin saber hasta dónde nos iba a llevar», señala Gorostiza, quien destaca el trabajo de Esteban Sánchez y de los equipos de cocina y sala. Con Esteban Sánchez como jefe de cocina, LAVA construye su identidad gastronómica en torno al fuego, las brasas y el humo, con una especial sensibilidad hacia el producto local y el respeto por la esencia de cada ingrediente. El restaurante, concebido para apenas 18 comensales, apuesta por la cercanía y la complicidad entre cocina y sala. Especial protagonismo adquiere su barra gastronómica, con capacidad para seis personas, desde la que el comensal puede participar de una experiencia privilegiada y descubrir en di",
+   "enlace": "https://www.cope.es/emisoras/canarias/noticias/lava-historia-estrella-michelin-rapida-canarias-20261203_3487959.html",
+   "fuente": "COPE",
+   "fecha": 1796313452.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796313687.919117,
+   "descripcion": "El restaurante LAVA, ubicado en el Gran Hotel Taoro de Puerto de la Cruz, ha obtenido una estrella Michelin en la gala celebrada en Huesca. Este galardón sitúa al establecimiento como el que ha alcanzado dicho reconocimiento de forma más rápida en Canarias, con menos de un año de apertura. El proyecto culinario está dirigido por el cocinero Erlantz Gorostiza y cuenta con Esteban Sánchez como jefe de cocina. La propuesta se centra en la cocina de brasas y humo para un aforo reducido de dieciocho comensales.",
+   "resumen_ia": true,
+   "mensaje": 145
+  },
+  "e00173293965": {
+   "id": "e00173293965",
+   "titulo": "Salvador Viada, exfiscal del Supremo: \"El informe de la UCO es complejo y bastante completo, pero contiene indicios que deben tenerse en cuenta. Algo parece que hay\"",
+   "resumen": "La Fiscalía Anticorrupción ha solicitado al juez de la Audiencia Nacional, Santiago Pedraz, que cite a declarar a tres personas clave en las conversaciones del informe de la UCO que pide investigar a Pedro Sánchez por el 'caso cloacas'. Se trata del exsecretario de organización del PSOE, Santos Cerdán; la militante socialista Leire Díaz; y el empresario Javier Pérez Dolcet. El ministerio fiscal busca con estas declaraciones decidir si finalmente imputa al presidente del Gobierno en la causa. Para analizar el escenario judicial que se abre, el exfiscal del Tribunal Supremo Salvador Viada ha intervenido en 'La Tarde' donde ha asegurado que en el informe de la Guardia Civil hay indicios sólidos que deben ser tenidos en cuenta. En su opinión, el informe es \"complejo y bastante completo\" y, aunque algunos de los más de veinte indicios que se recogen pueden tener \"poca relevancia\", hay otros que \"hay que considerar\". Entre ellos, Viada ha destacado \"la presencia en las reuniones de personal de Moncloa y no del partido\" o el hecho de que los investigados se refieran al presidente como \"el ONE\" en sus conversaciones privadas. Para el exfiscal, estos son \"datos sólidos, datos importantes\" que, además, \"se corroboran unos con otros\". Por todo ello, considera que el tema \"requiere investigación\" y ha afirmado que \"desde luego, algo parece que hay\". La petición de declaraciones es, a su juicio, un paso \"razonable\" para averiguar si los indicios \"son suficientemente sólidos\" antes de que ",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/salvador-viada-exfiscal-supremo-informe-uco-complejo-completo-contiene-indicios-deben-tenerse-cuenta-parece-hay-20261203_3487952.html",
+   "fuente": "COPE",
+   "fecha": 1796313441.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796313691.2601755,
+   "descripcion": "La Fiscalía Anticorrupción ha pedido al juez de la Audiencia Nacional que cite a declarar a tres personas vinculadas al informe de la UCO sobre el presidente del Gobierno. El exfiscal del Tribunal Supremo Salvador Viada ha señalado que dicho documento contiene indicios sólidos que justifican la investigación en curso. Entre los datos destacados figuran la presencia de personal de Moncloa en reuniones y expresiones privadas que aluden al jefe del Ejecutivo.",
+   "resumen_ia": true,
+   "mensaje": 146
+  },
+  "25205ccd5629": {
+   "id": "25205ccd5629",
+   "titulo": "Jensen Huang reconoce que se han introducido chips de Nvidia de contrabando en China",
+   "resumen": "El consejero delegado de Nvidia, Jensen Huang, ha reconocido este jueves en la audiencia ante el Comité de Banca del Senado que se están introduciendo chips […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/jensen-huang-chips-nvidia-contrabando-china/",
+   "fuente": "The Objective",
+   "fecha": 1796313671.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796313710.365061,
+   "descripcion": "El consejero delegado de Nvidia, Jensen Huang, ha admitido ante el Comité de Banca del Senado de Estados Unidos que se están introduciendo semiconductores avanzados de la compañía en China de forma irregular. Esta declaración se ha producido este jueves durante una comparecencia bajo juramento que ha generado gran expectación. El caso está vinculado a la relación del directivo con una ejecutiva de una empresa de Singapur y al desvío de estos componentes tecnológicos a territorio chino a través de terceros países.",
+   "resumen_ia": true,
+   "mensaje": 147
+  },
+  "c3b927b8b4c3": {
+   "id": "c3b927b8b4c3",
+   "titulo": "Amaia Montero tendrá que decir ‘adiós’ al tabaco tras su ingreso por un «principio de neumonía»: los hábitos que deberá cambiar para cuidar sus pulmones",
+   "resumen": "El nuevo susto de salud de Amaia Montero ha vuelto a poner el foco en una cuestión que hasta ahora había quedado en un segundo plano: […]",
+   "enlace": "https://theobjective.com/gente/2026-12-03/amaia-montero-adios-tabaco-ingreso-principio-neumonia-habitos-cambiar/",
+   "fuente": "The Objective",
+   "fecha": 1796313600.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796313723.368944,
+   "descripcion": "La cantante Amaia Montero ha recibido el alta hospitalaria tras ser ingresada por un principio de neumonía, lo que la obliga a frenar temporalmente su actividad profesional con La Oreja de Van Gogh. Tras este diagnóstico, la artista debe modificar varios hábitos diarios para cuidar sus pulmones y favorecer la recuperación. Entre las principales recomendaciones médicas figuran dejar el tabaco, mantener una correcta hidratación y priorizar el descanso frente a los compromisos de la gira.",
+   "resumen_ia": true,
+   "mensaje": 148
+  },
+  "c88980b8db6e": {
+   "id": "c88980b8db6e",
+   "titulo": "Cabify anuncia un ERE en España que afectará a un máximo de 130 trabajadores",
+   "resumen": "Cabify España ha comunicado este jueves un expediente de regulación de empleo (ERE) a los sindicatos y a sus empleados que afectará a un máximo de […]",
+   "enlace": "https://theobjective.com/economia/2026-12-03/cabify-ere-espana-afectara-maximo-130-trabajadores/",
+   "fuente": "The Objective",
+   "fecha": 1796313189.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796313727.3428097,
+   "descripcion": "Cabify ha anunciado un expediente de regulación de empleo en España que afectará a un máximo de 130 trabajadores, aproximadamente el diez por ciento de su plantilla. La medida busca recuperar la rentabilidad, asegurar la sostenibilidad a largo plazo y adaptar la estructura organizativa a la transformación tecnológica vinculada a la inteligencia artificial. La empresa ha comunicado esta decisión a los representantes de los empleados y abrirá un periodo de consultas para abordar el proceso de reestructuración.",
+   "resumen_ia": true,
+   "mensaje": 149
   }
  },
  "esperando_edicion": {},
@@ -2575,7 +2677,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 82
+  "peticiones": 88
  },
- "ultima_busqueda": 1796312718.5459077
+ "ultima_busqueda": 1796313742.0899901
 }
