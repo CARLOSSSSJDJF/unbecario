@@ -85,6 +85,8 @@ def _llamar(url, modelo, cabeceras, mensajes):
     except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
         raise red.ErrorRed(f"no se pudo conectar con {url}: {e}")
     respuesta = red._json(cuerpo)
+    if isinstance(respuesta, list):  # Gemini devuelve los errores dentro de una lista
+        respuesta = respuesta[0] if respuesta and isinstance(respuesta[0], dict) else {"error": respuesta}
     if estado != 200 or "choices" not in respuesta:
         error = respuesta.get("error", respuesta)
         raise red.ErrorRed(f"{url} respondió {estado} ({final}): {str(error)[:250]}")
@@ -117,7 +119,7 @@ def resumir(noticia, frases="3 a 5", caracteres=700):
     ]
     try:
         resumen = _pedir(mensajes)
-    except (red.ErrorRed, KeyError, IndexError, TypeError) as e:
+    except (red.ErrorRed, KeyError, IndexError, TypeError, AttributeError) as e:
         print(f"IA: no se pudo resumir {noticia.get('id')}: {e}", flush=True)
         return None
     resumen = resumen.strip().strip('"«»').strip()
