@@ -130,27 +130,39 @@ def imagen_disponible(url, intentos=6):
     return False
 
 
+def redes_activas():
+    """Solo se publica en las redes que tienen sus claves puestas en GitHub."""
+    activas = []
+    if config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID:
+        activas.append("instagram")
+    if config.THREADS_TOKEN and config.THREADS_USER_ID:
+        activas.append("threads")
+    if config.TELEGRAM_CANAL:
+        activas.append("canal")
+    return activas
+
+
 def publicar_todo(n, ruta_tarjeta):
-    """Publica en cada red que falte y devuelve {red: 'ok' o el error}.
+    """Publica en cada red activa que falte y devuelve {red: 'ok' o el error}.
     Las redes que ya salieron bien en una pasada anterior no se repiten."""
-    resultado = dict(n.get("redes", {}))
+    activas = redes_activas()
     if config.MODO_PRUEBA:
-        return {"instagram": "simulado", "threads": "simulado", "canal": "simulado"}
+        return {red: "simulado" for red in activas} or {"ninguna red configurada": "simulado"}
+    resultado = {k: v for k, v in n.get("redes", {}).items() if k in activas}
     url = url_publica(os.path.basename(ruta_tarjeta))
-    lista = imagen_disponible(url)
-    for nombre, funcion, arg in (
-        ("instagram", publicar_instagram, url),
-        ("threads", publicar_threads, url),
-        ("canal", publicar_canal, ruta_tarjeta),
-    ):
+    lista = imagen_disponible(url) if ("instagram" in activas or "threads" in activas) else True
+    funciones = {"instagram": (publicar_instagram, url), "threads": (publicar_threads, url),
+                 "canal": (publicar_canal, ruta_tarjeta)}
+    for nombre in activas:
         if resultado.get(nombre) == "ok":
             continue
         if nombre != "canal" and not lista:
             resultado[nombre] = "la imagen aún no está en GitHub; se reintentará"
             continue
+        funcion, arg = funciones[nombre]
         try:
             funcion(n, arg)
             resultado[nombre] = "ok"
         except (ErrorPublicar, red.ErrorRed, telegram.ErrorTelegram) as e:
             resultado[nombre] = str(e)[:200]
-    return resultado
+    return resultado or {"ninguna red configurada": "sin publicar"}
