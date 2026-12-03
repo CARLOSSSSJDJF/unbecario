@@ -2930,12 +2930,17 @@
    "fecha": 1796316409.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317291.965491,
    "descripcion": "La promotora Promovilla Homes prevé entregar las primeras 110 viviendas del proyecto Torres de Harineras en Huesca en 2027. El complejo residencial estará formado por tres edificios de doce alturas que sumarán un total de 330 inmuebles. La construcción de la segunda torre ha comenzado tras comercializarse casi la totalidad de la primera, con previsión de finalizarla en 2030.",
    "resumen_ia": true,
    "mensaje": 177,
-   "aprobada": 1796317480.2986362
+   "aprobada": 1796317480.2986362,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317508.9945672
   },
   "147022d658e1": {
    "id": "147022d658e1",
@@ -2946,12 +2951,17 @@
    "fecha": 1796316337.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317294.8783286,
    "descripcion": "Un vendedor de la ONCE fue asaltado a punta de cuchillo por un joven encapuchado en Gáldar, en Gran Canaria, para robarle boletos y cupones valuados en 1.700 euros. El atraco se interrumpió gracias a la intervención de un conductor que se detuvo en el lugar, lo que provocó la huida del atacante. El trabajador resultó ileso físicamente, aunque permanece de baja médica debido a las secuelas psicológicas del suceso. La Guardia Civil detuvo al presunto autor de los hechos, que ahora se encuentra a la espera de juicio.",
    "resumen_ia": true,
    "mensaje": 178,
-   "aprobada": 1796317486.5250037
+   "aprobada": 1796317486.5250037,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317527.9624248
   },
   "1442258c6792": {
    "id": "1442258c6792",
@@ -2962,12 +2972,17 @@
    "fecha": 1796317048.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317317.8379135,
    "descripcion": "Una operación internacional en la que han colaborado autoridades de varios países ha permitido desarticular la plataforma de blanqueo de criptomonedas SEVA. Como resultado de la intervención, cuatro personas han sido detenidas en Serbia y la República Checa, y se ha emitido una orden de embargo de bienes por valor de 270 millones de euros. La red, activa al menos desde 2015, facilitaba servicios financieros ilícitos orientados principalmente a clientes rusos y contaba con un volumen de facturación en bitcoins que superaba los 573 millones de euros. Durante los registros, los agentes se incautaron de documentación, archivos informáticos, teléfonos móviles y tarjetas bancarias.",
    "resumen_ia": true,
    "mensaje": 179,
-   "aprobada": 1796317487.303575
+   "aprobada": 1796317487.303575,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317551.1943617
   },
   "64533b7b40c8": {
    "id": "64533b7b40c8",
@@ -2978,12 +2993,17 @@
    "fecha": 1796316847.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317328.3286948,
    "descripcion": "La formación política Vox ha negado haber ocultado datos al Tribunal de Cuentas tras conocerse un adelanto de su informe sobre los ejercicios de 2021 y 2022. El organismo fiscalizador ha suspendido la contabilidad del partido al considerar que no refleja la imagen fiel de su situación financiera y patrimonial debido a limitaciones en la información. Desde la organización política han asegurado que entregaron todos los documentos requeridos y han recordado que una auditoría externa independiente concluyó con una opinión favorable para esos años.",
    "resumen_ia": true,
    "mensaje": 180,
-   "aprobada": 1796317488.0744143
+   "aprobada": 1796317488.0744143,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317569.9419582
   },
   "ae096686afa2": {
    "id": "ae096686afa2",
@@ -2994,12 +3014,17 @@
    "fecha": 1796317210.0,
    "seccion_defecto": "politica",
    "seccion": "ciencia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317339.5965202,
    "descripcion": "Una investigación liderada por científicos de la Universidad de Birmingham ha demostrado que una combinación de dos fármacos reduce las células tumorales en modelos de cáncer de mama triple negativo. El tratamiento experimental bloquea de forma simultánea las proteínas ATR y Pol-theta, encargadas de la reparación del ADN en las células cancerosas. Los resultados señalan que esta estrategia es más eficaz al aplicarse conjunta que por separado. Además, el estudio apunta a la proteína MYBL2 como un posible biomarcador para identificar a las pacientes que responderían mejor a esta terapia dirigida.",
    "resumen_ia": true,
    "mensaje": 181,
-   "aprobada": 1796317488.841681
+   "aprobada": 1796317488.841681,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317592.4754202
   },
   "f469956a1092": {
    "id": "f469956a1092",
@@ -3010,17 +3035,28 @@
    "fecha": 1796316949.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796317352.5264995,
    "descripcion": "Jensen Huang, consejero delegado de Nvidia, ha declarado ante el Senado de Estados Unidos que considera que están entrando ordenadores con chips avanzados de la compañía en China mediante vías de contrabando. Esta intervención se produce en el marco de una investigación del Congreso sobre el posible desvío de semiconductores de alta gama a territorio chino a través de terceros países. Previamente, el directivo defendió por escrito que su empresa no ha vendido componentes a clientes sospechosos de realizar estas desviaciones y señaló que la seguridad nacional es prioritaria.",
    "resumen_ia": true,
    "mensaje": 182,
-   "aprobada": 1796317481.0960095
+   "aprobada": 1796317481.0960095,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796317611.6605399
   }
  },
  "esperando_edicion": {},
  "ultimo_update": 763110692,
  "publicadas": [
+  "f469956a1092",
+  "ae096686afa2",
+  "64533b7b40c8",
+  "1442258c6792",
+  "147022d658e1",
+  "cfb27c4fb5ce",
   "64236bd7178f",
   "87b094917a6f",
   "855d938ecf21",
