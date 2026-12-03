@@ -1,6 +1,7 @@
 """Configuración de UnBecario. Todo lo que se puede ajustar sin tocar el resto del código está aquí."""
 
 import os
+import re
 
 NOMBRE_MEDIO = "UnBecario"
 ZONA_HORARIA = "Europe/Madrid"
@@ -118,8 +119,17 @@ def secreto(nombre):
     return valor or None
 
 
-TELEGRAM_TOKEN = secreto("TELEGRAM_TOKEN")
-TELEGRAM_ADMIN = secreto("TELEGRAM_ADMIN")          # tu chat privado con el bot (número)
+def _extraer(nombre, patron):
+    """Si al pegar se coló texto de más (saltos de línea, frases), se queda solo con lo que importa."""
+    valor = secreto(nombre)
+    if not valor:
+        return None
+    encontrado = re.search(patron, valor)
+    return encontrado.group(0) if encontrado else valor
+
+
+TELEGRAM_TOKEN = _extraer("TELEGRAM_TOKEN", r"\d{6,}:[A-Za-z0-9_-]{30,}")
+TELEGRAM_ADMIN = _extraer("TELEGRAM_ADMIN", r"-?\d{5,}")   # tu chat privado con el bot (número)
 TELEGRAM_CANAL = secreto("TELEGRAM_CANAL")          # @nombre_del_canal
 INSTAGRAM_TOKEN = secreto("INSTAGRAM_TOKEN")
 INSTAGRAM_USER_ID = secreto("INSTAGRAM_USER_ID")
