@@ -817,7 +817,14 @@
   "a4ea86feeb89": 1796314593.4386241,
   "855d938ecf21": 1796314593.7152655,
   "837a36a0e1a3": 1796314593.7154903,
-  "f96b0ddf2931": 1796314593.8260324
+  "f96b0ddf2931": 1796314593.8260324,
+  "2b98df286cdc": 1796315465.8645527,
+  "abacfead4d8e": 1796315465.8837364,
+  "f749c616a6c1": 1796315465.8890321,
+  "85634e0f8348": 1796315465.9913423,
+  "35337f7ccf9b": 1796315466.4254723,
+  "784a08a81263": 1796315466.4255931,
+  "0253d402931e": 1796315466.4257977
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2736,6 +2743,79 @@
    "descripcion": "El Tribunal de Apelación ha decidido que Marius Borg, hijo de la princesa Mette-Marit de Noruega, declare en persona durante su juicio de apelación fijado para febrero de 2027. Con esta resolución, el órgano judicial desestima la petición de la Fiscalía de limitar su testimonio a la proyección de grabaciones audiovisuales del primer juicio. La defensa ha celebrado la medida para garantizar la inmediación ante los magistrados. Esta decisión procesal también ha provocado que la acusación particular solicite una intervención presencial equivalente para una de las víctimas.",
    "resumen_ia": true,
    "mensaje": 162
+  },
+  "2b98df286cdc": {
+   "id": "2b98df286cdc",
+   "titulo": "Una madre cuestiona el traslado de su hijo con autismo a un centro de educación especial en Canarias: \"O lo dejas en casa o lo llevas\"",
+   "resumen": "La vida de Eva Vos y su hijo de 16 años con trastorno del espectro autista (TEA) se ha convertido en una batalla legal y emocional desde que la Consejería de Educación decidió, hace tres años, trasladarlo de un aula enclave a un centro de educación especial. A pesar de que la ley ampara su decisión, la administración impuso su criterio, un proceso que Vos califica de \"abusivo\" y que, asegura, ha perjudicado a su hijo al privarle de un entorno más inclusivo. Aunque ambos recursos forman parte de la educación especial, Eva Vos aclara que la diferencia fundamental es \"el dónde y el cómo\". En el aula enclave, su hijo podía interactuar con compañeros con y sin discapacidad, una experiencia que considera un derecho fundamental. \"Todo niño o niña tiene derecho, siempre que se pueda, a relacionarse con sus iguales\", explica. Ahora, en el centro específico, \"todo el alumnado es con discapacidad\", un cambio cuyos efectos negativos no han tardado en aparecer. \"Esos matices, por ejemplo, en mi hijo, yo sí lo he notado muchísimo\", lamenta. La lucha de Vos está judicializada. A pesar de que la LOMLOE \"especifica que cuando existe un criterio entre los padres se primará siempre el bien superior de menor y la decisión de los padres\", Educación matriculó a su hijo en un centro especial. La madre denuncia la impotencia que sienten las familias en estas situaciones. \"Te lo matricula y solo tienes dos opciones: o lo dejas en casa o lo llevas\", afirma con resignación. Teme que, si la justicia le ",
+   "enlace": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/madre-cuestiona-traslado-hijo-autismo-centro-educacion-especial-canarias-dejas-casa-llevas-20261203_3487778.html",
+   "fuente": "COPE",
+   "fecha": 1796314986.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796315466.9883256,
+   "descripcion": "Una madre de Gran Canaria mantiene una batalla legal contra la Consejería de Educación por el traslado obligatorio de su hijo de 16 años con autismo desde un aula enclave a un centro de educación especial. La administración ejecutó el cambio pese al criterio familiar y a lo establecido en la normativa sobre los derechos del menor. La afectada denuncia una falta de diálogo institucional y advierte sobre la saturación y la escasez de recursos en estos centros educativos.",
+   "resumen_ia": true,
+   "mensaje": 165
+  },
+  "f749c616a6c1": {
+   "id": "f749c616a6c1",
+   "titulo": "¿Qué tipo de dolencia le ha impedido al centrocampista del Granada Alemañ viajar a Almería?",
+   "resumen": "El Granada ha superado al Almería en la Copa del Rey, al que venció (2-0) en un brillante partido, con dos tantos de Arnaiz, uno de ellos de espectacular factura. Este viernes es el sorteo de la siguiente fase. El juego de los futbolistas alineados por Pacheta, algunos de ellos con muy pocos minutos, fue espectacular. Muchos de ellos son fruto de la cantera rojiblanca, que es la gran protagonista de esta temporada. Llamó la atención que en la lista de convocados no estuviera Alemañ. Sin embargo, su ausencia no es preocupante. Fue un problema estomacal el que le impidió viajar con el resto de sus compañeros y, por tanto, podrá participar en el siguiente partido, que se disputará este domingo (18:30 h.) frente al Sporting de Gijón. Antes de que acabe el año debe disputar cinco encuentros, contando el de Copa del Rey. Aunque la eliminatoria, que volverá a ser a un solo partido, está programada entre los días 15 y 17 de diciembre, el calendario del Granada solo le permite disputarla los dos últimos días. Esta circunstancia aconseja que Pacheta, como ya ha anunciado el técnico, efectúe rotaciones. Actualmente, como ha quedado acreditado en la Copa, la plantilla ofrece suficientes garantías para hacerlo con éxito.",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/deportes-granada/noticias/tipo-dolencia-le-impedido-centrocampista-granada-aleman-viajar-almeria-20261203_3487967.html",
+   "fuente": "COPE",
+   "fecha": 1796314509.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796315484.4923491,
+   "descripcion": "El Granada se impuso al Almería por dos goles a cero en un encuentro de la Copa del Rey dirigido por Pacheta. El centrocampista Alemañ se ausentó de la convocatoria debido a una indisposición estomacal que le impidió desplazarse. Esta dolencia no reviste gravedad, por lo que el jugador estará disponible para el próximo compromiso liguero contra el Sporting de Gijón.",
+   "resumen_ia": true,
+   "mensaje": 166
+  },
+  "85634e0f8348": {
+   "id": "85634e0f8348",
+   "titulo": "El fútbol sala, entre los deportes candidatos a convertirse en olímpicos en Brisbane 2032",
+   "resumen": "El fútbol sala está oficialmente entre los deportes candidatos para integrarse en el programa olímpico de Brisbane 2032. Así lo ha confirmado el Comité de la […]",
+   "enlace": "https://theobjective.com/deportes/2026-12-03/futbol-sala-deportes-candidatos-olimpicos-brisbane-2032/",
+   "fuente": "The Objective",
+   "fecha": 1796314982.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796315500.041926,
+   "descripcion": "El fútbol sala ha sido seleccionado como disciplina candidata para incorporarse al programa de los Juegos Olímpicos de Brisbane 2032. El Comité Olímpico Internacional ha validado que este deporte cumple con los requisitos iniciales, por lo que pasa a la fase de evaluación principal. Los resultados de este análisis se anunciarán el próximo 14 de diciembre. Por último, la elección definitiva sobre los deportes que formarán parte de la cita olímpica se tomará en abril de 2027.",
+   "resumen_ia": true,
+   "mensaje": 167
+  },
+  "35337f7ccf9b": {
+   "id": "35337f7ccf9b",
+   "titulo": "Chips de Nvidia mejoraron la IA del satélite chino usado por Irán para identificar objetivos militares en la guerra con EEUU",
+   "resumen": "Huang ha reconocido que los mismos ingresaron a China por contrabando. Más información: Nvidia reincorpora a Jensen Huang como presidente, director ejecutivo y miembro del Consejo",
+   "enlace": "https://www.elespanol.com/observatorio-defensa/20261203/chips-nvidia-mejoraron-ia-satelite-chino-usado-iran-identificar-objetivos-militares-guerra-eeuu/1003744482897_0.html",
+   "fuente": "El Español",
+   "fecha": 1796314439.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796315502.0246348,
+   "mensaje": 168
+  },
+  "784a08a81263": {
+   "id": "784a08a81263",
+   "titulo": "La UE rebaja a apenas 11.000 las plazas para repartir refugiados desde España, Italia y Grecia en 2027",
+   "resumen": "Las cifras están muy lejos de los mínimos que fija el Pacto de Migración: Alemania y Francia concentran casi todo el compromiso de acogida. El resto de Estados miembros han optado por sustituir la cuota que les correspondería por contribuciones financieras. Más información: La crisis de Ceuta mantiene a España entre los países bajo alta presión migratoria con derecho a pedir ayuda de la UE",
+   "enlace": "https://www.elespanol.com/mundo/europa/20261203/ue-rebaja-apenas-plazas-repartir-refugiados-espana-italia-grecia/1003744482777_0.html",
+   "fuente": "El Español",
+   "fecha": 1796313346.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796315504.8222187,
+   "descripcion": "La Unión Europea ha aprobado reducir a 11.000 las plazas de acogida para 2027 en la reserva de solidaridad destinada a demandantes de asilo. Esta cifra se sitúa por debajo del umbral de 30.000 reubicaciones establecido en el Pacto Migratorio. En la práctica, la mayoría de los Estados miembros ha optado por realizar aportaciones financieras en lugar de acoger refugiados, concentrándose el compromiso de asilo casi en su totalidad en Alemania y Francia. El ministro del Interior español, Fernando Grande-Marlaska, se ha mostrado razonablemente satisfecho con el acuerdo adoptado por los Veintisiete.",
+   "resumen_ia": true,
+   "mensaje": 169
   }
  },
  "esperando_edicion": {},
@@ -2786,7 +2866,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 93
+  "peticiones": 98
  },
- "ultima_busqueda": 1796314618.2196214
+ "ultima_busqueda": 1796315507.1111155
 }
