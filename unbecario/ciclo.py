@@ -125,6 +125,14 @@ def _mensaje(estado, msg):
         telegram.mensaje(AYUDA)
 
 
+def _avisar(texto):
+    """Un aviso que falla no debe parar la pasada."""
+    try:
+        telegram.mensaje(texto)
+    except (telegram.ErrorTelegram, fuentes.red.ErrorRed) as e:
+        _log(f"No se pudo avisar por Telegram: {e}")
+
+
 # --- Buscar noticias nuevas ----------------------------------------------------
 
 def buscar_noticias(estado):
@@ -138,11 +146,11 @@ def buscar_noticias(estado):
             _log(f"{fuente['nombre']}: {e}")
             if fuente["nombre"] not in estado["fuentes_con_error"]:
                 estado["fuentes_con_error"][fuente["nombre"]] = time.time()
-                telegram.mensaje(f"⚠️ No consigo leer {fuente['nombre']}: {e}\n"
-                                 "Te aviso cuando vuelva a funcionar.")
+                _avisar(f"⚠️ No consigo leer {fuente['nombre']}: {e}\n"
+                        "Te aviso cuando vuelva a funcionar.")
             continue
         if estado["fuentes_con_error"].pop(fuente["nombre"], None):
-            telegram.mensaje(f"✅ {fuente['nombre']} vuelve a funcionar.")
+            _avisar(f"✅ {fuente['nombre']} vuelve a funcionar.")
         elegidas = 0
         for n in noticias:
             if n["id"] in estado["vistos"]:
