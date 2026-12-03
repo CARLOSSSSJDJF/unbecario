@@ -960,7 +960,9 @@
   "2dc7c9b81101": 1796332596.4556677,
   "a80fe944aba1": 1796332596.4566228,
   "79871d605e78": 1796332596.4570382,
-  "940d567ab468": 1796333465.2313356
+  "940d567ab468": 1796333465.2313356,
+  "b37ab40cee00": 1796334393.7016428,
+  "5c1c19d093a2": 1796334394.033254
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4325,6 +4327,19 @@
    "estado": "pendiente",
    "creada": 1796333466.266064,
    "mensaje": 296
+  },
+  "b37ab40cee00": {
+   "id": "b37ab40cee00",
+   "titulo": "Aznar destaca la reacción «formidable» e «histórica» de los españoles el 29-N",
+   "resumen": "El expresidente del Gobierno José María Aznar ha celebrado con «gran satisfacción» la «reacción formidable» de los españoles en las elecciones del pasado 29-N, cuyo resultado […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/aznar-reaccion-formidable-espanoles/",
+   "fuente": "The Objective",
+   "fecha": 1796333504.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796334397.5290515,
+   "mensaje": 297
   }
  },
  "esperando_edicion": {},
@@ -4410,5 +4425,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796333467.140064
+ "ultima_busqueda": 1796334398.3036563
 }
