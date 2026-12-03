@@ -861,7 +861,20 @@
   "0f837b6bb65a": 1796319154.6967816,
   "583fa48bc104": 1796319154.6976726,
   "18048d770783": 1796319154.6985793,
-  "b776fcb38257": 1796319155.8707566
+  "b776fcb38257": 1796319155.8707566,
+  "00f658518bd9": 1796320115.5411284,
+  "9933a5f37ec7": 1796320115.5541263,
+  "38af7d61191e": 1796320115.555302,
+  "3aa00b1f8f38": 1796320117.4486837,
+  "cc04921a8d3f": 1796320117.4523318,
+  "6b7c1fdde53b": 1796320117.4536223,
+  "ab0540cac0ca": 1796320117.4539156,
+  "0928129639f9": 1796320118.0477052,
+  "80eaa31fe548": 1796320118.0488915,
+  "82932c527d24": 1796320118.0490563,
+  "2d35e2a2b216": 1796320118.0503101,
+  "cb04ce879d1e": 1796320118.050993,
+  "58cfaee628e4": 1796320118.0521395
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3287,6 +3300,84 @@
    },
    "intentos": 1,
    "publicada": 1796319434.2896328
+  },
+  "00f658518bd9": {
+   "id": "00f658518bd9",
+   "titulo": "Asidonia-Jerez cierra la fase diocesana de la beatificación del hospitalario Hermano Adrián del Cerro",
+   "resumen": "Aquel humilde limosnero va camino de santo, de santo reconocido por la Iglesia, que no camino de una santidad que ya se le reconoce por cuantos lo trataron en vida. Ahora, los testimonios que puedan ayudar a acreditarlo van ya camino del Vaticano para iniciarse la fase romana que determine, si Dios quiere, que están probadas las virtudes contrastadas en la fase diocesana. Es el Hermano Adrián del Cerro, de la Orden de San Juan de Dios, que, por iniciativa del Obispado de Asidonia-Jerez, contó con el visto bueno en la Asamblea de los Obispos del Sur de España de mayo de 2022. El obispo de Asidonia-Jerez, monseñor José Rico Pavés, puso en marcha el proceso correspondiente para comenzar a acreditar esta santidad tan reconocida popularmente para aquel toledano de Retamosa de la Jara. Ingresó en el Noviciado de la Orden Hospitalaria de San Juan de Dios en Ciempozuelos en 1950. Realizó su Profesión temporal en 1952 y la Profesión solemne en 1955. Desde el año 1952, momento en el que fue destinado a Jerez de la Frontera, recorrió incansablemente las calles de la ciudad pidiendo limosna para los más necesitados. Fallecido el 8 de agosto de 2015 en Jerez, sus restos descansan en el Santuario San Juan Grande de Jerez en el que el propio Rico Pavés ha presidido este jueves el acto jurídico que cierra esta fase diocesana, iniciada el 28 de mayo de 2024 tras que cuatro meses antes fuera ya declarado Siervo de Dios. Toca a Roma seguir dando pasos en torno a la vida y milagros de aquel limo",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cadiz-provincia/jerez/noticias/asidonia-jerez-cierra-fase-diocesana-beatificacion-hermanoo-adrian-cerro-20261203_3488006.html",
+   "fuente": "COPE",
+   "fecha": 1796319832.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796320119.5058765,
+   "mensaje": 214
+  },
+  "9933a5f37ec7": {
+   "id": "9933a5f37ec7",
+   "titulo": "Álava abre la puerta a EH Bildu para negociar la reforma fiscal: \"La pelota está en su tejado\"",
+   "resumen": "El diputado general de Álava, Ramiro González, se ha congratulado por la abstención de EH Bildu que permitirá aprobar los presupuestos forales, pero ha instado a la coalición a extender su apoyo a la reforma fiscal. El gobierno de coalición PNV-PSE carece de mayoría absoluta en las Juntas Generales del territorio, lo que le obliga a buscar acuerdos con la oposición para sacar adelante tanto las cuentas como las nuevas medidas tributarias para 2027. El anuncio de EH Bildu de abstenerse en la votación de los presupuestos vascos y forales para \"proteger\" a la sociedad vasca \"frente al bloque reaccionario\" ha cambiado el tablero de la negociación en Álava. Aunque este gesto garantiza la aprobación de las cuentas, el ejecutivo de González todavía necesita apoyos para su reforma fiscal. Para González, si la abstención se limita solo a los presupuestos, \"sería una operación de cálculo político que busca obtener rédito electoral\". A pesar de ello, ha valorado el cambio de postura de la coalición abertzale: \"Nos hubiera gustado ver esta actitud en los últimos años, pero bienvenida sea\". El gobierno foral no cierra, sin embargo, ninguna puerta. \"Vamos a ver si la oferta de Bildu se amplía a la reforma tributaria y vamos a seguir hablando con Elkarrekin. También con el PP, aunque sus propuestas están muy lejos de la filosofía del gobierno foral\", ha afirmado González, antes de sentenciar que \"el acuerdo es posible, estamos a tiempo, pero la pelota continúa en el tejado de la oposición\".",
+   "enlace": "https://www.cope.es/emisoras/pais-vasco/noticias/alava-abre-puerta-eh-bildu-negociar-reforma-fiscal-pelota-tejado-20261203_3488017.html",
+   "fuente": "COPE",
+   "fecha": 1796319789.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796320120.6267817,
+   "mensaje": 215
+  },
+  "38af7d61191e": {
+   "id": "38af7d61191e",
+   "titulo": "Miquel Soler desgrana el factor diferencial del Barça: \"Al final tiene su premio\"",
+   "resumen": "El FC Barcelona firmó un partido muy completo frente al Atlético de Madrid, pero la victoria tiene un nombre propio que brilla por encima del resto: Lamine Yamal. El joven azulgrana ha vuelto a demostrar que es un futbolista absolutamente diferencial, capaz de cambiar un partido igualado con una sola acción. Así lo ha analizado el exfutbolista Miquel Soler en 'Esports COPE', donde ha desgranado las claves de la superioridad azulgrana y el papel crucial del extremo. Para Soler, el encuentro fue un buen espectáculo de fútbol, bien jugado por ambos equipos, pero que no se puede entender sin la figura del internacional español. La insistencia y la capacidad para el desborde de Lamine Yamal son sus grandes armas. Miquel Soler destaca que es un jugador que \"no para de insistir\" y que esa perseverancia \"al final tiene su premio\". Su habilidad para el regate es única, ya que combina \"velocidad y habilidad\", un perfil de futbolista que no abunda en la actualidad. En un partido tan parejo como el del Camp Nou, su talento \"da una tranquilidad al equipo\" que resulta decisiva. De hecho, la jugada del segundo gol es un claro ejemplo de la calma y la superioridad que aporta en los momentos clave, manejando con solvencia una situación de uno contra uno ante el portero. El técnico del Barça, Hansi Flick, sabe que no puede permitirse el lujo de quitarle del campo. Soler ha explicado por qué entrenadores confían plenamente en él, incluso en fases del partido en las que pueda parecer cansado. \"P",
+   "enlace": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/esports-cope/noticias/miquel-soler-desgrana-factor-diferencial-barca-final-premio-20261203_3488009.html",
+   "fuente": "COPE",
+   "fecha": 1796319077.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796320121.5177164,
+   "mensaje": 216
+  },
+  "6b7c1fdde53b": {
+   "id": "6b7c1fdde53b",
+   "titulo": "Moreno presidirá un acto institucional por el Día de la Bandera Andaluza al que Vox no asisitirá",
+   "resumen": "El presidente de la Junta de Andalucía, Juanma Moreno, presidirá este viernes el quinto acto institucional por el 4-D, en Sevilla, en el que contará con […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/moreno-acto-institucional-vox-asisitira/",
+   "fuente": "The Objective",
+   "fecha": 1796319957.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796320122.4494097,
+   "mensaje": 217
+  },
+  "80eaa31fe548": {
+   "id": "80eaa31fe548",
+   "titulo": "Prisión en Francia para un general de Bashar al Asad por los ataques químicos",
+   "resumen": "Un juez procesa por crímenes contra la humanidad a Bassam al-Hassan tras las matanzas de 2013 en Siria, donde falleció un ciudadano galo.",
+   "enlace": "https://www.libertaddigital.com/internacional/europa/2026-12-03/prision-en-francia-para-un-general-de-bashar-al-asad-por-los-ataques-quimicos-7501708/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796319899.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796320123.326229,
+   "mensaje": 218
+  },
+  "2d35e2a2b216": {
+   "id": "2d35e2a2b216",
+   "titulo": "Javier Ruiz demuestra que no sabe calcular porcentajes",
+   "resumen": "El periodista analizó en La Séptima el reparto de ministerios de un hipotético Gobierno de PP y Vox a partir de 15 carteras.",
+   "enlace": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-03/javier-ruiz-demuestra-que-no-sabe-calcular-porcentajes-7501704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796319778.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796320124.1477146,
+   "mensaje": 219
   }
  },
  "esperando_edicion": {},
@@ -3352,5 +3443,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796319183.140323
+ "ultima_busqueda": 1796320124.9767299
 }
