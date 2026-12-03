@@ -931,7 +931,14 @@
   "b66ce8c5fba4": 1796328079.847387,
   "5153ad7ae840": 1796328081.9402585,
   "0fee7427f127": 1796328081.9404495,
-  "c03aa56a2b71": 1796328082.8286972
+  "c03aa56a2b71": 1796328082.8286972,
+  "823c9056add4": 1796328999.74862,
+  "3c146c994360": 1796328999.7509983,
+  "12df332ff4a7": 1796328999.758052,
+  "c20ea92278dc": 1796328999.8121924,
+  "4bb0e49e3caa": 1796328999.8972692,
+  "07fdfd4a588e": 1796328999.89747,
+  "d1019f4dc04a": 1796328999.8976524
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3987,6 +3994,84 @@
    "estado": "pendiente",
    "creada": 1796328087.0282104,
    "mensaje": 256
+  },
+  "823c9056add4": {
+   "id": "823c9056add4",
+   "titulo": "La Fundación Carlos Alcaraz impulsa un libro para revolucionar la inclusión en el deporte y la educación",
+   "resumen": "La Fundación Carlos Alcaraz Garfia y la editorial académica Editum de la Universidad de Murcia han coeditado el libro ‘Diseño Universal para la Motricidad (DUM): una mirada ética para diseñar experiencias motrices inclusivas’. La publicación nace con el objetivo de transformar la manera en que se conciben el juego, la actividad física y el deporte, proponiendo un enfoque donde la diversidad no sea una excepción, sino el punto de partida. El libro, escrito por las expertas Coral Elizondo, Olga Rodríguez e Ingrid Lafuente, cuestiona un modelo que durante años ha diseñado actividades pensando en un “cuerpo promedio”. Frente a ello, el Diseño Universal para la Motricidad (DUM) invita a entender que el movimiento es un derecho y una oportunidad de aprendizaje y socialización para todas las personas, sin que las diferencias se vean como un problema a corregir. Esta obra se enmarca en la serie editorial ‘Actium: movimiento y desarrollo’, una iniciativa de la fundación del tenista murciano que busca explorar el papel del deporte y la actividad física en el bienestar infantil y juvenil. La colección tiene como fin difundir investigaciones, ensayos y estudios científicos con una mirada interdisciplinar que abarca desde la pedagogía y la psicología hasta la neurociencia o la medicina del deporte. Para la Fundación Carlos Alcaraz Garfia, según explica su directora general, Beatriz Garfia Escandón, en la presentación del libro, la investigación “adquiere un valor especial cuando permite c",
+   "enlace": "https://www.cope.es/deportes/mas-deporte/noticias/fundacion-carlos-alcaraz-impulsa-libro-revolucionar-inclusion-deporte-educacion-20261203_3488014.html",
+   "fuente": "COPE",
+   "fecha": 1796328603.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796329000.3771346,
+   "mensaje": 270
+  },
+  "12df332ff4a7": {
+   "id": "12df332ff4a7",
+   "titulo": "La serie sísmica de El Bierzo (León) sigue activa y la Universidad de León prevé nuevas réplicas de baja magnitud",
+   "resumen": "La actividad sísmica registrada en el entorno de Priaranza del Bierzo y Benuza, en la comarca de El Bierzo (León), sigue activa después de haber encadenado hasta 70 temblores desde el pasado 15 de octubre. Un informe de la Universidad de León (ULE) no descarta que durante el mes de diciembre puedan producirse nuevos movimientos, aunque, de registrarse, serían previsiblemente de pequeña magnitud. Así lo recoge el estudio elaborado por el investigador de la Universidad de León (ULE) Javier Fernández Lozano, quien ha presentado este miércoles los resultados junto a la rectora, Nuria González. El análisis califica esta serie sísmica como un episodio “poco frecuente” en el registro instrumental reciente de la provincia de León, tanto por la magnitud del terremoto principal, que alcanzó los 3,8, como por la concentración de numerosos seísmos en un área muy localizada y en menos de dos meses. Según detalló Fernández Lozano, tras el terremoto principal, que llegó a sentirse en Galicia, Zamora, Asturias, Cantabria y el norte de Portugal, se contabilizaron otros 14 temblores en las primeras tres horas y media. Posteriormente, se sucedieron nuevas réplicas, entre ellas la de mayor magnitud hasta la fecha, de 2,7, registrada el 23 de octubre, y otra de 2,6 tres días después. Desde entonces, tanto el número de movimientos como su magnitud han ido disminuyendo progresivamente. El último temblor de tierra se registró el pasado 28 de noviembre, y del total de 70, tan solo cinco han sido perc",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/leon-provincia/bierzo/noticias/serie-sismica-bierzo-leon-sigue-activa-universidad-leon-preve-nuevas-replicas-baja-magnitud-20261203_3487007.html",
+   "fuente": "COPE",
+   "fecha": 1796328384.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796329001.1573572,
+   "mensaje": 271
+  },
+  "c20ea92278dc": {
+   "id": "c20ea92278dc",
+   "titulo": "Tesla y SpaceX podrían anunciar su fusión antes de Navidad",
+   "resumen": "Las empresas lideradas por el magnate Elon Musk, SpaceX y Tesla, planean anunciar un acuerdo para su fusión antes de Navidad, según informa la cadena CNBC, […]",
+   "enlace": "https://theobjective.com/economia/2026-12-03/tesla-spacex-podrian-anunciar-fusion-antes-de-navidad/",
+   "fuente": "The Objective",
+   "fecha": 1796328670.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796329001.8536637,
+   "mensaje": 272
+  },
+  "4bb0e49e3caa": {
+   "id": "4bb0e49e3caa",
+   "titulo": "El Gobierno británico se prepara ante la inminente sanción al Manchester City por fraude financiero",
+   "resumen": "Londres contempla el descenso de categoría o la venta forzosa de la entidad antes de febrero tras ser desestimadas sus alegaciones.",
+   "enlace": "https://www.libertaddigital.com/deportes/futbol/2026-12-03/el-gobierno-britanico-se-prepara-ante-la-inminente-sancion-al-manchester-city-por-fraude-financiero-7501773/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796328453.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796329002.7274709,
+   "mensaje": 273
+  },
+  "07fdfd4a588e": {
+   "id": "07fdfd4a588e",
+   "titulo": "Carlos Cuesta repasa las maniobras tras la carta de Sánchez: \"Pretendían doblegar al sistema judicial",
+   "resumen": "En esRadio, Cuesta ha repasado los mensajes de Leire Díez, las reuniones en Ferraz y la difusión de un supuesto espionaje al presidente.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/carlos-cuesta-repasa-las-maniobras-tras-la-carta-de-sanchez-pretendian-doblegar-al-sistema-judicial-7501771/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796328277.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796329003.6453974,
+   "mensaje": 274
+  },
+  "d1019f4dc04a": {
+   "id": "d1019f4dc04a",
+   "titulo": "Fútbol esRadio: El Barcelona gana al Atlético de Madrid y el Real Madrid golea a la Real Sociedad",
+   "resumen": "Tertulia presentada por Sergio Valentín. Hoy junto a Juanma Rodríguez, Jaime Ugarte e Isidoro San José.",
+   "enlace": "https://esradio.libertaddigital.com/futbol-es-radio/2026-12-03/futbol-esradio-el-barcelona-gana-al-atletico-de-madrid-y-el-real-madrid-golea-a-la-real-sociedad-7501629/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796313004.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796329004.3469477,
+   "mensaje": 275
   }
  },
  "esperando_edicion": {},
@@ -4066,5 +4151,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796328088.0548828
+ "ultima_busqueda": 1796329005.0239396
 }
