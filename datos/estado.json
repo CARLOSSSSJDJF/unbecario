@@ -1417,11 +1417,12 @@
    "fecha": 1796305800.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306082.3387828,
    "descripcion": "Los habitantes de la comarca salmantina de Vitigudino han puesto en marcha una red de coche compartido llamada Ramacar para paliar la escasez de transporte público. La iniciativa, promovida por la asociación vecinal de Villasbuenas y alrededores, opera mediante un grupo de mensajería instantánea que ya cuenta con cerca de seiscientos miembros. Los usuarios publican sus trayectos, fechas y plazas libres para coordinar los desplazamientos necesarios hacia los municipios cercanos y acceder a servicios esenciales.",
    "resumen_ia": true,
-   "mensaje": 55
+   "mensaje": 55,
+   "aprobada": 1796306472.264253
   },
   "0c53a66e9a19": {
    "id": "0c53a66e9a19",
@@ -1432,11 +1433,12 @@
    "fecha": 1796306049.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306085.2940388,
    "descripcion": "Un juzgado de Madrid ha rechazado la denuncia presentada por Begoña Gómez contra el Partido Popular por unos vídeos elaborados con inteligencia artificial durante la campaña electoral. La magistrada ha considerado que los contenidos están amparados por la libertad de expresión y ha descartado que existan indicios de acoso, hostigamiento o humillación. Además, la resolución judicial señala que la actividad de la demandante no se vio alterada y destaca el carácter humorístico y jocoso propio de un contexto de campaña política.",
    "resumen_ia": true,
-   "mensaje": 56
+   "mensaje": 56,
+   "aprobada": 1796306473.1976714
   },
   "dece759c109b": {
    "id": "dece759c109b",
@@ -1447,11 +1449,12 @@
    "fecha": 1796305963.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306092.3557196,
    "descripcion": "El actor estadounidense Chi McBride ha fallecido de forma imprevista en Los Ángeles a los 65 años. Con más de treinta años de trayectoria profesional, desarrolló una extensa carrera en el cine y la televisión. Alcanzó la popularidad gracias a sus interpretaciones en series conocidas como Hawái 5.0, Profesores de Boston y Criando malvas. Entre sus últimos trabajos figura su participación en la adaptación televisiva Te encontraré para la plataforma Netflix.",
    "resumen_ia": true,
-   "mensaje": 57
+   "mensaje": 57,
+   "aprobada": 1796306474.138643
   },
   "61c38155d3c6": {
    "id": "61c38155d3c6",
@@ -1462,11 +1465,12 @@
    "fecha": 1796305677.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306094.3983424,
    "descripcion": "Crea Madrid Nuevo Norte ha adjudicado las dos primeras parcelas de vivienda libre del desarrollo urbanístico a Grupo Ibosa por 92,2 millones de euros. Los terrenos, situados en Las Tablas Oeste, permitirán la construcción de 200 viviendas en régimen de cooperativa tras superar en un 18% el precio inicial de salida. Esta operación marca la entrada de los primeros promotores privados en el ámbito residencial del proyecto.",
    "resumen_ia": true,
-   "mensaje": 58
+   "mensaje": 58,
+   "aprobada": 1796306475.1008866
   },
   "864a926d147b": {
    "id": "864a926d147b",
@@ -1477,11 +1481,12 @@
    "fecha": 1796305493.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306099.144312,
    "descripcion": "El Parlamento de Canarias ha aprobado una reforma integral de la normativa de accesibilidad universal para sustituir la legislación vigente desde 1995. En la práctica, la nueva norma exige reservar al menos un 10% de viviendas adaptadas en promociones protegidas y públicas, obliga a que los nuevos vehículos de transporte colectivo cuenten con piso bajo y establece que servicios como el 112 y el 016 ofrezcan atención por videollamada en lengua de signos. Además, la normativa incluye la creación del Fondo Canario de Accesibilidad Universal y fija sanciones económicas de hasta un millón de euros para las infracciones consideradas muy graves.",
    "resumen_ia": true,
-   "mensaje": 59
+   "mensaje": 59,
+   "aprobada": 1796306476.0645895
   },
   "5d6b4eb4ffbc": {
    "id": "5d6b4eb4ffbc",
@@ -1492,15 +1497,16 @@
    "fecha": 1796305372.0,
    "seccion_defecto": "politica",
    "seccion": "deportes",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796306106.6969914,
    "descripcion": "El Partido Laborista noruego ha decidido no renovar a Jørgen Watne Frydnes como miembro del Comité Nobel Noruego, proponiendo a Sturla Stålsett para el cargo. Diversos sectores del entorno del premio han advertido que se trata de un hecho inédito que puede afectar a la independencia del organismo. Por su parte, Donald Trump ha celebrado la salida de Frydnes y ha asegurado que el galardón de la Paz le correspondía a él por haber evitado varios conflictos.",
    "resumen_ia": true,
-   "mensaje": 60
+   "mensaje": 60,
+   "aprobada": 1796306477.0347097
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110642,
+ "ultimo_update": 763110652,
  "publicadas": [
   "a68a19440a25"
  ],
