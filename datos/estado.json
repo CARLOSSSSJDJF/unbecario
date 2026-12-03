@@ -4132,10 +4132,15 @@
    "fecha": 1796329288.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796329876.4286768,
    "mensaje": 280,
-   "aprobada": 1796330905.3733432
+   "aprobada": 1796330905.3733432,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796330938.2047656
   },
   "ed2a8e6eb59d": {
    "id": "ed2a8e6eb59d",
@@ -4146,10 +4151,15 @@
    "fecha": 1796329573.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796329877.2695322,
    "mensaje": 281,
-   "aprobada": 1796330905.9502428
+   "aprobada": 1796330905.9502428,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796330959.4928892
   },
   "ad23d228509d": {
    "id": "ad23d228509d",
@@ -4186,10 +4196,15 @@
    "fecha": 1796330757.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796330796.8808742,
    "mensaje": 284,
-   "aprobada": 1796330906.5603173
+   "aprobada": 1796330906.5603173,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796330986.239774
   },
   "1a1c16cfe912": {
    "id": "1a1c16cfe912",
@@ -4200,10 +4215,15 @@
    "fecha": 1796330726.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796330798.8089356,
    "mensaje": 285,
-   "aprobada": 1796330907.1477165
+   "aprobada": 1796330907.1477165,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796331010.2263677
   },
   "310bfd88e199": {
    "id": "310bfd88e199",
@@ -4235,6 +4255,10 @@
  "esperando_edicion": {},
  "ultimo_update": 763110717,
  "publicadas": [
+  "1a1c16cfe912",
+  "a80a513e4e3f",
+  "ed2a8e6eb59d",
+  "229707fad7be",
   "07fdfd4a588e",
   "c20ea92278dc",
   "0fee7427f127",
