@@ -9,6 +9,7 @@ import html
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 
 from . import config, red
@@ -56,19 +57,52 @@ def texto_de_la_web(url, maximo=7000):
     return "\n".join(parrafos)[:maximo]
 
 
-def _pedir(mensajes):
-    datos = json.dumps({"model": config.IA_MODELO, "messages": mensajes,
+# Dos puertas a los mismos modelos gratuitos de GitHub: si la primera no responde bien, la segunda.
+PUERTAS = [
+    (URL, config.IA_MODELO, {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}),
+    ("https://models.inference.ai.azure.com/chat/completions", config.IA_MODELO.split("/")[-1],
+     {"Accept": "application/json"}),
+]
+
+
+class _SinRedireccion(urllib.request.HTTPRedirectHandler):
+    """Una redirección convertiría la petición en un GET vacío: mejor verla como error."""
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+_abridor = urllib.request.build_opener(_SinRedireccion)
+
+
+def _llamar(url, modelo, cabeceras, mensajes):
+    datos = json.dumps({"model": modelo, "messages": mensajes,
                         "temperature": 0.2, "max_tokens": 400}).encode()
-    peticion = urllib.request.Request(URL, data=datos, method="POST", headers={
+    peticion = urllib.request.Request(url, data=datos, method="POST", headers={
         "Authorization": f"Bearer {_token()}", "Content-Type": "application/json",
-        "Accept": "application/json", "User-Agent": red.AGENTE,
+        "User-Agent": red.AGENTE, **cabeceras,
     })
-    estado, cuerpo = red._abrir(peticion)
+    try:
+        with _abridor.open(peticion, timeout=60) as r:
+            estado, cuerpo, final = r.status, r.read(), r.geturl()
+    except urllib.error.HTTPError as e:
+        estado, cuerpo, final = e.code, e.read(), url
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        raise red.ErrorRed(f"no se pudo conectar con {url}: {e}")
     respuesta = red._json(cuerpo)
     if estado != 200 or "choices" not in respuesta:
         error = respuesta.get("error", respuesta)
-        raise red.ErrorRed(f"IA respondió {estado}: {str(error)[:300]}")
+        raise red.ErrorRed(f"{url} respondió {estado} ({final}): {str(error)[:250]}")
     return respuesta["choices"][0]["message"]["content"].strip()
+
+
+def _pedir(mensajes):
+    errores = []
+    for url, modelo, cabeceras in PUERTAS:
+        try:
+            return _llamar(url, modelo, cabeceras, mensajes)
+        except red.ErrorRed as e:
+            errores.append(str(e))
+    raise red.ErrorRed(" | ".join(errores))
 
 
 def resumir(noticia, frases="3 a 5", caracteres=700):
