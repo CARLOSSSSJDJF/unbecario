@@ -883,7 +883,15 @@
   "9a407afd70ed": 1796321795.8530548,
   "5f2e75c31046": 1796321795.85336,
   "fb0cc02e212f": 1796321798.5357733,
-  "7994c71b99c6": 1796321800.3011441
+  "7994c71b99c6": 1796321800.3011441,
+  "9b82808b42d7": 1796322680.8966649,
+  "ee8b62055ae7": 1796322680.9016762,
+  "37abe79c7096": 1796322683.6978288,
+  "efef587240b5": 1796322683.6980581,
+  "1114fb420913": 1796322683.6988723,
+  "daa558110bdf": 1796322683.9395025,
+  "5757acb43776": 1796322683.9401844,
+  "665bf9fee02c": 1796322684.1011937
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3471,6 +3479,71 @@
    "estado": "pendiente",
    "creada": 1796321805.616697,
    "mensaje": 226
+  },
+  "9b82808b42d7": {
+   "id": "9b82808b42d7",
+   "titulo": "La XXXVIII San Silvestre ‘Ciudad de Motril’ mezcla deporte, convivencia y solidaridad",
+   "resumen": "Daniel Ortega Moreno, teniente de alcalde encargado del Área de Deportes del Ayuntamiento de Motril, presentó la XXXVIII (38) San Silvestre ‘Ciudad de Motril’, una de las citas deportivas más tradicionales de la Navidad motrileña, que tendrá lugar el próximo viernes 18 de diciembre, con salida y meta en la Plaza de la Coronación a partir de las 18 horas. Se espera un máximo de 1.500 participantes. La jornada comenzará a las 18 horas con la categoría pitufos, sobre una distancia de 650 metros. A las 18:15 h. será el turno de los sub 8 y sub 10, con 1.000 metros; a las 18:35 h. será el turno de los sub 12 y sub 14, sobre 1.500 metros; y a las 18:55 h. saldrán los sub 16, con 3.000 metros. A las 19:15 h. tendrá lugar la carrera competitiva, con un recorrido de 6.000 metros distribuidos en tres vueltas a un circuito de dos kilómetros. La jornada finalizará a las 20 horas con la carrera popular, de 2.000 metros, abierta a todas las edades y sin clasificación, pensada para disfrutar del recorrido caminando, corriendo o participando con sus disfraces. Las inscripciones ya están abiertas y podrán realizarse hasta el 17 de diciembre a las 23:59 horas, o hasta completar las 1.500 plazas disponibles. La inscripción online está habilitada desde el 1 de diciembre a través de la web www.motrildeportes.es. También podrá formalizarse presencialmente del 15 al 17 de diciembre en la oficina del Área de Deportes, situada en el pabellón municipal, en horario de 9 a 13:30 y de 16 a 19 horas. El m",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/deportes-motril/noticias/xxxviii-san-silvestre-ciudad-motril-mezcla-deporte-convivencia-solidaridad-20261203_3488038.html",
+   "fuente": "COPE",
+   "fecha": 1796322298.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796322684.919343,
+   "mensaje": 227
+  },
+  "ee8b62055ae7": {
+   "id": "ee8b62055ae7",
+   "titulo": "Un gol de Ebrima Tunkara tumba a Irlanda y clasifica a la 'Rojita' a cuartos",
+   "resumen": "España, en su partido más gris, avanzó en el objetivo de conquistar el Mundial sub-17 de fútbol que se celebra en Catar al eliminar a Irlanda por 1-0 gracias a un gol de su estrella, Ebrima Tunkara, lo que le mete en los cuartos de final, donde se cruzará ante Argentina. Los de David Cubillo comenzaron de la mejor manera, con el tanto en el minuto 4 de la perla del Barcelona, pero no logró imponer su juego y sufrió más de la cuenta para deshacerse de los irlandeses en un encuentro trabado y con pocas ocasiones de gol, en el que la Rojita acabó encerrada en su área. Además del pase a cuartos, la Rojita sumó su gol número 27 del torneo, por lo que batió el récord que poseía Nigeria desde la edición de 2013. El combinado español no se imaginó el partido que le esperaba cuando apenas hizo méritos para tener el premio del primer tanto al poco de empezar a rodar el balón. A los cuatro minutos, Ïu Martínez oteó el área desde el costado izquierdo y su centro desembocó en Tunkara, que cabeceó sin oposición para lograr su quinto tanto aprovechando que Yeremaiah había arrastrado al central. Con el marcador de cara, España se sintió aún más cómoda, al tiempo que Irlanda quedó descolocada al ver alterado su planteamiento inicial más conservador. Los insulares tuvieron que avanzar posiciones, lo que la Rojita aceptó con el fin de disponer de la opción del contragolpe a través de la velocidad de Ïu Martínez y Tunkara, quienes cada vez que cogían el balón ponían en alerta a la defensa rival.",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/gol-ebrima-tunkara-tumba-irlanda-clasifica-rojita-cuartos-20261203_3488039.html",
+   "fuente": "COPE",
+   "fecha": 1796322243.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796322686.075587,
+   "mensaje": 228
+  },
+  "37abe79c7096": {
+   "id": "37abe79c7096",
+   "titulo": "Rollán admite que el PP valora tomar medidas legales por el ‘sorpasso’ del PSOE en Melilla",
+   "resumen": "El presidente del Senado, Pedro Rollán, ha reconocido que el PP está analizando el resultado de las elecciones generales del pasado 29 de noviembre en Melilla, […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/pp-medidas-legales-sorpasso-melilla/",
+   "fuente": "The Objective",
+   "fecha": 1796322526.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796322687.3001564,
+   "mensaje": 229
+  },
+  "5757acb43776": {
+   "id": "5757acb43776",
+   "titulo": "Page vuelve a hacer equilibrios y evita decir abiertamente que votó al PSOE",
+   "resumen": "El mandatario castellano-manchego amaga con desmarcarse de Ferraz en las urnas, pero elude aclarar si respaldó la lista afín a Sánchez.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/page-vuelve-a-hacer-equilibrios-y-evita-decir-abiertamente-que-voto-al-psoe-7501731/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796322555.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796322688.4496348,
+   "mensaje": 230
+  },
+  "665bf9fee02c": {
+   "id": "665bf9fee02c",
+   "titulo": "La Justicia europea rechaza intervenir en la revisión del caso ERE y obliga a la Audiencia de Sevilla a acatar el borrado",
+   "resumen": "El Constitucional, a instancias de los condenados, anuló parcialmente las sentencias por las que fueron condenados los exaltos cargos de la Junta de Andalucía. Más información: El déjà-vu de la jueza Alaya: dicta prisión para un exconsejero por repartir 1,2 M€ para 'comprar' \"la paz social\"",
+   "enlace": "https://www.elespanol.com/espana/andalucia/20261203/justicia-europea-rechaza-intervenir-revision-caso-ere-obliga-audiencia-sevilla-acatar-borrado/1003744483182_0.html",
+   "fuente": "El Español",
+   "fecha": 1796322041.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796322689.603044,
+   "mensaje": 231
   }
  },
  "esperando_edicion": {},
@@ -3537,5 +3610,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796321806.6954622
+ "ultima_busqueda": 1796322690.8777447
 }
