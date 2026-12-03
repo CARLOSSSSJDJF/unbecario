@@ -2141,12 +2141,17 @@
    "fecha": 1796310027.0,
    "seccion_defecto": "politica",
    "seccion": "deportes",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796310773.1583226,
    "descripcion": "El jugador del FC Barcelona Lamine Yamal padece una lesión leve en el bíceps femoral del muslo derecho, según ha comunicado el club azulgrana. El delantero se lesionó durante el encuentro contra el Atlético de Madrid y su reincorporación al grupo no se prevé hasta después de Navidad. Debido a esta dolencia, el extremo se ausentará de los próximos encuentros del equipo en la competición liguera y en la Liga de Campeones.",
    "resumen_ia": true,
    "mensaje": 111,
-   "aprobada": 1796310997.6707273
+   "aprobada": 1796310997.6707273,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311029.4266052
   },
   "ddfa6c6e5e80": {
    "id": "ddfa6c6e5e80",
@@ -2157,12 +2162,17 @@
    "fecha": 1796310570.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796310777.1085947,
    "descripcion": "Sílvia Orriols ha anunciado que no asistirá al acto institucional organizado en el Parlament para recibir al expresidente catalán Carles Puigdemont tras su regreso de Bélgica. La alcaldesa de Ripoll y líder de Aliança Catalana ha criticado al expresidente por aplicar cordones sanitarios a su formación junto al PSC. Asimismo, ha cuestionado la gestión del procés por parte de los dirigentes independentistas y ha reprochado a Puigdemont sus acuerdos con los socialistas.",
    "resumen_ia": true,
    "mensaje": 112,
-   "aprobada": 1796310992.4983478
+   "aprobada": 1796310992.4983478,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311052.442909
   },
   "dd21dda3070b": {
    "id": "dd21dda3070b",
@@ -2173,12 +2183,17 @@
    "fecha": 1796310463.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796310786.3093822,
    "descripcion": "Los espacios de actualidad y política de TVE registran un descenso en sus datos de audiencia durante los primeros días de diciembre de 2026, tras concluir el periodo electoral. Programas como La Hora de La 1, Mañaneros 360, Directo al Grano y Malas Lenguas experimentan una bajada respecto a sus registros de los meses anteriores. Paralelamente, la competencia directa experimenta subidas, destacando el incremento de Ana Rosa Quintana en Telecinco.",
    "resumen_ia": true,
    "mensaje": 113,
-   "aprobada": 1796310987.2966397
+   "aprobada": 1796310987.2966397,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311074.6948786
   },
   "41aee990db83": {
    "id": "41aee990db83",
@@ -2205,6 +2220,9 @@
  "esperando_edicion": {},
  "ultimo_update": 763110670,
  "publicadas": [
+  "dd21dda3070b",
+  "ddfa6c6e5e80",
+  "99019191df2e",
   "41aee990db83",
   "5a54750f2df5",
   "346f907a00fb",
