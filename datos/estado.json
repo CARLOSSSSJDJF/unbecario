@@ -967,7 +967,11 @@
   "161629ff6b75": 1796335281.704394,
   "8f40807266a8": 1796335282.5748541,
   "bb497ba65f8c": 1796335282.5750942,
-  "aff2c68a2b90": 1796335283.1328676
+  "aff2c68a2b90": 1796335283.1328676,
+  "f85f0052a026": 1796336193.0153296,
+  "8b21f59fbbef": 1796336193.0166564,
+  "1e0a766212ee": 1796336193.6106558,
+  "62b27ac293de": 1796336193.8339267
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4410,6 +4414,58 @@
    "estado": "pendiente",
    "creada": 1796335287.7050114,
    "mensaje": 302
+  },
+  "f85f0052a026": {
+   "id": "f85f0052a026",
+   "titulo": "La Copa del Rey define su tercera ronda con trece equipos de Primera: así quedan los cruces y los posibles rivales",
+   "resumen": "El sorteo de la tercera ronda de la Copa del Rey se celebra este viernes a las 13:00 horas con un total de 32 equipos en los bombos. La configuración del sorteo incluye a 13 equipos de Primera División, entre los que se encuentran los cuatro participantes de la Supercopa, ocho de Segunda División, ocho de Primera Federación y tres de Segunda Federación. Los primeros en conocer su suerte serán los equipos de menor categoría. De esta manera, el Reus, Arosa y Real Ávila, los tres clubes de Segunda Federación, se enfrentarán a tres de los cuatro equipos que disputan la Supercopa, lo que les garantiza un duelo contra un rival de máximo nivel. El sorteo continuará con los ocho equipos de Primera Federación. Uno de ellos se medirá al participante de la Supercopa que quede libre, mientras que los siete restantes jugarán contra siete equipos de Primera División. Los clubes de esta categoría presentes en el bombo son Antequera, Europa, Cartagena, Sant Andreu, Zamora, Mirandés, Rayo Majadahonda y Real Zaragoza. Finalmente, la estructura del sorteo establece que habrá dos cruces entre equipos de Segunda División y de Primera División. Además, se producirán tres duelos directos entre conjuntos de la categoría de plata, lo que asegura la presencia de tres de ellos en la siguiente fase. Los equipos clasificados de Primera son Betis, Atlético de Madrid, Alavés, Deportivo, Villarreal, Osasuna, Valencia, Málaga y Sevilla. Por parte de Segunda, los clasificados son Girona, Albacete, Andorra, Cá",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/copa-rey-define-tercera-ronda-trece-equipos-primera-asi-quedan-cruces-posibles-rivales-20261203_3488097.html",
+   "fuente": "COPE",
+   "fecha": 1796335956.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796336194.7171268,
+   "mensaje": 303
+  },
+  "8b21f59fbbef": {
+   "id": "8b21f59fbbef",
+   "titulo": "El ecosistema valenciano INTRAS (UV) y DS4M Mediterráneo, ganadores en el Premio Talento & Logística 2026",
+   "resumen": "El ecosistema valenciano formado por el Instituto Universitario de Investigación en Tráfico y Seguridad Vial (INTRAS) de la Universitat de València y su proyecto DS4M Mediterráneo (Espacio de Datos de Movilidad y Logística del Corredor Mediterráneo) ha sido galardonado en los Premios Talento & Logística 2026 en la categoría de Formación y Desarrollo del Talento, por su impulso a la capacitación profesional y al desarrollo de competencias digitales aplicadas a la logística y la movilidad. La entrega oficial tuvo lugar el pasado martes en el Centro de Formación de la Cámara de Comercio de Madrid durante la celebración del XI Foro de Talento Logístico, un encuentro organizado por Foro de Logística que reunió a más de 270 profesionales del sector. El premio fue recogido en representación de todo el ecosistema por Francisco Alonso, catedrático y director del INTRAS, y Francisco Paz, Mobility Strategy Advisor de DS4M Mediterráneo. Durante la jornada, en la que se presentó el XI Estudio de Tendencias de Empleo y Talento Logístico, quedó patente que la logística sigue creando empleo, pero afronta el reto de atraer, fidelizar y formar a las personas para trabajar junto a los datos y la inteligencia artificial. Tras recoger el reconocimiento, Francisco Alonso, catedrático y director del INTRAS, subrayó el carácter colectivo del premio y el papel indispensable del talento humano frente al avance tecnológico: «Este premio supone un reconocimiento extraordinario a nuestra apuesta por la t",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/luz-de-cruce/noticias/ecosistema-valenciano-intras-uv-ds4m-mediterraneo-ganadores-premio-talento-logistica-2026-20261203_3488095.html",
+   "fuente": "COPE",
+   "fecha": 1796335866.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796336195.52807,
+   "mensaje": 304
+  },
+  "1e0a766212ee": {
+   "id": "1e0a766212ee",
+   "titulo": "El Real Madrid se da un festín ante un flojo Barça en el Clásico de Euroliga",
+   "resumen": "Jaime Pradilla destacando tanto en defensa como en ataque para la versión coral de los merengues.",
+   "enlace": "https://www.libertaddigital.com/deportes/baloncesto/2026-12-03/el-real-madrid-se-da-un-festin-ante-un-flojo-barca-en-el-clasico-de-euroliga-7501826/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796335257.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796336196.2927022,
+   "mensaje": 305
+  },
+  "62b27ac293de": {
+   "id": "62b27ac293de",
+   "titulo": "El juez archiva la causa en la que investigó la aparición de gatos muertos en Ceuta tras la invasión de la ciudad",
+   "resumen": "La Fiscalía interesó el sobreseimiento, aunque aún no habían sido interrogadas dos basureras ceutíes que aseguran que hallaron cuerpos de felinos. Más información: La Guardia Civil dice al juez que no le constan denuncias por \"muerte o mutilación\" de gatos en Ceuta tras la invasión",
+   "enlace": "https://www.elespanol.com/espana/tribunales/20261203/juez-archiva-causa-investigo-aparicion-gatos-muertos-ceuta-invasion-ciudad/1003744483378_0.html",
+   "fuente": "El Español",
+   "fecha": 1796335958.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796336197.0581548,
+   "mensaje": 306
   }
  },
  "esperando_edicion": {},
@@ -4495,5 +4551,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796335288.5738268
+ "ultima_busqueda": 1796336198.019663
 }
