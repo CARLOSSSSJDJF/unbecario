@@ -13,6 +13,9 @@ MAX_AVISOS_POR_PASADA = 8
 MAX_POR_FUENTE = 3
 # Noticias más antiguas que esto (horas) se ignoran.
 ANTIGUEDAD_MAX_HORAS = 12
+# El reloj (cron-job.org) llama cada 2 minutos para publicar rápido lo que apruebas;
+# las noticias nuevas solo se buscan cada tantos minutos.
+MINUTOS_ENTRE_BUSQUEDAS = 15
 # Días que se guardan las tarjetas y el registro de noticias vistas.
 DIAS_CONSERVAR = 30
 

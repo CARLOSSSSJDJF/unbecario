@@ -328,7 +328,11 @@ def recoger():
     except (telegram.ErrorTelegram, fuentes.red.ErrorRed) as e:
         _log(f"No se pudieron leer tus botones esta vez: {e}")
     crear_briefing(estado)
-    buscar_noticias(estado)
+    # El reloj llama cada pocos minutos para que lo que apruebas salga rápido,
+    # pero las noticias nuevas (y la IA) solo se buscan cada MINUTOS_ENTRE_BUSQUEDAS.
+    if time.time() - estado.get("ultima_busqueda", 0) >= config.MINUTOS_ENTRE_BUSQUEDAS * 60 - 90:
+        buscar_noticias(estado)
+        estado["ultima_busqueda"] = time.time()
     avisar_tokens(estado)
     est.limpiar(estado, config.DIAS_CONSERVAR)
     tarjetas.borrar_viejas(config.DIAS_CONSERVAR)
