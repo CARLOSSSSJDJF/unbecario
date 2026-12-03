@@ -3129,11 +3129,12 @@
    "fecha": 1796317398.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796318219.2990198,
    "descripcion": "El presidente estadounidense, Donald Trump, ha señalado que el consejero delegado de Nvidia, Jensen Huang, debe continuar dirigiendo la empresa si una investigación del Congreso no halla irregularidades relevantes. Huang comparece actualmente ante el Senado debido a una pesquisa relacionada con el presunto desvío de semiconductores a China y una vinculación con una supuesta espía de ese país. Trump ha calificado al directivo como una figura incomparable en el sector y ha advertido sobre la inestabilidad que ha sufrido el mercado durante su ausencia.",
    "resumen_ia": true,
-   "mensaje": 200
+   "mensaje": 200,
+   "aprobada": 1796318443.569605
   },
   "f3744a61dcf5": {
    "id": "f3744a61dcf5",
@@ -3144,11 +3145,12 @@
    "fecha": 1796317426.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796318228.9479983,
    "descripcion": "Se ha registrado un enfrentamiento dialéctico entre la Confederación Española de Organizaciones Empresariales y Vox a raíz de unas declaraciones sobre la contratación de trabajadores extranjeros. El presidente de la patronal defendió que el país necesita incorporaciones foráneas y apostó por un modelo legal y ordenado para favorecer el crecimiento. Por su parte, la formación política criticó esta postura al considerar que este flujo estanca los sueldos y encarece los alquileres.",
    "resumen_ia": true,
-   "mensaje": 201
+   "mensaje": 201,
+   "aprobada": 1796318445.7754533
   },
   "eb3b9fe057a6": {
    "id": "eb3b9fe057a6",
@@ -3174,15 +3176,16 @@
    "fecha": 1796317811.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796318242.5219615,
    "descripcion": "El Ayuntamiento de Bernuy de Porreros ha suspendido temporalmente de funciones a la directora de la escuela infantil municipal tras las denuncias presentadas por doce familias. La medida administrativa, dictada por un plazo máximo de seis meses, coincide con la baja laboral de la afectada. Las familias acusan a la responsable de malos tratos físicos y verbales, además de conductas vejatorias hacia los menores. Mientras la Guardia Civil mantiene abierta la investigación, el Consistorio ha asegurado que el centro continúa funcionando con normalidad.",
    "resumen_ia": true,
-   "mensaje": 203
+   "mensaje": 203,
+   "aprobada": 1796318446.8148613
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110692,
+ "ultimo_update": 763110695,
  "publicadas": [
   "f469956a1092",
   "ae096686afa2",
