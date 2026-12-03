@@ -3792,9 +3792,10 @@
    "fecha": 1796324981.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796325419.5256803,
-   "mensaje": 244
+   "mensaje": 244,
+   "aprobada": 1796328394.6721992
   },
   "74e46b729824": {
    "id": "74e46b729824",
@@ -3831,9 +3832,10 @@
    "fecha": 1796324690.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796325423.243251,
-   "mensaje": 247
+   "mensaje": 247,
+   "aprobada": 1796328395.4484427
   },
   "218a78e5ca92": {
    "id": "218a78e5ca92",
@@ -3844,9 +3846,10 @@
    "fecha": 1796324541.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796325424.4431741,
-   "mensaje": 248
+   "mensaje": 248,
+   "aprobada": 1796328396.710686
   },
   "95f821dbca79": {
    "id": "95f821dbca79",
@@ -3896,9 +3899,10 @@
    "fecha": 1796326745.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796327204.3672504,
-   "mensaje": 252
+   "mensaje": 252,
+   "aprobada": 1796328397.9805515
   },
   "b66ce8c5fba4": {
    "id": "b66ce8c5fba4",
@@ -3922,9 +3926,10 @@
    "fecha": 1796327738.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796328084.889044,
-   "mensaje": 254
+   "mensaje": 254,
+   "aprobada": 1796328399.7290974
   },
   "0fee7427f127": {
    "id": "0fee7427f127",
@@ -3935,9 +3940,10 @@
    "fecha": 1796327714.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796328085.9138913,
-   "mensaje": 255
+   "mensaje": 255,
+   "aprobada": 1796328402.24187
   },
   "c03aa56a2b71": {
    "id": "c03aa56a2b71",
@@ -3954,7 +3960,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110705,
+ "ultimo_update": 763110711,
  "publicadas": [
   "fa0289401819",
   "28d0aa81f6bb",
