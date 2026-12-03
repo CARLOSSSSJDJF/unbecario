@@ -4030,9 +4030,10 @@
    "fecha": 1796328670.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796329001.8536637,
-   "mensaje": 272
+   "mensaje": 272,
+   "aprobada": 1796329106.8946626
   },
   "4bb0e49e3caa": {
    "id": "4bb0e49e3caa",
@@ -4056,9 +4057,10 @@
    "fecha": 1796328277.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796329003.6453974,
-   "mensaje": 274
+   "mensaje": 274,
+   "aprobada": 1796329107.48006
   },
   "d1019f4dc04a": {
    "id": "d1019f4dc04a",
@@ -4075,7 +4077,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110711,
+ "ultimo_update": 763110713,
  "publicadas": [
   "0fee7427f127",
   "5153ad7ae840",
