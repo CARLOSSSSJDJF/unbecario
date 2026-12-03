@@ -143,6 +143,13 @@ BOE_PALABRAS = [
 # De la 2A solo llegan los nombramientos y ceses por Real Decreto (los de alto nivel).
 BOE_SECCIONES = ["1", "2A"]
 
+# --- Resumen con IA ----------------------------------------------------------
+# Gratis con GitHub Models (usa la llave que GitHub da a cada pasada, no hay que configurar nada).
+# El límite gratuito es de unas 150 peticiones al día; nos quedamos por debajo.
+IA_ACTIVA = True
+IA_MODELO = "openai/gpt-4o-mini"
+IA_MAX_DIA = 120
+
 # --- Publicación --------------------------------------------------------------
 API_INSTAGRAM = "https://graph.facebook.com/v25.0"   # con el token del usuario del sistema de Meta Business
 API_THREADS = "https://graph.threads.net/v1.0"

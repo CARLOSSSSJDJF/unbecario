@@ -5,7 +5,7 @@ import os
 import time
 from zoneinfo import ZoneInfo
 
-from . import clasificar, config, estado as est, fuentes, pagina, redes, tarjetas, telegram
+from . import clasificar, config, estado as est, fuentes, ia, pagina, redes, tarjetas, telegram
 
 AYUDA = (
     "Cómo funciona UnBecario:\n\n"
@@ -135,6 +135,7 @@ def _mensaje(estado, msg):
             n["titulo"] = titular
         if resto:
             n["cierre" if n.get("tipo") == "briefing" else "descripcion"] = resto
+            n["resumen_ia"] = False  # ahora el texto es tuyo
         n["estado"] = "pendiente"
         _reenviar_aviso(estado, n, "Texto editado")
     elif texto.startswith("/estado"):
@@ -191,6 +192,7 @@ def buscar_noticias(estado):
 
     for n in candidatas[: config.MAX_AVISOS_POR_PASADA]:
         n.update({"estado": "pendiente", "creada": time.time()})
+        _resumen_ia(estado, n)
         try:
             rutas = tarjetas.diapositivas(n, fecha=ahora().date())
             n["mensaje"] = telegram.enviar_aviso(n, rutas[0])
@@ -198,6 +200,22 @@ def buscar_noticias(estado):
         except telegram.ErrorTelegram as e:
             _log(f"No se pudo avisar de {n['id']}: {e}")
             estado["vistos"].pop(n["id"], None)
+
+
+def _resumen_ia(estado, n):
+    """Pone el resumen de la IA como descripción. Si no se puede, se queda el del RSS."""
+    hoy = ahora().date().isoformat()
+    uso = estado.setdefault("ia_uso", {})
+    if uso.get("fecha") != hoy:
+        uso.clear()
+        uso.update({"fecha": hoy, "peticiones": 0})
+    if not ia.disponible() or uso["peticiones"] >= config.IA_MAX_DIA:
+        return
+    uso["peticiones"] += 1
+    resumen = ia.resumir(n)
+    if resumen:
+        n["descripcion"] = resumen
+        n["resumen_ia"] = True
 
 
 # --- Publicar lo aprobado ---------------------------------------------------------

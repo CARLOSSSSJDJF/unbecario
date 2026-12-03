@@ -72,8 +72,9 @@ def texto_aviso(noticia):
     resumen = noticia.get("descripcion") or noticia.get("resumen") or "(sin resumen)"
     if len(resumen) > 600:
         resumen = resumen[:600].rsplit(" ", 1)[0] + "…"
+    aviso_ia = "🤖 Resumen hecho con IA: revísalo antes de publicar.\n" if noticia.get("resumen_ia") else ""
     return (f"{sec.upper()} · {noticia['fuente']}\n\n"
-            f"{noticia['titulo']}\n\n{resumen}\n\n{noticia['enlace']}")
+            f"{noticia['titulo']}\n\n{aviso_ia}{resumen}\n\n{noticia['enlace']}")
 
 
 def enviar_aviso(noticia, ruta_tarjeta):
