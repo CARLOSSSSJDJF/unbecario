@@ -2429,12 +2429,17 @@
    "fecha": 1796312588.0,
    "seccion_defecto": "politica",
    "seccion": "deportes",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796312679.474214,
    "descripcion": "El Gobierno estadounidense ha decidido no invitar a los máximos representantes del Fondo Monetario Internacional y del Banco Mundial a la próxima cumbre del G-20, prevista para mediados de diciembre en Florida. Con esta decisión, Estados Unidos rompe la costumbre de convocar a los líderes de ambas entidades multilaterales a este foro económico internacional. La medida responde al objetivo de la administración norteamericana de recortar la lista de asistentes a la cita por considerarla demasiado amplia.",
    "resumen_ia": true,
    "mensaje": 134,
-   "aprobada": 1796312785.2115283
+   "aprobada": 1796312785.2115283,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796312825.9301157
   },
   "97bb66d64a14": {
    "id": "97bb66d64a14",
@@ -2445,10 +2450,15 @@
    "fecha": 1796312583.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796312683.402091,
    "mensaje": 135,
-   "aprobada": 1796312786.2542324
+   "aprobada": 1796312786.2542324,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796312851.9504497
   },
   "aa29c38cd60c": {
    "id": "aa29c38cd60c",
@@ -2459,12 +2469,17 @@
    "fecha": 1796311967.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796312687.5021718,
    "descripcion": "Un total de 1.222 inmigrantes marroquíes han abandonado Ceuta esta semana debido a los operativos policiales realizados en varios asentamientos de la ciudad. Las actuaciones se han llevado a cabo desde el lunes en zonas como Los Rosales, Loma Colmenar, Vicedo Martínez y Cuesta Pariana. Estas salidas hacia su país de origen se han producido mediante retornos voluntarios, expulsiones y denegaciones de asilo político.",
    "resumen_ia": true,
    "mensaje": 136,
-   "aprobada": 1796312789.6937263
+   "aprobada": 1796312789.6937263,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796312878.7099507
   },
   "d7fea0adbf38": {
    "id": "d7fea0adbf38",
@@ -2475,12 +2490,17 @@
    "fecha": 1796311716.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796312689.494254,
    "descripcion": "Una propietaria ha mostrado en un vídeo difundido en la red social TikTok cómo ha encontrado su vivienda tras ser abandonada por tres inquilinos. El inmueble, que había sido reformado un año y medio antes, presentaba acumulación de suciedad, mobiliario roto y colchones manchados. Además de los daños materiales en distintas estancias, la dueña del piso acumula una deuda de dos mensualidades de alquiler pendientes de pago.",
    "resumen_ia": true,
    "mensaje": 137,
-   "aprobada": 1796312790.6384153
+   "aprobada": 1796312790.6384153,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796312910.2626083
   },
   "6fb1050b0c96": {
    "id": "6fb1050b0c96",
@@ -2514,6 +2534,10 @@
  "esperando_edicion": {},
  "ultimo_update": 763110679,
  "publicadas": [
+  "d7fea0adbf38",
+  "aa29c38cd60c",
+  "97bb66d64a14",
+  "bca8dff9afd9",
   "c607a9268a4e",
   "7bca71450770",
   "c6421fa4ea27",
