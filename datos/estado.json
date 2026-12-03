@@ -3323,9 +3323,10 @@
    "fecha": 1796319789.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796320120.6267817,
-   "mensaje": 215
+   "mensaje": 215,
+   "aprobada": 1796320249.383306
   },
   "38af7d61191e": {
    "id": "38af7d61191e",
@@ -3381,7 +3382,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110697,
+ "ultimo_update": 763110698,
  "publicadas": [
   "b776fcb38257",
   "212c70faf68f",
