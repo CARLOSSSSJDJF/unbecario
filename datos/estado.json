@@ -830,7 +830,18 @@
   "337a87540fd7": 1796316396.1198676,
   "847111b4db5a": 1796316399.8019583,
   "64236bd7178f": 1796316399.8022647,
-  "c4507546365b": 1796316400.443166
+  "c4507546365b": 1796316400.443166,
+  "05f6f6f4000f": 1796317278.5798275,
+  "cfb27c4fb5ce": 1796317278.5822775,
+  "147022d658e1": 1796317278.5831733,
+  "1442258c6792": 1796317278.7627504,
+  "64533b7b40c8": 1796317278.7630112,
+  "ae096686afa2": 1796317279.6806583,
+  "f469956a1092": 1796317279.6808097,
+  "979f5a0531c2": 1796317279.680887,
+  "b84892f77043": 1796317279.6817808,
+  "17a01a26920a": 1796317279.682576,
+  "81d943c15fcf": 1796317279.6834934
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2894,6 +2905,111 @@
    },
    "intentos": 1,
    "publicada": 1796316544.8164763
+  },
+  "05f6f6f4000f": {
+   "id": "05f6f6f4000f",
+   "titulo": "La solidaridad de Benetússer tras la dana llega al cine: \"Es gente anónima que vivía al lado y ahora hemos querido reconocer\"",
+   "resumen": "A dos años de la dana que el 29 de octubre de 2024 dejó una profunda herida en la provincia de Valencia, una de las historias de solidaridad surgidas de la catástrofe llega a la gran pantalla. Se trata de 'El Blasco', el primer largometraje del cineasta Nacho Sánchez que narra cómo un grupo de vecinos de Benetússer convirtió el colegio público Blasco Ibáñez en uno de los principales centros de ayuda humanitaria. El director ha explicado en los micrófonos de 'Mediodía COPE Valencia', en conversación con Carles Villeta, que conoció la iniciativa a través de un amigo mientras todos estaban \"perplejos por lo que estaba ocurriendo\". Desde el primer momento, sintió que \"era necesario contar su historia, porque al final lo que recoge ya no es el trauma, sino lo que somos capaces de convertirnos en situaciones trágicas como esta\". Para sus protagonistas, 'El Blasco' es \"un símbolo de unión de todo el pueblo y de esperanza\" a pesar de los recuerdos, el dolor y el miedo. El documental da voz a estas personas anónimas que, con su labor, vieron cómo les cambió la vida y que ahora recuerdan la experiencia como una herida que, quizás, algún día cierre. Nacho Sánchez ha destacado la increíble respuesta ciudadana. \"Una cosa que me llamó mucho la atención es la capacidad que tuvieron para organizarse y para unirse gente de todo tipo y salir adelante durante 18 días... permitió dar cierta luz al caos\", ha relatado el director. El resultado fue un centro de operaciones que funcionó de manera in",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/solidaridad-benetusser-dana-llega-cine-gente-anonima-vivia-lado-hemos-querido-reconocer-20261203_3487740.html",
+   "fuente": "COPE",
+   "fecha": 1796316990.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796317280.951668,
+   "descripcion": "El largometraje documental El Blasco, dirigido por Nacho Sánchez, relata la labor humanitaria que un grupo de vecinos de Benetússer realizó en un colegio público tras la dana del 29 de octubre de 2024. La producción muestra cómo estas personas organizaron un centro de ayuda que funcionó durante dieciocho días en medio de la catástrofe en la provincia de Valencia. La película, candidata a los Premios Goya y producida por Sin Parpadear, se estrena este viernes en varios cines de España con un pase especial en Valencia.",
+   "resumen_ia": true,
+   "mensaje": 176
+  },
+  "cfb27c4fb5ce": {
+   "id": "cfb27c4fb5ce",
+   "titulo": "Torre de Harineras cobra forma y las 110 primeras viviendas se entregarán en 2027",
+   "resumen": "Las primeras 110 viviendas del polígono de las Harineras, que construye Promovilla Homes, cuya venta está prácticamente finalizada, y cuyo edificio va tomando forma, se entregarán el próximo año, dependiendo del desarrollo de las obras de urbanización. Además, hoy mismo se ponen a la venta las viviendas de los otros dos edificios que junto al primero conforman las denominadas Torres de Harineras, el proyecto residencial de Promovilla Homes. Estas primeras 110 viviendas son las correspondientes a la primera torre del conjunto de tres que conforman las Torres de Harineras, que sumarán un total de 330 viviendas de excelencia. Hoy hace 20 años del traslado de Harineras Villamayor fuera del centro de Huesca. Luis Villamayor ha explicado que hace 20 años \"harineras Villamayor comenzó el traslado de sus instalaciones fuera de la ciudad. Esto se hizo para dejar espacio a lo que hoy estamos viendo aquí, un espacio urbano con 1.300 viviendas y hoy nosotros en Promovilla comenzamos con la construcción de la segunda torre. La primera torre está muy avanzada ya en estructura, en ventas está completada y nuestra responsabilidad nos lleva a iniciar esta segunda torre, que van a ser otras 110 viviendas, también 12 alturas\" Las obras de la primera torre permiten ver un edificio ya estructurado y han dado comienzo las de las dos nuevas torres por los garajes, que tendrán también 12 alturas y 110 viviendas en cada una, con superficies entre los 50 y los 135 metros cuadrados. el objetivo es que ",
+   "enlace": "https://www.cope.es/emisoras/aragon/huesca-provincia/huesca/noticias/torre-harineras-cobra-forma-110-primeras-viviendas-entregaran-2027-20261203_3487975.html",
+   "fuente": "COPE",
+   "fecha": 1796316409.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796317291.965491,
+   "descripcion": "La promotora Promovilla Homes prevé entregar las primeras 110 viviendas del proyecto Torres de Harineras en Huesca en 2027. El complejo residencial estará formado por tres edificios de doce alturas que sumarán un total de 330 inmuebles. La construcción de la segunda torre ha comenzado tras comercializarse casi la totalidad de la primera, con previsión de finalizarla en 2030.",
+   "resumen_ia": true,
+   "mensaje": 177
+  },
+  "147022d658e1": {
+   "id": "147022d658e1",
+   "titulo": "Juan José, el vendedor de la ONCE atracado a punta de cuchillo: \"Todavía tengo el susto en el cuerpo\"",
+   "resumen": "Juan José, un vendedor de la ONCE, se recupera del gran susto que vivió hace unos días en su puesto de trabajo en Gáldar (Gran Canaria), cuando un joven le asaltó a punta de cuchillo para robarle cupones y boletos por valor de 1.700 euros. Aunque todavía arrastra las secuelas psicológicas, relata con entereza lo sucedido y afirma que su intención es volver a su puesto habitual en cuanto reciba el alta. El suceso ocurrió mientras Juan José se encontraba en su puesto. “Yo estaba en mi puesto de trabajo y venía una persona caminando hacia mí, pero nada, no le puse importancia”, explica. El asaltante iba encapuchado y mirando hacia abajo, pero al llegar a su altura, le abordó directamente. “Me puso un cuchillo en la barriga y a mí me dio tiempo de dar un pequeño empujón y separarme”, recuerda sobre el arma, que describe como “un cuchillo de cocina grande”. En ese instante, la aparición de un coche fue providencial. El conductor, al percatarse de la situación, se detuvo para ayudarle, lo que provocó que el ladrón huyera a la carrera con los cupones. La reacción de Juan José fue puramente instintiva. \"No te da tiempo a pensar\", asegura, agradeciendo la intervención del ciudadano: \"Gracias también al que paró, porque si no, no sé lo que hubiese pasado\". Afortunadamente, todo quedó en “el susto y el mal rato”, sin que sufriera daños físicos. Sin embargo, las secuelas psicológicas persisten. “Todavía estamos con el susto en el cuerpo”, confiesa, y añade que “todavía alguna pesadilla q",
+   "enlace": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/juan-jose-vendedor-once-atracado-punta-cuchillo-todavia-susto-cuerpo-20261203_3487822.html",
+   "fuente": "COPE",
+   "fecha": 1796316337.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796317294.8783286,
+   "descripcion": "Un vendedor de la ONCE fue asaltado a punta de cuchillo por un joven encapuchado en Gáldar, en Gran Canaria, para robarle boletos y cupones valuados en 1.700 euros. El atraco se interrumpió gracias a la intervención de un conductor que se detuvo en el lugar, lo que provocó la huida del atacante. El trabajador resultó ileso físicamente, aunque permanece de baja médica debido a las secuelas psicológicas del suceso. La Guardia Civil detuvo al presunto autor de los hechos, que ahora se encuentra a la espera de juicio.",
+   "resumen_ia": true,
+   "mensaje": 178
+  },
+  "1442258c6792": {
+   "id": "1442258c6792",
+   "titulo": "Desmantelan una gran plataforma de blanqueo de criptomonedas con cuatro detenidos",
+   "resumen": "Cuatro personas fueron detenidas en una operación internacional en la que participaron autoridades de Alemania, la República Checa, Serbia y Estados Unidos contra una plataforma de […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/desmantelan-plataforma-blanqueo-criptomonedas-detenidos/",
+   "fuente": "The Objective",
+   "fecha": 1796317048.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796317317.8379135,
+   "descripcion": "Una operación internacional en la que han colaborado autoridades de varios países ha permitido desarticular la plataforma de blanqueo de criptomonedas SEVA. Como resultado de la intervención, cuatro personas han sido detenidas en Serbia y la República Checa, y se ha emitido una orden de embargo de bienes por valor de 270 millones de euros. La red, activa al menos desde 2015, facilitaba servicios financieros ilícitos orientados principalmente a clientes rusos y contaba con un volumen de facturación en bitcoins que superaba los 573 millones de euros. Durante los registros, los agentes se incautaron de documentación, archivos informáticos, teléfonos móviles y tarjetas bancarias.",
+   "resumen_ia": true,
+   "mensaje": 179
+  },
+  "64533b7b40c8": {
+   "id": "64533b7b40c8",
+   "titulo": "Vox desmiente haber ocultado información al Tribunal de Cuentas tras una auditoría favorable",
+   "resumen": "Vox ha negado este jueves haber omitido información al Tribunal de Cuentas y ha aclarado que su contabilidad con respecto a los años 2021 y 2022 […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/vox-desmiente-ocultar-informacion-tribunal-cuentas/",
+   "fuente": "The Objective",
+   "fecha": 1796316847.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796317328.3286948,
+   "descripcion": "La formación política Vox ha negado haber ocultado datos al Tribunal de Cuentas tras conocerse un adelanto de su informe sobre los ejercicios de 2021 y 2022. El organismo fiscalizador ha suspendido la contabilidad del partido al considerar que no refleja la imagen fiel de su situación financiera y patrimonial debido a limitaciones en la información. Desde la organización política han asegurado que entregaron todos los documentos requeridos y han recordado que una auditoría externa independiente concluyó con una opinión favorable para esos años.",
+   "resumen_ia": true,
+   "mensaje": 180
+  },
+  "ae096686afa2": {
+   "id": "ae096686afa2",
+   "titulo": "Una combinación de fármacos se muestra prometedora contra la forma más agresiva del cáncer de mama",
+   "resumen": "El tratamiento reduce las células tumorales en modelos de cáncer de mama triple negativo y podría abrir la puerta a terapias más personalizadas.",
+   "enlace": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-03/una-combinacion-de-farmacos-se-muestra-prometedora-contra-la-forma-mas-agresiva-del-cancer-de-mama-7500979/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796317210.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796317339.5965202,
+   "descripcion": "Una investigación liderada por científicos de la Universidad de Birmingham ha demostrado que una combinación de dos fármacos reduce las células tumorales en modelos de cáncer de mama triple negativo. El tratamiento experimental bloquea de forma simultánea las proteínas ATR y Pol-theta, encargadas de la reparación del ADN en las células cancerosas. Los resultados señalan que esta estrategia es más eficaz al aplicarse conjunta que por separado. Además, el estudio apunta a la proteína MYBL2 como un posible biomarcador para identificar a las pacientes que responderían mejor a esta terapia dirigida.",
+   "resumen_ia": true,
+   "mensaje": 181
+  },
+  "f469956a1092": {
+   "id": "f469956a1092",
+   "titulo": "Jensen Huang cree que están entrando en China ordenadores de contrabando con chips de Nvidia",
+   "resumen": "El consejero delegado ha comparecido ante el Senado de EEUU dos días después de que cuatro legisladores le interrogaran a puerta cerrada.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-03/jensen-huang-cree-que-estan-entrando-en-china-ordenadores-de-contrabando-con-chips-de-nvidia-7501642/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796316949.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796317352.5264995,
+   "descripcion": "Jensen Huang, consejero delegado de Nvidia, ha declarado ante el Senado de Estados Unidos que considera que están entrando ordenadores con chips avanzados de la compañía en China mediante vías de contrabando. Esta intervención se produce en el marco de una investigación del Congreso sobre el posible desvío de semiconductores de alta gama a territorio chino a través de terceros países. Previamente, el directivo defendió por escrito que su empresa no ha vendido componentes a clientes sospechosos de realizar estas desviaciones y señaló que la seguridad nacional es prioritaria.",
+   "resumen_ia": true,
+   "mensaje": 182
   }
  },
  "esperando_edicion": {},
@@ -2946,7 +3062,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 102
+  "peticiones": 109
  },
- "ultima_busqueda": 1796316445.5923603
+ "ultima_busqueda": 1796317364.1862473
 }
