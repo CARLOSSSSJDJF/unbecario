@@ -1722,12 +1722,17 @@
    "fecha": 1796307854.0,
    "seccion_defecto": "politica",
    "seccion": "ciencia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796307997.8282208,
    "descripcion": "La estación de esquí de Formigal-Panticosa ha pospuesto su apertura prevista para el inicio del puente debido al empeoramiento del estado de las pistas por las lluvias y las altas temperaturas. El Grupo Aramón devolverá el importe íntegro de los forfaits y servicios contratados a los usuarios afectados por este cambio. A pesar de este contratiempo, el centro mantendrá diversas actividades turísticas y de ocio, mientras que los complejos de Cerler y Astún-Candanchú sí iniciarán sus campañas según lo programado.",
    "resumen_ia": true,
    "mensaje": 79,
-   "aprobada": 1796308116.8827047
+   "aprobada": 1796308116.8827047,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308147.758694
   },
   "c49841182dbf": {
    "id": "c49841182dbf",
@@ -1738,12 +1743,17 @@
    "fecha": 1796307773.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308003.6779459,
    "descripcion": "Los colegios de médicos y enfermería de Toledo han organizado un homenaje para reconocer la labor del personal sanitario que atendió a las víctimas del accidente de Urda. El evento ha destacado tanto la labor de los equipos de emergencias y urgencias como la de aquellos profesionales menos visibles durante la crisis. Los organizadores han puesto en valor la coordinación entre los distintos servicios de Castilla-La Mancha y el esfuerzo personal de quienes acudieron a ayudar en su tiempo de descanso. Durante el acto, el presidente del Colegio de Médicos también ha denunciado el impacto negativo de las agresiones físicas y verbales que sufre el colectivo.",
    "resumen_ia": true,
    "mensaje": 80,
-   "aprobada": 1796308117.4350863
+   "aprobada": 1796308117.4350863,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308172.5518048
   },
   "ad25691c99a4": {
    "id": "ad25691c99a4",
@@ -1754,12 +1764,17 @@
    "fecha": 1796307762.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308008.0912287,
    "descripcion": "Los planes de pensiones permiten retirar el dinero sin estar jubilado cuando las aportaciones superan los diez años, además de en supuestos como incapacidad, desempleo de larga duración, dependencia o enfermedad grave. Estas cantidades rescatadas tributan como ingresos del trabajo al sumarse al resto de percepciones anuales. Para reducir el impacto fiscal, los expertos aconsejan evitar la retirada total en un solo pago y fraccionar el cobro a lo largo de varios años.",
    "resumen_ia": true,
    "mensaje": 81,
-   "aprobada": 1796308117.979088
+   "aprobada": 1796308117.979088,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308198.545041
   },
   "93de334c576f": {
    "id": "93de334c576f",
@@ -1770,12 +1785,17 @@
    "fecha": 1796307174.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308013.5494356,
    "descripcion": "La formación Frente Amplio ha calificado de acoso la querella presentada por Vox contra el presidente del Gobierno en funciones, Pedro Sánchez, y el ministro Félix Bolaños. La coalición ha expresado su solidaridad con los afectados tras conocerse el informe de la UCO que los vincula con la presunta trama del caso Leire Díez. Además, el partido ha señalado que existe un problema democrático en la cúpula judicial y policial, a la que acusa de participar en una estrategia de desestabilización política.",
    "resumen_ia": true,
    "mensaje": 82,
-   "aprobada": 1796308118.5657885
+   "aprobada": 1796308118.5657885,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308225.4008813
   },
   "34007288e5f6": {
    "id": "34007288e5f6",
@@ -1786,12 +1806,17 @@
    "fecha": 1796307656.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308023.0643206,
    "descripcion": "La Xunta de Galicia ha propuesto en Bruselas al coordinador europeo del Corredor Atlántico un plan para adaptar la red ferroviaria autonómica al ancho internacional de forma progresiva. El Ejecutivo gallego plantea priorizar la transformación del trayecto entre Orense y Santiago para permitir la entrada de más compañías y fomentar la competencia. Asimismo, el proyecto contempla actuar a medio plazo en el Eje Atlántico y abordar la migración integral de la red convencional a largo plazo.",
    "resumen_ia": true,
    "mensaje": 83,
-   "aprobada": 1796308119.117843
+   "aprobada": 1796308119.117843,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308256.3320465
   },
   "c534362a511e": {
    "id": "c534362a511e",
@@ -1802,12 +1827,17 @@
    "fecha": 1796307640.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308029.4164228,
    "descripcion": "La Fiscalía General del Estado ha enviado a la Fiscalía Anticorrupción la denuncia presentada por el exministro José Luis Ábalos contra el Gobierno de la Comunidad de Madrid, presidido por Isabel Díaz Ayuso, por presuntas irregularidades en contratos de material sanitario durante la pandemia. El escrito del exdirigente socialista solicita investigar once empresas que recibieron adjudicaciones superiores a los 133 millones de euros. Ábalos señala contratos concedidos a sociedades sin experiencia previa, de reciente creación o con baja capacidad técnica, utilizando el procedimiento negociado sin publicidad. Corresponderá ahora a Anticorrupción determinar si la causa entra dentro de su ámbito competencial para iniciar las diligencias pertinentes o proceder a su archivo.",
    "resumen_ia": true,
    "mensaje": 84,
-   "aprobada": 1796308119.769864
+   "aprobada": 1796308119.769864,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308283.6684103
   },
   "04852bdf9bc9": {
    "id": "04852bdf9bc9",
@@ -1818,12 +1848,17 @@
    "fecha": 1796307753.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796308032.0295837,
    "descripcion": "La Audiencia Nacional ha citado a declarar como investigada a Aina Calvo, secretaria de Estado de Seguridad y número dos del Ministerio del Interior. La magistrada María Tardón ha fijado la comparecencia para el próximo 9 de diciembre. Esta actuación judicial responde a las alertas que la alto cargo recibió en los días anteriores a la entrada de personas en Ceuta.",
    "resumen_ia": true,
    "mensaje": 85,
-   "aprobada": 1796308120.3905392
+   "aprobada": 1796308120.3905392,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796308306.1875017
   },
   "afb67bd89c0c": {
    "id": "afb67bd89c0c",
@@ -1844,6 +1879,13 @@
  "esperando_edicion": {},
  "ultimo_update": 763110663,
  "publicadas": [
+  "04852bdf9bc9",
+  "c534362a511e",
+  "34007288e5f6",
+  "93de334c576f",
+  "ad25691c99a4",
+  "c49841182dbf",
+  "77d6d34855e5",
   "081ec66472bf",
   "f9a0a3787f5a",
   "751fea87c6c6",
