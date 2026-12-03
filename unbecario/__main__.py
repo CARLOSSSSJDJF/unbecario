@@ -84,6 +84,23 @@ def probar_carrusel():
         return 1
 
 
+def probar_ia():
+    """Pide a la IA el resumen de un texto de ejemplo y enseña lo que responde."""
+    from . import ia
+    if not ia.disponible():
+        print("FALTA  GITHUB_TOKEN (o IA_ACTIVA = False)")
+        return 1
+    mensajes = [{"role": "system", "content": "Resume en una frase, en español."},
+                {"role": "user", "content": "El Consejo de Ministros ha aprobado hoy la subida del salario "
+                                            "mínimo un 3 % para 2027, hasta 1.230 euros al mes en 14 pagas."}]
+    try:
+        print("OK     IA:", ia._pedir(mensajes))
+        return 0
+    except red.ErrorRed as e:
+        print("FALLA ", e)
+        return 1
+
+
 def main(args):
     if not args:
         print(__doc__)
@@ -97,6 +114,8 @@ def main(args):
         return probar_fuentes()
     elif orden == "probar-instagram":
         return probar_instagram()
+    elif orden == "probar-ia":
+        return probar_ia()
     elif orden == "probar-carrusel":
         return probar_carrusel()
     elif orden == "tarjeta":

@@ -65,9 +65,9 @@ def _pedir(mensajes):
     })
     estado, cuerpo = red._abrir(peticion)
     respuesta = red._json(cuerpo)
-    if estado != 200:
+    if estado != 200 or "choices" not in respuesta:
         error = respuesta.get("error", respuesta)
-        raise red.ErrorRed(f"IA respondió {estado}: {str(error)[:200]}")
+        raise red.ErrorRed(f"IA respondió {estado}: {str(error)[:300]}")
     return respuesta["choices"][0]["message"]["content"].strip()
 
 
