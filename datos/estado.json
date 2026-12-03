@@ -917,7 +917,12 @@
   "2b6872841716": 1796325414.371641,
   "d8d042095a8b": 1796325414.3726103,
   "218a78e5ca92": 1796325414.3728595,
-  "926b2a42163f": 1796325414.518751
+  "926b2a42163f": 1796325414.518751,
+  "322934372804": 1796326260.7834632,
+  "95f821dbca79": 1796326260.7916198,
+  "980e7f867f82": 1796326262.3516548,
+  "cce7cccad342": 1796326262.3527796,
+  "b89af9716326": 1796326263.9743764
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3791,6 +3796,19 @@
    "estado": "pendiente",
    "creada": 1796325424.4431741,
    "mensaje": 248
+  },
+  "95f821dbca79": {
+   "id": "95f821dbca79",
+   "titulo": "Malas noticias para el Racing: Pablo García sufre una lesión muscular y estará de baja hasta 2027",
+   "resumen": "El delantero del Racing de Santander Pablo García tiene una rotura de fibras en los isquiotibiales del muslo izquierdo, sufrida en el partido de Copa del Rey del martes, por la que estará de baja al menos hasta el inicio del 2027, según ha informado el club a través de un parte médico oficial en sus redes sociales. El delantero andaluz tuvo que ser sustituido por en el encuentro de Copa del Rey disputado en Reus, donde cayó eliminado el Racing, y fue sometido a pruebas de imagen. \"El periodo de baja de Pablo García dependerá de la evolución de su lesión, aunque ya está descartada su participación en los tres partidos de LaLiga EA Sports que los racinguistas disputarán en 2026 ante el Deportivo, el Betis y el Sevilla FC\", añadió el Racing en su parte médico. Pablo García recaló en las filas del Racing, una de las revelaciones de esta temporada de LaLiga, recaló en el club cántabro el último día del mercado de verano procedente del Betis. El internacional con España sub-21 formaba parte de la cantera del equipo andaluz desde que tenía tan solo cinco años. Esta temporada, en 507 minutos bajo las órdenes de José Alberto López, ha marcado cuatro goles.",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/malas-noticias-racing-pablo-garcia-sufre-lesion-muscular-estara-baja-2027-20261203_3488048.html",
+   "fuente": "COPE",
+   "fecha": 1796325139.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796326265.2614906,
+   "mensaje": 249
   }
  },
  "esperando_edicion": {},
@@ -3857,5 +3875,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796325425.6672523
+ "ultima_busqueda": 1796326267.1070817
 }
