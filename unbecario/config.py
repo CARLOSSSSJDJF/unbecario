@@ -50,7 +50,7 @@ SECCIONES = {
                      "incendio", "accidente", "robo", "guardia civil", "policia nacional", "mossos",
                      "ertzaintza", "agresion", "okupa", "operacion policial", "desarticula", "juez", "jueza",
                      "tribunal", "sentencia", "condena", "juicio", "huelga", "emergencias", "rescate",
-                     "desaparecido", "narcotrafico", "estafa"],
+                     "desaparecido", "narcotrafico", "estafa", "droga", "incauta", "intervien"],
     },
     "economia": {
         "nombre": "Economía y Mercados", "etiqueta": "ECONOMÍA", "color": "#C08A2E", "texto": TINTA,

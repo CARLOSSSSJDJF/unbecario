@@ -20,10 +20,13 @@ def contiene(texto_normalizado, palabra):
 
 
 def seccion_por_palabras(noticia):
-    texto = normalizar(f"{noticia['titulo']} {noticia.get('resumen', '')}")
-    for clave in config.ORDEN_CLASIFICACION:
-        if any(contiene(texto, p) for p in config.SECCIONES[clave]["palabras"]):
-            return clave
+    """Primero mira solo el titular (es lo que manda); si no encaja nada, también el resumen."""
+    titular = normalizar(noticia["titulo"])
+    completo = normalizar(f"{noticia['titulo']} {noticia.get('resumen', '')}")
+    for texto in (titular, completo):
+        for clave in config.ORDEN_CLASIFICACION:
+            if any(contiene(texto, p) for p in config.SECCIONES[clave]["palabras"]):
+                return clave
     return None
 
 
