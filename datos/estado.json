@@ -611,7 +611,29 @@
   "159b618a0f24": 1796301550.801443,
   "b6b229781799": 1796301550.8024871,
   "d4d9f548414f": 1796301550.8026266,
-  "3f7131853614": 1796301551.191157
+  "3f7131853614": 1796301551.191157,
+  "6a24eff63298": 1796302593.452834,
+  "c9a7f06147a3": 1796302593.4567466,
+  "8a027eef194b": 1796302593.4569967,
+  "0cfa849af503": 1796302593.4608102,
+  "95b80d3ccaeb": 1796302593.4633522,
+  "0b5c695ae57e": 1796302593.4635594,
+  "928cf8eab726": 1796302593.4637237,
+  "ae2f1b7b9b0d": 1796302593.466662,
+  "ff122bcf5b12": 1796302593.4667373,
+  "bb03a756047b": 1796302593.4687488,
+  "a47d63df4ec0": 1796302593.4706993,
+  "2f020091d230": 1796302593.4723275,
+  "8c3485390276": 1796302593.475149,
+  "9aef881afddc": 1796302593.4765456,
+  "1a865c69bde4": 1796302593.4779723,
+  "3b38a7674b38": 1796302593.482054,
+  "98122df24bc9": 1796302593.4823556,
+  "45a5c655c643": 1796302593.579594,
+  "d2bcc1c57a06": 1796302593.5798008,
+  "a76cb7549677": 1796302593.7409058,
+  "ad702d988c72": 1796302593.7412322,
+  "38210c5e882d": 1796302593.7414298
  },
  "noticias": {
   "97bc8db7067f": {
@@ -937,6 +959,110 @@
    "estado": "pendiente",
    "creada": 1796301561.9757395,
    "mensaje": 27
+  },
+  "6a24eff63298": {
+   "id": "6a24eff63298",
+   "titulo": "Roberto Cavero, experto energético: \"Red Eléctrica no produce la luz ni la lleva a la calle ni te la cobra, pero tiene el deber de ampliar las redes de transporte y distribución y explicar cuánto nos cuesta en la factura\"",
+   "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha anunciado este jueves su decisión de abandonar el cargo para reincorporarse a su plaza como registradora de la propiedad. Se trata del segundo alto cargo que deja su puesto desde la dimisión de Pedro Sánchez, después de la salida de José Félix Tezanos del CIS. La marcha de Corredor se produce un año y ocho meses después del gran apagón que afectó a España el 28 de abril de 2025, un incidente sobre el que la compañía nunca ha ofrecido una explicación clara. En su momento, la presidenta de Red Eléctrica descargó la responsabilidad en las compañías privadas, a pesar de que la empresa pública es la gestora del sistema. En 'Mediodía COPE', el experto energético Roberto Cavero ha valorado la gestión de Corredor, a quien ha descrito como una persona con \"una trayectoria política\" que \"no ha estado nunca en el sector eléctrico\" y que llegó al cargo en 2020 a través de la SEPI. Para Cavero, el momento más crítico de su mandato fue el gran apagón, tras el cual \"no dimitió y se dañó a las eléctricas\". Además, ha recordado que actualmente \"la CNMC tiene abierto un expediente contra la empresa por una posible infracción muy grave\". Por ello, el experto ha subrayado que \"su relevo, cuando llegue, debería profesionalizarse el cargo, que no sea un cargo político\". La factura de las consecuencias del apagón la siguen pagando los consumidores. Según ha explicado la jefa de economía de COPE, Marta Ruiz, el refuerzo del sistema para evitar nue",
+   "enlace": "https://www.cope.es/programas/mediodia-cope/noticias/roberto-cavero-experto-energetico-red-electrica-no-produce-luz-lleva-calle-te-cobra-deber-ampliar-redes-transporte-distribucion-explicar-cuesta-factura-20261203_3487615.html",
+   "fuente": "COPE",
+   "fecha": 1796302442.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796302594.7655835,
+   "mensaje": 29
+  },
+  "c9a7f06147a3": {
+   "id": "c9a7f06147a3",
+   "titulo": "Administradores de Fincas de Baleares señalan la clave del problema de la vivienda: \"La única normativa que funciona es estimular\"",
+   "resumen": "El problema de la vivienda en Baleares no es una cuestión de solvencia, sino de una demanda muy alta que supera con creces la oferta disponible. Así de contundentes se muestran Pep Bonet y Bernat Seguí, vicepresidente y secretario del Colegio de Administradores de Fincas de Baleares respectivamente, quienes analizan la situación actual del mercado inmobiliario en las islas. Según los expertos, la solución pasa por aumentar el número de inmuebles en el mercado. \"Si conseguimos meter muchas viviendas en el mercado, se regula la renta\", explica Seguí, utilizando una analogía clara: \"Si salen muchas naranjas al mercado, las naranjas van baratas. Si salen pocas, van caras. La vivienda es exactamente igual\". La dificultad, por tanto, es de acceso, simplemente \"porque no hay viviendas en el mercado\". Uno de los principales frenos para que los propietarios pongan sus inmuebles en alquiler es la inseguridad jurídica. Este miedo a los impagos o a la ocupación provoca que muchas viviendas permanezcan vacías. Para paliar esta situación, existe en Baleares el programa 'Lloguer Segur', que garantiza al propietario el cobro de la renta, la devolución del piso en buen estado y el cumplimiento de las obligaciones. A pesar de sus ventajas, el programa es un gran desconocido para la mayoría. \"Si los propietarios que tienen una casa vacía por miedo supieran cómo funciona, la cola de gente para entregar sus viviendas al programa llegaría hasta las avenidas\", lamenta Seguí. Actualmente, la iniciat",
+   "enlace": "https://www.cope.es/emisoras/illes-balears/baleares/mallorca/noticias/administradores-fincas-baleares-senalan-clave-problema-vivienda-baleares-unica-normativa-funciona-estimular-20261203_3487607.html",
+   "fuente": "COPE",
+   "fecha": 1796302549.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796302596.4099493,
+   "mensaje": 30
+  },
+  "8a027eef194b": {
+   "id": "8a027eef194b",
+   "titulo": "Pago de La Jaraba: así es la finca que une bodega, quesería, almazara y enoturismo con sello familiar y manchego",
+   "resumen": "La propuesta gastronómica de Pago de la Jaraba, centrada en el vino, el queso y el aceite, ha sido la protagonista de un programa especial de 'Herrera en COPE Albacete' emitido desde la propia finca. Ubicada en las proximidades de Villarrobledo (Albacete), a 700 metros de altitud, esta empresa familiar se ha consolidado como un referente de la tradición agrícola y ganadera de La Mancha, transformando sus materias primas en productos de alta calidad. El proyecto, que nació en 1997 con la visión del padre del actual CEO, Francisco Fernández, de elaborar un gran vino de calidad, ha evolucionado para adaptarse a los nuevos tiempos. Fernández ha explicado que la filosofía se mantiene intacta: \"priorizar solo calidad, calidad y calidad, para dar referencia de que Castilla-La Mancha puede elaborar grandes productos\". Una de las joyas arquitectónicas de la finca es el 'Atrio', un antiguo patio manchego que se ha cubierto con una cúpula de cristal para crear un espacio singular destinado a eventos corporativos. Este lugar es un ejemplo de cómo Pago de la Jaraba fusiona la tradición con la innovación, un reto que, según su CEO, es clave para mantener la esencia del proyecto mientras se busca la excelencia. En Pago de la Jaraba no se habla de visitas, sino de \"experiencias\". La directora de enoturismo, María Morcillo, ha señalado que el objetivo es involucrar los cinco sentidos del visitante. \"La experiencia viene por los 5 sentidos. No podemos llamar a algo visita cuando sabemos lo que",
+   "enlace": "https://www.cope.es/emisoras/castilla-la-mancha/albacete-provincia/albacete/noticias/pago-jaraba-asi-finca-une-bodega-queseria-almazara-enoturismo-sello-familiar-manchego-20261203_3487602.html",
+   "fuente": "COPE",
+   "fecha": 1796302376.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796302598.0559618,
+   "mensaje": 31
+  },
+  "45a5c655c643": {
+   "id": "45a5c655c643",
+   "titulo": "Anticorrupción pide oír a Cerdán, Leire Díez y Dolset antes de valorar si imputar a Sánchez",
+   "resumen": "La Fiscalía Anticorrupción ha pedido al juez Santiago Pedraz que llame a declarar al exsecretario de Organización del PSOE Santos Cerdán, a la exmilitante socialista Leire […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/anticurrpcion-pide-oir-a-cerdan-leire-diez-y-dolset-antes-de-valorar-si-imputar-a-sanchez/",
+   "fuente": "The Objective",
+   "fecha": 1796301881.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796302599.654044,
+   "mensaje": 32
+  },
+  "d2bcc1c57a06": {
+   "id": "d2bcc1c57a06",
+   "titulo": "Bildu expresa su «máximo respeto» a los partidos que no acudirán a la cita de Guernica",
+   "resumen": "El diputado electo de EH Bildu Gorka Elejabarrieta ha expresado este jueves su «máximo respeto» por las formaciones políticas que han rechazado asistir a la reunión […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/bildu-guernika-respeto-partidos/",
+   "fuente": "The Objective",
+   "fecha": 1796301645.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796302601.0656714,
+   "mensaje": 33
+  },
+  "a76cb7549677": {
+   "id": "a76cb7549677",
+   "titulo": "Granada, elegida Capital Europea de la Cultura 2031",
+   "resumen": "La ciudad nazarí se ha impuesto a Cáceres, Las Palmas de Gran Canaria y Oviedo.",
+   "enlace": "https://www.libertaddigital.com/cultura/2026-12-03/granada-elegida-capital-europea-de-la-cultura-2031-7501487/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796302407.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796302602.597764,
+   "mensaje": 34
+  },
+  "ad702d988c72": {
+   "id": "ad702d988c72",
+   "titulo": "Miedo de un perceptor del IMV por la llegada del PP: \"Me pueden mandar a recoger fresa a Huelva\"",
+   "resumen": "Un perceptor del IMV rechaza en Telecinco trabajar lejos de casa y sólo dejaría la prestación por un sueldo de 1.600 euros.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-03/un-perceptor-del-imv-ante-la-renta-de-activacion-del-pp-me-pueden-mandar-a-recoger-fresa-a-huelva-7501166/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796301752.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796302604.2669487,
+   "mensaje": 35
+  },
+  "38210c5e882d": {
+   "id": "38210c5e882d",
+   "titulo": "Anticorrupción aplaza la imputación de Sánchez hasta que declaren los cabecillas de la trama",
+   "resumen": "La UCO señala más de una veintena de indicios en contra del todavía presidente del Gobierno en funciones y pide al juez que le permita investigarlo.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-03/anticorrupcion-aplaza-posicionarse-sobre-la-imputacion-de-sanchez-hasta-que-hablen-leire-y-dolset-7501286/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796301696.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796302605.7906685,
+   "mensaje": 36
   }
  },
  "esperando_edicion": {},
@@ -947,5 +1073,9 @@
  "fuentes_con_error": {
   "INE": 1796261835.202166
  },
- "briefing_hecho": "2026-12-03"
+ "briefing_hecho": "2026-12-03",
+ "ia_uso": {
+  "fecha": "2026-12-03",
+  "peticiones": 8
+ }
 }
