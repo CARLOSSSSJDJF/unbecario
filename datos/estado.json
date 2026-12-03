@@ -3323,10 +3323,15 @@
    "fecha": 1796319789.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796320120.6267817,
    "mensaje": 215,
-   "aprobada": 1796320249.383306
+   "aprobada": 1796320249.383306,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796320280.0041196
   },
   "38af7d61191e": {
    "id": "38af7d61191e",
@@ -3384,6 +3389,7 @@
  "esperando_edicion": {},
  "ultimo_update": 763110698,
  "publicadas": [
+  "9933a5f37ec7",
   "b776fcb38257",
   "212c70faf68f",
   "55524c2b5386",
