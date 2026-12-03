@@ -766,7 +766,16 @@
   "674fd0ce8aa9": 1796309911.983989,
   "796c66a7017a": 1796309912.7223792,
   "2573d91f03a4": 1796309912.7226872,
-  "283a80f8cfe6": 1796309912.7228963
+  "283a80f8cfe6": 1796309912.7228963,
+  "b19305f7873a": 1796310753.159554,
+  "8d2dd54b9fea": 1796310753.1682389,
+  "61790d8ac704": 1796310753.1758244,
+  "99019191df2e": 1796310753.2557561,
+  "ddfa6c6e5e80": 1796310753.5725865,
+  "dd21dda3070b": 1796310753.5727882,
+  "41aee990db83": 1796310753.5730865,
+  "eb38f8b79ceb": 1796310753.5733826,
+  "c0eec3a993ae": 1796310753.574175
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2092,6 +2101,96 @@
    "descripcion": "El presidente del Gobierno de Canarias, Fernando Clavijo, ha inaugurado el III Congreso Internacional Aeroespacial de Canarias en Granadilla de Abona. Durante el encuentro, se ha destacado que el sector aeroespacial aporta 482 millones de euros a la economía regional y sustenta más de 7.500 empleos directos e indirectos. Además, el setenta por ciento de las empresas analizadas prevé mantener o aumentar sus proyectos en las islas durante los próximos cinco años.",
    "resumen_ia": true,
    "mensaje": 107
+  },
+  "b19305f7873a": {
+   "id": "b19305f7873a",
+   "titulo": "Confirmado: este será el precio del bus urbano de A Coruña en 2027",
+   "resumen": "El Ayuntamiento de A Coruña ha revelado el precio del bus en la ciudad para 2027. En el pleno de este jueves, el ejecutivo herculino ha confirmado que las tarifas reducidas del transporte urbano se mantendrán durante el próximo año. Así, se mantienen los precios para los usuarios de la tarjeta Millennium: la tarifa general seguirá en 0,45 euros, la joven en 0,38 euros, la universitaria en 0,15 euros y la social en 0,12 euros. Además, el servicio continúa siendo gratuito para los menores de 15 años. El concejal de Economía y Planificación Estratégica, José Manuel Lage, ha anunciado la prórroga de las bonificaciones, que se cofinancian con fondos propios y estatales. “Vamos a dedicar 22 millones de euros al bus urbano el año que viene, prorrogando alas ayudas y pensando en los ciudadanos\", afirmó. La medida busca seguir fomentando el uso del autobús en la ciudad, que el año pasado alcanzó un máximo histórico de 28,5 millones de viajeros. En la misma sesión plenaria, se ha aprobado inicialmente la nueva ordenanza municipal del servicio de teleasistencia domiciliaria, que sustituye a la que estaba vigente desde 1998. La normativa se adapta a la Ley de Dependencia de 2006 y a la Ley de Servicios Sociales de Galicia de 2008, así como a una realidad social en la que cerca del 30 % de los hogares son unipersonales. La concejala de Benestar Social, Nereida Canosa, ha destacado que la norma actualiza un servicio esencial. “Esta ordenanza pone al día un servicio que es, para muchas pers",
+   "enlace": "https://www.cope.es/emisoras/galicia/a-coruna-provincia/a-coruna/noticias/confirmado-sera-precio-bus-urbano-coruna-2027-20261203_3487862.html",
+   "fuente": "COPE",
+   "fecha": 1796310501.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796310754.5257134,
+   "descripcion": "El Ayuntamiento de A Coruña ha confirmado en su último pleno que las tarifas reducidas y gratuitas del autobús urbano se prorrogarán durante el año 2027. Para ello, el consistorio destinará 22 millones de euros a la financiación de estas ayudas al transporte público. Asimismo, la sesión plenaria ha aprobado una nueva ordenanza municipal de teleasistencia domiciliaria para actualizar la normativa previa y ampliar la cobertura a 2.200 usuarios. Por otro lado, el gobierno local ha validado el pago de medio millón de euros a un arquitecto por un contrato verbal, una decisión que ha generado discrepancias internas y críticas de la oposición.",
+   "resumen_ia": true,
+   "mensaje": 109
+  },
+  "61790d8ac704": {
+   "id": "61790d8ac704",
+   "titulo": "Ricardo Ruiz, agricultor de 26 años: \"Tiene que entrar gente nueva, el campo de La Rioja no se puede quedar abandonado porque los alimentos de aquí no son comparables a los que vienen de fuera\"",
+   "resumen": "El envejecimiento de los profesionales del sector primario es uno de los grandes desafíos del campo español. En La Rioja, la situación es especialmente preocupante, con una edad media de los titulares de explotaciones agrarias de 59,9 años. Un 64% de ellos supera los 65 años, mientras que solo un 3% tiene menos de 34, lo que evidencia la urgencia de un relevo generacional. Para hacer frente a esta situación, el Gobierno de La Rioja ha autorizado un gasto de 3,5 millones de euros para la convocatoria del año 2027, destinados a incentivar la incorporación de jóvenes a la actividad agraria. Esta iniciativa busca facilitar que los menores de 40 años se pongan al frente de una explotación agrícola o ganadera en la comunidad autónoma. Desde el año 1994, estas subvenciones han apoyado a cerca de 1.700 jóvenes para iniciar su actividad como agricultores y ganaderos, destinando a esta línea más de 55 millones de euros. Para acceder, los solicitantes deben tener entre 18 y 40 años, incorporarse por primera vez como responsables de una explotación y presentar un plan empresarial. La normativa, que se adaptó a las necesidades reales en 2024, contempla dos modalidades de ayuda: una de dedicación exclusiva y otra pluriactiva. Las cuantías mínimas de la subvención se establecen en 48.000 euros y 24.000 euros respectivamente para cada modalidad, pero estas cantidades pueden alcanzar los 70.000 euros y los 35.000 euros en función de diferentes supuestos. Un apoyo que resulta fundamental para ",
+   "enlace": "https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/ricardo-ruiz-agricultor-26-anos-entrar-gente-nueva-campo-rioja-no-quedar-abandonado-alimentos-no-son-comparables-vienen-fuera-20261203_3487851.html",
+   "fuente": "COPE",
+   "fecha": 1796309791.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796310764.0973961,
+   "descripcion": "El Gobierno de La Rioja ha autorizado un gasto de 3,5 millones de euros para la convocatoria de ayudas de 2027 destinadas a facilitar el relevo generacional en el sector agrario. Esta medida busca incentivar que los menores de 40 años asuman la dirección de explotaciones agrícolas y ganaderas en la comunidad autónoma. La iniciativa establece subvenciones diferenciadas según la modalidad de dedicación, con cuantías mínimas que varían entre los 24.000 y los 48.000 euros, pudiendo incrementarse hasta los 35.000 y 70.000 euros. El sector se enfrenta actualmente al envejecimiento de sus profesionales y a las dificultades económicas derivadas del elevado coste de los suministros.",
+   "resumen_ia": true,
+   "mensaje": 110
+  },
+  "99019191df2e": {
+   "id": "99019191df2e",
+   "titulo": "Lamine Yamal tiene una pequeña lesión en el muslo y no entrenará hasta después de Navidad",
+   "resumen": "El jugador del primer equipo del FC Barcelona Lamine Yamal sufre una pequeña lesión en el bíceps femoral del muslo derecho y está previsto que se […]",
+   "enlace": "https://theobjective.com/deportes/futbol/2026-12-03/lamine-yamal-pequena-lesion-muslo-entrenara-despues-navidad/",
+   "fuente": "The Objective",
+   "fecha": 1796310027.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796310773.1583226,
+   "descripcion": "El jugador del FC Barcelona Lamine Yamal padece una lesión leve en el bíceps femoral del muslo derecho, según ha comunicado el club azulgrana. El delantero se lesionó durante el encuentro contra el Atlético de Madrid y su reincorporación al grupo no se prevé hasta después de Navidad. Debido a esta dolencia, el extremo se ausentará de los próximos encuentros del equipo en la competición liguera y en la Liga de Campeones.",
+   "resumen_ia": true,
+   "mensaje": 111
+  },
+  "ddfa6c6e5e80": {
+   "id": "ddfa6c6e5e80",
+   "titulo": "Orriols planta a Puigdemont y le pasa la factura del 'procés'",
+   "resumen": "La líder de Aliança Catalana acusa al expresidente de hacer cordón sanitario a su partido junto al PSC.",
+   "enlace": "https://www.libertaddigital.com/cataluna/2026-12-03/orriols-planta-a-puigdemont-y-le-pasa-la-factura-del-proces-7501602/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796310570.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796310777.1085947,
+   "descripcion": "Sílvia Orriols ha anunciado que no asistirá al acto institucional organizado en el Parlament para recibir al expresidente catalán Carles Puigdemont tras su regreso de Bélgica. La alcaldesa de Ripoll y líder de Aliança Catalana ha criticado al expresidente por aplicar cordones sanitarios a su formación junto al PSC. Asimismo, ha cuestionado la gestión del procés por parte de los dirigentes independentistas y ha reprochado a Puigdemont sus acuerdos con los socialistas.",
+   "resumen_ia": true,
+   "mensaje": 112
+  },
+  "dd21dda3070b": {
+   "id": "dd21dda3070b",
+   "titulo": "Desplome de audiencias en TVE tras las elecciones: Cintora y Miró, bajo mínimos, y Ana Rosa se dispara",
+   "resumen": "El ente público pierde el respaldo de los espectadores en sus programa políticos mientras Ana Rosa Quintana se dispara tras la elecciones.",
+   "enlace": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-03/desplome-de-audiencias-en-tve-tras-las-elecciones-cintora-y-miro-bajo-minimos-y-ana-rosa-se-dispara-7501587/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796310463.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796310786.3093822,
+   "descripcion": "Los espacios de actualidad y política de TVE registran un descenso en sus datos de audiencia durante los primeros días de diciembre de 2026, tras concluir el periodo electoral. Programas como La Hora de La 1, Mañaneros 360, Directo al Grano y Malas Lenguas experimentan una bajada respecto a sus registros de los meses anteriores. Paralelamente, la competencia directa experimenta subidas, destacando el incremento de Ana Rosa Quintana en Telecinco.",
+   "resumen_ia": true,
+   "mensaje": 113
+  },
+  "41aee990db83": {
+   "id": "41aee990db83",
+   "titulo": "El Frente Amplio ataca a jueces y policías para blindar a Sánchez y acusar a Vox de imponer un \"régimen de excepción\"",
+   "resumen": "La coalición denuncia maniobras de desestabilización ante la petición de registrar la Moncloa por las pesquisas de la Guardia Civil sobre Leire.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-03/el-frente-amplio-ataca-a-jueces-y-policias-para-blindar-a-sanchez-y-acusar-a-vox-de-imponer-un-regimen-de-excepcion-7501601/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796310277.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796310797.9206898,
+   "descripcion": "El Frente Amplio ha dirigido críticas contra jueces y fuerzas de seguridad del Estado. El propósito de estas acusaciones es respaldar al Ejecutivo y señalar a Vox por tratar de implantar una situación excepcional en el país.",
+   "resumen_ia": true,
+   "mensaje": 114
   }
  },
  "esperando_edicion": {},
@@ -2125,7 +2224,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 60
+  "peticiones": 66
  },
- "ultima_busqueda": 1796309932.4223404
+ "ultima_busqueda": 1796310809.736848
 }
