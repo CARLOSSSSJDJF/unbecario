@@ -2051,11 +2051,12 @@
    "fecha": 1796309189.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796309922.2061775,
    "descripcion": "La Real Federación Andaluza de Fútbol ha suspendido con ocho partidos al presidente del AD Ceuta, Luhay Hamido, tras insultar y amenazar a un árbitro durante un encuentro del filial. El partido, correspondiente al grupo X de Tercera Federación y disputado el pasado sábado, tuvo que detenerse de forma temporal debido a los incidentes verbales. Tras la intervención policial y un aviso por megafonía, el juego se reanudó media hora más tarde. Asimismo, el delegado del conjunto ceutí ha recibido una sanción de cinco encuentros y el club deberá abonar una multa de 250 euros.",
    "resumen_ia": true,
-   "mensaje": 105
+   "mensaje": 105,
+   "aprobada": 1796310071.7270443
   },
   "796c66a7017a": {
    "id": "796c66a7017a",
@@ -2089,7 +2090,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110665,
+ "ultimo_update": 763110666,
  "publicadas": [
   "346f907a00fb",
   "b5c12f33690b",
