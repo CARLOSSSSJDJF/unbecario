@@ -2674,12 +2674,17 @@
    "fecha": 1796313825.0,
    "seccion_defecto": "politica",
    "seccion": "europa",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796314603.9832811,
    "descripcion": "La Unión Europea prepara un incremento de la asistencia energética para Ucrania de cara al invierno ante la intensificación de las ofensivas rusas contra las infraestructuras críticas del país. Kaja Kallas ha denunciado que los ataques del Kremlin contra estos suministros han aumentado un 78%. Para hacer frente a esta situación, la UE moviliza recursos adicionales que incluyen generadores eléctricos, autobuses y refugios de emergencia, priorizando la defensa aérea y el apoyo a las comunidades vulnerables.",
    "resumen_ia": true,
    "mensaje": 159,
-   "aprobada": 1796314711.6270697
+   "aprobada": 1796314711.6270697,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796314731.0673103
   },
   "855d938ecf21": {
    "id": "855d938ecf21",
@@ -2690,12 +2695,17 @@
    "fecha": 1796314113.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796314606.1164186,
    "descripcion": "Vox ha expresado recelos en la Asamblea en relación con el pacto alcanzado con el Partido Popular de Feijóo. La formación política ha mostrado dudas sobre los términos de dicho acuerdo parlamentario. Los detalles sobre esta postura se han manifestado durante la sesión institucional.",
    "resumen_ia": true,
    "mensaje": 160,
-   "aprobada": 1796314712.358246
+   "aprobada": 1796314712.358246,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796314748.9936433
   },
   "837a36a0e1a3": {
    "id": "837a36a0e1a3",
@@ -2731,6 +2741,8 @@
  "esperando_edicion": {},
  "ultimo_update": 763110684,
  "publicadas": [
+  "855d938ecf21",
+  "a4ea86feeb89",
   "25205ccd5629",
   "e00173293965",
   "d7fea0adbf38",
