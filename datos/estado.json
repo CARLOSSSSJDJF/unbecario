@@ -922,7 +922,12 @@
   "95f821dbca79": 1796326260.7916198,
   "980e7f867f82": 1796326262.3516548,
   "cce7cccad342": 1796326262.3527796,
-  "b89af9716326": 1796326263.9743764
+  "b89af9716326": 1796326263.9743764,
+  "62411284a50d": 1796327195.8656247,
+  "15273a83f324": 1796327199.6876757,
+  "3c427ccc6f90": 1796327199.6897516,
+  "5c8b9d94be7c": 1796327200.327691,
+  "d70f7fb41ce9": 1796327200.3287728
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3809,6 +3814,45 @@
    "estado": "pendiente",
    "creada": 1796326265.2614906,
    "mensaje": 249
+  },
+  "62411284a50d": {
+   "id": "62411284a50d",
+   "titulo": "Sergi Unanue, periodista de viajes, tras recorrer Rusia: \"La gente de a pie no tiene nada que ver con cómo actúa su gobierno, son gente muy muy hospitalaria; dormí en casas de familias que me acogieron\"",
+   "resumen": "Mientras la guerra de Ucrania vive uno de sus momentos más críticos, con ataques con drones en el centro de Kiev y un cruce de amenazas entre Rusia y las potencias occidentales, los datos reflejan una percepción anómala en España. Según el último barómetro del Real Instituto Elcano, cuatro de cada cinco españoles no consideran que Rusia suponga una amenaza directa para el país, un dato que contrasta con el 70% de los ciudadanos del resto de la Unión Europea, que sí ven a la nación de Vladímir Putin como un desafío. Para comprender la complejidad de un país tan vasto y de su gente, el programa 'La Tarde' de COPE, ha conversado con Sergi Unanué, un aventurero que recorrió la Rusia profunda en el Transiberiano seis años atrás, antes de la invasión a gran escala. Su testimonio ofrece una visión del pueblo ruso que se aleja de la imagen proyectada por el Kremlin. Lo primero que Unanué destaca de su viaje es el carácter de sus gentes. \"En general, me encontré con una población muy hospitalaria, muy, muy hospitalaria\", ha asegurado en los micrófonos de COPE. El joven ha relatado cómo cada día recibía \"algún tipo de ayuda o de interacción\", e incluso durmió en las casas de varias familias que le abrieron sus puertas, como la de Misha y Tatiana, que le ofrecieron comida y pagar su alojamiento. El aventurero recuerda con especial cariño a una abuela rusa siberiana que \"se hizo famosa\" en sus redes sociales. Tras encontrarlo acampando, la mujer le visitó hasta tres veces para llevarle t",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/sergi-unanue-periodista-viajes-recorrer-rusia-gente-pie-no-ver-actua-gobierno-son-gente-hospitalaria-dormi-casas-familias-me-acogieron-20261203_3488061.html",
+   "fuente": "COPE",
+   "fecha": 1796326256.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796327202.0219355,
+   "mensaje": 250
+  },
+  "15273a83f324": {
+   "id": "15273a83f324",
+   "titulo": "El Supremo acepta la renuncia del Gobierno al almacén centralizado de residuos radiactivos",
+   "resumen": "El Tribunal Supremo ha avalado el séptimo Plan General de Residuos Radiactivos y el abandono del proyecto de construcción del Almacén Temporal Centralizado (ATC) de Villar […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/supremo-renuncia-gobierno-residuos-radiactivos/",
+   "fuente": "The Objective",
+   "fecha": 1796326952.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796327203.1768844,
+   "mensaje": 251
+  },
+  "d70f7fb41ce9": {
+   "id": "d70f7fb41ce9",
+   "titulo": "El mapa del lujo inmobiliario: Madrid copa los barrios más cotizados de España",
+   "resumen": "Los compradores con mayor poder adquisitivo buscan casa en estas zonas, con precios que superan los 8.600 euros por metro cuadrado en Nueva España.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-03/el-mapa-del-lujo-inmobiliario-madrid-copa-los-barrios-mas-cotizados-de-espana-7501511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796326745.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796327204.3672504,
+   "mensaje": 252
   }
  },
  "esperando_edicion": {},
@@ -3875,5 +3919,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796326267.1070817
+ "ultima_busqueda": 1796327205.5002751
 }
