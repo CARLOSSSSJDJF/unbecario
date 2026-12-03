@@ -2832,12 +2832,17 @@
    "fecha": 1796315810.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796316401.4082382,
    "descripcion": "Isabel Díaz Ayuso ha anunciado que presentará su candidatura para renovar su cargo como presidenta del Partido Popular de Madrid en el próximo congreso autonómico. El cónclave se celebrará los días 22, 23 y 24 de enero y tendrá la vida como su idea central. Por el momento, no se ha confirmado si concurrirán otras candidaturas alternativas frente a la actual líder regional.",
    "resumen_ia": true,
    "mensaje": 170,
-   "aprobada": 1796316507.2473993
+   "aprobada": 1796316507.2473993,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796316526.8810856
   },
   "337a87540fd7": {
    "id": "337a87540fd7",
@@ -2878,17 +2883,24 @@
    "fecha": 1796316080.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796316432.3014147,
    "descripcion": "El juzgado de instrucción ha ordenado el ingreso en prisión provisional, comunicada y sin fianza, para el jefe de la Policía Local de Mijas y otros dos detenidos en una operación de la Guardia Civil. Los otros dos arrestados han quedado en libertad provisional con medidas cautelares como la retirada del pasaporte y comparecencias periódicas. La investigación judicial se centra en supuestos delitos de pertenencia a organización criminal, cohecho, prevaricación y tráfico de influencias en los procesos selectivos de personal de la policía municipal y el servicio de grúa. Paralelamente, el consistorio ha comenzado los trámites para destituir al mando policial y ha anunciado la creación de una comisión de investigación sobre los procesos de empleo público desde 2017.",
    "resumen_ia": true,
    "mensaje": 173,
-   "aprobada": 1796316507.9142723
+   "aprobada": 1796316507.9142723,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796316544.8164763
   }
  },
  "esperando_edicion": {},
  "ultimo_update": 763110686,
  "publicadas": [
+  "64236bd7178f",
+  "87b094917a6f",
   "855d938ecf21",
   "a4ea86feeb89",
   "25205ccd5629",
