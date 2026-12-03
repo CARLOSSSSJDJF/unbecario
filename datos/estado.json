@@ -841,7 +841,20 @@
   "979f5a0531c2": 1796317279.680887,
   "b84892f77043": 1796317279.6817808,
   "17a01a26920a": 1796317279.682576,
-  "81d943c15fcf": 1796317279.6834934
+  "81d943c15fcf": 1796317279.6834934,
+  "39140e689a10": 1796318191.1121256,
+  "6b339baa3058": 1796318191.1303644,
+  "a3c2a0573b74": 1796318191.132113,
+  "9fecd6e4c8fa": 1796318191.1335707,
+  "1a4d4e1b27ee": 1796318191.1360784,
+  "69693ee69b67": 1796318191.2724106,
+  "3f8e4d593d4c": 1796318191.2725046,
+  "8a80025777ff": 1796318191.2735186,
+  "f3744a61dcf5": 1796318191.9088423,
+  "eb3b9fe057a6": 1796318191.9090776,
+  "7a8c614cc5c5": 1796318191.9096863,
+  "896b1d01a8c2": 1796318192.3140786,
+  "55524c2b5386": 1796318192.5840523
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3046,6 +3059,126 @@
    },
    "intentos": 1,
    "publicada": 1796317611.6605399
+  },
+  "39140e689a10": {
+   "id": "39140e689a10",
+   "titulo": "Camarsa presenta su campaña de Navidad con una selección especial de carnes y lotes para las celebraciones familiares",
+   "resumen": "La llegada de la Navidad trae consigo el reto de organizar los menús para las celebraciones familiares. Con el objetivo de simplificar esta tarea y evitar que el presupuesto se dispare, Carnicerías Camarsa ha diseñado una solución práctica. En una entrevista con Cristina Jimeno en COPE Cantabria', el jefe de producción de la empresa, Pedro Díaz Lavín, ha detallado las propuestas para estas fiestas. Díaz explica que la iniciativa surge tras escuchar las necesidades de los clientes. \"Hemos querido ponerlo un poco más fácil. Escuchando a la gente que viene y que muchas veces no sabe qué poner, qué preparar y quieren que les aconsejemos, pues hemos preparado dos lotes muy completos con dos protagonistas que siempre están en estas fechas, uno con solomillo y otra con lechazo\", ha señalado el responsable de producción. El primero de los paquetes es el 'lote de solomillo', que tiene un precio de 65,90 euros (IVA incluido). Este menú incluye cuatro medallones de solomillo limpio de 180 gramos, un sobre de jamón ibérico de 100 gramos, una cuña de queso curado de 250 gramos, un sobre de chorizo de 100 gramos, un block de pato de 200 gramos y unos piquitos de pan de regalo. La segunda opción es el 'lote de lechazo', pensado para entre seis y ocho personas, con un coste de 129,90 euros, IVA incluido. Este lote contiene los mismos entrantes que el de solomillo, pero sustituye la carne por medio lechazo limpio de aproximadamente 3,5 kilos, que preparan cortado al gusto del cliente. La prin",
+   "enlace": "https://www.cope.es/emisoras/cantabria/cantabria-provincia/santander/noticias/camarsa-presenta-campana-navidad-seleccion-especial-carnes-lotes-celebraciones-familiares-20261203_3486952.html",
+   "fuente": "COPE",
+   "fecha": 1796317836.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796318193.2643332,
+   "descripcion": "Carnicerías Camarsa ha presentado su campaña de Navidad con dos menús cerrados para facilitar la organización de las comidas y ajustar el presupuesto familiar. El primer paquete está protagonizado por el solomillo y cuesta 65,90 euros, mientras que la segunda opción incluye medio lechazo para entre seis y ocho personas por 129,90 euros. Ambos lotes incorporan diversos entrantes y se pueden complementar con otros productos adicionales bajo demanda. Los encargos se pueden tramitar de forma anticipada mediante su web, teléfono, WhatsApp o en sus establecimientos físicos.",
+   "resumen_ia": true,
+   "mensaje": 196
+  },
+  "6b339baa3058": {
+   "id": "6b339baa3058",
+   "titulo": "José María Camarero, economista: \"Desde 2008, la presencia de cajeros en los pueblos se ha reducido un 40%. Hay que garantizar que todos tengan acceso al dinero en efectivo, vivan donde vivan\"",
+   "resumen": "El pago con tarjeta, móvil o incluso con el reloj se ha convertido en un gesto cotidiano para la mayoría de los españoles, consolidándose como el método preferido por su comodidad. Esta tendencia ha provocado que el uso de billetes y monedas haya caído 12 puntos en los últimos 5 años, un cambio acelerado desde la pandemia de COVID. Sin embargo, esta comodidad convive con una fuerte defensa del dinero físico. A pesar de la creciente digitalización, un estudio de GAT 3 revela una realidad paradójica: casi nueve de cada diez españoles ven necesario mejorar el acceso al dinero en efectivo y un abrumador 97% considera que su uso debe ser garantizado. Esta preocupación se ha visto acentuada desde el gran apagón de 2025, que dejó a muchos ciudadanos sin posibilidad de realizar pagos. En el programa 'La Tarde', la comunicadora Pilar Cisneros ha conversado con el experto en economía de bolsillo, José María Camarero, sobre esta dualidad. El propio Camarero ha reconocido que, aunque no suele llevar efectivo, es un “error” del que se ha dado cuenta en varias ocasiones, como durante una visita a su pueblo, Talabán (Cáceres), donde se vio en la necesidad de pedir dinero prestado al no poder pagar con tarjeta. “Hay que tener algo de dinero siempre encima, porque no podemos fiarlo todo. Es como cuando hablamos de inversiones, hay que diversificar, pues con el dinero también”, ha afirmado. Según el economista, aunque el pago con tarjeta ha aumentado mucho, “el pago en efectivo sigue siendo el",
+   "enlace": "https://www.cope.es/programas/la-tarde/economia-de-bolsillo-en-la-tarde/noticias/jose-maria-camarero-economista-2008-presencia-cajeros-pueblos-reducido-40-hay-garantizar-todos-tengan-acceso-dinero-efectivo-vivan-vivan-20261203_3487994.html",
+   "fuente": "COPE",
+   "fecha": 1796317712.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796318195.4138126,
+   "descripcion": "El uso de billetes y monedas ha bajado en España durante los últimos cinco años, aunque el pago en efectivo sigue siendo el método predominante en la economía nacional. La mayoría de los ciudadanos considera necesario garantizar el acceso al dinero físico, una preocupación acentuada por la reducción del cuarenta por ciento de los cajeros en las zonas rurales desde el año 2008. Ante esta situación, se están implantando soluciones como los ofibuses para asegurar la disponibilidad de efectivo en los municipios pequeños. La normativa vigente en el país establece un límite máximo de mil euros por operación para los pagos comerciales realizados con dinero físico.",
+   "resumen_ia": true,
+   "mensaje": 197
+  },
+  "a3c2a0573b74": {
+   "id": "a3c2a0573b74",
+   "titulo": "Motor Rocío, la emotiva misa en Almonte que pone nombre a las víctimas de la carretera",
+   "resumen": "La localidad de Almonte acoge la 37ª edición de Motor Rocío, una iniciativa que nació en el año 1990 para honrar la memoria de un compañero motorista fallecido en una carretera de Valverde. El evento consiste en una misa celebrada en la ermita de Rocío, un lugar emblemático para rendir homenaje a todas las víctimas de accidentes de tráfico. El homenaje se distingue por su enfoque humano, ya que se nombra a cada una de las víctimas para evitar que se conviertan en meras cifras. Uno de los organizadores, Manolo, explica que de esta forma se busca \"conocerla a través de su nombre, cuando se nombra aquí delante de la virgen\", en un intento por humanizar las frías estadísticas de tráfico y dar consuelo a sus familiares. Con el paso de los años, Motor Rocío se ha convertido en una cita ineludible que congrega a cientos de personas de toda España. Según la organización, en la edición anterior incluso se registró la presencia de asistentes procedentes de otros puntos de Europa, lo que demuestra el creciente alcance del memorial. Como anécdota que refleja el espíritu del encuentro, Manolo recuerda la historia de Fernando, un sacerdote portugués con un cáncer terminal que se ofreció a oficiar la misa tras ver una petición en Facebook. \"Apareció él y nos dio la misa\", relata, destacando el gesto como una \"lamentable casualidad\" que llenó de significado el acto. El organizador lamenta que, a diferencia de otras estadísticas de seguridad que mejoran, las cifras de siniestralidad de los mo",
+   "enlace": "https://www.cope.es/emisoras/andalucia/huelva-provincia/huelva/noticias/motor-rocio-emotiva-misa-almonte-pone-nombre-victimas-carretera-20261203_3487993.html",
+   "fuente": "COPE",
+   "fecha": 1796317565.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796318205.1931026,
+   "descripcion": "La localidad onubense de Almonte celebra la trigésimo séptima edición de Motor Rocío, un encuentro anual que incluye una misa en la ermita para recordar a las víctimas de accidentes de tráfico. La iniciativa nació en 1990 tras el fallecimiento de un motorista y busca humanizar las estadísticas leyendo el nombre de cada fallecido para ofrecer consuelo a sus allegados. Los organizadores señalan que la siniestralidad de los motoristas se mantiene o aumenta, advirtiendo que este colectivo concentra más del cuarto de los fallecidos en carretera a pesar de representar una pequeña parte del parque móvil.",
+   "resumen_ia": true,
+   "mensaje": 198
+  },
+  "69693ee69b67": {
+   "id": "69693ee69b67",
+   "titulo": "Encuesta | ¿Teme que la IA acabe vulnerando los actuales sistemas de seguridad digital?",
+   "resumen": "La inteligencia artificial ha abierto un nuevo frente de preocupación: la seguridad digital. Ocho de las grandes tecnológicas mundiales —Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI […]",
+   "enlace": "https://theobjective.com/tecnologia/2026-12-03/encuesta-ia-seguridad/",
+   "fuente": "The Objective",
+   "fecha": 1796318111.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796318211.992631,
+   "descripcion": "Ocho grandes empresas tecnológicas han pedido actualizar los sistemas de cifrado actuales para proteger las comunicaciones, los datos y las transacciones financieras. El objetivo de esta renovación es hacer frente a los riesgos de seguridad derivados de los avances en inteligencia artificial y computación cuántica. Esta advertencia ha provocado una fuerte caída del bitcoin, que ha perdido más del diez por ciento de su valor en los mercados. Por su parte, las autoridades de Estados Unidos han señalado que actualmente no existe una amenaza generalizada e inmediata.",
+   "resumen_ia": true,
+   "mensaje": 199
+  },
+  "8a80025777ff": {
+   "id": "8a80025777ff",
+   "titulo": "Trump pide que Huang siga al frente de Nvidia si la investigación no halla «nada importante»",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha opinado este jueves que el consejero delegado de Nvidia, Jensen Huang, debe someterse a una investigación rigurosa por […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-03/trump-huang-nvidia-investigacion/",
+   "fuente": "The Objective",
+   "fecha": 1796317398.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796318219.2990198,
+   "descripcion": "El presidente estadounidense, Donald Trump, ha señalado que el consejero delegado de Nvidia, Jensen Huang, debe continuar dirigiendo la empresa si una investigación del Congreso no halla irregularidades relevantes. Huang comparece actualmente ante el Senado debido a una pesquisa relacionada con el presunto desvío de semiconductores a China y una vinculación con una supuesta espía de ese país. Trump ha calificado al directivo como una figura incomparable en el sector y ha advertido sobre la inestabilidad que ha sufrido el mercado durante su ausencia.",
+   "resumen_ia": true,
+   "mensaje": 200
+  },
+  "f3744a61dcf5": {
+   "id": "f3744a61dcf5",
+   "titulo": "Choque entre Vox y Garamendi por la contratación de inmigrantes: \"Mano de obra barata\"",
+   "resumen": "La CEOE defiende una inmigración \"legal\" y \"ordenada\", y Vox sostiene que abarata la mano de obra y estanca los sueldos.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-03/garamendi-defiende-una-inmigracion-legal-y-ordenada-tras-las-criticas-de-vox-7501673/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796317426.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796318228.9479983,
+   "descripcion": "Se ha registrado un enfrentamiento dialéctico entre la Confederación Española de Organizaciones Empresariales y Vox a raíz de unas declaraciones sobre la contratación de trabajadores extranjeros. El presidente de la patronal defendió que el país necesita incorporaciones foráneas y apostó por un modelo legal y ordenado para favorecer el crecimiento. Por su parte, la formación política criticó esta postura al considerar que este flujo estanca los sueldos y encarece los alquileres.",
+   "resumen_ia": true,
+   "mensaje": 201
+  },
+  "eb3b9fe057a6": {
+   "id": "eb3b9fe057a6",
+   "titulo": "Matute desmonta el relato de la oposición tras conocerse los resultados en listas de espera: \"La realidad es tozuda\"",
+   "resumen": "La consejera de Sanidad del Ejecutivo autonómico ha apremiado a la oposición a hacer un \"acto de contrición\" por manipular los datos.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-03/matute-desmonta-el-relato-de-la-oposicion-tras-conocerse-los-resultados-en-listas-de-espera-la-realidad-es-tozuda-7501667/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796317718.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796318235.840227,
+   "descripcion": "La consejera de Sanidad de la Comunidad de Madrid, Fátima Matute, ha valorado los datos del Ministerio de Sanidad sobre las listas de espera en la región. Ha señalado que Madrid lidera los menores tiempos de espera para operaciones y consultas externas en comparación con la media nacional. Asimismo, ha instado a la oposición a realizar una evaluación y dejar de descontextualizar las cifras sobre el total de pacientes en espera.",
+   "resumen_ia": true,
+   "mensaje": 202
+  },
+  "55524c2b5386": {
+   "id": "55524c2b5386",
+   "titulo": "Inhabilitada la directora de la escuela infantil de Bernuy de Porreros (Segovia) que fue denunciada por malos tratos a los niños",
+   "resumen": "Doce familias han denunciado en el Ayuntamiento -y seis de ellas también a la Guardia Civil- malos tratos, agresiones verbales y físicas y comportamientos vejatorios a los menores Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/03/6b119f6efc6c83c4748b45be.html",
+   "fuente": "El Mundo",
+   "fecha": 1796317811.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796318242.5219615,
+   "descripcion": "El Ayuntamiento de Bernuy de Porreros ha suspendido temporalmente de funciones a la directora de la escuela infantil municipal tras las denuncias presentadas por doce familias. La medida administrativa, dictada por un plazo máximo de seis meses, coincide con la baja laboral de la afectada. Las familias acusan a la responsable de malos tratos físicos y verbales, además de conductas vejatorias hacia los menores. Mientras la Guardia Civil mantiene abierta la investigación, el Consistorio ha asegurado que el centro continúa funcionando con normalidad.",
+   "resumen_ia": true,
+   "mensaje": 203
   }
  },
  "esperando_edicion": {},
@@ -3104,7 +3237,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 109
+  "peticiones": 117
  },
- "ultima_busqueda": 1796317364.1862473
+ "ultima_busqueda": 1796318257.109801
 }
