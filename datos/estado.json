@@ -874,7 +874,10 @@
   "82932c527d24": 1796320118.0490563,
   "2d35e2a2b216": 1796320118.0503101,
   "cb04ce879d1e": 1796320118.050993,
-  "58cfaee628e4": 1796320118.0521395
+  "58cfaee628e4": 1796320118.0521395,
+  "0a9275d1847a": 1796320956.5447302,
+  "d7e4d24411f6": 1796320956.5480845,
+  "c42dd570797a": 1796320956.54898
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3384,6 +3387,19 @@
    "estado": "pendiente",
    "creada": 1796320124.1477146,
    "mensaje": 219
+  },
+  "0a9275d1847a": {
+   "id": "0a9275d1847a",
+   "titulo": "La Justicia europea rechaza intervenir en la revisión de las condenas del caso ERE",
+   "resumen": "El Tribunal de Justicia de la Unión Europea (TJUE) ha declarado «manifiestamente inadmisible» la cuestión prejudicial que le planteó la Audiencia de Sevilla como paso previo […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/justicia-europea-rechaza-caso-ere/",
+   "fuente": "The Objective",
+   "fecha": 1796320799.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796320958.771214,
+   "mensaje": 221
   }
  },
  "esperando_edicion": {},
@@ -3450,5 +3466,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796320124.9767299
+ "ultima_busqueda": 1796320959.6972198
 }
