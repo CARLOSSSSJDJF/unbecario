@@ -2602,12 +2602,17 @@
    "fecha": 1796313671.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796313710.365061,
    "descripcion": "El consejero delegado de Nvidia, Jensen Huang, ha admitido ante el Comité de Banca del Senado de Estados Unidos que se están introduciendo semiconductores avanzados de la compañía en China de forma irregular. Esta declaración se ha producido este jueves durante una comparecencia bajo juramento que ha generado gran expectación. El caso está vinculado a la relación del directivo con una ejecutiva de una empresa de Singapur y al desvío de estos componentes tecnológicos a territorio chino a través de terceros países.",
    "resumen_ia": true,
    "mensaje": 147,
-   "aprobada": 1796313987.2717025
+   "aprobada": 1796313987.2717025,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796314140.770292
   },
   "c3b927b8b4c3": {
    "id": "c3b927b8b4c3",
@@ -2643,6 +2648,7 @@
  "esperando_edicion": {},
  "ultimo_update": 763110681,
  "publicadas": [
+  "25205ccd5629",
   "e00173293965",
   "d7fea0adbf38",
   "aa29c38cd60c",
