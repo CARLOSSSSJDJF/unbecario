@@ -891,7 +891,12 @@
   "1114fb420913": 1796322683.6988723,
   "daa558110bdf": 1796322683.9395025,
   "5757acb43776": 1796322683.9401844,
-  "665bf9fee02c": 1796322684.1011937
+  "665bf9fee02c": 1796322684.1011937,
+  "0d9ceb2f98e2": 1796323592.8404307,
+  "999340edfbde": 1796323592.845461,
+  "8e3914beeb34": 1796323592.958741,
+  "8ad89e0cead6": 1796323593.5296106,
+  "a3ab54232d84": 1796323593.530725
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3544,6 +3549,45 @@
    "estado": "pendiente",
    "creada": 1796322689.603044,
    "mensaje": 231
+  },
+  "0d9ceb2f98e2": {
+   "id": "0d9ceb2f98e2",
+   "titulo": "¿Podría complicar el informe de la UCO el futuro judicial de Pedro Sánchez?",
+   "resumen": "La Fiscalía Anticorrupción ha pedido al juez Santiago Pedraz que llame a declarar al exsecretario de Organización del PSOE Santos Cerdán, a la exmilitante socialista Leire Díez y al empresario Javier Pérez Dolset antes de valorar si debe imputarse al presidente del Gobierno en funciones, Pedro Sánchez, ante los \"indicios\" de su \"papel relevante y de responsabilidad\" en el caso Leire, como ha apuntado un informe de la UCO de la Guardia Civil. En su escrito, de cuatro folios, las fiscales del caso consideran que primero \"resulta necesario agotar la instrucción en todo aquello que no causase indefensión al aforado (Pedro Sánchez)\" y \"avanzar en la práctica de distintas diligencias de instrucción que permitan resolver el curso que deba darse a las actuaciones en relación con la persona aforada\". Entre ellas cita la toma de declaración a los investigados, cuyas conductas, según el informe de la UCO, \"se encontrarían íntimamente vinculadas\" en los hechos que se atribuyen también al presidente del Gobierno en funciones \"y que todavía no han sido oídas en esta causa\". Por todo ello, entiende esencial la práctica de estas diligencias antes de decidir si procede, o no, elevar una exposición razonada al Tribunal Supremo y, en consecuencia, \"para llegar a determinar, en su caso, que hay indicios de responsabilidad criminal contra algún aforado, agotando previamente la investigación en todo lo que fuere posible, sin dirigir el procedimiento contra este\". Recuerdan las fiscales que, según ",
+   "enlace": "https://www.cope.es/trecetv/programas/el-cascabel/noticias/complicar-informe-uco-futuro-judicial-pedro-sanchez-20261203_3488044.html",
+   "fuente": "COPE",
+   "fecha": 1796323162.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796323594.461276,
+   "mensaje": 232
+  },
+  "999340edfbde": {
+   "id": "999340edfbde",
+   "titulo": "El COI estudia incorporar el fútbol sala en los Juegos Olímpicos de Brisbane 2032",
+   "resumen": "El Comité Olímpico Internacional ha dado un paso al frente para poder incorporar el fútbol sala en los Juegos Olímpicos de Brisbane (Australia) en 2032. Cabe recordar que el fútbol sala sí ha formado parte de los JJ. OO. de la Juventud en recientes ediciones, y que se trata de una reivindicación que viene de lejos. El COI ha comunicado su intención a todos los miembros del Comité de Fútbol Sala de la FIFA, tal como ha confirmado este jueves la Federación Española de Fútbol. La decisión final sobre las disciplinas olímpicas que formarán parte de la cita olímpica se tomará durante la 147.ª Sesión del COI, que tendrá lugar en abril de 2027 en Punta Cana (República Dominicana).",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/coi-estudia-incorporar-futbol-sala-juegos-olimpicos-brisbane-2032-20261203_3488042.html",
+   "fuente": "COPE",
+   "fecha": 1796322816.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796323595.2417297,
+   "mensaje": 233
+  },
+  "a3ab54232d84": {
+   "id": "a3ab54232d84",
+   "titulo": "Anthony Ellis, el corredor de 25 años que ha fallecido tras desplomarse en el maratón de Filadelfia",
+   "resumen": "Anthony Ellis murió dos días después de completar su primer maratón tras sufrir una rabdomiólisis que le provocó un episodio cardíaco.",
+   "enlace": "https://www.libertaddigital.com/deportes/futbol/2026-12-03/anthony-ellis-el-corredor-de-25-anos-que-ha-fallecido-tras-desplomarse-en-el-maraton-de-filadelfia-7501732/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796322667.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796323596.0118625,
+   "mensaje": 234
   }
  },
  "esperando_edicion": {},
@@ -3610,5 +3654,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796322690.8777447
+ "ultima_busqueda": 1796323596.731596
 }
