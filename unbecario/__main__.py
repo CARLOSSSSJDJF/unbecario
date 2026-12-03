@@ -88,7 +88,7 @@ def probar_ia():
     """Pide a la IA el resumen de un texto de ejemplo y enseña lo que responde."""
     from . import ia
     if not ia.disponible():
-        print("FALTA  GITHUB_TOKEN (o IA_ACTIVA = False)")
+        print("FALTA  el secreto GEMINI_API_KEY (o IA_ACTIVA = False)")
         return 1
     mensajes = [{"role": "system", "content": "Resume en una frase, en español."},
                 {"role": "user", "content": "El Consejo de Ministros ha aprobado hoy la subida del salario "

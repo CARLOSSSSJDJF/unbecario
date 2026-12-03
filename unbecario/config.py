@@ -144,10 +144,10 @@ BOE_PALABRAS = [
 BOE_SECCIONES = ["1", "2A"]
 
 # --- Resumen con IA ----------------------------------------------------------
-# Gratis con GitHub Models (usa la llave que GitHub da a cada pasada, no hay que configurar nada).
-# El límite gratuito es de unas 150 peticiones al día; nos quedamos por debajo.
+# Gratis con Gemini (Google AI Studio). Necesita el secreto GEMINI_API_KEY en GitHub;
+# sin él, se usa el resumen del RSS como siempre. El límite gratuito es por día: nos quedamos por debajo.
 IA_ACTIVA = True
-IA_MODELO = "openai/gpt-4o-mini"
+IA_MODELOS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 IA_MAX_DIA = 120
 
 # --- Publicación --------------------------------------------------------------

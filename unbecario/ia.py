@@ -1,4 +1,4 @@
-"""Resumen automático de cada noticia con IA (GitHub Models: gratis, con límite diario).
+"""Resumen automático de cada noticia con IA (Gemini de Google: gratis, con límite diario).
 
 Lee el texto de la noticia en la web del medio (si se deja) y pide a la IA un resumen
 neutro, con sus propias palabras. Si algo falla, se usa el resumen del RSS como antes.
@@ -14,7 +14,7 @@ import urllib.request
 
 from . import config, red
 
-URL = "https://models.github.ai/inference/chat/completions"
+URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 PARRAFOS = re.compile(r"<p\b[^>]*>(.*?)</p>", re.S | re.I)
 ETIQUETAS = re.compile(r"<[^>]+>")
 NAVEGADOR = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -33,7 +33,7 @@ INSTRUCCIONES = (
 
 
 def _token():
-    return os.environ.get("GITHUB_TOKEN", "").strip() or None
+    return os.environ.get("GEMINI_API_KEY", "").strip() or None
 
 
 def disponible():
@@ -57,12 +57,8 @@ def texto_de_la_web(url, maximo=7000):
     return "\n".join(parrafos)[:maximo]
 
 
-# Dos puertas a los mismos modelos gratuitos de GitHub: si la primera no responde bien, la segunda.
-PUERTAS = [
-    (URL, config.IA_MODELO, {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}),
-    ("https://models.inference.ai.azure.com/chat/completions", config.IA_MODELO.split("/")[-1],
-     {"Accept": "application/json"}),
-]
+# Modelo principal y uno de reserva por si el primero está saturado o cambia de nombre.
+PUERTAS = [(URL, modelo, {"Accept": "application/json"}) for modelo in config.IA_MODELOS]
 
 
 class _SinRedireccion(urllib.request.HTTPRedirectHandler):
