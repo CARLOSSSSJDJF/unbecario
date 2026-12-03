@@ -2254,12 +2254,17 @@
    "fecha": 1796311476.0,
    "seccion_defecto": "politica",
    "seccion": "historias",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796311729.2143168,
    "descripcion": "La ciudad de A Coruña ha inaugurado la decimosexta edición de la feria solidaria Expoconvento en la calle Federico Tapia. El evento ofrece una amplia variedad de dulces artesanales elaborados por cerca de cincuenta conventos de todo el país. Esta iniciativa de carácter benéfico tiene como objetivo principal recaudar fondos para apoyar a las comunidades religiosas. Los asistentes pueden adquirir productos como turrones, polvorones y pastas hasta el próximo ocho de diciembre.",
    "resumen_ia": true,
    "mensaje": 120,
-   "aprobada": 1796311867.869654
+   "aprobada": 1796311867.869654,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311903.636079
   },
   "627077490c95": {
    "id": "627077490c95",
@@ -2285,12 +2290,17 @@
    "fecha": 1796311273.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796311776.0172408,
    "descripcion": "El Consejo de Gobierno del Banco de España ha aprobado los nombramientos de Alfonso Cárcamo como nuevo secretario general, Lucía Arranz como directora general adjunta de la Secretaría General y Elena Grande como directora general adjunta del Dato. Estas designaciones, ratificadas tras un proceso de selección basado en convocatorias de expresión de interés y asesorado por paneles de expertos, surtirán efecto a partir del 11 de enero de 2027. Los nuevos cargos sustituyen a los anteriores responsables en sus puestos y responden a la renovación de estas áreas estratégicas de la institución.",
    "resumen_ia": true,
    "mensaje": 122,
-   "aprobada": 1796311868.458842
+   "aprobada": 1796311868.458842,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311930.367799
   },
   "c6421fa4ea27": {
    "id": "c6421fa4ea27",
@@ -2301,12 +2311,17 @@
    "fecha": 1796311237.0,
    "seccion_defecto": "politica",
    "seccion": "europa",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796311778.3625963,
    "descripcion": "El consejo de administración del Operador Nacional del Sistema Energético del Reino Unido ha aceptado la dimisión de su consejero delegado, Fintan Slye. La marcha se produce tras una investigación externa que detectó deficiencias de gobernanza y control, aunque descartó un encubrimiento en la estabilización de la red. Kayte O’Neill asumirá el cargo de forma interina mientras se busca un sustituto permanente. El ministro de Energía ha señalado que esta salida debe servir como punto de inflexión para aplicar las reformas culturales necesarias en la entidad.",
    "resumen_ia": true,
    "mensaje": 123,
-   "aprobada": 1796311868.9844017
+   "aprobada": 1796311868.9844017,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311961.812004
   },
   "7bca71450770": {
    "id": "7bca71450770",
@@ -2317,12 +2332,17 @@
    "fecha": 1796311177.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796311791.9041107,
    "descripcion": "El dirigente de Vox, Santiago Abascal, ha respondido en redes sociales a la opositora venezolana María Corina Machado tras la felicitación de esta por los resultados electorales del partido. Abascal ha agradecido el apoyo y ha asegurado que España respaldará una transición y unos comicios libres en Venezuela. Por su parte, Machado ha señalado en una entrevista reciente que se encuentra vigilada en Caracas y ha considerado factible la celebración de elecciones en su país para el próximo mes de julio.",
    "resumen_ia": true,
    "mensaje": 124,
-   "aprobada": 1796311869.5164585
+   "aprobada": 1796311869.5164585,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796311986.6711583
   },
   "c607a9268a4e": {
    "id": "c607a9268a4e",
@@ -2333,12 +2353,17 @@
    "fecha": 1796311212.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796311793.5863025,
    "descripcion": "La información difundida por Libertad Digital aborda la evolución del presupuesto del Centro de Investigaciones Sociológicas durante la gestión de Tezanos. El texto muestra datos y estadísticas sobre la asignación de recursos económicos a la institución. No se detallan valoraciones ni conclusiones adicionales en el contenido proporcionado.",
    "resumen_ia": true,
    "mensaje": 125,
-   "aprobada": 1796311870.0924885
+   "aprobada": 1796311870.0924885,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796312024.7438786
   },
   "88a954cffca9": {
    "id": "88a954cffca9",
@@ -2359,6 +2384,11 @@
  "esperando_edicion": {},
  "ultimo_update": 763110675,
  "publicadas": [
+  "c607a9268a4e",
+  "7bca71450770",
+  "c6421fa4ea27",
+  "72904d00f3c4",
+  "88187826ee8b",
   "dd21dda3070b",
   "ddfa6c6e5e80",
   "99019191df2e",
