@@ -3,6 +3,7 @@
     python -m unbecario publicar        publica lo que has aprobado
     python -m unbecario probar-fuentes  comprueba que cada fuente se puede leer
     python -m unbecario probar-instagram  comprueba la clave de Instagram (no publica nada)
+    python -m unbecario probar-carrusel   prepara un carrusel en Instagram SIN publicarlo
     python -m unbecario tarjeta "Titular" seccion   genera una tarjeta de prueba en tarjetas/prueba.jpg
 """
 
@@ -48,6 +49,41 @@ def probar_instagram():
     return 0
 
 
+def probar_carrusel():
+    """Prepara un carrusel real en Instagram con dos tarjetas ya subidas, pero NO lo publica
+    (no llama a media_publish). El borrador caduca solo en 24 h."""
+    import os
+    from . import redes
+    if not (config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID):
+        print("FALTA  INSTAGRAM_TOKEN o INSTAGRAM_USER_ID")
+        return 1
+    carpeta = tarjetas.CARPETA
+    titular = sorted((f for f in os.listdir(carpeta) if f.endswith(".jpg") and not f.startswith("siguenos-")),
+                     key=lambda f: os.path.getmtime(os.path.join(carpeta, f)))[-1]
+    siguenos = sorted(f for f in os.listdir(carpeta) if f.startswith("siguenos-"))[0]
+    urls = [redes.url_publica(titular), redes.url_publica(siguenos)]
+    base = config.API_INSTAGRAM
+    try:
+        hijos = []
+        for url in urls:
+            print(f"...    preparando {url.rsplit('/', 1)[-1]}")
+            hijo = redes._crear(base, {"image_url": url, "is_carousel_item": "true"})
+            redes._esperar_contenedor(base, hijo, config.INSTAGRAM_TOKEN)
+            hijos.append(hijo)
+        print(f"OK     {len(hijos)} diapositivas aceptadas por Instagram")
+        padre = redes._crear(base, {"media_type": "CAROUSEL", "children": ",".join(hijos),
+                                    "caption": "Prueba de UnBecario (no se publica)"})
+        redes._esperar_contenedor(base, padre, config.INSTAGRAM_TOKEN)
+        _, info = red.get_json(f"{base}/{padre}", {"fields": "status_code",
+                                                    "access_token": config.INSTAGRAM_TOKEN})
+        print(f"OK     carrusel preparado y listo para publicar (estado: {info.get('status_code')}). "
+              "NO se ha publicado.")
+        return 0
+    except (redes.ErrorPublicar, red.ErrorRed) as e:
+        print(f"FALLA  {e}")
+        return 1
+
+
 def main(args):
     if not args:
         print(__doc__)
@@ -61,6 +97,8 @@ def main(args):
         return probar_fuentes()
     elif orden == "probar-instagram":
         return probar_instagram()
+    elif orden == "probar-carrusel":
+        return probar_carrusel()
     elif orden == "tarjeta":
         titulo = args[1] if len(args) > 1 else "Titular de prueba para ver la tarjeta"
         seccion = args[2] if len(args) > 2 else "politica"
