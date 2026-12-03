@@ -4132,9 +4132,10 @@
    "fecha": 1796329288.0,
    "seccion_defecto": "politica",
    "seccion": "economia",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796329876.4286768,
-   "mensaje": 280
+   "mensaje": 280,
+   "aprobada": 1796330905.3733432
   },
   "ed2a8e6eb59d": {
    "id": "ed2a8e6eb59d",
@@ -4145,9 +4146,10 @@
    "fecha": 1796329573.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796329877.2695322,
-   "mensaje": 281
+   "mensaje": 281,
+   "aprobada": 1796330905.9502428
   },
   "ad23d228509d": {
    "id": "ad23d228509d",
@@ -4184,9 +4186,10 @@
    "fecha": 1796330757.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796330796.8808742,
-   "mensaje": 284
+   "mensaje": 284,
+   "aprobada": 1796330906.5603173
   },
   "1a1c16cfe912": {
    "id": "1a1c16cfe912",
@@ -4197,9 +4200,10 @@
    "fecha": 1796330726.0,
    "seccion_defecto": "politica",
    "seccion": "sucesos",
-   "estado": "pendiente",
+   "estado": "aprobada",
    "creada": 1796330798.8089356,
-   "mensaje": 285
+   "mensaje": 285,
+   "aprobada": 1796330907.1477165
   },
   "310bfd88e199": {
    "id": "310bfd88e199",
@@ -4229,7 +4233,7 @@
   }
  },
  "esperando_edicion": {},
- "ultimo_update": 763110713,
+ "ultimo_update": 763110717,
  "publicadas": [
   "07fdfd4a588e",
   "c20ea92278dc",
