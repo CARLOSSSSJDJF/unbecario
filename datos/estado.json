@@ -2186,17 +2186,23 @@
    "fecha": 1796310277.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796310797.9206898,
    "descripcion": "El Frente Amplio ha dirigido críticas contra jueces y fuerzas de seguridad del Estado. El propósito de estas acusaciones es respaldar al Ejecutivo y señalar a Vox por tratar de implantar una situación excepcional en el país.",
    "resumen_ia": true,
    "mensaje": 114,
-   "aprobada": 1796310864.9330804
+   "aprobada": 1796310864.9330804,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796310889.9196005
   }
  },
  "esperando_edicion": {},
  "ultimo_update": 763110667,
  "publicadas": [
+  "41aee990db83",
   "5a54750f2df5",
   "346f907a00fb",
   "b5c12f33690b",
