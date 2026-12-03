@@ -2,7 +2,7 @@ name: UnBecario
 
 on:
   schedule:
-    - cron: "*/15 5-23 * * *"   # cada 15 minutos de 6:00 a 00:00 (hora peninsular en invierno)
+    - cron: "7,22,37,52 5-23 * * *"   # cada 15 minutos de 6:00 a 00:00 (hora peninsular en invierno)
   workflow_dispatch:            # botón "Run workflow" para lanzarlo a mano
 
 permissions:
