@@ -824,10 +824,15 @@
    "fecha": 1796299342.0,
    "seccion_defecto": "politica",
    "seccion": "europa",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796299574.5008483,
    "mensaje": 19,
-   "aprobada": 1796301539.1375217
+   "aprobada": 1796301539.1375217,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796301590.161937
   },
   "b2475115e284": {
    "id": "b2475115e284",
@@ -936,7 +941,9 @@
  },
  "esperando_edicion": {},
  "ultimo_update": 763110642,
- "publicadas": [],
+ "publicadas": [
+  "a68a19440a25"
+ ],
  "fuentes_con_error": {
   "INE": 1796261835.202166
  },
