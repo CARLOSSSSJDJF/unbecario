@@ -877,7 +877,13 @@
   "58cfaee628e4": 1796320118.0521395,
   "0a9275d1847a": 1796320956.5447302,
   "d7e4d24411f6": 1796320956.5480845,
-  "c42dd570797a": 1796320956.54898
+  "c42dd570797a": 1796320956.54898,
+  "af4040bee5ef": 1796321795.8369954,
+  "10ee89c7e7df": 1796321795.8476543,
+  "9a407afd70ed": 1796321795.8530548,
+  "5f2e75c31046": 1796321795.85336,
+  "fb0cc02e212f": 1796321798.5357733,
+  "7994c71b99c6": 1796321800.3011441
  },
  "noticias": {
   "97bc8db7067f": {
@@ -3400,6 +3406,71 @@
    "estado": "pendiente",
    "creada": 1796320958.771214,
    "mensaje": 221
+  },
+  "af4040bee5ef": {
+   "id": "af4040bee5ef",
+   "titulo": "La Región de Murcia roza el lleno turístico en los alojamientos rurales para el puente de diciembre",
+   "resumen": "El sector turístico de la Región de Murcia afronta el puente de diciembre con previsiones muy optimistas. Según la Federación Regional de Empresarios de Hostelería y Turismo (HoyTú), los datos actuales auguran un gran puente para la hostelería y la hotelería murciana. A la espera de las reservas de última hora, los hoteles de la ciudad de Murcia ya registran una ocupación del 75%, mientras que en Cartagena la cifra se sitúa en el 70%. El presidente de la patronal, Bartolomé Vera, ha señalado que “las previsiones de ocupación turística y de actividad en los establecimientos son muy positivas”. Además, confía en que las reservas de última hora “seguro que darán un empujón” a las cifras finales. Las cifras son especialmente destacables en el turismo rural, donde los alojamientos alcanzan ya el 96% de ocupación. Desde HoyTú subrayan que “ese dato demuestra la fortaleza y atractivo de nuestros destinos rurales, tanto para clientes regionales como foráneos”. En lo que respecta a la hostelería, también se espera una importante afluencia de clientes y turistas en bares, restaurantes y cafeterías de la región. Esta actividad tendrá un impacto positivo en los establecimientos en las semanas previas a la Navidad. Desde la patronal destacan la diversidad de la oferta turística regional, que permite disfrutar de propuestas culturales, gastronómicas, urbanas y de naturaleza. Confían en que este puente contribuya a dinamizar la actividad del sector y a cerrar el año con un gran balance. Det",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/noticias/region-murcia-roza-lleno-turistico-alojamientos-rurales-puente-diciembre-20261203_3488037.html",
+   "fuente": "COPE",
+   "fecha": 1796321586.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796321800.9611912,
+   "mensaje": 222
+  },
+  "10ee89c7e7df": {
+   "id": "10ee89c7e7df",
+   "titulo": "Patricia del Pozo ante la Capitalidad Europea de la Cultura para Granada: \"Es un revulsivo de prosperidad y riqueza para Andalucía\"",
+   "resumen": "La ciudad de Granada ha sido elegida Capital Europea de la Cultura para el año 2031, una designación que ha desatado la euforia y que promete transformar no solo el panorama cultural de la ciudad, sino de toda Andalucía. El veredicto, anunciado a las siete de la tarde de este jueves, pone el broche de oro a una intensa carrera en la que la candidatura andaluza ha competido con otras propuestas de gran nivel como las de Cáceres, Las Palmas de Gran Canaria y Oviedo. La noticia ha sido recibida como un hito histórico que abrirá una nueva era de oportunidades, prosperidad y desarrollo. La consejera de Cultura y Patrimonio de la Junta de Andalucía, Patricia del Pozo, ha sido una de las primeras voces en reaccionar, calificando la elección como un “revulsivo cultural importantísimo”. En sus declaraciones, ha destacado que esta victoria situará a Granada y, por extensión, a toda la comunidad autónoma, “en el foco de la cultura a nivel nacional, europeo e internacional” durante los próximos años. Para Del Pozo, la capitalidad no es un fin en sí mismo, sino el comienzo de un camino que se traducirá en “oportunidades, riqueza, prosperidad, visitas a nuestra tierra, movimiento cultural y esplendor”. La consejera ha querido resumir el impacto de esta designación en dos palabras clave que definen el horizonte que ahora se abre. “Yo lo definiría en prosperidad y riqueza para Andalucía”, ha asegurado. Este nombramiento implica una hoja de ruta que se extenderá durante casi una década. Aunqu",
+   "enlace": "https://www.cope.es/emisoras/andalucia/noticias/patricia-pozo-capitalidad-europea-cultura-granada-revulsivo-prosperidad-riqueza-andalucia-20261203_3488027.html",
+   "fuente": "COPE",
+   "fecha": 1796321462.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796321802.1366277,
+   "mensaje": 223
+  },
+  "9a407afd70ed": {
+   "id": "9a407afd70ed",
+   "titulo": "Los sexitanos Hugo y David Tapia imponen su ley en el Máster Nacional de Pádel de Menores",
+   "resumen": "Mérida acogió este año el Máster Nacional de Pádel de Menores, evento que reúne a los jugadores más destacados del ranking nacional en las distintas categorías de formación. En tierras extremeñas, los hermanos almuñequeros Hugo y David Tapia firmaron una actuación sobresaliente y se proclamaron campeones en categoría alevín, después de completar un fin de semana impecable. Los sexitanos arrancaron con pleno de victorias en la fase de liguilla, antes de certificar su pase a la final tras imponerse en semifinales a la pareja formada por el malagueño Jorge García y el madrileño Alejandro Sierra por un contundente marcador de 7-5 y 6-0. En el encuentro decisivo, Hugo y David Tapia volvieron a demostrar su superioridad al derrotar, con claridad en dos sets, al alicantino Tello Buitrón y al madrileño Aitor García (6-1 y 6-3).",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/deportes-motril/noticias/sexitanos-hugo-david-tapia-imponen-ley-master-nacional-padel-menores-20261203_3488036.html",
+   "fuente": "COPE",
+   "fecha": 1796321420.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796321803.3326833,
+   "mensaje": 224
+  },
+  "fb0cc02e212f": {
+   "id": "fb0cc02e212f",
+   "titulo": "El Ibex 35 pierde un 0,29% y pone fin a cinco jornadas consecutivas de subidas",
+   "resumen": "La Bolsa española ha caído este jueves un 0,29 % y ha roto la racha de cinco jornadas al alza, lastrada por el sector bancario después […]",
+   "enlace": "https://theobjective.com/economia/2026-12-03/ibex-35-pierde-fin-cinco-jornadas-consecutivas-subidas/",
+   "fuente": "The Objective",
+   "fecha": 1796321056.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796321804.4439714,
+   "mensaje": 225
+  },
+  "7994c71b99c6": {
+   "id": "7994c71b99c6",
+   "titulo": "Boicot de Orriols al recibimiento a Puigdemont",
+   "resumen": "La líder de Aliança Catalana arremete contra el expresidente de la Generalidad y le acusa de preferir \"a los del 155 y la cal viva\" a su partido.",
+   "enlace": "https://www.libertaddigital.com/cataluna/2026-12-03/boicot-de-orriols-al-recibimiento-a-puigdemont-7501719/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796321189.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796321805.616697,
+   "mensaje": 226
   }
  },
  "esperando_edicion": {},
@@ -3466,5 +3537,5 @@
   "fecha": "2026-12-03",
   "peticiones": 120
  },
- "ultima_busqueda": 1796320959.6972198
+ "ultima_busqueda": 1796321806.6954622
 }
