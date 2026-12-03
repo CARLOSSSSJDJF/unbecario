@@ -5,7 +5,6 @@ on:
 
 permissions:
   contents: read
-  models: read
 
 jobs:
   probar:
@@ -34,15 +33,4 @@ jobs:
         if: always()
         run: python -m unbecario probar-ia
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Diagnóstico IA con curl
-        if: always()
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          curl -sS -i "https://models.github.ai/inference/chat/completions" \
-            -H "Content-Type: application/json" -H "Authorization: Bearer $GITHUB_TOKEN" \
-            -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"Di hola en una palabra"}]}' | head -c 1500
-          echo
-          echo "---- catalogo ----"
-          curl -sS -i "https://models.github.ai/catalog/models" -H "Authorization: Bearer $GITHUB_TOKEN" | head -c 600
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

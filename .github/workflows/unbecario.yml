@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  models: read      # para el resumen con IA (GitHub Models, gratis)
 
 concurrency:
   group: unbecario
@@ -18,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
       TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
