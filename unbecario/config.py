@@ -105,7 +105,7 @@ BOE_PALABRAS = [
 BOE_SECCIONES = ["1", "2A"]
 
 # --- Publicación --------------------------------------------------------------
-API_INSTAGRAM = "https://graph.instagram.com/v26.0"
+API_INSTAGRAM = "https://graph.facebook.com/v25.0"   # con el token del usuario del sistema de Meta Business
 API_THREADS = "https://graph.threads.net/v1.0"
 HASHTAGS = {
     "politica": "#política #España", "economia": "#economía #España", "sucesos": "#sucesos",
