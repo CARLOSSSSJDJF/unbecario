@@ -824,7 +824,13 @@
   "85634e0f8348": 1796315465.9913423,
   "35337f7ccf9b": 1796315466.4254723,
   "784a08a81263": 1796315466.4255931,
-  "0253d402931e": 1796315466.4257977
+  "0253d402931e": 1796315466.4257977,
+  "87b094917a6f": 1796316396.107416,
+  "0b854f8692e6": 1796316396.1124303,
+  "337a87540fd7": 1796316396.1198676,
+  "847111b4db5a": 1796316399.8019583,
+  "64236bd7178f": 1796316399.8022647,
+  "c4507546365b": 1796316400.443166
  },
  "noticias": {
   "97bc8db7067f": {
@@ -2816,6 +2822,66 @@
    "descripcion": "La Unión Europea ha aprobado reducir a 11.000 las plazas de acogida para 2027 en la reserva de solidaridad destinada a demandantes de asilo. Esta cifra se sitúa por debajo del umbral de 30.000 reubicaciones establecido en el Pacto Migratorio. En la práctica, la mayoría de los Estados miembros ha optado por realizar aportaciones financieras en lugar de acoger refugiados, concentrándose el compromiso de asilo casi en su totalidad en Alemania y Francia. El ministro del Interior español, Fernando Grande-Marlaska, se ha mostrado razonablemente satisfecho con el acuerdo adoptado por los Veintisiete.",
    "resumen_ia": true,
    "mensaje": 169
+  },
+  "87b094917a6f": {
+   "id": "87b094917a6f",
+   "titulo": "Ayuso confirma que aspirará a ser reelegida como presidenta del PP de Madrid",
+   "resumen": "La presidenta autonómica y líder del PP de Madrid, Isabel Díaz Ayuso, ha confirmado este jueves que aspirará a la reelección como presidenta del partido en el XXVIII Congreso Autonómico, que se celebrará los días 22, 23 y 24 de enero. \"Anuncio mi intención de volver a presentarme como presidenta del PP de Madrid, en el 18 Congreso regional. Lo hago con ilusión, compromiso y ganas de seguir ofreciendo todo lo que somos y hemos aprendido a esta región libre, moderna y brillante que es Madrid\", ha escrito Díaz Ayuso en una publicación en X. La postulación de Díaz Ayuso se daba prácticamente por hecha y, por el momento, se desconoce si habrá alguna candidatura alternativa en liza en el cónclave popular. Será la primera vez que Isabel Díaz Ayuso acuda a un congreso del PP de Madrid como presidenta del partido. El anterior se celebró en mayo de 2022 y, en él, se proclamó oficialmente a la baronesa como líder de la formación, pocos meses después de que su choque con Pablo Casado, entonces jefe nacional del PP, se saldara con la salida de este. 'La vida' será la \"idea central\" del congreso, pues el PP de Madrid, según afirma en un comunicado, aspira a \"seguir trabajando en todos los aspectos que afectan al día a día de los madrileños\" y defender \"la libertad, la prosperidad, la igualdad de oportunidades y un proyecto político que sitúe a las personas, sus necesidades y sus aspiraciones en el centro de todas las decisiones\". Por su parte, Díaz Ayuso ya ha avanzado en declaraciones pre",
+   "enlace": "https://www.cope.es/emisoras/comunidad-de-madrid/noticias/ayuso-confirma-aspirara-reelegida-presidenta-pp-madrid-20261203_3487978.html",
+   "fuente": "COPE",
+   "fecha": 1796315810.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796316401.4082382,
+   "descripcion": "Isabel Díaz Ayuso ha anunciado que presentará su candidatura para renovar su cargo como presidenta del Partido Popular de Madrid en el próximo congreso autonómico. El cónclave se celebrará los días 22, 23 y 24 de enero y tendrá la vida como su idea central. Por el momento, no se ha confirmado si concurrirán otras candidaturas alternativas frente a la actual líder regional.",
+   "resumen_ia": true,
+   "mensaje": 170
+  },
+  "337a87540fd7": {
+   "id": "337a87540fd7",
+   "titulo": "Gregorio García, propietario de un restaurante en Granada: \"Ser Capital Europea de la Cultura 2031 era fundamental para la hostelería; llevamos 11 años luchando por este reconocimiento\"",
+   "resumen": "La ciudad de Granada ha sido designada Capital Europea de la Cultura para el año 2031. La noticia, anunciada este mediodía por la presidenta del comité de expertos, Tania Blacker, ha desatado la euforia en la ciudad andaluza, que se ha impuesto en la votación final a las otras candidatas: Cáceres, Oviedo y Las Palmas de Gran Canaria. Entre 3.000 y 4.000 personas celebraron el nombramiento en la Plaza del Carmen, culminando así un trabajo de once años. La alcaldesa de Granada, Marifran Carazo, recibió la noticia visiblemente emocionada y aseguró que es un proyecto que ha despertado la unidad y la participación. \"El duende se ha despertado en Granada, el duende de Federico García Lorca. Está activado, estamos más activados que nunca como ciudad, y vamos a seguir trabajando juntos con unidad, que es lo que ha despertado este proyecto, con participación, que es lo que ha aportado, y con mucho potencial\", declaró. Granada se convierte así en la quinta ciudad española en ostentar este título, una de las iniciativas culturales más importantes de la Unión Europea, creada en 1985 por la entonces ministra de cultura griega, Melina Mercouri. Las anteriores capitales españolas fueron Madrid, Santiago de Compostela, Salamanca y San Sebastián en 2016. El nombramiento como Capital Europea de la Cultura puede transformar una ciudad y situarla definitivamente en el mapa. Así lo ha recordado en 'La Tarde' Julián Lanzarote, alcalde de Salamanca cuando esta ciudad fue capital cultural en el año ",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/gregorio-garcia-propietario-restaurante-granada-capital-europea-cultura-2031-fundamental-hosteleria-llevamos-11-anos-luchando-reconocimiento-20261203_3487970.html",
+   "fuente": "COPE",
+   "fecha": 1796315245.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796316419.9914486,
+   "descripcion": "Granada ha sido seleccionada como Capital Europea de la Cultura para el año 2031 tras superar a las candidaturas de Cáceres, Oviedo y Las Palmas de Gran Canaria. El nombramiento se dio a conocer este mediodía por el comité de expertos, lo que generó celebraciones públicas en la Plaza del Carmen. Este reconocimiento supone culminar un proceso de once años de trabajo institucional y social en la localidad andaluza. Los sectores económicos y de hostelería han valorado positivamente la designación por su impacto en la llegada de visitantes e inversiones.",
+   "resumen_ia": true,
+   "mensaje": 171
+  },
+  "847111b4db5a": {
+   "id": "847111b4db5a",
+   "titulo": "Ayuso confirma que se presentará a la reelección para liderar el PP de Madrid",
+   "resumen": "La presidenta autonómica y líder del PP de Madrid, Isabel Díaz Ayuso, ha confirmado este jueves que aspirará a la reelección como presidenta del partido en […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-03/ayuso-presentara-reeleccion-liderar-pp-madrid/",
+   "fuente": "The Objective",
+   "fecha": 1796316319.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796316427.9058602,
+   "descripcion": "Isabel Díaz Ayuso ha anunciado que se presentará a la reelección para continuar al frente del Partido Popular de Madrid. El proceso tendrá lugar durante el decimoctavo congreso regional de la formación, programado del 22 al 24 de enero. La presidenta madrileña prevé modificar la organización interna del partido tras este cónclave.",
+   "resumen_ia": true,
+   "mensaje": 172
+  },
+  "64236bd7178f": {
+   "id": "64236bd7178f",
+   "titulo": "Decretan prisión para el jefe de Policía Local de Mijas (Málaga)",
+   "resumen": "La plaza número 1 de la Sección de Instrucción del Tribunal de Instancia de Fuengirola (Málaga) ha decretado este jueves el ingreso en prisión provisional, comunicada […]",
+   "enlace": "https://theobjective.com/espana/2026-12-03/decretan-prision-jefe-policia-local-mijas-malaga/",
+   "fuente": "The Objective",
+   "fecha": 1796316080.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796316432.3014147,
+   "descripcion": "El juzgado de instrucción ha ordenado el ingreso en prisión provisional, comunicada y sin fianza, para el jefe de la Policía Local de Mijas y otros dos detenidos en una operación de la Guardia Civil. Los otros dos arrestados han quedado en libertad provisional con medidas cautelares como la retirada del pasaporte y comparecencias periódicas. La investigación judicial se centra en supuestos delitos de pertenencia a organización criminal, cohecho, prevaricación y tráfico de influencias en los procesos selectivos de personal de la policía municipal y el servicio de grúa. Paralelamente, el consistorio ha comenzado los trámites para destituir al mando policial y ha anunciado la creación de una comisión de investigación sobre los procesos de empleo público desde 2017.",
+   "resumen_ia": true,
+   "mensaje": 173
   }
  },
  "esperando_edicion": {},
@@ -2866,7 +2932,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-03",
-  "peticiones": 98
+  "peticiones": 102
  },
- "ultima_busqueda": 1796315507.1111155
+ "ultima_busqueda": 1796316445.5923603
 }
