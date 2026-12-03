@@ -13,20 +13,24 @@ class ErrorPublicar(Exception):
 # --- Textos -----------------------------------------------------------------
 
 def descripcion_briefing(b):
-    lineas = "\n".join(f"{i}. {it['titulo']} ({it['fuente']})" for i, it in enumerate(b["items"], 1))
-    partes = [f"☀️ Actualidad Exprés · {b['fecha_edicion'][8:10]}/{b['fecha_edicion'][5:7]}",
-              f"Lo que pasó ayer, en {len(b['items'])} noticias:", lineas,
-              b.get("cierre") or config.BRIEFING_CIERRE,
-              "Los enlaces a cada noticia, en la bio.",
-              f"#{config.NOMBRE_MEDIO} {config.HASHTAGS.get('expres', '')}".strip()]
-    return "\n\n".join(partes)[:2200]
+    cabecera = [f"☀️ Actualidad Exprés · {b['fecha_edicion'][8:10]}/{b['fecha_edicion'][5:7]}",
+                f"Lo que pasó ayer, en {len(b['items'])} noticias:"]
+    final = [b.get("cierre") or config.BRIEFING_CIERRE,
+             f"#{config.NOMBRE_MEDIO} {config.HASHTAGS.get('expres', '')}".strip()]
+    con_enlace = "\n\n".join(f"{i}. {it['titulo']}\nFuente: {it['fuente']} · {it['enlace']}"
+                               for i, it in enumerate(b["items"], 1))
+    sin_enlace = "\n".join(f"{i}. {it['titulo']} ({it['fuente']})" for i, it in enumerate(b["items"], 1))
+    texto = "\n\n".join(cabecera + [con_enlace] + final)
+    if len(texto) > 2200:  # si no caben los enlaces, al menos el nombre de cada fuente
+        texto = "\n\n".join(cabecera + [sin_enlace] + final)
+    return texto[:2200]
 
 
 def descripcion_instagram(n):
     if n.get("tipo") == "briefing":
         return descripcion_briefing(n)
     cuerpo = n.get("descripcion") or n.get("resumen") or ""
-    partes = [n["titulo"], cuerpo, f"Fuente: {n['fuente']}", "Enlace a la noticia en la bio.",
+    partes = [n["titulo"], cuerpo, f"Fuente: {n['fuente']}\n{n.get('enlace', '')}".strip(),
               f"#{config.NOMBRE_MEDIO} {config.HASHTAGS.get(n['seccion'], '')}".strip()]
     texto = "\n\n".join(p for p in partes if p)
     return texto[:2200]
