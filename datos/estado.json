@@ -3244,12 +3244,17 @@
    "fecha": 1796318861.0,
    "seccion_defecto": "politica",
    "seccion": "politica",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796319175.7243917,
    "descripcion": "Las asociaciones de guardias civiles AUGC y Jucil han criticado al ministro del Interior en funciones, Fernando Grande-Marlaska, por cuestionar la actuación de la Unidad Central Operativa (UCO). La reacción se produce después de que Marlaska señalara que espera que la investigación solicitada por la unidad sobre el presidente del Gobierno haya estado dirigida por la Fiscalía o la autoridad judicial y no de forma autónoma. Las organizaciones han defendido la profesionalidad de los agentes y han recordado que actúan como policía judicial bajo las órdenes de jueces y tribunales.",
    "resumen_ia": true,
    "mensaje": 209,
-   "aprobada": 1796319384.8549654
+   "aprobada": 1796319384.8549654,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796319407.9122238
   },
   "18048d770783": {
    "id": "18048d770783",
@@ -3273,15 +3278,22 @@
    "fecha": 1796318851.0,
    "seccion_defecto": "politica",
    "seccion": "tecnologia",
-   "estado": "aprobada",
+   "estado": "publicada",
    "creada": 1796319182.3857372,
    "mensaje": 211,
-   "aprobada": 1796319384.2582924
+   "aprobada": 1796319384.2582924,
+   "redes": {
+    "instagram": "ok"
+   },
+   "intentos": 1,
+   "publicada": 1796319434.2896328
   }
  },
  "esperando_edicion": {},
  "ultimo_update": 763110697,
  "publicadas": [
+  "b776fcb38257",
+  "212c70faf68f",
   "55524c2b5386",
   "f3744a61dcf5",
   "8a80025777ff",
