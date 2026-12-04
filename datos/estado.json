@@ -1067,7 +1067,12 @@
   "06c6a6e4f77c": 1796364081.0023985,
   "cd30c7cba176": 1796364998.026947,
   "01da9e35f4d8": 1796364998.0334604,
-  "52598d7cc275": 1796364998.1709569
+  "52598d7cc275": 1796364998.1709569,
+  "6c129c28444f": 1796365863.6614115,
+  "4d101d8a577c": 1796365863.6668956,
+  "30d833281e3c": 1796365867.3533309,
+  "18586a010820": 1796365867.3543537,
+  "ca82b0b8e5c6": 1796365868.5077567
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4932,6 +4937,51 @@
    "descripcion": "La Armada de Ecuador y la Guardia Costera de Estados Unidos han interceptado más de dos toneladas de droga en una embarcación. Durante la intervención en aguas marítimas, las autoridades han arrestado a tres hombres de nacionalidad presumiblemente ecuatoriana. La operación se ha llevado a cabo mediante mecanismos de cooperación internacional contra el narcotráfico. El valor estimado de la mercancía supera los 46 millones de euros en Estados Unidos y alcanza los 65 millones en Europa.",
    "resumen_ia": true,
    "mensaje": 345
+  },
+  "6c129c28444f": {
+   "id": "6c129c28444f",
+   "titulo": "Ferrol cierra Tapeate 2026 con más de 13.000 tapas vendidas y A Maruxaina como gran vencedora",
+   "resumen": "La decimocuarta edición del concurso gastronómico Tapeate Ferrol ha concluido con un balance de más de 13.000 tapas vendidas en los diez días de certamen, en los que participaron 24 establecimientos de la ciudad. El fallo del jurado, dado a conocer este jueves, ha coronado al A Maruxaina, en la zona del puerto, con el primer premio por su tapa \"Omex-Mexillón\", mientras que el restaurante Bacelo se ha llevado el segundo galardón del jurado profesional y el premio especial del público por su propuesta \"Cent-ako\". El Hotel Valencia ha obtenido el tercer premio con su \"Bocata de Berberecho\". La concejala de Turismo, María del Carmen García Fraga, destacó durante la ceremonia de entrega que el certamen \"se consolida como uno de los eventos más destacados de nuestra ciudad\" y subrayó que \"la evolución y el nivel de las tapas que hemos visto este año es impresionante\". García Fraga felicitó a los 24 establecimientos participantes y a sus cocineros, y puso en valor el papel del concurso para \"seguir posicionando a nuestra ciudad como un destino gastronómico de excelencia\". Asimismo, recordó que Ferrol ha logrado \"el máximo galardón que otorga el público durante varios años seguidos\" en el evento Tapas por Galicia, que reúne a siete ciudades. Por su parte, Emilio Vázquez, en representación de la Asociación de Empresarios de Hostelería de Ferrol y Comarcas, agradeció el esfuerzo de los hosteleros y señaló que ya trabajan en la decimoquinta edición: \"Estamos preparando la edición número",
+   "enlace": "https://www.cope.es/emisoras/galicia/a-coruna-provincia/ferrol/noticias/ferrol-cierra-tapeate-2026-13-000-tapas-vendidas-maruxaina-gran-vencedora-20261204_3488138.html",
+   "fuente": "COPE",
+   "fecha": 1796365347.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796365870.0459435,
+   "descripcion": "La decimocuarta edición del concurso gastronómico Tapeate Ferrol ha finalizado con la venta de más de 13.000 tapas en veinticuatro establecimientos de la ciudad. El primer premio del jurado profesional ha recaído en el establecimiento A Maruxaina gracias a su elaboración titulada Omex-Mexillón. Por su parte, el restaurante Bacelo ha obtenido el segundo galardón y el reconocimiento especial del público con su propuesta Cent-ako.",
+   "resumen_ia": true,
+   "mensaje": 346
+  },
+  "4d101d8a577c": {
+   "id": "4d101d8a577c",
+   "titulo": "El Real Ávila elimina al Getafe y pasa por primera vez en su historia a dieciseisavos de final de la Copa del Rey",
+   "resumen": "El Real Ávila elimina al Getafe y pasa por primera vez en su historia a dieciseisavos de final de la Copa del Rey. Real Ávila 1 – 0 Getafe CF, con gol de Moha Ndiaye en el minuto 53 de partido. Partido histórico en el Estadio Municipal Adolfo Suárez para el Real Ávila que entre la niebla eliminó a un equipo de primera, y que está jugando en Europa, como es el Getafe. Es la primera vez en la centenaria historia del Real Ávila que elimina a un equipo de primera división tras caer en los años 80 frente al Elche, en los 90 contra el Oviedo y más recientemente, en 2024 contra el Real Valladolid y el año pasado contra Rayo Vallecano. Ahora el Real Ávila recibirá en dieciseisavos de final de la Copa del Rey un equipo de los de la Supercopa, es decir Real Madrid, FC Barcelona, Atlético de Madrid o Real Sociedad (equipo que defiende titulo). El Sorteo se celebrará HOY a las 13:00h en la Sede de las Rozas de la Real Federación Española de Fútbol",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/avila-provincia/avila/deportes-cope-avila/noticias/real-avila-elimina-getafe-pasa-primera-vez-historia-dieciseisavos-final-copa-rey-20261204_3488137.html",
+   "fuente": "COPE",
+   "fecha": 1796365232.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796365933.9628186,
+   "descripcion": "El Real Ávila ha superado al Getafe por un marcador de uno a cero en el encuentro disputado en el Estadio Municipal Adolfo Suárez. El tanto de la victoria lo anotó Moha Ndiaye en el minuto cincuenta y tres del enfrentamiento. Con este resultado, el conjunto abulense alcanza los dieciseisavos de final de la Copa del Rey por primera vez en su trayectoria centenaria. En la próxima ronda, el equipo se medirá a uno de los participantes de la Supercopa, cuyo emparejamiento se determinará en el sorteo previsto en Las Rozas.",
+   "resumen_ia": true,
+   "mensaje": 347
+  },
+  "ca82b0b8e5c6": {
+   "id": "ca82b0b8e5c6",
+   "titulo": "El tiempo para este viernes: sol y estabilidad marcados por densas nieblas matinales",
+   "resumen": "Dificultades para circular por densos bancos blancos en diversos puntos del país, junto a cielos turbios por polvo desértico en el archipiélago.",
+   "enlace": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-04/el-tiempo-para-este-viernes-sol-y-estabilidad-marcados-por-densas-nieblas-matinales-7501834/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796365684.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796365936.6380806,
+   "descripcion": "La jornada de este viernes estará dominada por la estabilidad atmosférica y el sol en gran parte de la Península, debido a la influencia de las altas presiones. Las primeras horas del día registrarán densas brumas y nieblas matinales en ambas mesetas, el valle del Ebro, Galicia y otras regiones interiores. La Agencia Estatal de Meteorología ha activado avisos amarillos por estos bancos de niebla en ocho comunidades autónomas. Con el avance de las horas, la nubosidad baja tenderá a disiparse en la mayoría de los territorios, mientras que en Canarias se prevé la presencia de calima y cielos poco nubosos.",
+   "resumen_ia": true,
+   "mensaje": 348
   }
  },
  "esperando_edicion": {},
@@ -5015,7 +5065,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 17
+  "peticiones": 20
  },
- "ultima_busqueda": 1796365016.5513556
+ "ultima_busqueda": 1796365940.9928832
 }
