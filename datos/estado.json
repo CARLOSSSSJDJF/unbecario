@@ -1125,7 +1125,10 @@
   "776cbe3ca21e": 1796369570.6718175,
   "bb1467a1ea6b": 1796369570.6726341,
   "ff6c7ee11a80": 1796369570.6735818,
-  "a556e89ea4ed": 1796369570.6745949
+  "a556e89ea4ed": 1796369570.6745949,
+  "076f71fc0f1e": 1796370401.3083959,
+  "cb09fa8a76a4": 1796370401.3124628,
+  "a870c72d6072": 1796370401.6018052
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5292,6 +5295,36 @@
    "descripcion": "El presidente estadounidense, Donald Trump, ha promulgado la Ley Bipartidista de Asequibilidad y Empleo tras recibir el visto bueno del Congreso. La normativa busca simplificar la emisión de permisos para infraestructuras energéticas, recortar los recursos judiciales medioambientales y disminuir las tarifas eléctricas. Según las previsiones oficiales, la aplicación de esta medida generará un ahorro estimado de unos 1.300 dólares anuales por cada hogar en el país.",
    "resumen_ia": true,
    "mensaje": 371
+  },
+  "076f71fc0f1e": {
+   "id": "076f71fc0f1e",
+   "titulo": "CSIF gana las elecciones sindicales y se afianza como primera fuerza en Administración y Educación en Extremadura",
+   "resumen": "El sindicato CSIF ha revalidado y ampliado su liderazgo en la Administración General y se ha convertido en la primera fuerza sindical en Educación tras las elecciones sindicales celebradas este jueves en Extremadura. Unos 56.000 empleados públicos estaban llamados a las urnas para elegir a un total de 409 delegados sindicales. Del total de delegados en juego, 135 corresponden a la Administración General, 196 al Servicio Extremeño de Salud (SES) y 78 a Educación. En la Administración General, con un censo de unos 18.400 empleados, CSIF ha obtenido 53 delegados, nueve más que en los comicios de 2022, logrando un 39,26 % de los votos. Le sigue USO, que experimenta un notable crecimiento al sumar diez delegados y alcanzar los 32. Por su parte, UGT obtiene 21 (cuatro menos), SGTEX se queda con 16 (siete menos) y CC.OO consigue 13 representantes (tres menos). El cambio más significativo se ha producido en Educación, donde CSIF le arrebata el liderazgo a PIDE. El sindicato ganador ha conseguido 28 delegados (cuatro más que en 2022) y el 35,9% de los apoyos. PIDE ha logrado 25 representantes (uno más que hace cuatro años), mientras que por detrás se sitúan ANPE con 12 (uno menos), CC.OO con 8 (uno más) y UGT, que baja de seis a cinco representantes. En este sector, de un censo de 18.370 docentes, han ejercido su derecho al voto 12.362 profesionales, cuyos votos válidos han servido para elegir a los 78 representantes. Aún no se conocen los datos de Sanidad.",
+   "enlace": "https://www.cope.es/emisoras/extremadura/noticias/csif-arrasa-elecciones-sindicales-afianza-primera-fuerza-administracion-educacion-extremadura-20261204_3488203.html",
+   "fuente": "COPE",
+   "fecha": 1796369807.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796370402.4207096,
+   "descripcion": "El sindicato CSIF ha consolidado su posición como primera fuerza en la Administración General y ha alcanzado el liderazgo en Educación en Extremadura tras las elecciones sindicales celebradas este jueves. En estos comicios, dirigidos a unos 56.000 empleados públicos, se han disputado un total de 409 delegados entre las diferentes administraciones y sectores. En la Administración General, CSIF ha ampliado su representación hasta los 53 delegados, mientras que en Educación ha obtenido 28 representantes y ha superado a PIDE.",
+   "resumen_ia": true,
+   "mensaje": 372
+  },
+  "cb09fa8a76a4": {
+   "id": "cb09fa8a76a4",
+   "titulo": "Antonio Vadillo tras el mejor arranque de siempre del Palma Futsal y de la Liga, en COPE: \"Al 100% aún no tenemos a ningún jugador\"",
+   "resumen": "El equipo más en forma de Baleares es el Palma Futsal, que ha firmado el mejor arranque de la temporada, desde luego el suyo de siempre con diez victorias en diez jornadas, pero también el mejor registro de la propia Primera División de Fútbol sala, igualando a Interviu en 2004. El Illes Balears Palma Futsal será el equipo récord si gana en Córdoba este sábado, pero al entrenador Antonio Vadillo no le preocupan los récords sino el rendimiento y que el equipo se acerque al máximo al Torneo de Apertura, el que sería el primer título nacional. Lo tienen bien, pero nada asegurado si bajan el ritmo, porque la semana que viene reciben al Barcelona, el perseguidor. El técnico ha explicado en Deportes Cope Baleares que están más cerca de la derrota: \"en el deporte cambia todo muy rápido, cuando llevas estas dinámicas se dice que cuanto más ganas más cerca de perder. Vamos a intentar que no ocurra en los próximos partidos, pero somos conscientes de que la dificultad está ahí, nos centramos en los rivales. Somos conscientes de que estamos en buena línea\". Vadillo cree que tienen mejor equipo que el año pasado y sobre todo la continuidad: \"En el segundo día de entrenamiento ya comenté al cuerpo técnico que éramos mucho mejor equipo de lo que habíamos sido en el playoff. Al final, llevábamos tiempo sin mantener el bloque de una temporada para otra. Eso es un trabajo que está ahí, el año pasado en 200 y pico sesiones de entrenamiento, eso está ahí. Es como el iceberg, no se ve el trabajo ",
+   "enlace": "https://www.cope.es/emisoras/illes-balears/baleares/mallorca/deportes-mallorca/noticias/antonio-vadillo-mejor-arranque-siempre-palma-futsal-liga-cope-100-aun-no-jugador-20261204_3488201.html",
+   "fuente": "COPE",
+   "fecha": 1796369678.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796370406.3943217,
+   "descripcion": "El Palma Futsal ha conseguido diez victorias consecutivas en diez jornadas, igualando el mejor registro histórico de la Primera División de fútbol sala. Su entrenador, Antonio Vadillo, ha señalado que ningún jugador se encuentra al cien por cien de su rendimiento y que la plantilla todavía dispone de margen de mejora. El técnico ha destacado la continuidad del bloque como clave del éxito y ha indicado que el club ya planifica sus plantillas con mucha antelación.",
+   "resumen_ia": true,
+   "mensaje": 373
   }
  },
  "esperando_edicion": {},
@@ -5375,7 +5408,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 37
+  "peticiones": 39
  },
- "ultima_busqueda": 1796369580.7369723
+ "ultima_busqueda": 1796370412.3686144
 }
