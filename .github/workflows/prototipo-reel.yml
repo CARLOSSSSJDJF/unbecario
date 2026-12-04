@@ -1,0 +1,29 @@
+name: Prototipo de Reel
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install Pillow edge-tts
+      - name: Generar el Reel
+        run: python prototipos/reel_investidura.py prototipos/reel_investidura.mp4
+      - name: Guardarlo en el proyecto
+        run: |
+          git config user.name "UnBecario bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add prototipos/reel_investidura.mp4
+          git commit -m "Prototipo de Reel" || exit 0
+          git pull --rebase --autostash
+          git push
