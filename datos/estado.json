@@ -1101,7 +1101,15 @@
   "33d22eea3965": 1796366795.452427,
   "f244ea364f7a": 1796366796.3283782,
   "6c9df6ebd615": 1796366796.4502795,
-  "6f962b42481f": 1796366797.7002878
+  "6f962b42481f": 1796366797.7002878,
+  "2a1795f9402c": 1796367678.2944129,
+  "1b2bd809a192": 1796367678.2979486,
+  "3e344f5f74fa": 1796367678.2982497,
+  "d74665fffd45": 1796367678.2983599,
+  "1edec41bd5b7": 1796367681.3016775,
+  "ce9b06d75678": 1796367681.3027353,
+  "00c3273469e2": 1796367682.5938325,
+  "5a7b72ba6c2d": 1796367682.5945427
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5088,6 +5096,81 @@
    "descripcion": "Un incendio declarado por la noche en un edificio de Benalmádena, situado en la avenida de Gamonal, ha dejado una mujer herida y una persona rescatada por acumulación de humo. Los servicios de emergencia y diversos cuerpos de bomberos intervinieron hasta controlar el fuego. La herida fue trasladada a un centro hospitalario y las autoridades ya inspeccionan el inmueble para esclarecer el origen de las llamas.",
    "resumen_ia": true,
    "mensaje": 359
+  },
+  "2a1795f9402c": {
+   "id": "2a1795f9402c",
+   "titulo": "Preocupación por los motoristas en el puente de diciembre tras registrarse 50 víctimas mortales este año",
+   "resumen": "El Servei Català de Trànsit (SCT) ha anunciado un dispositivo especial para el puente de diciembre, en el que se prevé la salida de 560.000 vehículos del área metropolitana de Barcelona entre el mediodía del viernes y las 15:00 horas del sábado. Para la operación retorno, que se concentrará el martes día 8, se esperan 250.000 vehículos. Con el objetivo de garantizar la seguridad y la fluidez, los Mossos d'Esquadra desplegarán un amplio operativo con 2.066 agentes que realizarán 1.187 controles en las carreteras catalanas. El director del SCT, Ramon Lamiel, ha alertado este jueves de que la operación retorno podría verse alterada por el partido de fútbol que enfrentará al Barça con el Manchester City el martes a las 21:00 horas. \"Es un partido que puede ser atractivo y, por tanto, prevemos una anticipación del retorno\", ha explicado. Además, Lamiel ha mostrado su especial \"preocupación\" por los motoristas y ciclistas, a quienes ha calificado como \"los más vulnerables\" de la red viaria. Según las previsiones de Trànsit, las vías que registrarán mayores complicaciones son la AP-7, la A-2, la C-14, la C-16, la C-17, la N-145 y la N-260. Este puente marca el inicio de la movilidad invernal hacia zonas de montaña y estaciones de esquí, un flujo que coincidirá con las compras navideñas y eventos de gran afluencia como la Fira de l'Avet de Espinelves y el Mercat Medieval de Vic. Respecto a la C-17, el director ha advertido que \"cada día habrá movilidad y con el riesgo de tener incide",
+   "enlace": "https://www.cope.es/emisoras/catalunya/noticias/preocupacion-motoristas-puente-diciembre-registrarse-50-victimas-mortales-ano-20261204_3488012.html",
+   "fuente": "COPE",
+   "fecha": 1796367600.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796367683.3824124,
+   "descripcion": "El Servei Català de Trànsit y los Mossos d'Esquadra han desplegado un dispositivo especial de seguridad para el puente de diciembre, periodo en el que se prevé la salida de 560.000 vehículos desde el área metropolitana de Barcelona. Las autoridades han mostrado especial preocupación por la vulnerabilidad de los motoristas, un colectivo que registra 50 víctimas mortales en las carreteras catalanas en lo que va de año. Para gestionar la movilidad invernal y las posibles retenciones, el operativo incluye más de mil controles policiales, restricciones a camiones y la habilitación de carriles adicionales en varias vías principales.",
+   "resumen_ia": true,
+   "mensaje": 360
+  },
+  "1b2bd809a192": {
+   "id": "1b2bd809a192",
+   "titulo": "Maite Rico señala a los 'mariachis' de Sánchez: \"No cantan rancheras, ni boleros. A esos los han contratado para borrar las huellas de la corrupción\"",
+   "resumen": "En el programa 'Herrera en COPE', el periodista Jorge Bustos ha introducido un término que ha aparecido en un informe de la UCO: los 'mariachis' de Pedro Sánchez. En la sección ‘Traficantes de Palabras’, la periodista Maite Rico ha reflexionado sobre esta cuestión, que según se desprende del informe, \"no estaban precisamente para animar ninguna fiestecita\". La polémica surge de una frase plasmada en dicho informe de la UCO, donde un empresario investigado afirma: \"Me he pasado la tarde en Moncloa con Pedro Sánchez y sus mariachis\". Según ha explicado Maite Rico, con esta declaración \"un oscuro empresario de las cloacas implica al presidente del gobierno en la trama para desbaratar las causas judiciales abiertas contra su mujer, Begoña Gómez, y su hermano\". La periodista ha diferenciado claramente la figura tradicional de los músicos mexicanos de la que se desprende de la investigación. \"Los que no tienen ninguna gracia son los mariachis de Sánchez. Esos no cantan rancheras, ni corridos, ni boleros. A esos los han contratado para borrar las huellas de la corrupción\", ha sentenciado. Para dar contexto, Maite Rico ha explicado el origen del término, que da nombre tanto al género musical mexicano como a sus intérpretes. Ha señalado que, aunque hay controversia, la hipótesis más aceptada y \"graciosa\" es la que sitúa su procedencia en el siglo XIX en México. Según ha relatado Rico, la palabra 'mariachi' deriva del vocablo francés 'mariage' (matrimonio), ya que \"los franceses que vi",
+   "enlace": "https://www.cope.es/programas/herrera-en-cope/traficantes-de-palabras/noticias/maite-rico-senala-mariachis-sanchez-no-cantan-rancheras-boleros-han-contratado-borrar-huellas-corrupcion-20261204_3488153.html",
+   "fuente": "COPE",
+   "fecha": 1796367664.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796367685.5696394,
+   "descripcion": "Un informe de la UCO incluye la mención de un empresario investigado que asegura haberse reunido en el Palacio de la Moncloa con Pedro Sánchez y sus llamados mariachis. Durante su intervención en el programa de radio, la periodista Maite Rico ha comentado esta expresión y ha afirmado que estas personas habrían sido contratadas para intentar obstaculizar las causas judiciales abiertas contra familiares del presidente del Gobierno. Además, la colaboradora ha repasado el posible origen histórico del término relacionado con las bodas en el siglo XIX en México.",
+   "resumen_ia": true,
+   "mensaje": 361
+  },
+  "3e344f5f74fa": {
+   "id": "3e344f5f74fa",
+   "titulo": "La confesión del capitán Raíllo a los aficionados tras caer en Copa del Rey: \"La época dorada ya ha pasado, es un año de transición\"",
+   "resumen": "El RCD Mallorca se encuentra en un momento delicado cuando aún no se ha llegado ni al parón de Navidad. El que tenía que ser un año de esperanza, de ilusión por volver a ser un equipo ganador tras dos temporadas terribles en Primera, se ha convertido en un suplicio. Los aficionados mallorquinistas se sienten engañados por un club que les había prometido un proyecto para luchar por el ascenso. El Mallorca está a nueve puntos de ascenso directo, ha mostrado un juego insulso, el modelo Luis García no ha triunfado por ahora, los jugadores dan una versión muy pobre, no han ganado a ninguno de los rivales potentes de la categoría, Almería, Castellón, Granada, Girona, Éibar, que son los cinco primeros. La eliminación de Copa del Rey en Majadahonda no fue ninguna sorpresa, aunque son suspense por penaltis, la imagen del equipo volvió a ser muy pobre. Luis García está contra las cuerdas y depende de los próximos partidos de liga, tres en ocho días, Celta F, Andorra y Burgos. También depende en teoría del nuevo director deportivo, porque ahora mismo el club sigue en la búsqueda de ese nuevo responsable. Un baño de realidad se llevaron los aficionados mallorquinistas presentes en Madrid con la eliminación copera, más aún después de escuchar al capitán Raíllo. Según han contado los aficionados presentes en el Cerro del Espino, el capitán les confesó que \"la época dorada del club ya ha pasado\", algo que no hace falta jurar porque está en Segunda. Y sentenció que \"es un año de transición\".",
+   "enlace": "https://www.cope.es/emisoras/illes-balears/baleares/mallorca/deportes-mallorca/noticias/confesion-capitan-raillo-aficionados-caer-copa-rey-epoca-dorada-pasado-ano-transicion-20261204_3488147.html",
+   "fuente": "COPE",
+   "fecha": 1796367362.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796367688.342487,
+   "descripcion": "El RCD Mallorca atraviesa una crisis deportiva tras quedar eliminado de la Copa del Rey en Majadahonda y mostrar un rendimiento irregular en Segunda División. Tras el encuentro, el capitán Raíllo reconoció a los seguidores que la etapa de mayor éxito ha concluido y que se trata de una temporada de transición. Esta situación ha generado malestar entre los seguidores, quienes consideran que las expectativas iniciales no se han cumplido. Por su parte, el colectivo Moviment Mallorquinista ha emitido un comunicado para exigir la dimisión del CEO, Alfonso Díaz, y reclamar medidas firmes al presidente, Andy Kohlberg.",
+   "resumen_ia": true,
+   "mensaje": 362
+  },
+  "1edec41bd5b7": {
+   "id": "1edec41bd5b7",
+   "titulo": "Ángel Expósito, sobre las diferencias con su sobrina Ester: «No conozco todavía a Mbappé; de política no hablamos, la familia está por encima de la crispación»",
+   "resumen": "Fue el pasado 11 de noviembre cuando España vivió un momento que, sin duda, pasará la historia. Se convocó una huelga general que fue seguida por […]",
+   "enlace": "https://theobjective.com/gente/2026-12-04/angel-exposito-diferencias-sobrina-ester-mbappe-politica-familia-crispacion/",
+   "fuente": "The Objective",
+   "fecha": 1796367600.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796367692.7296877,
+   "descripcion": "El periodista Ángel Expósito ha hablado en un programa de televisión sobre su relación familiar con la actriz Ester Expósito, con quien mantiene diferencias ideológicas. El comunicador ha señalado que en su entorno no se habla de política para evitar enfrentamientos debido a la crispación social existente. Además, Expósito ha aclarado que todavía no conoce en persona a Mbappé.",
+   "resumen_ia": true,
+   "mensaje": 363
+  },
+  "ce9b06d75678": {
+   "id": "ce9b06d75678",
+   "titulo": "Detenido un colaborador de ‘El hormiguero’ por presunto blanqueo de dinero y narcotráfico",
+   "resumen": "La Policía Nacional ha detenido a Anas Andaloussi, empresario especializado en Inteligencia Artificial y colaborador del programa El Hormiguero, en el marco de una investigación sobre […]",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/detenido-colaborador-el-hormiguero/",
+   "fuente": "The Objective",
+   "fecha": 1796367382.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796367696.444206,
+   "descripcion": "La Policía Nacional ha detenido al empresario y colaborador televisivo Anas Andaloussi por su presunta vinculación con el blanqueo de capitales y el tráfico de drogas. La operación, dirigida por la Audiencia Nacional, también ha implicado al hacker José Luis Huertas, conocido como Alcasec. Los investigadores sospechan que Andaloussi utilizó sus empresas para canalizar fondos ilícitos. La causa incluye delitos de narcotráfico, blanqueo, falsedad documental y pertenencia a organización criminal.",
+   "resumen_ia": true,
+   "mensaje": 364
   }
  },
  "esperando_edicion": {},
@@ -5171,7 +5254,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 25
+  "peticiones": 30
  },
- "ultima_busqueda": 1796366814.934858
+ "ultima_busqueda": 1796367700.7784567
 }
