@@ -1379,7 +1379,18 @@
   "7d2e793f29d7": 1796388659.1506424,
   "91b687371e58": 1796388659.1515007,
   "98c09eb8b22e": 1796388659.1516461,
-  "9c68135cae0a": 1796388660.4907959
+  "9c68135cae0a": 1796388660.4907959,
+  "53006fec7f4d": 1796389492.8733358,
+  "605e33c5981f": 1796389492.877388,
+  "a8dc7b630140": 1796389492.8822436,
+  "dba2edf1f376": 1796389492.8843906,
+  "6ee720b6e53c": 1796389492.8868568,
+  "12a24073754f": 1796389497.7980523,
+  "756bcbf7b6fb": 1796389497.7980988,
+  "0778a1e13cd8": 1796389497.7992475,
+  "7774d0dd9217": 1796389497.7994132,
+  "f160376f9865": 1796389497.7995362,
+  "b23cc42d5e4b": 1796389497.9616632
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7407,6 +7418,97 @@
    "estado": "pendiente",
    "creada": 1796388667.1685066,
    "mensaje": 533
+  },
+  "53006fec7f4d": {
+   "id": "53006fec7f4d",
+   "titulo": "Fuerza, salud y adaptación: los beneficios del entrenamiento que propone Ekilatero desde Castrillón",
+   "resumen": "Cada vez es mayor el interés por diferentes actividades deportivas, sobre todo si tienen beneficio a nivel de preparación física o de readaptación. De salud. Ese enfoque es el que busca el centro de preparación física Ekilatero, que ha crecido desde hace dos años en Piedras Blancas (Castrillón). Dentro del programa municipal 'Castrillonízate', mediante el que el Ayuntamiento de Castrillón pretende fortalecer los lazos en el concejo, COPE Avilés visita este centro y habla con su propietario, Marcos, que ya mantiene una larga trayectoria en el mundo del crossfit. Aunque muchos asocian Ekilatero al crossfit, su responsable aclara que se trata de un \"centro de preparación física\". \"Abarcamos todas las preparaciones físicas, desde la fuerza, al acondicionamiento de otros deportes, al bienestar, salud, etcétera\", explica Marcos. El objetivo es ofrecer una disciplina diferente que sea útil tanto para el deporte de alta intensidad como \"para la vida\". Una de las claves de su éxito es la capacidad de adaptar el entrenamiento a cualquier persona, sin importar su nivel o edad. \"Es la pregunta típica, llegan aquí y nos dicen: ‘oye, mira, es que yo no sé si esto es para mí’\", comenta. Sin embargo, en una misma clase pueden coincidir atletas de competición con su propio padre. Y todos \"sacan el cien por cien de de esa sesión\" gracias a la adaptación de los ejercicios. El mayor esfuerzo del equipo se concentra en la planificación para que cada usuario viva una experiencia similar. \"En el mo",
+   "enlace": "https://www.cope.es/emisoras/asturias/asturias-provincia/aviles/noticias/fuerza-salud-adaptacion-beneficios-entrenamiento-propone-ekilatero-castrillon-20261204_3485657.html",
+   "fuente": "COPE",
+   "fecha": 1796389200.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796389499.0631964,
+   "mensaje": 534
+  },
+  "605e33c5981f": {
+   "id": "605e33c5981f",
+   "titulo": "Cádiz celebra el Día de la Bandera como símbolo de unidad y futuro para Andalucía",
+   "resumen": "La provincia de Cádiz ha conmemorado el Día de la Bandera de Andalucía en un acto institucional que ha contado con la presencia de la presidenta de la Diputación, Almudena Martínez y el alcalde de la ciudad de Cádiz Bruno García. Durante la celebración, que cumple su quinto año, se ha reivindicado la bandera blanca y verde como un \"símbolo de unión\" y un compromiso colectivo para luchar por la prosperidad de la provincia y de toda la comunidad autónoma. El evento ha tenido como figura central al periodista Fernando Crespo, quien ha sido el encargado de realizar el elogio a la bandera. La delegada del Gobierno de la Junta de Andalucía en Cádiz ha destacado que se ha querido hacer \"un guiño al mundo del periodismo\" con su elección. La delegada ha subrayado que la enseña andaluza \"nos une y es un símbolo de unión en una provincia y en una comunidad autónoma que no queremos ser más que nadie, pero que tampoco queremos ser menos que nadie\". El discurso ha estado marcado por la reafirmación de la identidad andaluza y la defensa de una posición de igualdad respecto a otros territorios. En este sentido, la delegada, en línea con el presidente Juanma Moreno, ha insistido en la idea de que Andalucía no busca privilegios. \"No queremos ser más que nadie, pero tampoco vamos a aceptar ser menos que nadie\", ha recalcado. Durante el acto se ha recordado la histórica fecha del 4 de diciembre de 1977, cuando millones de andaluces salieron a las calles para reclamar autonomía. Aquella jornada c",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cadiz-provincia/cadiz/noticias/cadiz-celebra-dia-bandera-simbolo-unidad-futuro-andalucia-20261204_3488526.html",
+   "fuente": "COPE",
+   "fecha": 1796389047.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796389500.230892,
+   "mensaje": 535
+  },
+  "a8dc7b630140": {
+   "id": "a8dc7b630140",
+   "titulo": "Luis Marín, limosnero del Papa, sobre el concierto para los pobres que se celebra en el Vaticano: \"Unir belleza y amor es algo extraordinario\"",
+   "resumen": "El Vaticano celebrará este 5 de diciembre la séptima edición del Concierto con los Pobres en el Aula Pablo VI. El evento, que contará con la actuación de la cantante estadounidense Jennifer Hudson, tiene previsto contar con la asistencia del Papa León XIV y se realiza en beneficio de unas 3.000 personas necesitadas atendidas por organizaciones de voluntarios en Roma. Luis Marín, limosnero del Papa y prefecto del Dicasterio para el Servicio de la Caridad, ha explicado a COPE que, aunque su dicasterio no organiza el evento, sí acompaña a \"la gente frágil, gente marginada, para participar\". Para Marín, la iniciativa tiene dos objetivos claros, siendo el primero de ellos fomentar \"el sentido de comunidad, de integración. Ya está bien de exclusiones, de sentirse en los márgenes, de gente que no es acogida\". En segundo lugar, el prefecto ha destacado la importancia de \"compartir la belleza\", a la que ha definido como \"un don que supera las fronteras, como el amor supera las fronteras\". Por ello, ha asegurado que \"unir belleza y amor en este acontecimiento es algo extraordinario y algo precioso\". También ha agradecido la participación de los artistas, de los que ha dicho que son de \"primera categoría\" y tienen una \"gran sensibilidad\". Jennifer Hudson, ganadora de dos Premios Grammy y un Oscar, será la primera vocalista estadounidense en actuar en este concierto navideño. Estará acompañada por el sacerdote y compositor Mons. Marco Frisina, la actriz y cantante italiana Serena Autieri",
+   "enlace": "https://www.cope.es/religion/hoy-en-dia/vaticano/noticias/luis-marin-limosnero-papa-sobre-concierto-pobres-celebra-vaticano-unir-belleza-amor-extraordinario-20261204_3488505.html",
+   "fuente": "COPE",
+   "fecha": 1796389041.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796389501.8246639,
+   "mensaje": 536
+  },
+  "12a24073754f": {
+   "id": "12a24073754f",
+   "titulo": "Louzán confía en que la final del Mundial se juegue en España: «Es un tema innegociable»",
+   "resumen": "El presidente de la Real Federación Española de Fútbol (RFEF), Rafael Louzán, ha afirmado este viernes en Ferrol que la celebración de la final del Mundial […]",
+   "enlace": "https://theobjective.com/deportes/futbol/2026-12-04/louzan-final-mundial-espana-innegociable/",
+   "fuente": "The Objective",
+   "fecha": 1796389318.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796389503.0011659,
+   "mensaje": 537
+  },
+  "0778a1e13cd8": {
+   "id": "0778a1e13cd8",
+   "titulo": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por los informes de la UCO",
+   "resumen": "El Tribunal Supremo ha rechazado la querella presentada por Vox contra el presidente del Gobierno en funciones, Pedro Sánchez, y el ministro de Justicia, Félix Bolaños, […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/supremo-querella-vox/",
+   "fuente": "The Objective",
+   "fecha": 1796389066.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796389504.1619277,
+   "mensaje": 538
+  },
+  "7774d0dd9217": {
+   "id": "7774d0dd9217",
+   "titulo": "La Fiscalía abre una investigación sobre los presuntos pagos para la defensa de Koldo",
+   "resumen": "La Fiscalía Provincial de Madrid ha abierto diligencias preprocesales para investigar la denuncia que el PSOE presentó contra el PP, su abogado Alberto Durán, la editora […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/fiscalia-investigacion-pagos-koldo/",
+   "fuente": "The Objective",
+   "fecha": 1796388822.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796389505.303352,
+   "mensaje": 539
+  },
+  "b23cc42d5e4b": {
+   "id": "b23cc42d5e4b",
+   "titulo": "Así queda el sorteo de la tercera ronda de la Copa del Rey",
+   "resumen": "Es la primera ronda donde entran los equipos que disputarán la Supercopa de España —Real Madrid, Barcelona, Atlético y Real Sociedad—.",
+   "enlace": "https://www.libertaddigital.com/deportes/liga/2026-12-04/asi-queda-el-sorteo-de-la-tercera-ronda-de-la-copa-del-rey-7502091/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796388542.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796389506.437627,
+   "mensaje": 540
   }
  },
  "esperando_edicion": {},
@@ -7492,5 +7594,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796388668.2331858
+ "ultima_busqueda": 1796389507.6351285
 }
