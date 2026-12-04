@@ -1221,7 +1221,21 @@
   "35697ee6968c": 1796378813.5189748,
   "5ce2e1fd41a8": 1796378813.5197895,
   "94e4e6d8f517": 1796378813.520556,
-  "a7f502ce1c06": 1796378813.9027705
+  "a7f502ce1c06": 1796378813.9027705,
+  "b5c5e3184284": 1796379756.749151,
+  "78c45ec14e88": 1796379756.7647219,
+  "f87180b72093": 1796379756.7677104,
+  "ac6bc6a3701d": 1796379756.7680762,
+  "3cc6a168e9ee": 1796379756.8388488,
+  "79d8042eefe0": 1796379756.838929,
+  "0f5de0a94d1a": 1796379756.8404953,
+  "d23b8a502bf7": 1796379757.6317022,
+  "dab84a414270": 1796379757.6327236,
+  "5b94fbb34266": 1796379757.6329472,
+  "e3d39bec728c": 1796379757.6339054,
+  "9db537bfd3c1": 1796379757.6340325,
+  "80d6a3333e5d": 1796379757.7263699,
+  "86f0fe98dfd9": 1796379757.8191836
  },
  "noticias": {
   "97bc8db7067f": {
@@ -6228,6 +6242,120 @@
    "descripcion": "Tres hombres de origen magrebí han ingresado en prisión provisional tras ser detenidos en aguas del Estrecho de Gibraltar. La actuación se produjo el pasado 7 de noviembre, cuando el Servicio de Vigilancia Aduanera interceptó una semirrígida empleada habitualmente para el contrabando. Los sospechosos intentaron huir al percatarse de la presencia de un patrullero, lo que desencadenó una persecución. Finalmente, la embarcación fue abordada y los tres tripulantes trasladados a puerto antes de pasar a disposición judicial.",
    "resumen_ia": true,
    "mensaje": 450
+  },
+  "b5c5e3184284": {
+   "id": "b5c5e3184284",
+   "titulo": "El águila imperial ibérica vuelve a criar en Murcia más de un siglo después",
+   "resumen": "La Región de Murcia ha registrado la reproducción del águila imperial ibérica (Aquila adalberti) por primera vez en más de un siglo. Se han localizado dos nidos ocupados por sendas parejas reproductoras en las sierras de la comarca del Altiplano, donde se ha confirmado el nacimiento de dos polluelos. El hallazgo supone un acontecimiento excepcional para la conservación de esta rapaz, que estaba catalogada como extinta en el Catálogo de Especies Amenazadas de Fauna Silvestre de la Región de Murcia. Hasta ahora no existían citas científicas ni registros modernos de nidificación de esta especie en el territorio, ya que sus poblaciones desaparecieron entre el siglo XIX y principios del XX. La presencia de dos parejas reproductoras, a las que se suma el avistamiento de una posible tercera, constituye un dato especialmente significativo para el conocimiento de la distribución de estas aves en el sureste peninsular. El consejero de Medio Ambiente, Industria, Universidades, Investigación y Mar Menor, Juan María Vázquez, ha destacado que “el regreso del águila imperial ibérica como especie reproductora constituye un acontecimiento de extraordinario interés ambiental y científico, porque confirma que vuelve a encontrar en nuestro territorio condiciones adecuadas para completar una fase esencial de su ciclo biológico”. El descubrimiento ha sido posible gracias al trabajo de campo de los agentes medioambientales de la Comunidad Autónoma, en coordinación con el Grupo de Rapaces Rupícolas ",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/noticias/aguila-imperial-iberica-vuelve-criar-murcia-siglo-20261204_3488332.html",
+   "fuente": "COPE",
+   "fecha": 1796379568.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796379758.3923366,
+   "mensaje": 451
+  },
+  "78c45ec14e88": {
+   "id": "78c45ec14e88",
+   "titulo": "Un experto destapa la cara B de la odontología: \"Los dentistas no somos ricos\"",
+   "resumen": "La carrera de odontología es una de las que tradicionalmente se asocia con un futuro económico prometedor y una alta empleabilidad. Sin embargo, la realidad del sector ha cambiado en los últimos años. El odontólogo Ernesto López Berges analiza, en COPE Salamanca, las luces y sombras de una profesión que, aunque es cierto que \"no tiene apenas paro\", ya no garantiza la riqueza. López Verges distingue dos perfiles entre los estudiantes de odontología: los que eligen la carrera \"por vocación\" y los que lo hacen \"por dinero\". Advierte que esta segunda motivación puede llevar a la frustración. \"Yo soy partidario que hacer las cosas por dinero, al final eso te acaba cansando\", asegura. El experto desmonta uno de los grandes mitos de la profesión: \"Los dentistas no somos ricos. Hay una tendencia desde hace mucho tiempo y a lo mejor antiguamente, desde luego, hoy en día, no\". La creencia popular choca con un mercado laboral con \"mucha competitividad\" y la irrupción de grandes franquicias que han presionado los salarios a la baja. \"Muchos sueldos son un poco más de mileurista, y esto es lo que le sorprende a mucha gente cuando sale de la carrera, que se encuentra una realidad que ellos pensaban que era otra\", explica López Berges. Ante esta situación, el principal consejo del odontólogo para quienes acaban de licenciarse es claro: no empezar la casa por el tejado. Considera \"un poco arriesgado\" abrir una clínica propia nada más terminar la carrera por la falta de \"experiencia, mano y u",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/salamanca-provincia/salamanca/noticias/experto-destapa-cara-b-odontologia-dentistas-no-ricos-20261204_3487649.html",
+   "fuente": "COPE",
+   "fecha": 1796379148.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796379764.9021568,
+   "mensaje": 452
+  },
+  "f87180b72093": {
+   "id": "f87180b72093",
+   "titulo": "Un concejal del PSOE en Málaga desata la polémica al compaginar su baja de paternidad con la actividad política",
+   "resumen": "La reciente paternidad del portavoz del PSOE en el Ayuntamiento de Málaga, Mariano Ruiz Araujo, ha encendido un intenso debate en 'La tertulia de mujeres' de COPE MÁS Málaga que trasciende el ámbito personal para adentrarse en las complejas intersecciones de la política, la ética y la legislación sobre conciliación familiar. La controversia se desató a raíz de su asistencia y participación activa en los últimos plenos municipales, incluido uno de carácter extraordinario, a pesar de encontrarse oficialmente de baja por paternidad. La cuestión fue puesta sobre la mesa hace unos días por la concejala Trinidad Hernández durante una sesión plenaria. A raíz de ese momento COPE MÁS Málaga quiso conocer la versión del grupo municipal socialista. La respuesta no se hizo esperar. Según aclararon desde el grupo municipal, el asunto fue abordado en la junta de portavoces, donde el oficial mayor del Ayuntamiento de Málaga, máxima autoridad jurídica de la corporación, determinó que no existía impedimento legal para que Ruiz Araujo participara en sesión plenaria. El argumento se sustenta en que el derecho a la participación política y al voto es inherente a su condición de concejal, un derecho amparado por la Constitución al representar la confianza delegada por los ciudadanos malagueños. Sin embargo, esta justificación legal no ha cerrado la discusión entre las contertulias, sino que la ha desplazado hacia un terreno más matizado: la diferencia entre el derecho a votar y el ejercicio activ",
+   "enlace": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/concejal-psoe-malaga-desata-polemica-compaginar-baja-paternidad-actividad-politica-20261204_3487972.html",
+   "fuente": "COPE",
+   "fecha": 1796379100.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796379775.659792,
+   "descripcion": "El portavoz del PSOE en el Ayuntamiento de Málaga, Mariano Ruiz Araujo, ha generado debate tras compaginar su baja de paternidad con la participación en plenos municipales y actos públicos. El oficial mayor del Ayuntamiento determinó que no existe impedimento legal para su asistencia, al tratarse de un derecho de representación política amparado por la Constitución. Sin embargo, diversas voces han cuestionado la ética de realizar un trabajo político activo y difusión en redes sociales mientras se disfruta del permiso de conciliación.",
+   "resumen_ia": true,
+   "mensaje": 453
+  },
+  "3cc6a168e9ee": {
+   "id": "3cc6a168e9ee",
+   "titulo": "El español Mari Boya debutará en la Fórmula 1 con Aston Martin en los test de Abu Dabi",
+   "resumen": "Un paso más en su carrera. Mari Boya, de 22 años, debutará al volante de un Fórmula 1 durante los test de Abu Dabi, que se […]",
+   "enlace": "https://theobjective.com/deportes/formula-1/2026-12-04/mari-boya-debut-formula-1-aston-martin-test-abu-dabi/",
+   "fuente": "The Objective",
+   "fecha": 1796379664.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796379777.4432747,
+   "descripcion": "El piloto español Mari Boya debutará a los mandos de un monoplaza de Fórmula 1 durante los próximos test de Abu Dabi. El deportista catalán conducirá el vehículo de Lance Stroll en la jornada destinada a jóvenes talentos dentro de la estructura de Aston Martin. Para preparar esta prueba, el miembro de la academia de la escudería británica ha trabajado previamente en el simulador del equipo.",
+   "resumen_ia": true,
+   "mensaje": 454
+  },
+  "d23b8a502bf7": {
+   "id": "d23b8a502bf7",
+   "titulo": "Zarzalejo volverá a negociar con los sindicatos de Educación tras el cambio de representantes en la Mesa Sectorial",
+   "resumen": "Los sindicatos que convocan los paros logran el 71% de los delegados tras unas elecciones que dan un vuelco a la representación de los docentes.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-04/zarzalejo-volvera-a-negociar-con-los-sindicatos-de-educacion-tras-el-cambio-de-representantes-en-la-mesa-sectorial-7501943/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796379460.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796379783.9958634,
+   "mensaje": 455
+  },
+  "dab84a414270": {
+   "id": "dab84a414270",
+   "titulo": "La herencia envenenada del socialismo: Sánchez se despide con los embargos de vivienda disparados un 16%",
+   "resumen": "A pesar de su responsabilidad, la izquierda ha convertido los desahucios en uno de sus argumentos para reclamar una mayor intervención.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-04/la-herencia-envenenada-del-socialismo-sanchez-se-despide-con-los-embargos-de-vivienda-disparados-un-16-por-ciento-7501938/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796379674.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796379795.9187098,
+   "descripcion": "Los embargos de vivienda han registrado un incremento del 16% coincidiendo con el final de la etapa de Pedro Sánchez en el Gobierno. Este indicador refleja la situación económica y el impacto en el mercado inmobiliario durante el periodo analizado. La información económica difundida destaca el avance de estos procedimientos judiciales sobre inmuebles.",
+   "resumen_ia": true,
+   "mensaje": 456
+  },
+  "e3d39bec728c": {
+   "id": "e3d39bec728c",
+   "titulo": "La Fundación IDIS pide al futuro Gobierno aprovechar la sanidad privada ante los retos asistenciales",
+   "resumen": "La entidad propone un modelo que facilite la utilización de los recursos disponibles, impulsando, entre otras medidas, la calidad asistencial.",
+   "enlace": "https://www.libertaddigital.com/ciencia-tecnologia/salud/2026-12-04/la-fundacion-idis-pide-al-futuro-gobierno-aprovechar-la-sanidad-privada-ante-los-retos-asistenciales-7501936/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796378960.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796379803.7603865,
+   "descripcion": "La Fundación IDIS ha solicitado al próximo Ejecutivo que integre los recursos de la sanidad privada para hacer frente a los desafíos asistenciales actuales. La entidad señala que el envejecimiento demográfico, la cronicidad y las listas de espera, con cerca de 900.000 personas aguardando una operación, exigen una respuesta conjunta. Asimismo, reclama una historia clínica interoperable, una gestión más profesional y una reducción en los plazos de acceso a la innovación farmacéutica.",
+   "resumen_ia": true,
+   "mensaje": 457
+  },
+  "80d6a3333e5d": {
+   "id": "80d6a3333e5d",
+   "titulo": "La OCDE estima que España necesita un ajuste de 28.000M en dos años para cumplir con las reglas fiscales de la UE",
+   "resumen": "Consumo doméstico, inversión y consumo público crecerán la mitad en 2028. El futuro está en la vivienda, la formación y la aplicación de la IA en las pymes. Más información: Bruselas eleva hasta el 2,6% el crecimiento de España para este año pero con la inflación y el paro entre los peores de la UE",
+   "enlace": "https://www.elespanol.com/invertia/economia/macroeconomia/20261204/ocde-estima-espana-necesita-ajuste-anos-cumplir-reglas-fiscales-ue/1003744483318_0.html",
+   "fuente": "El Español",
+   "fecha": 1796378417.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796379810.3974454,
+   "descripcion": "La OCDE calcula que España necesita un ajuste acumulado de unos 28.000 millones de euros, equivalente al 1,6% del PIB, durante los próximos dos años para cumplir con las reglas fiscales europeas en 2028. El organismo prevé una desaceleración gradual del crecimiento del PIB desde el 2,6% actual hasta el 1,8% en 2028 debido a la moderación de la demanda interna y la inversión. Entre las recomendaciones prioritarias figuran retirar las ayudas energéticas temporales, reducir las barreras regulatorias en la vivienda, alinear la formación laboral y potenciar la inteligencia artificial en las pymes. Asimismo, la organización advierte que el principal riesgo para la economía española es un conflicto prolongado en Oriente Medio que incremente los costes energéticos y la inflación.",
+   "resumen_ia": true,
+   "mensaje": 458
   }
  },
  "esperando_edicion": {},
@@ -6311,7 +6439,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 93
+  "peticiones": 101
  },
- "ultima_busqueda": 1796378841.2858698
+ "ultima_busqueda": 1796379816.531265
 }
