@@ -1579,7 +1579,15 @@
   "e758d9dd5335": 1796408456.0575461,
   "d2c59048474c": 1796408456.1929212,
   "d97f7ab228dc": 1796408456.195725,
-  "e439f467df31": 1796408456.7874203
+  "e439f467df31": 1796408456.7874203,
+  "0997113f4bfc": 1796409396.9075375,
+  "4307bbda4752": 1796409396.9121206,
+  "4fbce752f831": 1796409396.9982152,
+  "b8847d3412f9": 1796409396.9984453,
+  "a33906dd53bd": 1796409396.9994688,
+  "248b6881246d": 1796409396.999655,
+  "48b03fa9fb58": 1796409397.3256853,
+  "169a20e6ee05": 1796409397.3848355
  },
  "noticias": {
   "97bc8db7067f": {
@@ -9102,6 +9110,84 @@
    "estado": "pendiente",
    "creada": 1796408461.9913824,
    "mensaje": 648
+  },
+  "0997113f4bfc": {
+   "id": "0997113f4bfc",
+   "titulo": "La taquilla del España-Venezuela irá destinada a los niños damnificados por el terremoto",
+   "resumen": "La Real Federación Española de Fútbol (RFEF) donará los beneficios íntegros de la venta de entradas del encuentro amistoso que disputarán este viernes las selecciones absolutas femeninas de España y Venezuela en el estadio Riazor de A Coruña. La recaudación irá destinada a ‘Jugando para recuperarnos’, un proyecto impulsado por UNICEF para promover la creación de espacios deportivos seguros en Venezuela, con el objetivo de favorecer “la protección, la resiliencia y el bienestar psicosocial de los menores damnificados” por el terremoto que sacudió el país sudamericano el pasado mes de junio. “Para la Federación Española de Fútbol es un orgullo unir fuerzas con UNICEF y contribuir a mejorar la vida de los niños y niñas afectados por esta catástrofe. Desde la RFEF seguiremos trabajando para que el fútbol sea mucho más que un deporte, poniendo su capacidad de movilización al servicio de quienes más lo necesitan. Esta alianza solidaria refleja nuestro firme compromiso con la sociedad y nuestra voluntad de seguir impulsando iniciativas que ayuden a construir un futuro mejor”, destacó el presidente de la RFEF, Rafael Louzán. María Ángeles Espinosa, presidenta de UNICEF España, señaló que el sector deportivo tiene “una oportunidad” y “una responsabilidad clave” para incorporar “los derechos de la infancia en sus estrategias y garantizar entornos seguros, protectores e inclusivos, donde niñas y niños tengan las mismas oportunidades de acceso y participación”. “Promover el deporte femen",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/taquilla-espana-venezuela-ira-destinada-ninos-damnificados-terremoto-20261204_3488856.html",
+   "fuente": "COPE",
+   "fecha": 1796409202.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796409397.9058385,
+   "mensaje": 649
+  },
+  "4307bbda4752": {
+   "id": "4307bbda4752",
+   "titulo": "Norris lidera el último viernes del año en Abu Dabi y los españoles sufren",
+   "resumen": "El inglés Lando Norris (McLaren), que el año pasado se coronó en este escenario, marcó el mejor tiempo este viernes en los entrenamientos libres para el Gran Premio de Abu Dabi, el vigésimo tercero y último del Mundial de Fórmula Uno, en el circuito de Yas Marina; donde relegó al segundo puesto, recreando de alguna manera lo sucedido hace doce meses, al cuatro veces coronado neerlandés Max Verstappen (Red Bull). Norris, de 27 años, sudó tinta en el desenlace de la pasada temporada -en la que Verstappen le recortó todo lo que pudo en las últimas carreras- antes de alzarse con el título en la pista de la capital de los Emiratos Árabes Unidos, con una ventaja de tan sólo dos puntos (423-421); en el que el piloto de Bristol festejó el título con unas lágrimas que mezclaban felicidad con descarga de tensión. De momento -y sin renunciar a nada este fin de semana-, Lando despide el año liderando la tabla de tiempos del último viernes. En el que, como era de esperar, se marcaron los mejores cronos del día en el segundo ensayo, en el que todos lo hicieron con los neumáticos de compuesto blando, antes de efectuar simulación de carrera. En el entrenamiento vespertino, que acabó de noche, Norris -octavo por la mañana- cubrió los 5.281 metros de la pista de Abu Dabi en un minuto, 25 segundos y 728 milésimas, 141 menos que el astro neerlandés -que repetirá este curso el subcampeonato del año pasado- y con 592 de ventaja sobre otro inglés, George Russell (Mercedes); en una jornada que confi",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/norris-lidera-ultimo-viernes-ano-abu-dabi-espanoles-sufren-20261204_3488854.html",
+   "fuente": "COPE",
+   "fecha": 1796408541.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796409398.6850612,
+   "mensaje": 650
+  },
+  "4fbce752f831": {
+   "id": "4fbce752f831",
+   "titulo": "Vox lidera entre los jóvenes, mientras PP y PSOE empatan entre los mayores de 65 años",
+   "resumen": "Vox fue el partido más votado entre las personas jóvenes que votaron en las elecciones generales del pasado 29 de noviembre, mientras que, entre las personas […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/vox-juventud-pp-psoe-mayores/",
+   "fuente": "The Objective",
+   "fecha": 1796408916.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796409399.5294597,
+   "mensaje": 651
+  },
+  "a33906dd53bd": {
+   "id": "a33906dd53bd",
+   "titulo": "Abascal no acudirá a los actos de la Constitución para no coincidir con Sánchez",
+   "resumen": "El líder de Vox, Santiago Abascal, no acudirá a los actos de celebración del Día de la Constitución, programados el 6 de diciembre, para no coincidir […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/abascal-no-acudira-actos-constitucion-no-coincidir-sanchez/",
+   "fuente": "The Objective",
+   "fecha": 1796408641.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796409400.3123329,
+   "mensaje": 652
+  },
+  "248b6881246d": {
+   "id": "248b6881246d",
+   "titulo": "¿Debe prescindir ‘El hormiguero’ de Anas Andaloussi?",
+   "resumen": "El joven empresario y colaborador de El hormiguero, Anas Andaloussi, se ha visto envuelto en una polémica después de que trascendiera su detención en una operación […]",
+   "enlace": "https://theobjective.com/medios/television/2026-12-04/debe-prescindir-el-hormiguero-de-anas-andaloussi/",
+   "fuente": "The Objective",
+   "fecha": 1796408049.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796409401.0762148,
+   "mensaje": 653
+  },
+  "48b03fa9fb58": {
+   "id": "48b03fa9fb58",
+   "titulo": "Detenido el motorista \"fantasma\" que acumulaba 90 delitos contra la seguridad vial y de falsedad documental",
+   "resumen": "Usaba una matrícula falsa y se ocultaba tras el casco para burlar los radares; la Guardia Civil y la Policía Municipal le han intervenido la moto.",
+   "enlace": "https://www.libertaddigital.com/sucesos/2026-12-04/el-motorista-fantasma-que-acumulaba-90-delitos-contra-la-seguridad-vial-y-de-falsedad-documental-7502352/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796409071.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796409401.852733,
+   "mensaje": 654
   }
  },
  "esperando_edicion": {},
@@ -9187,5 +9273,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796408463.1326923
+ "ultima_busqueda": 1796409402.6467998
 }
