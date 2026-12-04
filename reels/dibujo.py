@@ -401,7 +401,10 @@ def esc_titular(c, t, dur, d):
 def esc_cifra(c, t, dur, d):
     valor = _num(d.get("valor"))
     k = salida(tramo(t, 0, min(.8, dur * .5)))
-    texto = f"{d.get('prefijo', '')}{formatear(valor * k)}{d.get('sufijo', '')}"
+    sufijo = str(d.get('sufijo', '') or '').strip()
+    if sufijo[:1].isalpha():
+        sufijo = " " + sufijo   # «176 escaños», pero «45%» y «300€» pegados
+    texto = f"{d.get('prefijo', '')}{formatear(valor * k)}{sufijo}"
     col = color(d.get("color"), TEAL)
     # onda de impacto
     onda = tramo(t, .0, .5)
