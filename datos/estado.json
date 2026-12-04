@@ -1183,7 +1183,19 @@
   "6974377d3aa6": 1796376165.4298005,
   "1035bb2e6374": 1796376165.430722,
   "0da75f01df1c": 1796376165.4314742,
-  "9293915e1e3b": 1796376165.5844872
+  "9293915e1e3b": 1796376165.5844872,
+  "38d01df388f7": 1796377117.6858668,
+  "9ea1ca3e828c": 1796377117.690792,
+  "b6c17c2c8ca4": 1796377117.6931715,
+  "de4b77e8f878": 1796377117.6949787,
+  "617ab4222dc3": 1796377117.6967196,
+  "637d7dd4dbd9": 1796377117.6994092,
+  "2611b8d4f93b": 1796377117.703521,
+  "55300fdc4a61": 1796377117.8324652,
+  "8108250ef8f3": 1796377117.832697,
+  "0e37ebbbda79": 1796377117.8345401,
+  "c25aa406648f": 1796377118.5557857,
+  "f08777ce3b09": 1796377119.496814
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5875,6 +5887,81 @@
    "descripcion": "La película Club Kid marca el debut en la dirección y protagonismo de Jordan Firstman. La trama sigue a Peter, un organizador de fiestas underground en Nueva York cuya vida nocturna y consumo de sustancias se desestabilizan. Su rutina cambia de forma radical con la repentina aparición de Arlo, un niño de diez años procedente de un vínculo anterior. El largometraje combina elementos de drama y comedia mientras aborda los excesos y la búsqueda de madurez personal.",
    "resumen_ia": true,
    "mensaje": 429
+  },
+  "38d01df388f7": {
+   "id": "38d01df388f7",
+   "titulo": "El PSOE de Extremadura propone a Osuna para formar parte de la Comisión Gestora",
+   "resumen": "El PSOE de Extremadura ha propuesto al alcalde de Mérida, Antonio Rodríguez Osuna, para formar parte de la Comisión Gestora que dirigirá el partido a nivel federal tras la dimisión de Pedro Sánchez. La federación extremeña opta por un perfil con una \"amplia trayectoria política y experiencia en el municipalismo\" para representar su voz en la dirección transitoria de Ferraz. Con esta elección, el secretario general del PSOE extremeño, Álvaro Sánchez Cotrina, busca garantizar una representación de peso en la nueva etapa del partido. La gestora estará presidida por Francina Armengol y Rodríguez Osuna será la voz de los socialistas de la región en un momento que se considera decisivo para el futuro de la organización. En un mensaje en sus redes sociales, Sánchez Cotrina ha defendido la irrupción de una nueva generación de socialistas que no se identifica con las divisiones internas. “Cuando se den cuenta de que en el PSOE hay toda una generación que ni es sanchista ni antisanchista, que creemos que el legado socialdemócrata de este Gobierno es el mejor, cuantitativa y cualitativamente de la Unión Europea y la historia reciente del país, pero que eso no nos retiene, sino que nos da fuerza para comernos el futuro de España, lo entenderán todo”, ha afirmado. El líder de los socialistas extremeños ha reivindicado el legado del Gobierno de Pedro Sánchez, pero ha subrayado la importancia de mirar hacia adelante sin que los logros pasados se conviertan en un lastre para el partido. Asim",
+   "enlace": "https://www.cope.es/emisoras/extremadura/noticias/psoe-extremadura-propone-osuna-formar-parte-comision-gestora-20261204_3488289.html",
+   "fuente": "COPE",
+   "fecha": 1796376932.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796377119.580566,
+   "descripcion": "El PSOE de Extremadura ha propuesto al alcalde de Mérida, Antonio Rodríguez Osuna, como integrante de la Comisión Gestora federal que liderará la formación tras la dimisión de Pedro Sánchez. Con este nombramiento, impulsado por el secretario general regional Álvaro Sánchez Cotrina, la federación extremeña busca aportar experiencia municipalista a la dirección transitoria que presidirá Francina Armengol. Desde la dirección regional han defendido la necesidad de una transición ordenada y centrada en el territorio, desvinculándose de divisiones internas y reivindicando la labor del Gobierno anterior.",
+   "resumen_ia": true,
+   "mensaje": 430
+  },
+  "9ea1ca3e828c": {
+   "id": "9ea1ca3e828c",
+   "titulo": "El cordobés Eu Gavilán desvela los secretos de la Superliga china: \"Viven como en el año 2080\"",
+   "resumen": "El preparador cordobés Eu Gavilán ha relatado en 'Herrera en COPE' su primera temporada en el Tianjin Jinmen Tiger de la Superliga china. Una experiencia que califica como La temporada ha sido \"un poco loca\", ya que el equipo comenzó con una sanción de menos 10 puntos por irregularidades del club entre 2017 y 2019. A pesar del contratiempo, lograron la salvación matemática a falta de dos jornadas. En esta hazaña ha sido clave el delantero Alberto Quiles, de quien Gavilán asegura que \"nos ha salvado él, ha metido bastantes goles\". El técnico ya coincidió con Quiles en el filial del Córdoba en 2016. Gavilán describe la competición como \"tácticamente un poco alocada\", lo que la hace atractiva para el espectador pero sufrida para los técnicos. Explica que, aunque cada equipo puede tener cinco jugadores extranjeros de gran nivel, \"lo que te marca mucho la diferencia es tener a los chinos buenos\". Sobre el futbolista local, destaca que son jugadores \"con mucha entrega, con mucha disciplina\". El preparador cree que el problema del fútbol en China, una potencia mundial que solo ha jugado el Mundial de 2002, ha estado A pesar de ello, la afición responde con entusiasmo. Según Gavilán, los estadios, con aforos muy grandes, Más allá del fútbol, la vida en el gigante asiático le ha sorprendido enormemente. A diferencia de Japón, donde también trabajó, considera que China ha estado \"muy cerrada\" y es \"un país por descubrir, no solo en el ámbito futbolístico, sino a nivel de vida y turismo",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cordoba-provincia/cordoba/deportes-cordoba/noticias/cordobes-eu-gavilan-desvela-secretos-superliga-china-viven-ano-2080-20261204_3488294.html",
+   "fuente": "COPE",
+   "fecha": 1796376906.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796377122.0047736,
+   "descripcion": "El preparador cordobés Eu Gavilán ha completado su primera temporada en el Tianjin Jinmen Tiger de la Superliga china. El equipo logró la salvación matemática a pesar de comenzar el curso con una sanción de diez puntos por irregularidades pasadas. El técnico ha destacado la importancia de contar con el delantero Alberto Quiles y ha definido el campeonato como tácticamente alocado. Además, ha señalado que la vida en el país asiático destaca por un gran avance tecnológico y un alto nivel de seguridad.",
+   "resumen_ia": true,
+   "mensaje": 431
+  },
+  "b6c17c2c8ca4": {
+   "id": "b6c17c2c8ca4",
+   "titulo": "El sur de Granada estrena un nuevo protocolo para vigilar a los pacientes que han superado un infarto",
+   "resumen": "El Área de Gestión Sanitaria (AGS) Sur de Granada, dependiente del Servicio Andaluz de Salud (SAS), ha implementado un nuevo proceso asistencial para mejorar el seguimiento de los pacientes que han superado un infarto. La iniciativa une a profesionales de los centros de salud y de los hospitales en un circuito compartido con el objetivo de prevenir nuevos episodios cardiovasculares y facilitar una recuperación gradual. Este Proceso de Seguimiento del Síndrome Coronario Agudo al Alta se dirige a pacientes que han sufrido un ataque al corazón, un infarto de miocardio o una angina inestable. Una vez reciben el alta hospitalaria, los sanitarios de su centro de salud asumen el control de cada caso mediante \"un seguimiento cercano, controles programados y un estudio pormenorizado de cada paciente\". La responsable de la Unidad de Calidad del área, la doctora María Sarmiento, ha destacado la importancia de esta coordinación. \"Tras un infarto, los primeros meses son decisivos. Los cardiólogos del Hospital Santa Ana y los médicos y enfermeros de los centros de salud trabajan de la mano para evitar reinfartos o nuevos eventos cardiovasculares en pacientes que han superado o se encuentran superando las secuelas de un síndrome coronario agudo\", ha explicado. El circuito asistencial implica a profesionales de Atención Primaria, Cardiología, Medicina Interna, Rehabilitación, Farmacia Hospitalaria, Laboratorio y Sistemas de Información. El punto de partida es el informe de alta que elabora e",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/noticias/sur-granada-estrena-nuevo-protocolo-vigilar-pacientes-han-superado-infarto-20261204_3488293.html",
+   "fuente": "COPE",
+   "fecha": 1796376883.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796377125.0581012,
+   "descripcion": "El Área de Gestión Sanitaria Sur de Granada ha puesto en marcha un nuevo protocolo asistencial para supervisar a los pacientes dados de alta tras sufrir un infarto o una angina inestable. Esta iniciativa conecta a los hospitales y a los centros de salud para prevenir nuevos episodios cardiovasculares y facilitar la recuperación. En la práctica, el paciente recibe una primera cita en su centro de salud en las 72 horas posteriores al alta, revisiones semanales de enfermería y controles periódicos del médico de familia para ajustar el tratamiento.",
+   "resumen_ia": true,
+   "mensaje": 432
+  },
+  "55300fdc4a61": {
+   "id": "55300fdc4a61",
+   "titulo": "El PP cree que «probablemente» para enero habrá un nuevo Gobierno con Vox",
+   "resumen": "La portavoz parlamentaria del PP, Ester Muñoz, ha asegurado este viernes que se van a «dar toda la prisa posible» en las negociaciones con Vox y […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/pp-enero-nuevo-gobierno/",
+   "fuente": "The Objective",
+   "fecha": 1796377072.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796377127.2982173,
+   "descripcion": "La portavoz parlamentaria del PP, Ester Muñoz, ha anunciado que su formación acelerará las negociaciones con Vox tras los resultados de las elecciones generales. La representante popular ha señalado que, previsiblemente, el nuevo ejecutivo conjunto podría estar constituido en el mes de enero. Asimismo, ha recordado que el calendario institucional contempla la formación de las Cortes el 23 de diciembre, las consultas del rey y la posterior sesión de investidura.",
+   "resumen_ia": true,
+   "mensaje": 433
+  },
+  "f08777ce3b09": {
+   "id": "f08777ce3b09",
+   "titulo": "El partido de Ada Colau acudirá a la cumbre de Otegi para crear un bloque de las izquierdas contra el futuro Gobierno de PP y Vox",
+   "resumen": "Comunes es el primer partido relevante del Frente Amplio que atiende la llamada de Bildu para reunirse el 10 de enero Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/04/6b128711e9cf4a26128b4582.html",
+   "fuente": "El Mundo",
+   "fecha": 1796376793.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796377131.367712,
+   "descripcion": "El partido de Ada Colau, Comunes, ha confirmado su asistencia a la reunión convocada por Arnaldo Otegi para el 10 de enero en Guernica. La formación se convierte así en la primera fuerza relevante del espacio político del Frente Amplio en aceptar la invitación de EH Bildu. El objetivo de este encuentro es establecer una estrategia conjunta entre formaciones de izquierda e independentistas para oponerse al próximo Ejecutivo de Partido Popular y Vox. Mientras tanto, otros partidos integrados en la misma alianza, como Izquierda Unida y Más Madrid, mantienen dudas y han pospuesto su decisión al respecto.",
+   "resumen_ia": true,
+   "mensaje": 434
   }
  },
  "esperando_edicion": {},
@@ -5958,7 +6045,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 72
+  "peticiones": 77
  },
- "ultima_busqueda": 1796376201.7364023
+ "ultima_busqueda": 1796377134.151145
 }
