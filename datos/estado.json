@@ -1332,7 +1332,21 @@
   "b05c16396a5c": 1796386119.2585657,
   "ba11f12d34ef": 1796386119.2594154,
   "3bec4889b408": 1796386119.2596,
-  "fb927ae54575": 1796386120.2468255
+  "fb927ae54575": 1796386120.2468255,
+  "ed9fdf8b87de": 1796386956.3780966,
+  "9a89a7827ca2": 1796386956.3848207,
+  "b3e9f83d3282": 1796386956.3932102,
+  "fe2f1478bd96": 1796386956.3972511,
+  "66bc1a46b4f6": 1796386956.4030051,
+  "fe7ca25451d8": 1796386956.4038177,
+  "3988942b636a": 1796386956.4040983,
+  "3ad46f83ca26": 1796386956.4074614,
+  "95ebd7380638": 1796386956.410832,
+  "1e8fae259d91": 1796386956.5138042,
+  "6169e84fafc5": 1796386957.1030445,
+  "941c1bb53a36": 1796386957.1041365,
+  "a92991fabbf9": 1796386957.3486722,
+  "ef7ef6060fd2": 1796386957.8288128
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7087,6 +7101,84 @@
    "estado": "pendiente",
    "creada": 1796386125.9515262,
    "mensaje": 512
+  },
+  "ed9fdf8b87de": {
+   "id": "ed9fdf8b87de",
+   "titulo": "El duro relato de un canterano del Real Madrid: \"Llegué a pensar en dejar el fútbol\"",
+   "resumen": "El español Mario Gila, futbolista del Milan, reconoció que llegó a plantearse dejar el fútbol durante su etapa en el Lazio, al que llegó procedente del Real Madrid con la expectativa de hacerse un hueco en el once titular, pero donde estuvo un año y medio sin jugar por decisión del entonces entrenador Maurizio Sarri. \"Llegué a pensar que no estaba a la altura, en dejar el fútbol o en irme a otro equipo\", explicó el defensa en un documental publicado en DAZN, en el que recordó las dificultades que atravesó durante su adaptación al fútbol italiano. Gila admitió que aterrizó en el conjunto romano con grandes expectativas y la confianza de poder convertirse en titular, después de haber disputado dos partidos con el conjunto blanco. \"Yo llegaba aquí con la expectativa de ser un jugador extraordinario. Había jugado dos partidos con el Real Madrid y venía con la sensación de que podía ser titular\", explicó. Aunque reconoció que cometía errores pese a jugar con confianza y que también tuvo parte de responsabilidad en aquella situación. \"Maurizio Sarri me apartó, estuve un año y medio sin jugar y sufrí muchísimo\", recordó el central, que, pese a las dificultades, agradeció al técnico italiano su influencia en su crecimiento como futbolista. \"Me hizo crecer mucho y se lo agradezco\", afirmó Gila, quien definió su relación con Sarri como \"de amor y odio\". El defensa también señaló a Joshua Zirkzee, durante su etapa en el Bolonia, y a Lautaro Martínez, delantero del Inter, entre los dos a",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/duro-relato-canterano-real-madrid-llegue-pensar-dejar-futbol-20261204_3488448.html",
+   "fuente": "COPE",
+   "fecha": 1796386701.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796386958.3142285,
+   "mensaje": 513
+  },
+  "9a89a7827ca2": {
+   "id": "9a89a7827ca2",
+   "titulo": "Siete jóvenes de Cornellà se convierten en un fenómeno viral en Japón por su pasión por el voleibol: regalos, colas para hacerse fotos y fama inesperada",
+   "resumen": "Siete jóvenes de Cornellà de Llobregat han demostrado que no es necesario ser una estrella de la música o del cine para triunfar en Japón, basta con ser un buen aficionado. Ellos son los Nishimoto Boys, un grupo de seguidores del voleibol que se han convertido en un auténtico fenómeno viral en el país nipón por su incondicional apoyo a un jugador japonés. La historia de este grupo de amigos, de entre 18 y 20 años y miembros del club de voleibol AE Sàndor de Cornellà, comenzó el pasado verano. Fue entonces cuando viajaron a Francia para animar en directo a su ídolo, Keigo Nishimoto, jugador de la selección japonesa. Su entusiasta forma de vivir el partido desde la grada llamó la atención del propio deportista, quien se fotografió con ellos y compartió el momento, convirtiendo el encuentro en un suceso viral en Japón. El nombre de Nishimoto Boys comenzó a circular rápidamente entre la afición japonesa, y lo que empezó como una escapada para ver a su jugador favorito se transformó en una aventura de mayor escala. La popularidad del grupo ha crecido hasta tal punto que medios de comunicación japoneses como Volleyball Magazine, Monthly Volleyball y la cadena de televisión Chiba TV se han hecho eco de su historia. Esta fama no se ha limitado a los medios. Los siete jóvenes han experimentado de primera mano lo que es ser reconocido a miles de kilómetros de casa. Los aficionados japoneses hacen cola para fotografiarse con ellos, les entregan regalos e incluso acceden a los pabellones",
+   "enlace": "https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/noticias/siete-jovenes-cornella-convierten-fenomeno-viral-japon-pasion-voleibol-regalos-colas-hacerse-fotos-fama-inesperada-20261204_3488229.html",
+   "fuente": "COPE",
+   "fecha": 1796386620.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796386959.161141,
+   "mensaje": 514
+  },
+  "b3e9f83d3282": {
+   "id": "b3e9f83d3282",
+   "titulo": "Ane Gabarain, Tambor de Oro 2027: \"Es algo único en mi vida\"",
+   "resumen": "La actriz donostiarra Ane Gabarain ha explicado en Cope Euskadi cómo se siente tras haber sido galardonada con el Tambor de Oro 2027, el máximo reconocimiento que entrega la ciudad de San Sebastián. La junta de portavoces del ayuntamiento ha elegido su candidatura por unanimidad entre un total de 46 propuestas ciudadanas. De esta forma, Gabarain recibirá el galardón el próximo 20 de enero, día de San Sebastián. La intérprete, con una reconocida trayectoria en cine, teatro y televisión, ha confesado que todavía está asimilando la noticia. \"Ya ha bajado un poquito el suflé y estamos en otro punto, pero todavía me está costando digerirlo, estoy muy contenta\", ha asegurado. Además, ha destacado el cariño que está recibiendo de la gente por la calle: \"Da mucha alegría, me siento muy agradecida\". Gabarain ha admitido que no se esperaba en absoluto ser la elegida para este reconocimiento. \"No me lo esperaba, porque yo creo que había pesos pesados en esa lista\", ha explicado. Sin embargo, ha afirmado que lo recibirá \"con todo el amor y con toda la emoción\". Pese a haber recibido importantes premios a lo largo de su carrera, como el Goya en 2024 por su papel en '20.000 especies de abejas' o la nominación al Emmy por la serie 'Patria', la actriz ha señalado que este galardón es incomparable. \"Esto es otra cosa, porque el Tambor de Oro te lo dan una vez en tu vida, si te lo dan, y es una lotería. Películas y obras de teatro vas haciendo, pero esto es algo único en mi vida, desde luego\",",
+   "enlace": "https://www.cope.es/emisoras/pais-vasco/noticias/ane-gabarain-tambor-oro-2027-unico-mi-vida-20261204_3488435.html",
+   "fuente": "COPE",
+   "fecha": 1796386552.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386959.9942143,
+   "mensaje": 515
+  },
+  "1e8fae259d91": {
+   "id": "1e8fae259d91",
+   "titulo": "El PSOE pide explicaciones al Ayuntamiento de Palma por el veto a Samantha Hudson",
+   "resumen": "El PSOE ha registrado una batería de propuestas para que el Ayuntamiento de Palma explique los motivos del veto a Samantha Hudson en una mesa sobre […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/psoe-explicaciones-ayuntamiento-palma-veto/",
+   "fuente": "The Objective",
+   "fecha": 1796386447.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386960.8005056,
+   "mensaje": 516
+  },
+  "a92991fabbf9": {
+   "id": "a92991fabbf9",
+   "titulo": "Seis detenidos, dos de ellos menores, en un golpe al menudeo de cocaína en Los Núcleos de Fuengirola",
+   "resumen": "La operación 'Pool' se salda con la intervención de droga y 800 euros en efectivo en dos puntos de venta fortificados. Más información: Golpe al tráfico de drogas en Málaga: siete detenidos y cuatro en prisión tras operaciones en El Palo y La Palmilla",
+   "enlace": "https://www.elespanol.com/malaga/fuengirola/20261204/detenidos-menores-golpe-menudeo-cocaina-nucleos-fuengirola/1003744483987_0.html",
+   "fuente": "El Español",
+   "fecha": 1796386378.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796386961.5955257,
+   "mensaje": 517
+  },
+  "ef7ef6060fd2": {
+   "id": "ef7ef6060fd2",
+   "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
+   "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
+   "fuente": "El Mundo",
+   "fecha": 1796386256.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386962.6716561,
+   "mensaje": 518
   }
  },
  "esperando_edicion": {},
@@ -7172,5 +7264,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796386126.794917
+ "ultima_busqueda": 1796386963.4948184
 }
