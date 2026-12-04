@@ -1,0 +1,118 @@
+{
+ "id": "20261204-investidura-2023",
+ "tema": "investidura-2023",
+ "estado": "pendiente",
+ "duracion": 39.906054421768715,
+ "titulo": "investidura 2023",
+ "beats": [
+  {
+   "texto": "El Partido Popular ganó las elecciones de julio de 2023 con 137 escaños.",
+   "escena": "hemiciclo",
+   "datos": {
+    "grupos": [
+     {
+      "nombre": "PP",
+      "escaños": 137,
+      "color": "azul"
+     }
+    ],
+    "marca": 176,
+    "etiqueta": "más escaños"
+   }
+  },
+  {
+   "texto": "Pero ganar las elecciones no garantiza llegar a la presidencia del Gobierno.",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "PRESIDENTE"
+   }
+  },
+  {
+   "texto": "La Constitución marca que se necesitan 176 votos para lograr la mayoría absoluta.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 176,
+    "etiqueta": "mayoría absoluta",
+    "prefijo": "",
+    "sufijo": " escaños",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El rey propuso a Alberto Núñez Feijóo como candidato a la investidura.",
+   "escena": "personaje",
+   "nombre": "FEIJÓO",
+   "color": "azul",
+   "gesto": "normal"
+  },
+  {
+   "texto": "En septiembre de 2023 sumó 172 votos a favor.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 172,
+    "etiqueta": "votos a favor",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Fueron insuficientes porque acumuló 177 votos en contra en la segunda votación.",
+   "escena": "titular",
+   "datos": {
+    "texto": "177 votos en contra",
+    "resalta": "contra",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Pedro Sánchez asumió entonces el intento tras la ronda de consultas del monarca.",
+   "escena": "personaje",
+   "nombre": "SÁNCHEZ",
+   "color": "rojo",
+   "gesto": "normal"
+  },
+  {
+   "texto": "En noviembre de 2023 reunió 179 apoyos afirmativos en el Congreso.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 179,
+    "etiqueta": "apoyos",
+    "prefijo": "",
+    "sufijo": " votos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Superó los 171 votos contrarios y fue investido presidente del Gobierno.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Presidente investido en noviembre",
+    "resalta": "noviembre",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Las mayorías parlamentarias deciden la presidencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "mayorías"
+   }
+  },
+  {
+   "texto": "Las matemáticas mandan en el Congreso.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "CLAVES",
+    "elementos": [
+     "matemáticas",
+     "parLamento"
+    ]
+   }
+  }
+ ],
+ "descripcion": "Explicamos por qué ganar unas elecciones en España no garantiza la presidencia, repasando lo ocurrido en las investiduras de 2023 con las cifras del Congreso.\nFuentes: Congreso de los Diputados y Constitución Española.",
+ "hashtags": "#España #Política #Congreso #Elecciones #Instituciones",
+ "modelo": "gemini-flash-lite-latest"
+}
