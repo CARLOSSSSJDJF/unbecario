@@ -1173,7 +1173,17 @@
   "f2f3b6418fbf": 1796375320.4336314,
   "ce7df2b0201c": 1796375321.4921916,
   "d0bb50441d50": 1796375322.0404449,
-  "7bc712878eb6": 1796375322.0406137
+  "7bc712878eb6": 1796375322.0406137,
+  "135aa9ce2b13": 1796376165.088096,
+  "34a4cbe22fa8": 1796376165.0980163,
+  "1cce18ddcb74": 1796376165.0981798,
+  "4938846f36e4": 1796376165.1013694,
+  "6af952ca9874": 1796376165.182795,
+  "919185c11e6a": 1796376165.4296393,
+  "6974377d3aa6": 1796376165.4298005,
+  "1035bb2e6374": 1796376165.430722,
+  "0da75f01df1c": 1796376165.4314742,
+  "9293915e1e3b": 1796376165.5844872
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5790,6 +5800,81 @@
    "descripcion": "La Guardia Civil ha detenido a dos personas en Albacete acusadas de homicidio por suministrar fármacos ilegales a un joven fallecido. Esta actuación forma parte de una operación más amplia contra una red de distribución de medicamentos ilícitos que se salda con ocho arrestos y 37 investigados en once provincias. Durante la intervención, los agentes desmantelaron dos laboratorios clandestinos y dos centros logísticos en Sevilla y Málaga, donde se incautaron más de 332.000 comprimidos y material valorado en más de tres millones de euros.",
    "resumen_ia": true,
    "mensaje": 424
+  },
+  "34a4cbe22fa8": {
+   "id": "34a4cbe22fa8",
+   "titulo": "Una mujer detenida por apuñalar a un hombre en Calera de León",
+   "resumen": "Una mujer ha sido detenida en Calera de León (Badajoz) por apuñalar a un hombre, según ha confirmado la Guardia Civil. No se conocen, por el momento, ni el alcance de las lesiones ni el estado del hombre agredido. [La redacción de COPE Extremadura trabaja en ampliar la noticia]",
+   "enlace": "https://www.cope.es/emisoras/extremadura/noticias/mujer-detenida-apunalar-hombre-calera-leon-20261204_3488272.html",
+   "fuente": "COPE",
+   "fecha": 1796375617.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796376166.8359783,
+   "descripcion": "La Guardia Civil ha arrestado a una mujer en la localidad pacense de Calera de León tras agredir con un arma blanca a un varón. Por el momento, las autoridades no han facilitado información sobre la gravedad de las heridas ni sobre la situación clínica del afectado. La investigación sigue abierta mientras se recaban más detalles sobre este suceso.",
+   "resumen_ia": true,
+   "mensaje": 425
+  },
+  "4938846f36e4": {
+   "id": "4938846f36e4",
+   "titulo": "El café de Almendralejo conquista Europa: Santi Barragán y su familia logran el oro en los Global Coffee Awards",
+   "resumen": "Un proyecto familiar nacido en Almendralejo se ha hecho un hueco en el panorama europeo del café de especialidad. El Secreto de Martina Specialty Coffee, impulsado por Santi Barragán, María Rangel y sus hijas Martina y Olivia, ha logrado una medalla de oro en los Global Coffee Awards Europe 2026, celebrados en Burdeos (Francia). El reconocimiento ha sido para su café Santa Bárbara, un Gesha originario de la región colombiana de Huila, que ha conseguido el máximo galardón en la categoría de espresso y perfil de tueste clásico. El certamen reunió cerca de mil muestras procedentes de más de treinta países, que fueron evaluadas a ciegas por especialistas del sector. Este resultado es especialmente significativo, ya que la familia ha alcanzado este hito en su primer año como tostadores artesanos. Detrás de esta medalla hay muchas horas de trabajo, formación y pruebas, una pasión que Santi Barragán comenzó a desarrollar durante sus estudios universitarios de nutrición y que ha convertido en un proyecto empresarial junto a su familia. Este triunfo europeo tiene un componente especial en la trayectoria de Santi Barragán. En 2010 consiguió un título europeo en motociclismo y, dieciséis años después, vuelve a ser reconocido en Europa, aunque esta vez lejos de los circuitos y acompañado por toda su familia, uniendo dos etapas muy diferentes a través del esfuerzo y la disciplina. La familia tiene ahora la vista puesta en la próxima cita internacional de los Global Coffee Awards, prevista",
+   "enlace": "https://www.cope.es/emisoras/extremadura/badajoz-provincia/almendralejo-tierra-de-barros/noticias/cafe-almendralejo-conquista-europa-santi-barragan-familia-logran-oro-global-coffee-awards-20261204_3488267.html",
+   "fuente": "COPE",
+   "fecha": 1796375277.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796376174.8803272,
+   "descripcion": "El proyecto familiar extremeño El Secreto de Martina Specialty Coffee ha obtenido una medalla de oro en los Global Coffee Awards Europe 2026, celebrados en Burdeos. El galardón ha recaído en su variedad Santa Bárbara, un café de origen colombiano, dentro de la categoría de espresso y perfil de tueste clásico. Este reconocimiento se ha producido en el primer año de la marca como tostadora artesana, tras competir contra cerca de un millar de muestras de más de treinta países evaluadas a ciegas.",
+   "resumen_ia": true,
+   "mensaje": 426
+  },
+  "6af952ca9874": {
+   "id": "6af952ca9874",
+   "titulo": "Rusia confirma la muerte de cinco personas en un centro de investigación nuclear",
+   "resumen": "Al menos cinco personas han muerto a causa de «un incidente» en una instalación del Centro Federal Nuclear de Rusia en la región de Nizhni Nóvgorod, […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/rusia-emergencia-centro-investigacion-nuclear/",
+   "fuente": "The Objective",
+   "fecha": 1796376012.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796376179.3869007,
+   "descripcion": "Un incidente en una instalación del Centro Federal Nuclear de Rusia, situada en la región de Nizhni Nóvgorod, ha causado la muerte de cinco personas. El suceso tuvo lugar durante unos trabajos programados de mantenimiento en un centro industrial de producción no nuclear ubicado en Sarov y provocó un incendio. Los servicios de emergencia extinguieron rápidamente las llamas en el lugar. Las autoridades indicaron que no existe ninguna amenaza para la población, el medio ambiente ni los materiales fisibles.",
+   "resumen_ia": true,
+   "mensaje": 427
+  },
+  "919185c11e6a": {
+   "id": "919185c11e6a",
+   "titulo": "Rusia confirma muertos en una planta del centro nuclear de Sarov tras una emergencia",
+   "resumen": "El incidente ocurrió durante unos trabajos de mantenimiento en una instalación de producción no nuclear y se descartan riesgos mayores.",
+   "enlace": "https://www.libertaddigital.com/defensa/2026-12-04/rusia-confirma-muertos-en-una-planta-del-centro-nuclear-de-sarov-tras-una-emergencia-7501897/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796375902.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796376195.7452319,
+   "descripcion": "El Centro Federal Nuclear de Rusia ha confirmado la existencia de víctimas mortales entre su personal tras una emergencia registrada en la localidad de Sarov. El suceso tuvo lugar durante unas labores de mantenimiento en una planta de producción de carácter no nuclear perteneciente al complejo. Las autoridades competentes han señalado que la situación se encuentra bajo control y han descartado cualquier tipo de peligro para el entorno o la población.",
+   "resumen_ia": true,
+   "mensaje": 428
+  },
+  "0da75f01df1c": {
+   "id": "0da75f01df1c",
+   "titulo": "La calculada eficacia de 'Club Kid': paternidad y drogas en la noche de Nueva York",
+   "resumen": "Este descarnado retrato aborda la caída en los excesos y la redención familiar en los clubes más oscuros de Manhattan.",
+   "enlace": "https://www.libertaddigital.com/cultura/cine/2026-12-04/la-calculada-eficacia-de-club-kid-paternidad-y-drogas-en-la-noche-de-nueva-york-7501896/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796375299.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796376199.441392,
+   "descripcion": "La película Club Kid marca el debut en la dirección y protagonismo de Jordan Firstman. La trama sigue a Peter, un organizador de fiestas underground en Nueva York cuya vida nocturna y consumo de sustancias se desestabilizan. Su rutina cambia de forma radical con la repentina aparición de Arlo, un niño de diez años procedente de un vínculo anterior. El largometraje combina elementos de drama y comedia mientras aborda los excesos y la búsqueda de madurez personal.",
+   "resumen_ia": true,
+   "mensaje": 429
   }
  },
  "esperando_edicion": {},
@@ -5873,7 +5958,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 67
+  "peticiones": 72
  },
- "ultima_busqueda": 1796375339.8411098
+ "ultima_busqueda": 1796376201.7364023
 }
