@@ -1527,7 +1527,11 @@
   "e460d115514b": 1796401273.3172438,
   "97e8a31f2abf": 1796401273.3173847,
   "f98fb5c7b5c6": 1796401273.5397415,
-  "accffeb9e457": 1796401273.5406141
+  "accffeb9e457": 1796401273.5406141,
+  "148a80e505bd": 1796402198.9944758,
+  "c2e6e874ae5d": 1796402202.3728719,
+  "beaa92227572": 1796402202.9492273,
+  "9bee923ff005": 1796402202.950126
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8569,6 +8573,32 @@
    "estado": "pendiente",
    "creada": 1796401280.5979114,
    "mensaje": 611
+  },
+  "148a80e505bd": {
+   "id": "148a80e505bd",
+   "titulo": "El Arzobispo, Monseñor Gil Tamayo, inaugura el Belén de la Diputación en el antiguo Banco de España",
+   "resumen": "El Arzobispo de Granada, Ecxmo. y Rvdo. Sr. José María Gil Tamayo ha inaugurado Belén de la Diputación es una monumental instalación con ciento cincuenta metros lineales y reproduce treinta y tres escenas bíblicas, tanto del Antiguo como del Nuevo Testamento. Así, podemos contemplar desde Adán y Eva en el Paraíso hasta la Huida a Egipto, pasando por representaciones de la Anunciación a la Virgen, la Visitación a su prima Santa Isabel, la Cabalgata de los Reyes Magos o la Matanza de los Inocentes, además del Nacimiento de Jesús, que se ha situado en una gruta del Sacromonte. Cuenta con más de 699 figuras. Este Belén es heredero del que hace 22 años se instaló por primera vez en Alhama de Granada por el director de su montaje, el sacerdote Rvdo. P. D. Víctor Valero, que fue párroco de la localidad hasta el año pasado, cuando fue destinado al barrio de Monachil, donde se ubicó el año pasado. La instalación crece todos los años con nuevas figuras y escenas. En la escenografía se reproducen monumentos de Granada y su provincia. Así, por ejemplo, aparece la Iglesia Mayor de Alhama, localidad donde se instaló por primera vez, Las Alpujarras, la Alhambra, la Catedral de Granada, el Palacio Arzobispal o la Carrera del Darro. El Belén podrá visitarse desde este 4 de diciembre de 2026 hasta el 5 de enero de 2027, ambos inclusive, de lunes a domingo, en horario de 11:00 a 14:00 horas y de 17:00 a 21:00 horas. Permanecerá cerrado únicamente los días 25 de diciembre y 1 de enero.",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/granada/noticias/arzobispo-monsenor-gil-tamayo-inaugura-belen-diputacion-antiguo-banco-espana-20261204_3488817.html",
+   "fuente": "COPE",
+   "fecha": 1796401395.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796402204.765882,
+   "mensaje": 612
+  },
+  "9bee923ff005": {
+   "id": "9bee923ff005",
+   "titulo": "Investigan al emprendedor canario Anas, colaborador de 'El Hormiguero', por presunto blanqueo y narcotráfico",
+   "resumen": "El grancanario Anas Andaloussi, de El Hormiguero, queda en libertad bajo investigación por presunto blanqueo con empresas de IA.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/investigan-al-emprendedor-canario-anas-colaborador-de-el-hormiguero-por-presunto-blanqueo-y-narcotrafico-7502271/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796401316.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796402214.8974957,
+   "mensaje": 613
   }
  },
  "esperando_edicion": {},
@@ -8654,5 +8684,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796401281.9381585
+ "ultima_busqueda": 1796402225.9078133
 }
