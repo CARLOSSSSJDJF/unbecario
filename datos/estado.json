@@ -1058,7 +1058,13 @@
   "0ed5a91f069e": 1796362267.3781161,
   "87d0e72a0e86": 1796362267.378281,
   "3cc18787be9f": 1796363192.4982362,
-  "eabc8004b3c5": 1796363192.501621
+  "eabc8004b3c5": 1796363192.501621,
+  "b42e7080a912": 1796364080.11224,
+  "b34d20265ce0": 1796364080.123298,
+  "807d3e63ea02": 1796364080.1289496,
+  "c382f2e0876b": 1796364081.0006008,
+  "1d3ce8785287": 1796364081.0013957,
+  "06c6a6e4f77c": 1796364081.0023985
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4755,6 +4761,129 @@
    "estado": "pendiente",
    "creada": 1796363196.7201316,
    "mensaje": 328
+  },
+  "briefing-20261204": {
+   "id": "briefing-20261204",
+   "tipo": "briefing",
+   "seccion": "expres",
+   "titulo": "Intervienen 75 kilos de droga sintética a una red internacional con base en Barcelona",
+   "fuente": "Varios medios",
+   "enlace": "https://carlossssjdjf.github.io/unbecario/",
+   "fecha_edicion": "2026-12-04",
+   "estado": "pendiente",
+   "creada": 1796364069.8829012,
+   "items": [
+    {
+     "titulo": "Intervienen 75 kilos de droga sintética a una red internacional con base en Barcelona",
+     "texto": "Los Mossos d’Esquadra han desmantelado una organización dedicada al tráfico internacional de drogas sintéticas con base logística en Barcelona y conexiones con Países Bajos en un […]",
+     "fuente": "The Objective",
+     "seccion": "europa",
+     "enlace": "https://theobjective.com/sociedad/suceso/2026-12-03/intervienen-75-kilos-droga-sintetica/",
+     "boe_id": null
+    },
+    {
+     "titulo": "Ramacar: los vecinos de la comarca de Vitigudino (Salamanca) crean su propio 'BlaBlaCar' ante la falta de transporte",
+     "texto": "Los habitantes de la comarca salmantina de Vitigudino han puesto en marcha una red de coche compartido llamada Ramacar para paliar la escasez de transporte público. La iniciativa, promovida por la asociación vecinal de Villasbuenas y alrededores, opera mediante un grupo de mensajería instantánea que ya cuenta con cerca de seiscientos miembros. Los usuarios publican sus trayectos, fechas y plazas libres para coordinar los desplazamientos necesarios hacia los municipios cercanos y acceder a servicios esenciales.",
+     "fuente": "COPE",
+     "seccion": "tecnologia",
+     "enlace": "https://www.cope.es/emisoras/castilla-y-leon/salamanca-provincia/salamanca/noticias/ramacar-vecinos-comarca-vitigudino-salamanca-crean-propio-blablacar-falta-transporte-20261203_3486636.html",
+     "boe_id": null
+    },
+    {
+     "titulo": "La Justicia rechaza la denuncia de Begoña Gómez contra el PP por sus vídeos con IA",
+     "texto": "Un juzgado de Madrid ha rechazado la denuncia presentada por Begoña Gómez contra el Partido Popular por unos vídeos elaborados con inteligencia artificial durante la campaña electoral. La magistrada ha considerado que los contenidos están amparados por la libertad de expresión y ha descartado que existan indicios de acoso, hostigamiento o humillación. Además, la resolución judicial señala que la actividad de la demandante no se vio alterada y destaca el carácter humorístico y jocoso propio de un contexto de campaña política.",
+     "fuente": "The Objective",
+     "seccion": "tecnologia",
+     "enlace": "https://theobjective.com/espana/tribunales/2026-12-03/justicia-denuncia-begona-pp-videos-ia/",
+     "boe_id": null
+    },
+    {
+     "titulo": "Muere a los 65 años Chi McBride, actor de ‘Hawái 5.0’ y ‘Profesores de Boston’",
+     "texto": "El actor estadounidense Chi McBride ha fallecido de forma imprevista en Los Ángeles a los 65 años. Con más de treinta años de trayectoria profesional, desarrolló una extensa carrera en el cine y la televisión. Alcanzó la popularidad gracias a sus interpretaciones en series conocidas como Hawái 5.0, Profesores de Boston y Criando malvas. Entre sus últimos trabajos figura su participación en la adaptación televisiva Te encontraré para la plataforma Netflix.",
+     "fuente": "The Objective",
+     "seccion": "sucesos",
+     "enlace": "https://theobjective.com/cultura/cine/2026-12-03/muere-chi-mcbride-actor/",
+     "boe_id": null
+    },
+    {
+     "titulo": "Madrid Nuevo Norte adjudica sus dos primeras parcelas residenciales por 92 millones para construir 200 viviendas",
+     "texto": "Crea Madrid Nuevo Norte ha adjudicado las dos primeras parcelas de vivienda libre del desarrollo urbanístico a Grupo Ibosa por 92,2 millones de euros. Los terrenos, situados en Las Tablas Oeste, permitirán la construcción de 200 viviendas en régimen de cooperativa tras superar en un 18% el precio inicial de salida. Esta operación marca la entrada de los primeros promotores privados en el ámbito residencial del proyecto.",
+     "fuente": "Libertad Digital",
+     "seccion": "economia",
+     "enlace": "https://www.libertaddigital.com/madrid/2026-12-03/madrid-nuevo-norte-adjudica-sus-dos-primeras-parcelas-residenciales-por-92-millones-para-construir-200-viviendas-7501528/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "boe_id": null
+    },
+    {
+     "titulo": "El Parlamento de Canarias aprueba la nueva ley de accesibilidad con multas de hasta un millón",
+     "texto": "El Parlamento de Canarias ha aprobado una reforma integral de la normativa de accesibilidad universal para sustituir la legislación vigente desde 1995. En la práctica, la nueva norma exige reservar al menos un 10% de viviendas adaptadas en promociones protegidas y públicas, obliga a que los nuevos vehículos de transporte colectivo cuenten con piso bajo y establece que servicios como el 112 y el 016 ofrezcan atención por videollamada en lengua de signos. Además, la normativa incluye la creación del Fondo Canario de Accesibilidad Universal y fija sanciones económicas de hasta un millón de euros para las infracciones consideradas muy graves.",
+     "fuente": "Libertad Digital",
+     "seccion": "politica",
+     "enlace": "https://www.libertaddigital.com/canarias/2026-12-03/el-parlamento-de-canarias-aprueba-la-nueva-ley-de-accesibilidad-con-multas-de-hasta-un-millon-7501540/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "boe_id": null
+    },
+    {
+     "titulo": "Trump se jacta de haber logrado la destitución del presidente del Comité del Nobel y asegura que querían darle el de la Paz a él",
+     "texto": "El Partido Laborista noruego ha decidido no renovar a Jørgen Watne Frydnes como miembro del Comité Nobel Noruego, proponiendo a Sturla Stålsett para el cargo. Diversos sectores del entorno del premio han advertido que se trata de un hecho inédito que puede afectar a la independencia del organismo. Por su parte, Donald Trump ha celebrado la salida de Frydnes y ha asegurado que el galardón de la Paz le correspondía a él por haber evitado varios conflictos.",
+     "fuente": "El Español",
+     "seccion": "deportes",
+     "enlace": "https://www.elespanol.com/mundo/america/eeuu/20261203/trump-jacta-logrado-destitucion-presidente-comite-nobel-asegura-querian-darle-paz/1003744482599_0.html",
+     "boe_id": null
+    },
+    {
+     "titulo": "Isabel Díaz Ayuso se sincera en ‘El hormiguero’: de su abuelo, que la llamaba «Veneno», a sus dos abortos",
+     "texto": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, acudió al programa El hormiguero para presentar su libro Íntimo y abordar diferentes aspectos de su vida personal. Durante la entrevista, la dirigente compartió recuerdos de su infancia, como el apodo que utilizaba su abuelo, y trató cuestiones íntimas como sus dos abortos y su situación sentimental. Asimismo, se refirió a su ruptura y comentó las especulaciones sobre sus relaciones. Respecto a su trayectoria institucional, afirmó que mantiene su compromiso actual con Madrid y descartó centrarse en un cargo ministerial.",
+     "fuente": "The Objective",
+     "seccion": "politica",
+     "enlace": "https://theobjective.com/gente/2026-12-03/isabel-diaz-ayuso-el-hormiguero-abuelo-llamaba-veneno-dos-abortos/",
+     "boe_id": null
+    }
+   ],
+   "mensaje": 339
+  },
+  "807d3e63ea02": {
+   "id": "807d3e63ea02",
+   "titulo": "El Alcázar de Sevilla abre sus puertas a 10.000 kilos de dulces de convento",
+   "resumen": "El Salón Gótico del Real Alcázar de Sevilla acoge un año más la tradicional Muestra de Dulces de Conventos de Clausura, una cita obligada en el puente de diciembre. Desde este viernes, 4 de diciembre, se pondrán a la venta 10.000 kilos de dulces repartidos en 22.000 cajas y más de 290 variedades elaboradas artesanalmente por religiosas. Detrás de este evento hay un intenso trabajo de las monjas de clausura, apoyadas por un equipo de voluntarios coordinado por María Luisa Notario. Según ha explicado Notario, todo está listo para el pistoletazo de salida. \"El próximo viernes 4, desde las 7 de la mañana, estaremos recibiendo esas 22.000 cajas, esos 10.000 kilos de dulces y esas 291 variedades para que a las 15:00 horas podamos abrir ya la muestra\", ha detallado. El horario de apertura será el viernes de 15:00 a 18:30 horas, mientras que del sábado al lunes el horario será de 10:00 a 18:30 horas, ininterrumpidamente. El éxito de ventas es tal que otros años las existencias se han agotado antes del cierre, como ha recordado la coordinadora de los voluntarios: \"El año pasado, por ejemplo, a las 12 ya no quedaba absolutamente nada el día 7 y tuvimos que cerrar\". La principal novedad de esta edición es la colaboración con el Ayuntamiento de Sevilla para actualizar el folleto de los dulces de conventos, que se podrá recoger gratis en la muestra. Este folleto incluye todos los conventos de la capital y la provincia que venden dulces en su torno, con su dirección, teléfono, horario y es",
+   "enlace": "https://www.cope.es/emisoras/andalucia/sevilla-provincia/sevilla/noticias/alcazar-sevilla-abre-puertas-10-000-kilos-dulces-convento-20261204_3487356.html",
+   "fuente": "COPE",
+   "fecha": 1796364000.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796364081.9782794,
+   "descripcion": "El Salón Gótico del Real Alcázar de Sevilla acoge la Muestra de Dulces de Conventos de Clausura coincidiendo con el puente de diciembre. El evento pone a la venta 10.000 kilos de productos artesanales elaborados por religiosas, repartidos en 22.000 cajas y más de 290 variedades. Como novedad, esta edición incluye un folleto gratuito realizado junto al Ayuntamiento para facilitar la localización de los conventos participantes. La recaudación obtenida durante estos cuatro días contribuye al sostenimiento económico de las comunidades religiosas y a la conservación de su patrimonio.",
+   "resumen_ia": true,
+   "mensaje": 340
+  },
+  "c382f2e0876b": {
+   "id": "c382f2e0876b",
+   "titulo": "6.700 pasajeros cada jueves en Las Palmas, Costa Cruceros refuerza su ruta atlántica en cuatro islas canarias",
+   "resumen": "La naviera italiana asume el encarecimiento energético gracias al GNL y confirma su operativa en Canarias para la temporada 2027/2028.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/6-700-pasajeros-cada-jueves-en-las-palmas-costa-cruceros-refuerza-su-ruta-atlantica-en-cuatro-islas-canarias-7501740/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796364012.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796364083.982089,
+   "descripcion": "La naviera Costa Cruceros ha consolidado su ruta atlántica invernal en las islas con la llegada semanal del buque Costa Smeralda al Puerto de Las Palmas. Este barco aporta una capacidad máxima de 6.700 pasajeros cada jueves y mantendrá su operativa hasta abril, con previsión de continuar en la temporada 2027/2028. El itinerario incluye paradas en cuatro islas del archipiélago y en Funchal, priorizando largas estancias en tierra para fomentar el consumo local. La compañía absorbe internamente el encarecimiento del combustible mediante el uso de gas natural licuado y evita repercutir estos costes adicionales a los clientes.",
+   "resumen_ia": true,
+   "mensaje": 341
+  },
+  "06c6a6e4f77c": {
+   "id": "06c6a6e4f77c",
+   "titulo": "EXCLUSIVA: El alcalde de San Juan de la Rambla denunciado ante fiscalía por presunta falsificación de documento publico",
+   "resumen": "El alcalde de San Juan de la Rambla habría falsificado un certificado para liberarse en Educación y el caso iría a Anticorrupción.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/exclusiva-el-alcalde-de-san-juan-de-la-rambla-denunciado-ante-fiscalia-por-presunta-falsificacion-en-documento-publico-7501545/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796356812.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796364086.332295,
+   "descripcion": "El alcalde de San Juan de la Rambla, Jesús Ezequiel Domínguez González, será denunciado ante la Fiscalía Anticorrupción de Santa Cruz de Tenerife por una presunta falsificación de documento público. El regidor habría alterado supuestamente un certificado para conseguir la liberación de su plaza docente en la Consejería de Educación. La normativa exige una dedicación exclusiva del 100% para obtener dicha situación, mientras que el Ayuntamiento solo le aprobó una dedicación parcial del 75%. El documento entregado incluía elementos de validación de otro certificado distinto para simular el cumplimiento del requisito legal.",
+   "resumen_ia": true,
+   "mensaje": 342
   }
  },
  "esperando_edicion": {},
@@ -4835,10 +4964,10 @@
  "fuentes_con_error": {
   "INE": 1796261835.202166
  },
- "briefing_hecho": "2026-12-03",
+ "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 11
+  "peticiones": 14
  },
- "ultima_busqueda": 1796363258.021923
+ "ultima_busqueda": 1796364090.7239053
 }
