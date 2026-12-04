@@ -1561,7 +1561,15 @@
   "181b1d17a18b": 1796405801.3878686,
   "362cda50ad9e": 1796405801.3893309,
   "53fd8a8f09cc": 1796405801.3903344,
-  "3520423c0126": 1796405801.390481
+  "3520423c0126": 1796405801.390481,
+  "b602b39d6705": 1796406654.3018477,
+  "8fda8d238020": 1796406654.3034122,
+  "8e9d78f0527d": 1796406654.4305794,
+  "66466cc1f683": 1796406654.430898,
+  "196d25680013": 1796406654.4318473,
+  "c5dabef7507c": 1796406655.1976893,
+  "b707153e7b0f": 1796406655.479002,
+  "ccf0cbcbd955": 1796406655.4794116
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8889,6 +8897,97 @@
    "estado": "pendiente",
    "creada": 1796405807.1499107,
    "mensaje": 633
+  },
+  "b602b39d6705": {
+   "id": "b602b39d6705",
+   "titulo": "El Club Saque Volea Motril de Tenis abre las inscripciones para el XIX Torneo de Navidad",
+   "resumen": "El Club de Tenis Saque Volea Motril anunció la apertura del plazo de inscripción para el XIX Trofeo de Navidad, un evento que se disputará en la modalidad de dobles durante los días 11, 12 y 13 de diciembre. La fecha máxima de inscripción, al precio de diez euros por jugador, será el día 10 de diciembre, pudiéndose formalizar a través de la web www.saquevolea.com o en el teléfono 608 34 42 33. La competición se desarrollará mediante un cuadro eliminatorio. Los jugadores que pierdan su primer encuentro tendrán la oportunidad de continuar participando en un cuadro de consolación, garantizando así una mayor participación y competitividad. El torneo, cuyos partidos se jugarán al mejor de tres sets, se desarrollará en las pistas municipales de tenis cercanas al pabellón municipal, comenzando el viernes para finalizar el domingo, sobre las 14 horas, con la disputa de las finales de consolación y absoluta. Como recuerdo de su participación, todos los jugadores inscritos recibirán una camiseta conmemorativa del torneo. Asimismo, los campeones y subcampeones de ambos cuadros recibirán sus correspondientes trofeos. Como broche final a esta tradicional cita deportiva, y tras la entrega de trofeos, el Club de Tenis Saque Volea Motril invitará a jugadores y asistentes a degustar una paella en una comida de confraternización, con el objetivo de compartir un momento de convivencia y celebrar juntos el espíritu deportivo y navideño.",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/deportes-motril/noticias/club-saque-volea-motril-tenis-abre-inscripciones-xix-torneo-navidad-20261204_3488843.html",
+   "fuente": "COPE",
+   "fecha": 1796406435.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796406656.5342658,
+   "mensaje": 634
+  },
+  "8e9d78f0527d": {
+   "id": "8e9d78f0527d",
+   "titulo": "Covite acusa al Gobierno vasco de «incumplir la ley» por conceder semilibertades a etarras",
+   "resumen": "La asociación Covite ha acusado al Gobierno Vasco de «incumplir abiertamente la ley» al conceder dos nuevas semilibertades a los presos de ETA Ainhoa Múgica Goñi […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/covite-gobierno-vasco-incumplir-ley-semilibertades-etarras/",
+   "fuente": "The Objective",
+   "fecha": 1796406483.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796406657.5848744,
+   "mensaje": 635
+  },
+  "66466cc1f683": {
+   "id": "66466cc1f683",
+   "titulo": "Los demócratas consiguen 260 escaños en la Cámara Baja de EEUU",
+   "resumen": "El Partido Demócrata ha logrado en la Cámara de Representantes su mayoría más amplia desde 1990, alcanzando los 260 escaños en las elecciones de medio mandato […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/democratas-260-escanos-congreso-eeuu/",
+   "fuente": "The Objective",
+   "fecha": 1796406388.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796406658.7021575,
+   "mensaje": 636
+  },
+  "196d25680013": {
+   "id": "196d25680013",
+   "titulo": "Putin declina la invitación de Trump para asistir a la cumbre del G20 en Estados Unidos",
+   "resumen": "El presidente ruso, Vladímir Putin, ha declinado la invitación del presidente de EE.UU., Donald Trump, para asistir a mediados de mes a la cumbre del G20, […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/putin-declina-invitacion-trump-cumbre-g20/",
+   "fuente": "The Objective",
+   "fecha": 1796406264.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796406659.7055752,
+   "mensaje": 637
+  },
+  "c5dabef7507c": {
+   "id": "c5dabef7507c",
+   "titulo": "David Lisnard: así es el 'Milei francés' que quiere reducir el Estado más grande del mundo",
+   "resumen": "Bajadas de impuestos, recortes de gasto público y capitalización de las pensiones figuran entre las propuestas más llamativas de Nueva Energía.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-04/david-lisnard-asi-es-el-milei-frances-que-quiere-reducir-el-estado-mas-grande-del-mundo-7501603/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796405888.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796406661.1168349,
+   "mensaje": 638
+  },
+  "b707153e7b0f": {
+   "id": "b707153e7b0f",
+   "titulo": "Una misteriosa avioneta viola el espacio aéreo cubano y lanza octavillas sobre La Habana pidiendo elecciones libres",
+   "resumen": "Miguel Díaz Canel asegura que se trata de una \"provocación contrarrevolucionaria\" y su Gobierno advierte de que esta \"incursión no quedará impune\".",
+   "enlace": "https://www.elespanol.com/mundo/america/20261204/misteriosa-avioneta-viola-espacio-aereo-cubano-lanza-octavillas-habana-pidiendo-elecciones-libres/1003744484650_0.html",
+   "fuente": "El Español",
+   "fecha": 1796406215.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796406662.1127157,
+   "mensaje": 639
+  },
+  "ccf0cbcbd955": {
+   "id": "ccf0cbcbd955",
+   "titulo": "Nicolas Sarkozy emite un comunicado tras ser condenado a cinco años de cárcel: \"Soy inocente. Ese será mi grito\"",
+   "resumen": "El expresidente francés ha difundido una carta abierta en la que asegura que continuará su batalla legal ante el Tribunal de Casación. Más información : Sarkozy evita ir a prisión pero no logra limpiar su nombre: la Corte de Apelación ratifica su condena por asociación ilícita",
+   "enlace": "https://www.elespanol.com/corazon/celebrities/20261204/nicolas-sarkozy-emite-comunicado-condenado-anos-carcel-inocente-grito/1003744484689_0.html",
+   "fuente": "El Español",
+   "fecha": 1796406201.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796406663.4037027,
+   "mensaje": 640
   }
  },
  "esperando_edicion": {},
@@ -8974,5 +9073,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796405808.3487024
+ "ultima_busqueda": 1796406664.5209432
 }
