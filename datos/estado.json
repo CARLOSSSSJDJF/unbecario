@@ -1300,7 +1300,16 @@
   "4c9e1391521e": 1796383600.7507544,
   "eccf1e045442": 1796383603.1433315,
   "18e490f3f36d": 1796383603.1444693,
-  "b465d4e27a42": 1796383606.4783165
+  "b465d4e27a42": 1796383606.4783165,
+  "ce33d9a54a00": 1796384449.1368327,
+  "f28e6cbe067f": 1796384449.1456492,
+  "89306fdbcf48": 1796384449.146016,
+  "0897863f6aa1": 1796384449.1463442,
+  "ae98229da7d3": 1796384449.1467268,
+  "3b7f0af62fda": 1796384449.1509252,
+  "fe1d66a2aca8": 1796384449.1512637,
+  "f529d572e8e0": 1796384450.0756412,
+  "c4b258a6fc56": 1796384450.20891
  },
  "noticias": {
   "97bc8db7067f": {
@@ -6834,6 +6843,58 @@
    "estado": "pendiente",
    "creada": 1796383611.8154109,
    "mensaje": 495
+  },
+  "f28e6cbe067f": {
+   "id": "f28e6cbe067f",
+   "titulo": "Es oficial: Hacienda duplica del 5 % al 10 % la rebaja del IRPF para miles de autónomos si pagan sus impuestos en módulos en 2026, que podrán aplicarla ya en enero en el último pago trimestral",
+   "resumen": "Para el trabajador autónomo, estar al día de los constantes cambios fiscales no es una opción, sino una necesidad para optimizar su carga tributaria y pagar lo menos posible dentro de la legalidad. En este contexto, el Consejo de Ministros aprobaba antes de las elecciones un paquete de medidas fiscales y de simplificación de obligaciones. La medida más destacada, que se aplicará ya en el presente ejercicio de 2026, afecta a los autónomos que tributan por módulos. Para ellos, se amplía del 5% al 10% la reducción del rendimiento neto. Además, para las actividades agrícolas y ganaderas, esta reducción será aún mayor, alcanzando el 15%, según ha explicado Europa Press. Es decir, se amplía el descuento que se aplica al calcular cuánto tienen que pagar de IRPF, por lo que su factura fiscal puede ser menor. Por ejemplo, si un autónomo obtiene 20.000 euros de rendimiento, antes Hacienda calculaba sus impuestos sobre 19.000, pero con la nueva reducción del 10% lo hará sobre 18.000 euros, lo que supondría pagar menos. Aunque la rebaja fiscal corresponde al ejercicio 2026, los autónomos no notarán todo su efecto hasta 2027. Es decir, en enero podrán aplicar el nuevo 10 % en el último pago trimestral del año (octubre, noviembre, diciembre de 2026 que se presenta del 1 al 30 de enero) y, unos meses después, cuando presenten la declaración de la Renta, Hacienda tendrá en cuenta esa reducción sobre los ingresos de los doce meses de 2026. De esta forma, también se reconocerá el ahorro corres",
+   "enlace": "https://www.cope.es/actualidad/economia/noticias/oficial-hacienda-duplica-5-10-rebaja-irpf-miles-autonomos-pagan-impuestos-modulos-2026-podran-aplicarla-enero-ultimo-pago-trimestral-20261204_3485656.html",
+   "fuente": "COPE",
+   "fecha": 1796384157.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796384451.0372598,
+   "mensaje": 496
+  },
+  "89306fdbcf48": {
+   "id": "89306fdbcf48",
+   "titulo": "El comité de empresa de Alcoa ya tiene a su favorito: “No entenderíamos que el ministro de Industria no fuese Francisco Conde”",
+   "resumen": "El presidente del comité de empresa de Alcoa San Cibrao, José Antonio Zan, ha asegurado que no entendería que el previsible futuro presidente del Gobierno, Alberto Núñez Feijóo, “pusiese a alguien al frente del ministerio de Industria que no fuese Francisco Conde”, que concurrió a las elecciones generales del 29N como cabeza de lista del Partido Popular en la provincia de Lugo. En declaraciones a COPE Lugo, el presidente del comité ha recordado la trayectoria de Conde: “Ya fue conselleiro de Industria y vicepresidente de la Xunta de Galicia con Núñez Feijóo y está muy involucrado en todas las cuestiones de la fábrica”. Por ello, ha añadido, “nos beneficiaría mucho que alguien que conoce bien nuestro problema y que además es de Lugo fuese el próximo ministro de Industria”. Aunque Zan ha señalado que “hay que esperar a que el señor Núñez Feijóo forme su Gobierno”, ha insistido: el nombramiento de Conde “para nosotros sería lo ideal”, por ser de Lugo y por conocer la realidad de la industria de Galicia, en general, y de A Mariña, en particular. Con respecto al cambio de Gobierno, Zan ha recordado que el comité de empresa nunca se “ha metido en política” ni ha organizado movilizaciones durante la campaña. Sin embargo, una vez pasadas las elecciones, ha invitado al ejecutivo en funciones “a que cumpla su palabra” y apruebe “de una puñetera vez” los “nudos” de transición energética que la fábrica necesita para garantizarse un suministro de energía a precio competitivo. El president",
+   "enlace": "https://www.cope.es/emisoras/galicia/lugo-provincia/lugo/noticias/comite-empresa-alcoa-favorito-no-entenderiamos-ministro-industria-no-fuese-francisco-conde-20261204_3488393.html",
+   "fuente": "COPE",
+   "fecha": 1796384016.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796384451.8188612,
+   "mensaje": 497
+  },
+  "0897863f6aa1": {
+   "id": "0897863f6aa1",
+   "titulo": "Ignacio de la Calzada, abogado: \"Es legal y las empresas lo hacen, revisa tu nómina para ver si aparece algún concepto que indique P. P. extra, que significa parte proporcional de las pagas extra\"",
+   "resumen": "La extra de Navidad es para muchos trabajadores un esperado alivio económico que permite sufragar los gastos adicionales propios de estas fechas. Sin embargo, no todos los empleados reciben este diciembre un ingreso adicional, ya que la forma de cobrarla puede variar según la empresa. Todos los trabajadores tienen derecho a recibir, como mínimo, dos pagas extraordinarias al año: la de verano y la de Navidad. Según explica el abogado laboralista Ignacio de la Calzada, estas pagas \"se generan mensualmente\" y las empresas pueden abonarlas de dos maneras distintas. Una opción es pagarlas en los meses correspondientes, junio y diciembre, con un ingreso que no tiene por qué ser idéntico al sueldo mensual, ya que suele basarse en el salario base más antigüedad u otros complementos fijados por convenio colectivo. La otra alternativa, según el experto, es que se cobre \"prorrateadamente\", lo que significa que \"cada mes vas a cobrar la parte proporcional de cada una de las pagas extras, y en Navidad o en verano no vas a ver más dinero\". Para saber si la paga extra está prorrateada, Ignacio de la Calzada recomienda examinar la nómina detenidamente. El abogado aconseja: \"Cógela y revisa si aparece algún concepto que ponga PP extra, que es parte proporcional de pagas extras, o paga verano, paga Navidad. Si aparecen esos conceptos, te la están pagando prorrateadamente\". De este modo, no es que el empleado no reciba la paga extra, sino que \"cada mes te están pagando una pequeña parte\", aclar",
+   "enlace": "https://www.cope.es/actualidad/economia/noticias/ignacio-calzada-abogado-legal-empresas-revisa-nomina-ver-aparece-concepto-indique-p-p-extra-significa-parte-proporcional-pagas-extra-20261204_3486615.html",
+   "fuente": "COPE",
+   "fecha": 1796383996.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796384452.6279511,
+   "mensaje": 498
+  },
+  "c4b258a6fc56": {
+   "id": "c4b258a6fc56",
+   "titulo": "La Policía Nacional identifica a nueve personas por quemar 24 contenedores en Toledo durante la huelga general",
+   "resumen": "Aseguran que el perjuicio económico asciende a 23.000 euros. Más información : Los toledanos tendrán que pagar 50.000 euros tras la quema de 24 contenedores en las primeras horas de huelga, según el Ayuntamiento",
+   "enlace": "https://www.elespanol.com/eldigitalcastillalamancha/sociedad/sucesos/20261204/policia-nacional-identifica-personas-quemar-contenedores-toledo-huelga-general/1003744483759_0.html",
+   "fuente": "El Español",
+   "fecha": 1796383391.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796384453.4669101,
+   "mensaje": 499
   }
  },
  "esperando_edicion": {},
@@ -6919,5 +6980,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796383613.0306692
+ "ultima_busqueda": 1796384454.221357
 }
