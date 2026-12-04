@@ -2,11 +2,20 @@
  "id": "20261204-investidura-2023",
  "tema": "investidura-2023",
  "estado": "pendiente",
- "duracion": 39.906054421768715,
- "titulo": "investidura 2023",
+ "duracion": 28.758730158730156,
+ "titulo": "Investidura 2023",
  "beats": [
   {
-   "texto": "El Partido Popular ganó las elecciones de julio de 2023 con 137 escaños.",
+   "texto": "Ganar las elecciones en España no te asegura la presidencia.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Ganar no asegura gobernar",
+    "resalta": "asegura",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "El 23 de julio de 2023 el Partido Popular logró 137 escaños.",
    "escena": "hemiciclo",
    "datos": {
     "grupos": [
@@ -17,102 +26,89 @@
      }
     ],
     "marca": 176,
-    "etiqueta": "más escaños"
+    "etiqueta": "Elecciones 2023"
    }
   },
   {
-   "texto": "Pero ganar las elecciones no garantiza llegar a la presidencia del Gobierno.",
-   "escena": "pregunta",
+   "texto": "Fueron los más votados pero no bastaba.",
+   "escena": "icono",
    "datos": {
-    "texto": "PRESIDENTE"
+    "icono": "grafico",
+    "texto": "Faltaban votos"
    }
   },
   {
-   "texto": "La Constitución marca que se necesitan 176 votos para lograr la mayoría absoluta.",
+   "texto": "Para la investidura hacían falta 176 votos.",
    "escena": "cifra",
    "datos": {
     "valor": 176,
-    "etiqueta": "mayoría absoluta",
+    "etiqueta": "Mayoría absoluta",
     "prefijo": "",
-    "sufijo": " escaños",
+    "sufijo": "escaños",
     "color": "teal"
    }
   },
   {
-   "texto": "El rey propuso a Alberto Núñez Feijóo como candidato a la investidura.",
+   "texto": "Alberto Núñez Feijóo se presentó el 27 de septiembre.",
    "escena": "personaje",
-   "nombre": "FEIJÓO",
-   "color": "azul",
-   "gesto": "normal"
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Septiembre 2023"
+   }
   },
   {
-   "texto": "En septiembre de 2023 sumó 172 votos a favor.",
+   "texto": "Consiguió 172 síes con el apoyo de Vox y otros partidos.",
    "escena": "cifra",
    "datos": {
     "valor": 172,
-    "etiqueta": "votos a favor",
+    "etiqueta": "Votos a favor",
     "prefijo": "",
-    "sufijo": "",
+    "sufijo": "votos",
     "color": "azul"
    }
   },
   {
-   "texto": "Fueron insuficientes porque acumuló 177 votos en contra en la segunda votación.",
-   "escena": "titular",
+   "texto": "Fracasó al no alcanzar la mayoría necesaria.",
+   "escena": "icono",
    "datos": {
-    "texto": "177 votos en contra",
-    "resalta": "contra",
+    "icono": "mazo",
+    "texto": "Investidura fallida"
+   }
+  },
+  {
+   "texto": "Pedro Sánchez reunió 179 apoyos el 16 de noviembre.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 179,
+    "etiqueta": "Apoyos logrados",
+    "prefijo": "",
+    "sufijo": "votos",
     "color": "rojo"
    }
   },
   {
-   "texto": "Pedro Sánchez asumió entonces el intento tras la ronda de consultas del monarca.",
+   "texto": "Superó la votación y fue investido presidente.",
    "escena": "personaje",
-   "nombre": "SÁNCHEZ",
-   "color": "rojo",
-   "gesto": "normal"
-  },
-  {
-   "texto": "En noviembre de 2023 reunió 179 apoyos afirmativos en el Congreso.",
-   "escena": "cifra",
    "datos": {
-    "valor": 179,
-    "etiqueta": "apoyos",
-    "prefijo": "",
-    "sufijo": " votos",
-    "color": "teal"
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "contento",
+    "cartel": "Presidente"
    }
   },
   {
-   "texto": "Superó los 171 votos contrarios y fue investido presidente del Gobierno.",
+   "texto": "En España gobierna quien suma más apoyos en el Congreso.",
    "escena": "titular",
    "datos": {
-    "texto": "Presidente investido en noviembre",
-    "resalta": "noviembre",
-    "color": "tinta"
-   }
-  },
-  {
-   "texto": "Las mayorías parlamentarias deciden la presidencia.",
-   "escena": "icono",
-   "datos": {
-    "icono": "congreso",
-    "texto": "mayorías"
-   }
-  },
-  {
-   "texto": "Las matemáticas mandan en el Congreso.",
-   "escena": "lista",
-   "datos": {
-    "titulo": "CLAVES",
-    "elementos": [
-     "matemáticas",
-     "parLamento"
-    ]
+    "texto": "Gobierna quien suma",
+    "resalta": "suma",
+    "color": "teal"
    }
   }
  ],
- "descripcion": "Explicamos por qué ganar unas elecciones en España no garantiza la presidencia, repasando lo ocurrido en las investiduras de 2023 con las cifras del Congreso.\nFuentes: Congreso de los Diputados y Constitución Española.",
- "hashtags": "#España #Política #Congreso #Elecciones #Instituciones",
+ "descripcion": "En las elecciones generales de 2023 el PP fue el partido con más escaños, pero Alberto Núñez Feijóo no logró la investidura. Pedro Sánchez consiguió los apoyos necesarios en noviembre y fue investido presidente. Fuentes: Congreso de los Diputados, Diario de Sesiones y Constitución Española art. 99.",
+ "hashtags": "#politica #espana #congreso #elecciones2023 #actualidad",
  "modelo": "gemini-flash-lite-latest"
 }
