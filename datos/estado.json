@@ -1128,7 +1128,15 @@
   "a556e89ea4ed": 1796369570.6745949,
   "076f71fc0f1e": 1796370401.3083959,
   "cb09fa8a76a4": 1796370401.3124628,
-  "a870c72d6072": 1796370401.6018052
+  "a870c72d6072": 1796370401.6018052,
+  "11e521a18897": 1796371273.3779917,
+  "76ed33cd2a90": 1796371273.3946245,
+  "a437823c680d": 1796371273.3951135,
+  "96ed224fefe1": 1796371273.5529265,
+  "b8864fc60bb8": 1796371273.553261,
+  "23b9c9d4e045": 1796371274.057385,
+  "bb2930cb065b": 1796371274.057658,
+  "673fa7e5b3e3": 1796371274.5291893
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5325,6 +5333,111 @@
    "descripcion": "El Palma Futsal ha conseguido diez victorias consecutivas en diez jornadas, igualando el mejor registro histórico de la Primera División de fútbol sala. Su entrenador, Antonio Vadillo, ha señalado que ningún jugador se encuentra al cien por cien de su rendimiento y que la plantilla todavía dispone de margen de mejora. El técnico ha destacado la continuidad del bloque como clave del éxito y ha indicado que el club ya planifica sus plantillas con mucha antelación.",
    "resumen_ia": true,
    "mensaje": 373
+  },
+  "11e521a18897": {
+   "id": "11e521a18897",
+   "titulo": "Morante de la Puebla cierra su contratación para las Colombinas de Huelva de 2027",
+   "resumen": "El empresario de la plaza de toros de La Merced, José Luis Pereda, ha cerrado la contratación del diestro Morante de la Puebla para la Feria de las Colombinas de 2027. El acuerdo, que se ha sellado en la finca del torero cigarrero, establece que Morante lidiará una corrida de la ganadería de Domingo Hernández. Esta noticia, adelantada por el periodista Paco Guerrero en Huelva Información, llega poco después de la presentación del diestro en Roma para confirmar su participación en la feria de San Isidro. Esta confirmación temprana pone fin a las especulaciones que en años anteriores rodearon la presencia de Morante en Huelva, a veces demorada por recuperaciones físicas o por el resultado de los lotes. El propio torero ha reconocido que sus últimas actuaciones en La Merced no han tenido la brillantez deseada y se ha mostrado ilusionado con esta nueva oportunidad: \"este año va a ser el de mi reencuentro de verdad con esa afición que tanto estimo porque me ha dado muchas cosas importantes a lo largo de mi carrera, entre las que hay mucho respeto\". Además, el torero sevillano ha añadido sobre el acuerdo: \"Guardo con mucha ilusión esta fecha en mi agenda y la máxima confianza en esa corrida que nos ha ofrecido José Luis Pereda\". Con esta contratación, la Feria de Colombinas de 2027 comienza a tomar forma con nombres importantes. A la presencia de Morante de la Puebla se une la confirmación de dos ganaderías de prestigio. Por un lado, la de Domingo Hernández, una divisa a la que el ",
+   "enlace": "https://www.cope.es/actualidad/toros/noticias/morante-puebla-cierra-contratacion-colombinas-huelva-2027-20261204_3488226.html",
+   "fuente": "COPE",
+   "fecha": 1796370752.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796371274.729488,
+   "descripcion": "El empresario de la plaza de toros de La Merced, José Luis Pereda, ha cerrado la contratación del diestro Morante de la Puebla para la Feria de las Colombinas de 2027. El torero lidiará un encierro de la ganadería de Domingo Hernández, marcando una confirmación anticipada que disipa las dudas de ediciones anteriores. Además del diestro sevillano, la organización ha asegurado la repetición de la ganadería de Miura para el ciclo onubense. La feria mantendrá su estructura habitual de tres corridas de toros, una novillada con picadores, otra sin caballos y un festejo de rejones.",
+   "resumen_ia": true,
+   "mensaje": 374
+  },
+  "76ed33cd2a90": {
+   "id": "76ed33cd2a90",
+   "titulo": "Ricardo Rodríguez, jefe de Política de COPE: \"Mostrados ya los cuchillos tras la caída de Sánchez, el Comité Federal solo aprobará la composición de la gestora con 19 miembros\"",
+   "resumen": "Tras la caída de Pedro Sánchez, en el PSOE ya se han mostrado los cuchillos. Según ha informado Ricardo Rodríguez, jefe de Política de COPE, el Comité Federal convocado para este sábado solo aprobará la composición de la gestora que se hará cargo del partido. Esta gestora estará formada por 19 miembros y su presidencia recaerá en Francina Armengol. El partido encara un futuro que se prevé duro e incierto, con la misión principal de reconstruirse y la necesidad de volver a posicionarse como una alternativa de gobierno. Este proceso se produce en el que se considera el peor de los escenarios posibles para la formación. Durante las últimas 48 horas, los socialistas han constatado la dificultad de \"escapar de los escándalos heredados de la era de Pedro Sánchez y el consecuente calvario judicial\". La evolución de las distintas causas judiciales se suma a la pérdida de los resortes que otorga el Gobierno, explica Rodríguez. En el horizonte más cercano, además, aparece el cartel de las elecciones municipales y autonómicas de mayo, lo que añade más presión al complejo escenario que atraviesa la formación. Para evitar más tensiones, los barones del partido han acordado retrasar la sucesión hasta después de las elecciones. Según han suscrito a COPE varios dirigentes socialistas, ir a unas primarias deprisa entraña demasiados riesgos, ya que \"el partido no puede caer en una dinámica autodestructiva\". Esta decisión, aunque busca proteger a la formación de una guerra interna, \"implica que",
+   "enlace": "https://www.cope.es/actualidad/noticias/ricardo-rodriguez-jefe-politica-cope-mostrados-cuchillos-caida-sanchez-comite-federal-aprobara-composicion-gestora-19-miembros-20261204_3488163.html",
+   "fuente": "COPE",
+   "fecha": 1796371093.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796371280.5685472,
+   "descripcion": "El Comité Federal del PSOE aprobará este sábado una gestora de 19 integrantes presidida por Francina Armengol, tras la salida de Pedro Sánchez. Los barones socialistas han pactado posponer la sucesión y las primarias hasta después de los comicios locales y autonómicos de mayo para prevenir conflictos internos. Esta medida deja la dirección del partido en situación de interinidad durante al menos seis meses, en un contexto marcado por causas judiciales y dificultades de reconstrucción.",
+   "resumen_ia": true,
+   "mensaje": 375
+  },
+  "a437823c680d": {
+   "id": "a437823c680d",
+   "titulo": "La plaza de toros de Manzanares llevará el nombre de Ignacio Sánchez Mejías",
+   "resumen": "La plaza de toros de Manzanares (Ciudad Real) llevará desde ahora el nombre del diestro sevillano Ignacio Sánchez Mejías, cogido mortalmente en su ruedo por el toro ‘Granadino’ de la ganadería de Ayala el 10 de agosto de 1934. Fuentes municipales han explicado que la iniciativa, acordada en sesión plenaria y por unanimindad del Ayuntamiento de la localidad, respondía al diálogo previo y acuerdo entre el consistorio y el Círculo Cultural Taurino Ignacio Sánchez Mejías de Manzanares, impulsor de la reivindicación de la figura del diestro en la localidad, escenario de la cornada mortal que marcó la historia del toreo “Este homenaje formal se enmarca ante la inminente conmemoración del centenario de la Generación del 27, de la que fue mecenas. La medida pretende reforzar la identidad cultural del municipio y proyectar la imagen de Manzanares y su compromiso con la conservación de su historia y con la difusión de un legado que trasciende nuestras fronteras” según un comunicado del Ayuntamiento. La noticia ha sido especialmente celebrada por los descendientes del torero sevillano. \"Para nuestra familia, la relación con Manzanares y con la peña de Ignacio ha sido siempre especialmente cercana\" ha explicado Ignacio Sánchez-Mejías Herrero, sobrino nieto del diestro. Sánchez-Mejías Herrero ha destacado que \"gracias a los esfuerzos, dedicación y trabajo constante de la peña y el interés de su Ayuntamiento, toda la documentación, fotos y otros objetos en poder de la familia se trasladaro",
+   "enlace": "https://www.cope.es/actualidad/toros/noticias/plaza-toros-manzanares-llevara-nombre-ignacio-sanchez-mejias-20261204_3488221.html",
+   "fuente": "COPE",
+   "fecha": 1796370494.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796371283.5007448,
+   "descripcion": "La plaza de toros de Manzanares, en Ciudad Real, pasará a denominarse Ignacio Sánchez Mejías tras un acuerdo plenario unánime del Ayuntamiento. La iniciativa surge de la colaboración con el Círculo Cultural Taurino local para recordar al diestro sevillano, fallecido en dicho coso en 1934. Este nombramiento coincide con los preparativos para el centenario de la Generación del 27, movimiento del cual el torero fue mecenas. Los familiares del torero han expresado su agradecimiento por este reconocimiento institucional a su memoria.",
+   "resumen_ia": true,
+   "mensaje": 376
+  },
+  "96ed224fefe1": {
+   "id": "96ed224fefe1",
+   "titulo": "El refugio de Ester Muñoz está en un precioso pueblo de León: bañado por el Esla, con un castillo gótico y corazón asturiano en verano",
+   "resumen": "Ester Muñoz creció en un pequeño pueblo de León donde, hoy en día, están sus raíces. Su padre, leonés de nacimiento, y su madre, quien se […]",
+   "enlace": "https://theobjective.com/gente/2026-12-04/refugio-ester-munoz-precioso-pueblo-leon-esla-castillo-gotico-asturiano/",
+   "fuente": "The Objective",
+   "fecha": 1796371200.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796371287.5735323,
+   "descripcion": "La diputada del PP Ester Muñoz creció en la localidad leonesa de Valencia de Don Juan, un municipio vinculado a sus raíces familiares donde estudia y pasa su tiempo libre. El municipio se sitúa a orillas del río Esla y destaca por su evolución estacional, ya que multiplica su población en verano con la llegada de visitantes. Entre sus principales elementos patrimoniales figuran un castillo gótico del siglo XV, la Plaza Mayor y la iglesia de San Pedro Apóstol. Además, la localidad cuenta con un complejo acuático y una amplia oferta de ferias y fiestas tradicionales celebradas a lo largo del año.",
+   "resumen_ia": true,
+   "mensaje": 377
+  },
+  "b8864fc60bb8": {
+   "id": "b8864fc60bb8",
+   "titulo": "Así es Anas Andaloussi, el colaborador de ‘El hormiguero’ que han detenido: su edad, se convirtió en experto en IA con diez años y ha facturado cifras millonarias",
+   "resumen": "Anas Andaloussi —que el pasado noviembre cumplió 22 años—, colaborador de El hormiguero y experto en IA, ha sido detenido por un presunto delito de blanqueo […]",
+   "enlace": "https://theobjective.com/gente/2026-12-04/quien-es-anas-andaloussi-colaborador-hormiguero-detenido/",
+   "fuente": "The Objective",
+   "fecha": 1796370726.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796371291.4174867,
+   "descripcion": "Anas Andaloussi, colaborador del programa televisivo El hormiguero y especialista en inteligencia artificial, ha sido arrestado por su supuesta implicación en un delito de blanqueo de dinero. La detención se ha producido de forma conjunta con el pirata informático Alcasec dentro de una investigación policial sobre el origen de su patrimonio. El joven, de 22 años, había alcanzado notoriedad pública tras fundar diversas empresas tecnológicas durante su adolescencia y ser incluido en la lista Forbes 30 Under 30.",
+   "resumen_ia": true,
+   "mensaje": 378
+  },
+  "23b9c9d4e045": {
+   "id": "23b9c9d4e045",
+   "titulo": "Muere la influencer de 24 años Selena Grande en un accidente de tráfico",
+   "resumen": "La joven, que compartía habitualmente tutoriales de maquillaje y rutinas de estilo de vida, contaba con más de cien mil seguidores.",
+   "enlace": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-04/muere-la-influencer-de-24-anos-selena-grande-en-un-accidente-de-trafico-7501863/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796371116.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796371297.131468,
+   "descripcion": "La influencer de 24 años Pich Chet, conocida como Selena Grande, falleció el pasado 29 de noviembre tras sufrir un accidente de tráfico en Nueva York. El siniestro ocurrió el 27 de noviembre cuando el coche en el que viajaba de copiloto colisionó frontalmente contra una camioneta. La joven fue trasladada a un centro hospitalario con lesiones graves que provocaron su muerte dos días después. En el vehículo también iban un hombre de 35 años que resultó herido grave y una menor de edad con lesiones leves. Las autoridades policiales continúan investigando las causas del suceso.",
+   "resumen_ia": true,
+   "mensaje": 379
+  },
+  "673fa7e5b3e3": {
+   "id": "673fa7e5b3e3",
+   "titulo": "El 29-N \"pincha la burbuja\" de Pilar Bernabé y aflora las críticas por el tercer peor resultado del PSOE en capitales de provincia",
+   "resumen": "En las filas socialistas se duda de la estrategia de haber fiado casi toda la campaña a la crítica al PP por la dana Leer",
+   "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/04/6b119103e85ece7a158b459a.html",
+   "fuente": "El Mundo",
+   "fecha": 1796360400.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796371360.538724,
+   "descripcion": "El PSOE valenciano afronta críticas internas tras los resultados de las elecciones del 29-N en la capital. La formación liderada por Pilar Bernabé cosechó el tercer peor porcentaje para el partido en las capitales de provincia del país, situándose en el 24,76% de los votos. Varios sectores socialistas cuestionan la estrategia de centrar la campaña en la gestión de la dana y en las críticas al Partido Popular. Por su parte, la dirigente socialista atribuyó el resultado a un contexto de votación en clave nacional para censurar al Ejecutivo central.",
+   "resumen_ia": true,
+   "mensaje": 380
   }
  },
  "esperando_edicion": {},
@@ -5408,7 +5521,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 39
+  "peticiones": 46
  },
- "ultima_busqueda": 1796370412.3686144
+ "ultima_busqueda": 1796371363.0902512
 }
