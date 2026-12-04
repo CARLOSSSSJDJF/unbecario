@@ -1494,7 +1494,18 @@
   "1a06c31d02b0": 1796398596.2406602,
   "2cc4f3c38e50": 1796398596.978798,
   "3d1c99f8bca6": 1796398596.9799302,
-  "2df3c4e6c9d0": 1796398596.9810972
+  "2df3c4e6c9d0": 1796398596.9810972,
+  "8f398bc7f2c9": 1796399453.667884,
+  "23d5dacb79e3": 1796399453.6739597,
+  "3138042b7bc5": 1796399453.6785934,
+  "a53abd6d555c": 1796399453.6789536,
+  "71cdd0db8b63": 1796399453.6818721,
+  "ade9aa2a3c53": 1796399457.0048802,
+  "fb8bfe733b23": 1796399457.0057468,
+  "7ccf6daefc32": 1796399458.1666672,
+  "4b760e2d9708": 1796399458.1674805,
+  "36df2ff43c5e": 1796399458.168306,
+  "7b0a115ccabf": 1796399458.5966837
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8276,6 +8287,97 @@
    "estado": "pendiente",
    "creada": 1796398600.315617,
    "mensaje": 591
+  },
+  "8f398bc7f2c9": {
+   "id": "8f398bc7f2c9",
+   "titulo": "Madrid se convierte en el epicentro del turismo en el puente de diciembre con una ocupación hotelera de entre un 75% y un 90%",
+   "resumen": "El puente de diciembre ha comenzado y, con él, un intenso movimiento de viajeros que convierte a Madrid en un centro neurálgico tanto de salidas como de llegadas. Mientras muchos madrileños aprovechan estos días para realizar una escapada antes de Navidad, la capital se prepara para recibir a una oleada de turistas, con unas perspectivas muy positivas para comerciantes, hosteleros y locales de ocio. Entre los madrileños que deciden viajar, se observan dos tendencias claras: las escapadas internacionales y el turismo nacional. En el ámbito internacional, la proximidad de la Navidad impulsa la demanda de visitas a los mercadillos navideños de ciudades europeas como Budapest, Praga, Viena y, con especial interés este año, Londres. Por otro lado, quienes optan por quedarse en España se decantan por destinos del norte con una amplia oferta cultural, dejando en un segundo plano las zonas de playa debido a las bajas temperaturas. En este contexto, las agencias de viajes detectan un cambio en el comportamiento del consumidor, especialmente entre los viajeros de mayor edad, que ya no solo buscan transporte y alojamiento, sino paquetes de experiencias más completos. Miquel González, director de producto en una agencia de viajes del centro de Madrid, explica que para el turismo cultural se demandan cada vez más \"visitas guiadas a las ciudades y visitas que tengan que ver con cultura y gastronomía, visitas a bodegas o que incluyan algún aspecto que sea carismático en cuanto a gastronomía",
+   "enlace": "https://www.cope.es/emisoras/comunidad-de-madrid/madrid-provincia/madrid/noticias/madrid-convierte-epicentro-turismo-puente-diciembre-gran-ocupacion-hotelera-20261204_3488797.html",
+   "fuente": "COPE",
+   "fecha": 1796399113.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796399459.3495424,
+   "mensaje": 592
+  },
+  "3138042b7bc5": {
+   "id": "3138042b7bc5",
+   "titulo": "Hugo, empresario de la construcción: \"En 2005, por la crisis en Ecuador, vine a España y el lunes ya trabajaba como albañil. Hoy tengo mi propia empresa con cuatro empleados\"",
+   "resumen": "La promesa del próximo presidente del Gobierno, Alberto Núñez Feijóo, de construir 1 millón de viviendas choca con una realidad incuestionable: la falta de mano de obra. Aunque la patronal de la construcción considera factible alcanzar un ritmo de 300.000 nuevas casas al año, advierte de que para ello harían falta 650.000 trabajadores más, una cifra que pone el foco directamente sobre la inmigración. Este déficit de personal ha avivado el debate entre la patronal y algunas formaciones políticas. El presidente de la CEOE, Antonio Garamendi, defiende una inmigración \"ordenada y legal\" como solución, y recuerda que el 80% de los 85.000 nuevos autónomos de este año son extranjeros. \"Hay sitio, hay espacio, yo creo que España también tiene que ser un país de acogida\", ha asegurado, apelando a la memoria de un país que también fue de emigrantes. Desde VOX, su portavoz de vivienda, Carlos Hernández Quero, acusa a los empresarios de \"mirar solo por sus intereses\" y de buscar \"mano de obra barata\". Este cruce de declaraciones se produce en un contexto en el que, según el Banco de España, la vivienda ha subido cuatro veces más rápido que la renta de los hogares, mientras el sueldo medio de un albañil se sitúa en 1.700 euros al mes. Unas condiciones que, según Mariano Ollay, secretario general de la Federación de Construcción de UGT, \"no son ni por asomo parecidas a las que tenían los trabajadores en el 2006\". El testimonio de Hugo Andrango, entrevistado en 'La Tarde', ofrece una radiog",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/hugo-empresario-construccion-2005-crisis-ecuador-vine-espana-lunes-trabajaba-albanil-hoy-mi-propia-empresa-cuatro-empleados-20261204_3488785.html",
+   "fuente": "COPE",
+   "fecha": 1796398948.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796399460.4391718,
+   "mensaje": 593
+  },
+  "a53abd6d555c": {
+   "id": "a53abd6d555c",
+   "titulo": "León XIV autoriza la destitución de los Patriarcas de Antioquía de los Sirios y de los Armenios",
+   "resumen": "León XIV ha dado luz verde a la destitución de los patriarcas orientales de la iglesia de Antioquía de los sirios y de Cilicia de los armenios, después de que hayan sido rechazados por sus propios obispos y acusados de haber sumido a sus respectivas comunidades en una \"profunda crisis\". El Pontífice reformó el pasado agosto el Código que rige a estas antiguas iglesias católicas orientales para permitir la destitución o cese de un patriarca en caso de \"emergencias\" o \"discordias irremediables\" en su seno episcopal. Ahora, por primera vez se ha procedido a 'cesar' a dos patriarcas que se aferraban a su cargo pese a ser rechazados por sus obispos: Ignace Youssif III Younan, hasta ahora jefe de la iglesia de Antioquía de los Sirios, y Raphaël Bedros XXI Minassian, cabeza de Cilicia de los Armenios, ambas con sede en Beirut. Las nuevas disposiciones de León XIV, incluidas en el 'motu proprio' (documento papal) 'Mutua Concordia', permiten que los líderes de estas iglesias orientales en comunión con la Santa Sede ya no sean intocables, sino que puedan ser destituidos si una mayoría del Sínodo, la asamblea electora, así lo vota y decide. El Dicasterio para las Iglesias Orientales ha explicado en un comunicado que la actual situación responde a que \"durante diversos años en ambas iglesias se venían denunciando y perduraban situaciones de profunda crisis en la relación entre los patriarcas y el Sínodo de Obispos\", prácticamente imposibilitando su gobierno. Los obispos de las iglesias s",
+   "enlace": "https://www.cope.es/religion/hoy-en-dia/vaticano/noticias/leon-xiv-autoriza-destitucion-patriarcas-antioquia-sirios-armenios-20261204_3488793.html",
+   "fuente": "COPE",
+   "fecha": 1796398777.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796399461.4779313,
+   "mensaje": 594
+  },
+  "ade9aa2a3c53": {
+   "id": "ade9aa2a3c53",
+   "titulo": "La Audiencia Nacional no pedirá información a Arabia Saudí sobre las joyas de Zapatero",
+   "resumen": "La Audiencia Nacional ha avalado la decisión del juez José Luis Calama de no pedir información a Arabia Saudí sobre las joyas incautadas al expresidente del […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/audiencia-nacional-no-pedira-informacion-arabia-saudi-joyas-zapatero/",
+   "fuente": "The Objective",
+   "fecha": 1796399383.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796399462.4790618,
+   "mensaje": 595
+  },
+  "fb8bfe733b23": {
+   "id": "fb8bfe733b23",
+   "titulo": "Trump defiende a Huang tras su declaración ante el Congreso: «No vi nada delictivo»",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, considera que no se apreció «nada delictivo» ni que justificara su salida de la compañía en el testimonio prestado […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/trump-defiende-huang-declaracion-congreso-nada-delictivo/",
+   "fuente": "The Objective",
+   "fecha": 1796398920.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796399463.341407,
+   "mensaje": 596
+  },
+  "7ccf6daefc32": {
+   "id": "7ccf6daefc32",
+   "titulo": "A prisión el patrón de una patera de la mafia marroquí que trasportaba 52 inmigrantes",
+   "resumen": "Agentes de la Policía Nacional arrestan en Fuerteventura al responsable del trayecto ilegal desde Marruecos, organizado por mafias de tráfico humano.",
+   "enlace": "https://www.libertaddigital.com/sucesos/2026-12-04/a-prision-el-patron-de-una-patera-de-la-mafia-marroqui-que-trasportaba-52-inmigrantes-7502240/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796398603.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796399464.2705047,
+   "mensaje": 597
+  },
+  "7b0a115ccabf": {
+   "id": "7b0a115ccabf",
+   "titulo": "El MNAC certifica que las pinturas de Sijena han llegado al monasterio \"en el mismo estado\" que se encontraban",
+   "resumen": "La institución defiende el operativo frente a las críticas por el trayecto empedrado. El Gobierno catalán presenta un recurso de amparo ante el Constitucional para que sea \"readmitido\". Más información: El testamento de Gaudí sale a la luz: su casa en el Park Güell y 3.000 pesetas para financiar la Sagrada Familia",
+   "enlace": "https://www.elespanol.com/el-cultural/arte/20261204/mnac-certifica-pinturas-sijena-llegado-monasterio-mismo-barcelona/1003744484406_0.html",
+   "fuente": "El Español",
+   "fecha": 1796397436.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796399465.2726834,
+   "mensaje": 598
   }
  },
  "esperando_edicion": {},
@@ -8361,5 +8463,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796398601.1124814
+ "ultima_busqueda": 1796399466.1764638
 }
