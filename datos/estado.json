@@ -1270,7 +1270,28 @@
   "7926c043bd4e": 1796381672.7976253,
   "231b853423f4": 1796381673.0812411,
   "cdab5a85f425": 1796381673.0814767,
-  "95cc70fe2db7": 1796381673.509358
+  "95cc70fe2db7": 1796381673.509358,
+  "7bdd65d26c88": 1796382652.5011082,
+  "6f985db29db6": 1796382652.507939,
+  "1a884501db65": 1796382652.5081985,
+  "f176043c6e3b": 1796382652.5097873,
+  "cfb3662d3693": 1796382652.5100596,
+  "194c11a7f6f2": 1796382652.5153306,
+  "2dd23ba27386": 1796382652.5157213,
+  "e01d45704201": 1796382652.5159547,
+  "400ded47a338": 1796382654.2243605,
+  "bf5a626ef4c9": 1796382654.2246685,
+  "e68fd0debdfb": 1796382654.224931,
+  "94fd8971d980": 1796382654.226354,
+  "a997c1d62a7c": 1796382654.2274995,
+  "0ce7db767a0b": 1796382655.4517748,
+  "23add6e65292": 1796382655.4521396,
+  "389ce1cba6e6": 1796382655.4522371,
+  "6eca2741c0ae": 1796382655.4531095,
+  "de55b6ab7b11": 1796382655.9583728,
+  "53951e9ee557": 1796382656.4981658,
+  "1678800a0482": 1796382656.4993315,
+  "b9e05b047668": 1796382656.4996865
  },
  "noticias": {
   "97bc8db7067f": {
@@ -6629,6 +6650,116 @@
    "descripcion": "Un incendio ocurrido en una vivienda unifamiliar de Tomelloso, en Ciudad Real, ha atrapado este viernes a dos hombres y a un bebé de seis meses en el patio interior del inmueble. Las llamas se han originado a las 8:36 horas debido a un aparato eléctrico situado en la calle Cartagena y ya han sido extinguidas por los servicios de emergencia. Tras ser rescatado del domicilio, el lactante ha sido evacuado en una ambulancia de soporte vital al Hospital General de Tomelloso. En el operativo han intervenido efectivos de los bomberos, la Policía Local y la Guardia Civil.",
    "resumen_ia": true,
    "mensaje": 474
+  },
+  "7bdd65d26c88": {
+   "id": "7bdd65d26c88",
+   "titulo": "El pueblo de Teruel de 100 habitantes que se transforma por Navidad con un mercadillo de 25 artesanos",
+   "resumen": "La Navidad llega a toda la provincia de Teruel y uno de sus 236 municipios, Cuevas Labradas, la celebra por todo lo alto. Esta pequeña localidad de poco más de 100 habitantes, situada a apenas quince minutos de la capital, se transformará este sábado 5 de diciembre en un auténtico mercado navideño para atraer visitantes durante el puente. Se trata de la segunda edición de una iniciativa que el año pasado cosechó un gran éxito. El evento se desarrollará en la nave municipal en horario de 10:00 a 14:00 horas y de 16:00 a 20:00 horas, con un parón al mediodía para que los artesanos puedan descansar y comer juntos. El mercadillo ha crecido significativamente, pasando de los 17 puestos de la primera edición a los 25 de este año, alcanzando el aforo máximo. Según ha explicado el alcalde, Diego Ibáñez, en 'Mediodía COPE en Teruel', se ha buscado una oferta diversa y sin duplicados. “Intentamos que ninguno llegase a repetir, y creo que Rosa lo llegó a conseguir, entonces, muy contentos, porque no habrá ningún puesto que venda el mismo material”, ha asegurado. Entre los productos que los visitantes podrán encontrar hay bisutería, gastronomía local como el horno de Villarluengo, bolsos y accesorios de Rural Life, productos de 'Delicias de la Tierra' o 'Aromas de la Sierra de Albarracín'. La organización, fruto de la colaboración de dos vecinas artesanas, ha logrado reunir una completa y variada selección. La ambientación será un punto clave. Además de la iluminación tradicional, el esp",
+   "enlace": "https://www.cope.es/emisoras/aragon/teruel-provincia/teruel/noticias/pueblo-teruel-100-habitantes-transforma-navidad-mercadillo-25-artesanos-20261204_3487855.html",
+   "fuente": "COPE",
+   "fecha": 1796382188.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796382657.230196,
+   "descripcion": "El municipio turolense de Cuevas Labradas acoge este sábado la segunda edición de su mercado navideño en la nave municipal, con un horario de diez de la mañana a ocho de la tarde. El evento reúne a veinticinco puestos de artesanía y gastronomía local sin duplicados, alcanzando el aforo máximo de la iniciativa tras superar los diecisiete participantes del año pasado. La organización destaca por una decoración basada en criterios de sostenibilidad y economía circular, elaborada con sábanas reutilizadas. Asimismo, el alcalde ha anunciado la recepción de dos candidaturas para adjudicar el multiservicio rural del pueblo a partir del 1 de enero.",
+   "resumen_ia": true,
+   "mensaje": 483
+  },
+  "6f985db29db6": {
+   "id": "6f985db29db6",
+   "titulo": "Navarra registra un noviembre muy cálido y con pocas lluvias que deja los embalses al 30% de su capacidad",
+   "resumen": "El mes de noviembre ha sido muy cálido en la Comunidad foral y con precipitaciones por debajo de los valores medios. A pesar de ello, los embalses navarros se encuentran actualmente al 30% de su capacidad, lo que supone un incremento de siete puntos porcentuales respecto al 23% que registraban en octubre, según indica el comentario meteorológico mensual del Departamento de Desarrollo Rural y Medio Ambiente. En cuanto a las temperaturas, el mes ha tenido un carácter muy cálido, aunque de forma aislada también se ha calificado como seco o extremadamente seco. En la mayoría de las estaciones, la diferencia con respecto a los valores medios se ha situado entre 1-2ºC por encima de lo habitual. Las estaciones que más se han alejado de la media han sido Erro y Los Arcos, ambas con un registro de +2,6ºC por encima de los valores normales para esta época del año. Las precipitaciones más importantes se produjeron los días 14 y 25 de noviembre, con registros que superaron los 5 l/m² en diez minutos en varias estaciones automáticas. Precisamente el día 25, la estación de Zalba superó la efeméride de precipitación máxima en 24 horas para un mes de noviembre. Respecto al viento, las rachas máximas se registraron en Gorramendi, donde se alcanzaron los 150 km/h el día 19 de noviembre. En este mismo punto, también se midieron vientos de 125 km/h el día 22 y de 124 km/h el día 25.",
+   "enlace": "https://www.cope.es/emisoras/navarra/noticias/navarra-registra-noviembre-calido-pocas-lluvias-deja-embalses-30-capacidad-20261204_3488362.html",
+   "fuente": "COPE",
+   "fecha": 1796382178.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796382664.2356493,
+   "descripcion": "Navarra ha registrado un mes de noviembre muy cálido, con temperaturas entre uno y dos grados por encima de lo habitual en la mayoría de las estaciones, y precipitaciones por debajo de la media. A pesar de la escasez de lluvias, los embalses navarros han alcanzado el 30% de su capacidad, lo que representa un aumento de siete puntos en comparación con el mes anterior. Las lluvias más destacadas se concentraron en fechas concretas, llegando a batirse una efeméride diaria el día 25, mientras que las rachas de viento más fuertes alcanzaron los 150 km/h en Gorramendi.",
+   "resumen_ia": true,
+   "mensaje": 484
+  },
+  "1a884501db65": {
+   "id": "1a884501db65",
+   "titulo": "Jaén celebra el Día de la Bandera de Andalucía con una mirada puesta en el futuro",
+   "resumen": "La consejera de Sostenibilidad y Medio Ambiente de la Junta de Andalucía, Fina Martínez, ha participado este 4 de diciembre en Jaén en el acto institucional con motivo del Día de la Bandera de Andalucía, una celebración que ha servido para recordar la histórica movilización del 4 de diciembre de 1977 y reivindicar los valores de igualdad, dignidad, identidad y autonomía que marcaron aquella jornada. El acto, celebrado en el Conservatorio Superior de Música Andrés de Vandelvira, ha congregado a representantes institucionales, autoridades y numerosos asistentes en una cita cargada de simbolismo para Andalucía y especialmente para la provincia jiennense. Durante su intervención, Martínez ha destacado la importancia de esta conmemoración como una oportunidad para recordar el camino recorrido y afrontar con ilusión los desafíos de futuro. \"Hoy celebramos el Día de la Bandera de Andalucía, un acto que nos permite recordar de dónde venimos, reconocer hasta dónde hemos llegado y, por supuesto, mirar con esperanza y con mucha alegría y muchas ganas de futuro a lo que tenemos por delante\", ha manifestado. La consejera ha centrado parte de su discurso en el significado histórico del 4 de diciembre de 1977, cuando más de dos millones de andaluces salieron a las calles de las ocho provincias para reclamar igualdad, dignidad y el derecho a decidir su propio futuro. \"Más de 2 millones de andaluces en las ocho provincias de Andalucía salieron a las calles para reivindicar igualdad, reivindic",
+   "enlace": "https://www.cope.es/emisoras/andalucia/jaen-provincia/jaen/noticias/jaen-celebra-dia-bandera-andalucia-mirada-puesta-futuro-20261204_3488357.html",
+   "fuente": "COPE",
+   "fecha": 1796381943.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796382666.7148001,
+   "descripcion": "Jaén ha acogido este 4 de diciembre el acto institucional del Día de la Bandera de Andalucía en el Conservatorio Superior de Música Andrés de Vandelvira. La consejera de Sostenibilidad y Medio Ambiente, Fina Martínez, ha participado en la conmemoración para recordar la movilización ciudadana de 1977 y la autonomía andaluza. Durante el evento, la consejera ha confirmado que el presidente de la Junta, Juanma Moreno, inaugurará el tranvía de Jaén antes de que finalice diciembre. Asimismo, ha reclamado mayores inversiones al Gobierno central en infraestructuras y conexiones ferroviarias, y ha abogado por la compatibilidad entre el desarrollo económico y la conservación ambiental.",
+   "resumen_ia": true,
+   "mensaje": 485
+  },
+  "400ded47a338": {
+   "id": "400ded47a338",
+   "titulo": "Ayuso pide trabajar por el «reencuentro» a los «atrapados por el rencor poseelectoral»",
+   "resumen": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, se ha querido dirigir a los que siguen «atrapados en el rencor postelectoral, buscando la revancha […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/ayuso-trabajar-rencor-poseelectoral/",
+   "fuente": "The Objective",
+   "fecha": 1796382610.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796382671.5959373,
+   "mensaje": 486
+  },
+  "bf5a626ef4c9": {
+   "id": "bf5a626ef4c9",
+   "titulo": "Encuesta | ¿Puede ser Cerdán un peligro para Sánchez si declara sobre las ‘cloacas’?",
+   "resumen": "El futuro judicial de Santos Cerdán podría convertirse en un problema político de primer orden para Pedro Sánchez. La UCO ha pedido investigar al presidente por […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/encuesta-cerdan-cloacas-declaracion-sanchez/",
+   "fuente": "The Objective",
+   "fecha": 1796382102.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796382673.880561,
+   "mensaje": 487
+  },
+  "a997c1d62a7c": {
+   "id": "a997c1d62a7c",
+   "titulo": "Otegi no descarta que Sánchez sea encarcelado: «Estaría preocupado»",
+   "resumen": "El secretario general de EH Bildu, Arnaldo Otegi, no descarta que el presidente del Gobierno en funciones, Pedro Sánchez, sea encarcelado, después de que no hayan […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/otegi-sanchez-encarcelado-estaria-preocupado/",
+   "fuente": "The Objective",
+   "fecha": 1796381764.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796382679.7332551,
+   "mensaje": 488
+  },
+  "0ce7db767a0b": {
+   "id": "0ce7db767a0b",
+   "titulo": "Detenido el líder de los Ñetas en Vallecas junto a otros once miembros: incautan droga, dos armas y 35.500 euros",
+   "resumen": "La organización se dedicaba al menudeo de cocaína y marihuana y utilizaba un local de apuestas como escondite.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-04/detenido-el-lider-de-los-netas-en-vallecas-junto-a-otros-once-miembros-incautan-droga-dos-armas-y-35-500-euros-7501980/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796381900.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796382680.9507647,
+   "mensaje": 489
+  },
+  "23add6e65292": {
+   "id": "23add6e65292",
+   "titulo": "Detenido el hacker Alcasec en una operación contra el tráfico de drogas en la cárcel",
+   "resumen": "En la misma operación han sido arrestados Anas Andaloussi, colaborador del programa El Hormiguero, la madre y la novia del joven hacker.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-04/detenido-el-hacker-alcasec-en-una-operacion-contra-el-trafico-de-drogas-en-la-carcel-7501981/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796381827.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796382681.992762,
+   "mensaje": 490
   }
  },
  "esperando_edicion": {},
@@ -6712,7 +6843,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 117
+  "peticiones": 120
  },
- "ultima_busqueda": 1796381801.216916
+ "ultima_busqueda": 1796382683.276374
 }
