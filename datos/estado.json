@@ -1109,7 +1109,16 @@
   "1edec41bd5b7": 1796367681.3016775,
   "ce9b06d75678": 1796367681.3027353,
   "00c3273469e2": 1796367682.5938325,
-  "5a7b72ba6c2d": 1796367682.5945427
+  "5a7b72ba6c2d": 1796367682.5945427,
+  "9cf910a8c183": 1796368594.8640394,
+  "27f0784e97b5": 1796368594.887244,
+  "0d4ba9ea216e": 1796368594.890646,
+  "36935d34f1fd": 1796368594.8919811,
+  "7b4672cd17b2": 1796368594.896341,
+  "e5aa53a6f65b": 1796368597.3001745,
+  "ae374569009a": 1796368598.2220256,
+  "22b5f656e8e5": 1796368598.2221503,
+  "d9bbf0031c68": 1796368598.2230499
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5171,6 +5180,66 @@
    "descripcion": "La Policía Nacional ha detenido al empresario y colaborador televisivo Anas Andaloussi por su presunta vinculación con el blanqueo de capitales y el tráfico de drogas. La operación, dirigida por la Audiencia Nacional, también ha implicado al hacker José Luis Huertas, conocido como Alcasec. Los investigadores sospechan que Andaloussi utilizó sus empresas para canalizar fondos ilícitos. La causa incluye delitos de narcotráfico, blanqueo, falsedad documental y pertenencia a organización criminal.",
    "resumen_ia": true,
    "mensaje": 364
+  },
+  "9cf910a8c183": {
+   "id": "9cf910a8c183",
+   "titulo": "‘Como Las Grecas’ organiza una garbanzada solidaria para que ningún niño con cáncer se quede sin juguete",
+   "resumen": "La asociación almendralejense ‘Como Las Grecas’, de reciente creación, ha puesto en marcha una campaña solidaria de recogida de juguetes para niños enfermos de cáncer. La iniciativa, en colaboración con la Asociación Española Contra el Cáncer (AECC), tendrá su evento principal este sábado, 5 de diciembre, con una garbanzada solidaria en el bar La Presumía de Almendralejo. Carlos Belloso, vicepresidente de la asociación, explica que ‘Como Las Grecas’ nació como un grupo de 35 amigos que, en su segundo año de andadura, decidieron incorporar un fin solidario a sus reuniones. “Pensamos que, por qué no, en la última fiesta del año, la de diciembre, realizamos una actividad solidaria para intentar que alguien, aparte de nosotros, lo pase también bien”, ha señalado. Belloso se ha mostrado muy agradecido por la acogida, asegurando que “el tejido empresarial almendralejense una vez más está a la altura”. Según afirma, “a diario nos llaman empresas diciendo que colaboran, o con juguetes o que les compremos los juguetes y les pasemos una factura”. Para la jornada del día 5, toda persona que entregue un juguete recibirá un plato de garbanzada, en un evento que contará con tres actuaciones musicales. “Lo fundamental es que todo el mundo que vaya lleve un regalo, porque merece la pena colaborar”, insiste Belloso. La AECC estableció como requisito indispensable que todos los juguetes fueran nuevos y contaran con el certificado CE para proteger la salud de los niños. “Ten en cuenta que los n",
+   "enlace": "https://www.cope.es/emisoras/extremadura/badajoz-provincia/almendralejo-tierra-de-barros/noticias/grecas-organiza-garbanzada-solidaria-nino-cancer-quede-juguete-20261204_3488165.html",
+   "fuente": "COPE",
+   "fecha": 1796368526.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796368599.7332308,
+   "descripcion": "La asociación almendralejense Como Las Grecas ha iniciado una campaña de recogida de juguetes nuevos para menores enfermos de cáncer, en colaboración con la Asociación Española Contra el Cáncer. El acto central tendrá lugar el sábado 5 de diciembre en el bar La Presumía mediante una garbanzada solidaria y actuaciones musicales a cambio de donaciones. Los organizadores exigen que los artículos sean nuevos y cuenten con el certificado CE debido a las bajas defensas de los menores en tratamiento. La recogida se mantendrá abierta durante dos semanas adicionales en la sede de la entidad.",
+   "resumen_ia": true,
+   "mensaje": 365
+  },
+  "27f0784e97b5": {
+   "id": "27f0784e97b5",
+   "titulo": "La UE pone en jaque a la pesca de arrastre con una sanción del 32% pese a la recuperación del Mediterráneo",
+   "resumen": "El sector de la pesca de arrastre en el Mediterráneo se enfrenta a una nueva amenaza por parte de la Unión Europea. Bruselas ha propuesto abrir un expediente contra España que implicaría un drástico recorte en los días de actividad, una medida a la que los pescadores se oponen frontalmente. Ignacio López, presidente de la Cofradía de Pescadores de Motril, explica que el sector esperaba un escenario positivo. Según López, los datos científicos avalan que \"el Mediterráneo está muy recuperado\", por lo que habían solicitado ampliar la actividad a 180 días. Sin embargo, la Comisión Europea no solo no recomienda dar más días, sino que plantea una sanción con una reducción del 32% en la capacidad de pesca para España. Esta cifra contrasta con la de Italia y Francia, para quienes la reducción sería de solo un 1,8%, lo que para López \"a España es la que nos hace mayor daño\". La justificación de Bruselas es que se concedieron días de más el año pasado, algo que López niega, asegurando que se ganaron tras un \"sacrificio\" al implementar las medidas pactadas. El pescador es contundente en su acusación: \"Hay alguien dentro de la Comisión Europea que ya lleva muchos años intentando, bueno, intentando no, vamos a hablarlo claro, jodiendo a la flota española\". El impacto de esta medida sería devastador para la flota de Motril, cuya lonja depende en gran medida de las especies que aporta el arrastre. Según López, supondría \"un misil en la línea de flotación\", ya que se pasaría de una media de ",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/motril/noticias/ue-pone-jaque-pesca-arrastre-sancion-32-pese-recuperacion-mediterraneo-20261204_3487497.html",
+   "fuente": "COPE",
+   "fecha": 1796368269.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796368661.8629842,
+   "descripcion": "La Unión Europea ha propuesto un expediente contra España que contempla una reducción del 32% en la capacidad de la pesca de arrastre en el Mediterráneo. Esta medida recortaría los días de actividad anuales de una media de 143 a 97 jornadas para la flota afectada. El sector pesquero rechaza esta decisión y argumenta que los datos científicos muestran una recuperación en la zona, mientras afronta pérdidas económicas y un incremento de los costes.",
+   "resumen_ia": true,
+   "mensaje": 366
+  },
+  "0d4ba9ea216e": {
+   "id": "0d4ba9ea216e",
+   "titulo": "Autoalmenar Gandia presenta el nuevo Hyundai IONIQ 3, el eléctrico que redefine la libertad al volante",
+   "resumen": "Autoalmenar Gandia ha acogido este lunes 30 de noviembre la presentación del nuevo Hyundai IONIQ 3, una propuesta que combina diseño, innovación y movilidad eléctrica para ofrecer una nueva forma de entender la experiencia al volante. El evento ha tenido lugar en las instalaciones del concesionario en Gandia. El protagonista de la jornada ha sido el Hyundai IONIQ 3 135 CV 61 kWh N Line, expuesto en el exclusivo color Ice Blue. Esta configuración destaca por su personalidad deportiva y una estética diferenciadora, en la que la identidad de la gama N Line aporta un carácter dinámico y actual. Bajo el concepto «More than Freedom», Hyundai plantea una visión de la movilidad que va más allá de los desplazamientos cotidianos. El nuevo IONIQ 3 representa una forma de entender la libertad a través de la tecnología, la innovación y el diseño, conectando con un estilo de vida en el que el vehículo se convierte en parte de nuevas experiencias. Uno de los grandes protagonistas del modelo es su lenguaje de diseño Aero Hatch, que combina una silueta aerodinámica con la versatilidad y funcionalidad de una carrocería hatchback. Sus líneas fluidas y proporciones equilibradas transmiten modernidad y dinamismo, dando lugar a una imagen reconocible que refleja la apuesta de Hyundai por integrar estética y eficiencia en sus vehículos eléctricos. La presentación se ha completado con un espacio experiencial de merchandising que ha aportado un elemento diferencial a la jornada. El stand incorporaba ",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/denia/noticias/autoalmenar-gandia-presenta-nuevo-hyundai-ioniq-3-electrico-redefine-libertad-volante-20261204_3488166.html",
+   "fuente": "COPE",
+   "fecha": 1796367922.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796368664.3930407,
+   "descripcion": "El concesionario Autoalmenar Gandia ha acogido este lunes 30 de noviembre la presentación oficial del nuevo modelo eléctrico Hyundai IONIQ 3. El vehículo exhibido corresponde a la versión N Line de 135 CV y 61 kWh, presentada en el color Ice Blue. El automóvil incorpora el diseño aerodinámico Aero Hatch y se comercializa bajo el concepto de movilidad eléctrica de la marca. Durante el evento, los asistentes también han podido disfrutar de un espacio experiencial con opciones de personalización sobre acero.",
+   "resumen_ia": true,
+   "mensaje": 367
+  },
+  "ae374569009a": {
+   "id": "ae374569009a",
+   "titulo": "Cómo compartir un décimo de Navidad por WhatsApp de forma legal para evitar problemas si toca",
+   "resumen": "Los mensajes de mensajería instantánea sirven como prueba válida ante un tribunal en caso de disputa.",
+   "enlace": "https://www.libertaddigital.com/sociedad/2026-12-04/como-compartir-un-decimo-de-navidad-por-whatsapp-de-forma-legal-para-evitar-problemas-si-toca-7496158/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796368027.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796368666.4046988,
+   "descripcion": "Los tribunales admiten los mensajes de WhatsApp como prueba válida en caso de conflictos por la Lotería de Navidad. Para garantizar su validez jurídica, la imagen del boleto debe mostrar con nitidez el número, la serie, la fracción y el código, además de reflejar quién lo custodia, los participantes y la cantidad aportada. Es aconsejable realizar el pago mediante transferencia o Bizum especificando el concepto y obtener una confirmación explícita del resto. En caso de premio, todos los ganadores deben acudir juntos a la entidad bancaria para evitar que Hacienda lo considere una donación.",
+   "resumen_ia": true,
+   "mensaje": 368
   }
  },
  "esperando_edicion": {},
@@ -5254,7 +5323,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 30
+  "peticiones": 34
  },
- "ultima_busqueda": 1796367700.7784567
+ "ultima_busqueda": 1796368673.396827
 }
