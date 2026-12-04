@@ -1317,7 +1317,22 @@
   "3a1edbacf608": 1796385276.943243,
   "77f77eaa8995": 1796385277.9997008,
   "f86ff5de904f": 1796385278.0000095,
-  "1f6801687e9d": 1796385278.0002818
+  "1f6801687e9d": 1796385278.0002818,
+  "0eee128632d7": 1796386114.6917043,
+  "0c31bc83c88c": 1796386114.6981606,
+  "b1b8bad1d37a": 1796386114.6984026,
+  "96baf3048985": 1796386114.6985672,
+  "41483526615d": 1796386114.698717,
+  "edd6ed8fe479": 1796386114.6993332,
+  "4978121eb1f5": 1796386114.6995647,
+  "6274d2344b02": 1796386114.699664,
+  "888e60d413b7": 1796386114.7038257,
+  "5e6d8b231b8a": 1796386118.177569,
+  "8d17105a9858": 1796386118.178541,
+  "b05c16396a5c": 1796386119.2585657,
+  "ba11f12d34ef": 1796386119.2594154,
+  "3bec4889b408": 1796386119.2596,
+  "fb927ae54575": 1796386120.2468255
  },
  "noticias": {
   "97bc8db7067f": {
@@ -6981,6 +6996,97 @@
    "estado": "pendiente",
    "creada": 1796385284.344924,
    "mensaje": 505
+  },
+  "0eee128632d7": {
+   "id": "0eee128632d7",
+   "titulo": "El turismo rural de Murcia roza el lleno absoluto este puente con una ocupación del 96%",
+   "resumen": "El turismo rural en la Región de Murcia vive uno de sus mejores momentos del año con la llegada del Puente de la Inmaculada. La ocupación en los alojamientos rurales alcanza ya el 96%, una cifra que supone un incremento de tres puntos porcentuales respecto a las mismas fechas del año pasado. Así lo ha confirmado el presidente de Rural Mur, la Asociación de Turismo Rural de la Región de Murcia. Según el presidente de la asociación, José Antonio Lucas, en una entrevista para 'COPE', este éxito responde a las ganas de descanso y de disfrutar de planes de \"chimenea, barbacoa y naturaleza\", incluso si el tiempo no acompaña. \"No hay nada más bonito que estar en una casa rural sentados junto a la chimenea y ver cómo llueve por la ventana\", ha comentado. Lucas explica que muchas familias y grupos de amigos planifican estas escapadas con meses de antelación, buscando adelantar sus vacaciones antes de las fechas navideñas, cuando los precios suelen ser más altos. Este puente, la ocupación ha alcanzado cifras récord: \"Estamos en un 96% de ocupación, 3 puntos superior al puente del año pasado\", ha señalado. El principal atractivo de estos alojamientos en invierno es la chimenea, un elemento presente en el 99,9% de las casas rurales de la región, ya que muchas son construcciones antiguas heredadas que han mantenido este elemento. En verano, el atractivo equivalente es la piscina. Aquellas pocas casas que carecen de estos reclamos son las que todavía podrían tener alguna disponibilidad. Ot",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/murcia-san-javier/noticias/turismo-rural-murcia-roza-lleno-absoluto-puente-ocupacion-96-20261204_3488436.html",
+   "fuente": "COPE",
+   "fecha": 1796385980.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796386120.6963644,
+   "mensaje": 506
+  },
+  "0c31bc83c88c": {
+   "id": "0c31bc83c88c",
+   "titulo": "Nuria Rubio (PSOE) asume \"con mucha responsabilidad\" el reto de renovar su partido en la gestora",
+   "resumen": "La vicesecretaria del PSOE de Castilla y León, Nuria Rubio afronta \"con mucha responsabilidad\" el nuevo reto dentro de su partido al formar parte de la gestora. Se ha mostrado \"muy agradecida a mi federación por la confianza que han depositado en mí, también a mi provincia\". Asimismo, ha subrayado ser \"muy consciente del momento tan importante en el que nos encontramos como partido político\". Según ha expresado, \"es el momento de la militancia, de escuchar a nuestras bases\", y ha añadido que también es el momento \"de los ciudadanos y ciudadanas que nos miran con esperanza, así que no les podemos fallar\". La dirigente ha explicado que “el momento de escuchar a nuestras bases”, así como “de los ciudadanos y ciudadanas que nos miran con esperanza”. Ante el “peso” y la “responsabilidad” que tendrá la Gestora en las próximas semanas habla de “duro trabajo” para diseñar “el proceso por el cual se renovará el partido”. Finalmente, ha asegurado que al frente del partido se pondrá \"a las mejores y a los mejores\", y ha concluido remarcando que estos \"serán quienes decidan nuestros militantes\".",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/leon-provincia/leon/noticias/nuria-rubio-psoe-asume-responsabilidad-reto-renovar-partido-gestora-20261204_3488433.html",
+   "fuente": "COPE",
+   "fecha": 1796385906.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386121.640546,
+   "mensaje": 507
+  },
+  "b1b8bad1d37a": {
+   "id": "b1b8bad1d37a",
+   "titulo": "Lorca invierte casi medio millón de euros para mejorar la climatización de sus colegios públicos",
+   "resumen": "El Ayuntamiento de Lorca destinará 493.178 euros a mejorar el confort térmico y la climatización de los colegios públicos del municipio. Así lo ha informado la concejal de Educación y Desarrollo Local, Rosa María Medina, tras el anuncio de que el Consejo de Gobierno de la Región de Murcia ha aprobado una subvención directa de 7 millones de euros a los ayuntamientos para la primera fase del Plan ClimaTIZA. La dotación asignada a Lorca se ha calculado teniendo en cuenta el número de aulas de los colegios públicos del municipio. Según las previsiones, las obras comenzarán a principios del próximo año, aunque las tareas específicas para cada centro se concretarán en los próximos días. La concejal ha señalado que ya se están evaluando las prioridades de actuación. \"En estos momentos, ya se está llevando a cabo una auditoría para conocer las necesidades de cada centro y adaptar las medidas y tareas a realizar a aquellos requerimientos de cada una de las sedes educativas\", ha afirmado. Medina ha agradecido al Gobierno regional de Fernando López Miras su \"apuesta y compromiso constante con la calidad educativa\". Con esta subvención, ha explicado, se podrán activar iniciativas como \"el aumento de la potencia eléctrica, la instalación de sistemas de protección solar como toldos, el aislamiento en fachadas y techos, la colocación de sistemas fotovoltaicos o la instalación de sistemas de climatización\". El Plan ClimaTIZA está dotado con un total de 89 millones de euros y su finalización ",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/lorca/podcast/noticias/lorca-invierte-medio-millon-euros-mejorar-climatizacion-colegios-publicos-20261204_3488431.html",
+   "fuente": "COPE",
+   "fecha": 1796385856.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796386122.5229616,
+   "mensaje": 508
+  },
+  "8d17105a9858": {
+   "id": "8d17105a9858",
+   "titulo": "¿Bebé y boda a la vista? Marc Márquez y Gemma Pinto, en el punto de mira por sus planes de futuro",
+   "resumen": "Marc Márquez y Gemma Pinto atraviesan uno de los momentos más especiales de su relación. Después de más de tres años juntos, la pareja vuelve a […]",
+   "enlace": "https://theobjective.com/gente/2026-12-04/bebe-boda-marc-marquez-gemma-pinto-planes-futuro/",
+   "fuente": "The Objective",
+   "fecha": 1796385600.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796386123.3953118,
+   "mensaje": 509
+  },
+  "ba11f12d34ef": {
+   "id": "ba11f12d34ef",
+   "titulo": "El PP lleva ante la Junta Electoral las \"anomalías\" detectadas tras la victoria del PSOE en Melilla",
+   "resumen": "Una de las hipótesis que se han planteado es que todos los marroquíes nacionalizados vinieron del país vecino para votar en masa al PSOE.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-04/el-pp-lleva-a-la-junta-electoral-las-anomalias-a-favor-del-psoe-en-melilla-7502027/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796385551.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386124.2428753,
+   "mensaje": 510
+  },
+  "3bec4889b408": {
+   "id": "3bec4889b408",
+   "titulo": "Coalición Canaria pide a Alberto Núñez Feijóo revertir la \"traición\" al Sáhara Occidental",
+   "resumen": "El diputado Teodoro Sosa exige defender a la excolonia conforme a la ONU y cuestiona los opacos e inexplicables vínculos del PSOE con Marruecos.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/coalicion-canaria-pide-a-alberto-nunez-feijoo-revertir-la-traicion-al-sahara-occidental-7502034/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796385412.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796386125.1205516,
+   "mensaje": 511
+  },
+  "fb927ae54575": {
+   "id": "fb927ae54575",
+   "titulo": "Tres detenidos por una agresión grupal y un intento de robo a la salida de una discoteca en Valladolid",
+   "resumen": "Los hechos ocurrieron en la madrugada del pasado 25 de noviembre. Algunos de los agresores emplearon mesas y sillas para golpear a una de las víctimas, además de propinarle puñetazos y patadas Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12a6cae85ece742f8b4586.html",
+   "fuente": "El Mundo",
+   "fecha": 1796385280.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796386125.9515262,
+   "mensaje": 512
   }
  },
  "esperando_edicion": {},
@@ -7066,5 +7172,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796385285.3102036
+ "ultima_busqueda": 1796386126.794917
 }
