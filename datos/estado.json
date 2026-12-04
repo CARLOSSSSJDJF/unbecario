@@ -1543,7 +1543,17 @@
   "847f8e4068c3": 1796403999.151666,
   "41139d103d8c": 1796403999.2870746,
   "5421f68a0fd1": 1796403999.6921945,
-  "8ea1d8c821c5": 1796403999.6923456
+  "8ea1d8c821c5": 1796403999.6923456,
+  "9f721125d388": 1796404870.3732142,
+  "ad0a1c029f57": 1796404870.4561553,
+  "fbfc6c3b7e48": 1796404870.4562387,
+  "ed248cba49ca": 1796404870.4564667,
+  "a643e7eee9ad": 1796404870.4573078,
+  "e95aea45acb2": 1796404870.5574212,
+  "e752afa59a2a": 1796404870.557605,
+  "1913479de57b": 1796404870.5584342,
+  "f915ceb575fe": 1796404871.0046957,
+  "91f0ac8aaef9": 1796404871.004963
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8728,6 +8738,84 @@
    "estado": "pendiente",
    "creada": 1796404008.2433736,
    "mensaje": 622
+  },
+  "9f721125d388": {
+   "id": "9f721125d388",
+   "titulo": "Julio Llorente, sociólogo y periodista, sobre la explotación sexual: \"El deterioro de España no es solo político, también es social y moral\"",
+   "resumen": "La Brigada de Extranjería de la Policía Nacional ha desmantelado una red de explotación sexual que mantenía a ocho mujeres hacinadas en un apartahotel de San Sebastián de los Reyes (Madrid). Las víctimas convivían en un apartamento de apenas 20 metros cuadrados con una única cama. Cuando una de ellas atendía a un cliente, las demás debían esconderse en el baño. La operación se ha saldado con nueve detenidos de un mismo clan familiar de nacionalidad paraguaya y la liberación de cinco víctimas. Además del piso de Madrid, la red gestionaba otros dos inmuebles en Valladolid. Esta operación policial destapa una realidad alarmante: España es el primer país de Europa y el tercero del mundo en demanda de prostitución, solo por detrás de Puerto Rico y Tailandia. Según datos del Ministerio del Interior, solo el año pasado se identificaron 1.869 víctimas de trata, un 4% más que el año anterior, de las cuales 28 eran menores de edad. En ese mismo periodo, fueron desarticuladas 112 organizaciones criminales dedicadas a lo que muchos definen como \"la esclavitud del siglo XXI\". En el programa 'La Tarde' de COPE', el colaborador Julio Llorente ha analizado la gravedad de la situación, lamentando la falta de atención que recibe este problema. \"Creo que no somos conscientes de la gravedad del problema, que a menudo lo soslayamos, que a menudo lo obviamos, no copa portadas de periódicos, tampoco orbitan en torno a él los debates políticos\", ha señalado. Para Llorente, estos hechos demuestran qu",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/julio-llorente-sociologo-periodista-sobre-explotacion-sexual-deterioro-espana-no-politico-social-moral-20261204_3488819.html",
+   "fuente": "COPE",
+   "fecha": 1796404444.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796404871.5643032,
+   "mensaje": 623
+  },
+  "ad0a1c029f57": {
+   "id": "ad0a1c029f57",
+   "titulo": "El Ibex 35 baja un 0,63% por las dudas sobre la IA y la caída en Wall Street",
+   "resumen": "La Bolsa española ha bajado el 0,63% este viernes y ha perdido los 19.500 puntos, en una nueva jornada marcada por las dudas sobre la tecnología […]",
+   "enlace": "https://theobjective.com/economia/2026-12-04/ibex-35-063-dudas-ia/",
+   "fuente": "The Objective",
+   "fecha": 1796404746.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796404872.8670785,
+   "mensaje": 624
+  },
+  "fbfc6c3b7e48": {
+   "id": "fbfc6c3b7e48",
+   "titulo": "El PP vasco ve «vergonzosa» la concesión del tercer grado a la antigua jefa de ETA ‘Olga’",
+   "resumen": "El parlamentario del PP, Santiago López, ha calificado de «vergonzosa» la decisión del Gobierno Vasco de aprobar la progresión a tercer grado penitenciario de la antigua […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/pp-vasco-tercer-grado-olga/",
+   "fuente": "The Objective",
+   "fecha": 1796404549.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796404874.0560582,
+   "mensaje": 625
+  },
+  "a643e7eee9ad": {
+   "id": "a643e7eee9ad",
+   "titulo": "Elon Musk donó 515 millones de dólares a los republicanos en las elecciones de EEUU",
+   "resumen": "El magnate Elon Musk, propietario de X, donó más de 500 millones de dólares durante la campaña electoral para las elecciones de medio mandato en Estados […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/elon-musk-515-millones-republicanos-elecciones-eeuu/",
+   "fuente": "The Objective",
+   "fecha": 1796404268.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796404875.3877482,
+   "mensaje": 626
+  },
+  "e95aea45acb2": {
+   "id": "e95aea45acb2",
+   "titulo": "Canarias planea locales comerciales compartidos para reducir los costes a los nuevos autónomos",
+   "resumen": "El Ejecutivo regional impulsará la iniciativa 'Córners' para que tiendas digitales abran puntos de venta físicos de forma rotatoria.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/canarias-planea-locales-comerciales-compartidos-para-reducir-los-costes-a-los-nuevos-autonomos-7502305/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796404772.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796404876.5422897,
+   "mensaje": 627
+  },
+  "f915ceb575fe": {
+   "id": "f915ceb575fe",
+   "titulo": "El 'efecto Feijóo' en la frontera de Ceuta: más de 1.200 marroquíes regresan o son exulsados a su país en las últimas 72 horas",
+   "resumen": "Estas cifras se dan en la semana de la victoria electoral del PP. La Policía Nacional también ha realizado en estos últimos días dos macrooperativos en campamentos de la ciudad. Más información: La Policía pone cerco a los campamentos de Ceuta: 250 retornados a Marruecos y dos macrooperativos en 48 horas",
+   "enlace": "https://www.elespanol.com/reportajes/20261204/efecto-feijoo-frontera-ceuta-marroquies-regresan-exulsados-pais-ultimas-horas/1003744483606_0.html",
+   "fuente": "El Español",
+   "fecha": 1796403814.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796404881.4142883,
+   "mensaje": 628
   }
  },
  "esperando_edicion": {},
@@ -8813,5 +8901,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796404009.249032
+ "ultima_busqueda": 1796404886.252016
 }
