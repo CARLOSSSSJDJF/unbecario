@@ -1195,7 +1195,19 @@
   "8108250ef8f3": 1796377117.832697,
   "0e37ebbbda79": 1796377117.8345401,
   "c25aa406648f": 1796377118.5557857,
-  "f08777ce3b09": 1796377119.496814
+  "f08777ce3b09": 1796377119.496814,
+  "f8e7ad45d394": 1796377952.9796495,
+  "6aecf2be3434": 1796377952.9853053,
+  "3759eca52d62": 1796377952.9854598,
+  "2ee347e58154": 1796377952.987867,
+  "f3ccf9d0794e": 1796377952.990167,
+  "46043e4f3123": 1796377956.4396164,
+  "d33418f5eb26": 1796377956.439779,
+  "f21c81051b3d": 1796377957.5415146,
+  "5a42c0ce1144": 1796377957.5421712,
+  "d094ade051ee": 1796377957.5425167,
+  "d57fb95f7e93": 1796377957.9424024,
+  "c7e9ea8e5524": 1796377958.6090896
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5962,6 +5974,126 @@
    "descripcion": "El partido de Ada Colau, Comunes, ha confirmado su asistencia a la reunión convocada por Arnaldo Otegi para el 10 de enero en Guernica. La formación se convierte así en la primera fuerza relevante del espacio político del Frente Amplio en aceptar la invitación de EH Bildu. El objetivo de este encuentro es establecer una estrategia conjunta entre formaciones de izquierda e independentistas para oponerse al próximo Ejecutivo de Partido Popular y Vox. Mientras tanto, otros partidos integrados en la misma alianza, como Izquierda Unida y Más Madrid, mantienen dudas y han pospuesto su decisión al respecto.",
    "resumen_ia": true,
    "mensaje": 434
+  },
+  "f8e7ad45d394": {
+   "id": "f8e7ad45d394",
+   "titulo": "Así es la nueva iluminación que ha estrenado la Casa Consistorial de Valladolid para realzar su corazón monumental",
+   "resumen": "El alcalde de Valladolid, Jesús Julio Carnero, y el presidente de la Fundación Iberdrola España, Jaime Alfonsín, han inaugurado la nueva iluminación ornamental exterior de la Casa Consistorial. El proyecto, que ha contado con la presencia del delegado de Iberdrola en Castilla y León, Miguel Calvo, renueva la imagen nocturna del edificio y permite apreciar con mayor detalle la riqueza arquitectónica de su fachada. La intervención ha supuesto una inversión de 195.000 euros, asumida íntegramente por la Fundación Iberdrola España, y se enmarca en la conmemoración del 125 aniversario de Iberdrola. Esta actuación refuerza la colaboración entre ambas entidades para avanzar en un modelo de ciudad más sostenible y eficiente, así como para poner en valor su patrimonio histórico. La propuesta lumínica se ha concebido para resaltar los elementos de mayor interés arquitectónico sin perder la visión de conjunto. El nuevo diseño, que incorpora 56 proyectores y 120 metros de tira LED con una luz cálida de 2.700K, trabaja la luz de forma selectiva, combinando una iluminación general suave con un realce de detalles singulares. Además, se ha eliminado todo el cableado visible de la fachada para recuperar la imagen original del edificio. El alcalde de Valladolid, Jesús Julio Carnero, ha destacado que \"desde hoy el Ayuntamiento luce de una manera renovada, resaltando la riqueza arquitectónica de uno de los grandes símbolos de Valladolid y del corazón de nuestra ciudad\". Carnero ha señalado que es",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/valladolid-provincia/valladolid/noticias/asi-nueva-iluminacion-estrenado-casa-consistorial-valladolid-realzar-corazon-monumental-20261204_3488307.html",
+   "fuente": "COPE",
+   "fecha": 1796377738.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796377958.8579497,
+   "descripcion": "El alcalde de Valladolid, Jesús Julio Carnero, y el presidente de la Fundación Iberdrola España, Jaime Alfonsín, han inaugurado la nueva iluminación ornamental de la Casa Consistorial. La intervención ha contado con una inversión de 195.000 euros asumida por la entidad dentro de su aniversario. El proyecto incorpora 56 proyectores y 120 metros de tira LED para realzar los elementos arquitectónicos de la fachada y eliminar el cableado visible. Esta actuación se integra en la ruta turística municipal Ríos de Luz.",
+   "resumen_ia": true,
+   "mensaje": 435
+  },
+  "6aecf2be3434": {
+   "id": "6aecf2be3434",
+   "titulo": "Cinco muertos en un accidente en el Centro Nuclear Federal ruso",
+   "resumen": "Al menos cinco personas han muerto a consecuencia de un incidente en el Centro Nuclear Federal en la ciudad rusa de Sarov, informó el Ministerio de Emergencias. “Lamentablemente, cinco empleados de la instalación fallecieron a consecuencia del incidente”, dice la nota oficial.",
+   "enlace": "https://www.cope.es/actualidad/internacional/noticias/cinco-muertos-accidente-centro-nuclear-federal-ruso-20261204_3488302.html",
+   "fuente": "COPE",
+   "fecha": 1796377605.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796377963.7223,
+   "descripcion": "Un incidente registrado en el Centro Nuclear Federal ruso, situado en la localidad de Sarov, ha provocado la muerte de al menos cinco personas. El Ministerio de Emergencias ha confirmado oficialmente el fallecimiento de los trabajadores que formaban parte de la plantilla de la instalación. Por el momento no se han divulgado más detalles acerca de las causas que provocaron el suceso en este complejo.",
+   "resumen_ia": true,
+   "mensaje": 436
+  },
+  "3759eca52d62": {
+   "id": "3759eca52d62",
+   "titulo": "Palencia adjudica el nuevo skatepark de la Isla Dos Aguas por más de 200.000 euros y aprueba nuevas inversiones",
+   "resumen": "La Junta de Gobierno Local del Ayuntamiento de Palencia ha adjudicado este viernes el contrato de ejecución del nuevo skatepark en el parque público Isla Dos Aguas. La empresa seleccionada ha sido Juegos Infantiles Mompark S.L., que llevará a cabo el proyecto por un importe de 205.095 euros y un plazo de ejecución de 64 días desde la firma del acta de replanteo. En la misma sesión, se ha aceptado la oferta de Silmar Servicios y Equipamientos Urbanos para el desarrollo de nuevas áreas de juego infantil en la plaza Rabí Sem Tob. El importe de la propuesta asciende a 52.980 euros sin IVA, y la empresa dispone ahora de siete días hábiles para presentar la documentación requerida. En el área de Identidad Cultural, Turismo y Fiestas, se ha aprobado una subvención directa de 25.000 euros a la Cofradía Penitencial de Nuestro Padre Jesús Nazareno y Nuestra Madre la Virgen de la Amargura. Esta ayuda está destinada a la organización y difusión de las actividades vinculadas a la Coronación Canónica de Nuestra Madre la Virgen de la Amargura. Además, el consistorio ha dado luz verde a la firma de convenios con las Casas Regionales de Palencia en Baracaldo, Vitoria, Cantabria, Durango y Burgos. Cada una de estas sedes recibirá 1.400 euros para realizar actividades culturales y de promoción de Palencia como destino turístico durante el año 2026. El área de Bienestar Social ha formalizado un convenio de colaboración con la Asociación de enfermos de Alzhéimer de Palencia. El acuerdo, dotado co",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/palencia-provincia/palencia/noticias/palencia-adjudica-nuevo-skatepark-isla-dos-aguas-200-000-euros-aprueba-nuevas-inversiones-20261204_3488300.html",
+   "fuente": "COPE",
+   "fecha": 1796377447.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796377965.726985,
+   "descripcion": "El Ayuntamiento de Palencia ha adjudicado por 205.095 euros la construcción de un nuevo parque de patinaje en la zona de la Isla Dos Aguas. La actuación correrá a cargo de la entidad Juegos Infantiles Mompark en un periodo máximo de 64 días. Asimismo, la Junta de Gobierno ha dado el visto bueno a diversas subvenciones y contratos para áreas de juego infantil, ayudas a cofradías, atención social y mantenimiento municipal.",
+   "resumen_ia": true,
+   "mensaje": 437
+  },
+  "46043e4f3123": {
+   "id": "46043e4f3123",
+   "titulo": "Más Madrid asegura que Ayuso «se ha vuelto desechable» para Feijóo",
+   "resumen": "La portavoz de Más Madrid en la Asamblea, Manuela Bergerot, ha afirmado que la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, «se ha vuelto […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/mas-madrid-ayuso-feijoo/",
+   "fuente": "The Objective",
+   "fecha": 1796377893.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796377968.6455963,
+   "descripcion": "La portavoz de Más Madrid en la Asamblea, Manuela Bergerot, ha declarado que la presidenta madrileña, Isabel Díaz Ayuso, ha perdido utilidad para el líder del PP, Alberto Núñez Feijóo. Durante los actos por el Día de la Constitución, la representante de la oposición ha señalado que la dirección popular busca un relevo y ha vinculado el adelanto del congreso regional del partido a esta pugna interna. Asimismo, ha apuntado que Ayuso ha rebajado su tono y ha interpretado que la dirigente autonómica intenta anticiparse para evitar que sus superiores acumulen apoyos en Madrid.",
+   "resumen_ia": true,
+   "mensaje": 438
+  },
+  "d33418f5eb26": {
+   "id": "d33418f5eb26",
+   "titulo": "56 detenidos por robar a ancianos con el método del «abrazo cariñoso»",
+   "resumen": "Agentes de la Policía Nacional junto con Europol, Eurojust y la Policía de Rumanía han detenido a 56 miembros de una organización criminal dedicada a cometer […]",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/56-detenidos-robar-ancianos/",
+   "fuente": "The Objective",
+   "fecha": 1796377705.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796377970.8993254,
+   "descripcion": "La Policía Nacional, en colaboración con Europol, Eurojust y las autoridades rumanas, ha detenido a 56 personas vinculadas a una red criminal dedicada a robar a ancianos y personas con discapacidad mediante el método del abrazo cariñoso. La organización operaba en España y Europa, enviando los objetos sustraídos a Rumanía, donde residían los cabecillas. Como resultado de la operación, 25 arrestados han ingresado en prisión y se han bloqueado 134 cuentas bancarias, además de intervenirse dinero en efectivo, vehículos, joyas y dispositivos móviles.",
+   "resumen_ia": true,
+   "mensaje": 439
+  },
+  "f21c81051b3d": {
+   "id": "f21c81051b3d",
+   "titulo": "La UD Las Palmas pagará 20 millones por su estadio provisional en Maspalomas",
+   "resumen": "El club pagará un estadio modular para jugar al menos dos años en el sur mientras se reforma el Gran Canaria de cara al Mundial de fútbol de 2030.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/la-ud-las-palmas-pagara-20-millones-por-su-estadio-provisional-en-maspalomas-7501920/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796377778.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796377980.4933183,
+   "descripcion": "La UD Las Palmas invertirá unos 20 millones de euros en la construcción de un estadio modular provisional en Maspalomas. El equipo abandonará temporalmente su campo habitual la próxima temporada para permitir las obras de remodelación orientadas al Mundial de fútbol de 2030. Esta mudanza se mantendrá durante un periodo estimado de entre dos y dos años y medio. Adicionalmente, la entidad calcula que dejará de ingresar entre 13 y 14 millones de euros si permanece en la Segunda División durante esta estancia.",
+   "resumen_ia": true,
+   "mensaje": 440
+  },
+  "5a42c0ce1144": {
+   "id": "5a42c0ce1144",
+   "titulo": "Condenan al exportero del Celta Guaita a pagar 28.773 euros por romperle un diente a un joven que quiso hacerse un selfi",
+   "resumen": "El juez vio probado que el portero y un acompañante dieron varios puñetazos en la cara a un joven.",
+   "enlace": "https://www.libertaddigital.com/deportes/futbol/2026-12-04/condenan-al-exportero-del-celta-guaita-a-pagar-28-773-euros-por-romperle-un-diente-a-un-joven-que-quiso-hacerse-un-selfi-7501914/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796377145.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796377982.7957654,
+   "descripcion": "Un juzgado de Vigo ha condenado al exportero Vicente Guaita por un delito leve de lesiones tras agredir a un aficionado. Los hechos ocurrieron en junio de 2025 en un local nocturno de Nigrán, después de que la víctima intentara hacerse un selfi sin su consentimiento. El guardameta y un acompañante propinaron varios puñetazos al joven, causándole contusiones y la rotura de un diente. El juez ha impuesto a Guaita una multa de 27.000 euros, además de una indemnización conjunta de 1.773 euros y el pago de la reparación dental.",
+   "resumen_ia": true,
+   "mensaje": 441
+  },
+  "d094ade051ee": {
+   "id": "d094ade051ee",
+   "titulo": "La historia de Denise Long, la primera mujer elegida en el Draft de la NBA",
+   "resumen": "En 1969 los San Francisco Warriors anunciaban su elección. Todo fue una jugada de marketing para la franquicia que dejaría hundida a la jugadora.",
+   "enlace": "https://www.libertaddigital.com/deportes/nba/2026-12-04/la-historia-de-denise-long-la-primera-mujer-elegida-en-el-draft-de-la-nba-7501101/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796376704.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796377985.6223707,
+   "descripcion": "En 1969, los San Francisco Warriors seleccionaron a Denise Long en el puesto 174 del Draft de la NBA. Horas después, el comisionado de la liga anuló la elección bajo el argumento de que no estaba permitido saltar directamente del instituto a la competición. Esta selección formó parte de una estrategia publicitaria de la franquicia que afectó negativamente a la jugadora. Años más tarde, Long disputó cuarenta segundos en una liga femenina profesional antes de poner fin a su trayectoria en el baloncesto.",
+   "resumen_ia": true,
+   "mensaje": 442
   }
  },
  "esperando_edicion": {},
@@ -6045,7 +6177,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 77
+  "peticiones": 85
  },
- "ultima_busqueda": 1796377134.151145
+ "ultima_busqueda": 1796377987.8185441
 }
