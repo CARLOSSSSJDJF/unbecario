@@ -1412,7 +1412,19 @@
   "5925440cf0e0": 1796390465.6801372,
   "495f6beaf16e": 1796390465.6803036,
   "d07f0d3131d4": 1796390465.7297866,
-  "ebd1c33c65c5": 1796390465.7300339
+  "ebd1c33c65c5": 1796390465.7300339,
+  "6bf021c39dba": 1796391397.008401,
+  "682fb013cf40": 1796391397.014759,
+  "364915409d04": 1796391397.0149834,
+  "c68cd096f549": 1796391397.0173275,
+  "bd230b1218e6": 1796391397.018968,
+  "c9c3970b8d83": 1796391397.0194783,
+  "1039313dc6a9": 1796391397.0225627,
+  "0e50fa48f09f": 1796391397.0278728,
+  "0880269793bd": 1796391397.1796334,
+  "f88691522df2": 1796391397.1798759,
+  "d75e2ed72594": 1796391397.1801004,
+  "177f5067bf1e": 1796391398.1201835
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7609,6 +7621,84 @@
    "estado": "pendiente",
    "creada": 1796390477.6165447,
    "mensaje": 546
+  },
+  "6bf021c39dba": {
+   "id": "6bf021c39dba",
+   "titulo": "La Guardia Civil esclarece 22 delitos del abrazo cariñoso en Zamora y cifra el botín en 30.000 euros",
+   "resumen": "La Guardia Civil puso nombre a los integrantes de un grupo criminal al que atribuye una veintena de robos y hurtos cometidos en distintos puntos de la provincia de Zamora mediante el conocido método del abrazo cariñoso. La operación, denominada GANTÓN y desarrollada por el Equipo ROCA, permitió esclarecer 17 delitos de hurto agravado y cinco robos con violencia e intimidación, con un botín estimado de aproximadamente 30.000 euros en dinero y joyas. La investigación se prolongó durante varios meses y permitió identificar a diez personas que, presuntamente, formaban parte de este grupo. Los hechos se concentraron principalmente en la zona de Benavente, los Valles y el alfoz de Zamora, aunque los investigadores también localizaron vehículos que los sospechosos utilizaban para desplazarse hasta los lugares donde cometían los delitos y abandonar posteriormente la zona. Las primeras pesquisas comenzaron a principios de año, después de que una víctima presentara una denuncia en el Puesto Principal de Benavente. Según relató, una mujer se acercó a él con la intención aparente de darle un abrazo y aprovechó ese momento de proximidad para sustraerle el reloj que llevaba puesto. Ese procedimiento se habría repetido en los distintos episodios investigados. Los presuntos autores se acercaban a sus víctimas de manera sorpresiva, simulando cordialidad o confianza, para aprovechar el contacto físico y hacerse con sus pertenencias. Los objetivos habituales eran collares, cadenas, cordones, re",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/zamora-provincia/zamora/noticias/guardia-civil-esclarece-22-delitos-abrazo-carinoso-zamora-cifra-botin-30-000-euros-20261204_3488600.html",
+   "fuente": "COPE",
+   "fecha": 1796391156.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796391399.0994906,
+   "mensaje": 547
+  },
+  "682fb013cf40": {
+   "id": "682fb013cf40",
+   "titulo": "Baleares activa medidas de confinamiento de aves en 14 municipios para prevenir la gripe aviar",
+   "resumen": "El Govern balear ha puesto en marcha nuevas medidas de prevención contra la gripe aviar en 14 municipios de las islas, que obligan a proteger a las aves de corral para evitar su contacto con aves silvestres. La normativa, que entró en vigor el 3 de diciembre, afecta tanto a granjas comerciales como a propietarios particulares con aves para autoconsumo e incluye la prohibición de concentrar aves en ferias, mercados y otros eventos. Las zonas afectadas se dividen en dos categorías. Cinco municipios han sido declarados como zonas de especial riesgo: Santa Margalida, Muro, Sa Pobla, Pollença y Alcúdia. Además, el Ministerio de Agricultura ha delimitado nueve zonas de especial vigilancia: Felanitx, Campos, Ses Salines, Es Mercadal, Maó, Sant Josep, Santa Eulària y la isla de Formentera. La principal medida es el \"confinamiento preventivo parcial de las aves de corral o en cautividad\", según ha explicado la directora general de Agricultura, Ganadería y Desarrollo Rural, Georgina Brunet, en 'Herrera en COPE Baleares'. Esto implica que \"con carácter general se prohíbe la cría al exterior, precisamente con el objetivo de evitar que las aves domésticas puedan entrar en contacto con las aves silvestres\". Sin embargo, se podrá mantener la cría al aire libre si se cumplen ciertas condiciones de bioseguridad. Entre ellas, instalar mallas que impidan la entrada de aves silvestres, suministrar el pienso y el agua en espacios interiores o protegidos, asegurar los depósitos de agua exteriores ",
+   "enlace": "https://www.cope.es/emisoras/illes-balears/baleares/mallorca/noticias/baleares-activa-medidas-confinamiento-aves-14-municipios-prevenir-gripe-aviar-20261204_3488581.html",
+   "fuente": "COPE",
+   "fecha": 1796391091.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796391399.922149,
+   "mensaje": 548
+  },
+  "364915409d04": {
+   "id": "364915409d04",
+   "titulo": "El drama del sinhogarismo en Gran Canaria: \"Hay personas con trabajo que duermen en la calle\"",
+   "resumen": "El sinhogarismo es una realidad cada vez más visible y preocupante en Las Palmas de Gran Canaria. Zonas como el entorno del parque de Santa Catalina se han convertido en el reflejo de un drama que, lejos de limitarse a la falta de un techo, abarca también la carencia de recursos, de apoyo familiar y de oportunidades. La Fundación ADSIS trabaja directamente con estas personas para ofrecerles una salida, una labor que, como explican, se enfrenta a un problema creciente y a unas causas cada vez más complejas. Yurena Koutmase, coordinadora de los programas de inclusión de la fundación, explica que actualmente desarrollan dos proyectos en la isla de Gran Canaria para atender a este colectivo. Uno de ellos es el proyecto OLE, subvencionado por el Ayuntamiento de Las Palmas de Gran Canaria e implantado desde 2025 en las zonas de Vegueta, Tafira y el Cono Sur. La coordinadora señala que una de las características de estas personas es su movilidad constante por la capital, por lo que no siempre pernoctan en el mismo lugar. Contrario a la creencia popular, las adicciones no son siempre el detonante. Según Yurena Koutmase, la actual crisis de la vivienda se ha convertido en un \"problema estructural\" que afecta con especial dureza a las personas en situación de vulnerabilidad. \"Cada vez más nos encontramos con personas, atendemos a personas que, aun teniendo trabajo, son inestables; y aparte la vivienda está muy cara para acceder a una habitación o un alquiler, pues al final están durmie",
+   "enlace": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/drama-sinhogarismo-gran-canaria-hay-personas-trabajo-duermen-calle-20261204_3488596.html",
+   "fuente": "COPE",
+   "fecha": 1796391075.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796391400.7181616,
+   "mensaje": 549
+  },
+  "0880269793bd": {
+   "id": "0880269793bd",
+   "titulo": "Cataluña se abre a negociar «otra propuesta» de financiación con el nuevo Gobierno",
+   "resumen": "La consejera de Economía de Cataluña, Alícia Romero, se ha mostrado este viernes abierta a negociar con el futuro Gobierno central «otra propuesta» de financiación autonómica […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/cataluna-negociar-propuesta-financiacion/",
+   "fuente": "The Objective",
+   "fecha": 1796390811.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796391401.5670884,
+   "mensaje": 550
+  },
+  "f88691522df2": {
+   "id": "f88691522df2",
+   "titulo": "La Audiencia asume la querella de Vox contra Leire por la presunta corrupción en Correos",
+   "resumen": "El juez de la Audiencia Nacional Santiago Pedraz ha asumido la querella de Vox contra la exmilitante socialista Leire Díez y Juanma Serrano, exjefe de gabinete […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/audiencia-querella-vox-leire-corrupcion-correos/",
+   "fuente": "The Objective",
+   "fecha": 1796390728.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796391402.468344,
+   "mensaje": 551
+  },
+  "d75e2ed72594": {
+   "id": "d75e2ed72594",
+   "titulo": "La Copa del Rey vuelve a cruzar a Andorra y Tenerife tras la tragedia de Jesús de Miguel",
+   "resumen": "El sorteo de los dieciseisavos de final de la Copa del Rey ha deparado un enfrentamiento especialmente delicado para el CD Tenerife. El conjunto canario tendrá […]",
+   "enlace": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-04/copa-del-rey-andorra-tenerife-jesus-de-miguel/",
+   "fuente": "The Objective",
+   "fecha": 1796390642.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796391403.3029182,
+   "mensaje": 552
   }
  },
  "esperando_edicion": {},
@@ -7694,5 +7784,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796390478.850348
+ "ultima_busqueda": 1796391404.4790797
 }
