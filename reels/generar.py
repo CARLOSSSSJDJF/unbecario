@@ -31,7 +31,7 @@ VELOCIDAD = "+14%"
 HUECO = .06          # silencio entre frases: casi nada, ritmo de redes
 COLA = .5            # el último plano aguanta medio segundo
 FPS = 30
-MODELOS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
+MODELOS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 URL_IA = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
 
@@ -68,7 +68,19 @@ REGLAS DE VERDAD (las más importantes):
 {catalogo}
 
 Elige la escena que MEJOR ilustre cada frase y varíalas: no repitas la misma escena dos veces seguidas.
-Los textos de las escenas deben ser cortos y en mayúsculas no hace falta (se ponen solos).
+TODAS las frases llevan "datos" completos. En "personaje" el "nombre" es obligatorio (apellido en mayúsculas).
+Los rótulos de las escenas son de 1 a 5 palabras y deben reforzar lo que dice la voz, no repetirlo entero.
+La escena "lista" solo si hay 2-8 cosas concretas que enumerar (partidos, pasos); nunca para ideas abstractas.
+
+EJEMPLO DE ESTILO (OTRO TEMA; copia el ritmo, no el contenido):
+1. «Rajoy era presidente un jueves. El viernes ya no.» (titular)
+2. «Junio de 2018: el PSOE presenta una moción de censura.» (personaje SÁNCHEZ, gesto senala)
+3. «Para echar a un presidente hacen falta 176 votos.» (cifra 176)
+4. «Y además, tienes que proponer a otro.» (personaje con cartel «CANDIDATO»)
+5. «Sánchez sumó 180. Rajoy, 169.» (duelo)
+6. «Primera moción que triunfa en democracia.» (icono congreso)
+7. «Moraleja: en España no gobierna quien gana, gobierna quien suma.» (titular)
+Fíjate: frases cortas, cada una avanza la historia, gancho que choca y remate que se queda.
 
 Devuelve SOLO un JSON válido, sin explicaciones ni ```:
 {{"titulo": "título interno corto",
@@ -141,6 +153,16 @@ def validar(guion, tema):
         inventados = {n for n in inventados if len(n) > 1}  # pasos y cantidades sueltas (1-9) se permiten
         if inventados:
             problemas.append(f"la frase {i} usa cifras que no están en los datos: {', '.join(sorted(inventados))}")
+        datos = b.get("datos")
+        if not isinstance(datos, dict) or not datos:
+            problemas.append(f"la frase {i} no tiene datos para su escena")
+            datos = {}
+        if b.get("escena") == "personaje" and not str(datos.get("nombre", "")).strip():
+            problemas.append(f"la frase {i} (personaje) no tiene nombre")
+        if b.get("escena") == "lista" and len(datos.get("elementos") or []) < 2:
+            problemas.append(f"la frase {i} (lista) necesita al menos 2 elementos")
+        if b.get("escena") == "titular" and len(str(datos.get("texto", "")).split()) > 7:
+            problemas.append(f"el rótulo de la frase {i} es demasiado largo (máx. 6 palabras)")
         if i > 1 and b.get("escena") == beats[i - 2].get("escena"):
             problemas.append(f"las frases {i - 1} y {i} repiten escena")
     return problemas
@@ -152,7 +174,7 @@ def escribir_guion(tema):
                + "\n- ".join(tema["datos"]) + "\n\nFUENTES: " + "; ".join(tema.get("fuentes", [])))
     mensajes = [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]
     ultimo = None
-    for intento in range(1, 5):
+    for intento in range(1, 6):
         texto, modelo = pedir_ia(mensajes)
         try:
             guion = extraer_json(texto)
@@ -169,7 +191,7 @@ def escribir_guion(tema):
         mensajes += [{"role": "assistant", "content": texto},
                      {"role": "user", "content": "Corrige estos problemas y devuelve el JSON completo otra vez: "
                                                  + "; ".join(problemas)}]
-    raise RuntimeError(f"No salió un guion válido tras 4 intentos. Último: {json.dumps(ultimo, ensure_ascii=False)[:500]}")
+    raise RuntimeError(f"No salió un guion válido tras 5 intentos. Último: {json.dumps(ultimo, ensure_ascii=False)[:500]}")
 
 
 # --- 2. Voz -----------------------------------------------------------------------

@@ -91,7 +91,9 @@ def limpio(txt):
     txt = str(txt or "")
     for a, b in SUSTITUTOS.items():
         txt = txt.replace(a, b)
-    return " ".join("".join(ch for ch in txt if ch in PERMITIDOS).split())
+    nucleo = " ".join("".join(ch for ch in txt if ch in PERMITIDOS).split())
+    # conserva un espacio al principio/final: se usa para medir la separación entre palabras
+    return (" " if txt[:1].isspace() else "") + nucleo + (" " if txt[-1:].isspace() and nucleo else "")
 
 
 def formatear(n):
@@ -137,7 +139,7 @@ class Lienzo:
         self.d.arc((p(x - r), p(y - r), p(x + r), p(y + r)), start=inicio, end=fin, fill=color, width=self._g(grosor))
 
     def texto(self, x, y, txt, f, color=TINTA, ancla="mm"):
-        txt = limpio(txt)
+        txt = limpio(txt).strip()
         self.d.text((self.p(x), self.p(y)), txt, font=f, fill=color, anchor=ancla)
 
     def ancho(self, txt, f):
