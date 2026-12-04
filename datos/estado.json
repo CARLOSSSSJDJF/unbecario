@@ -1575,7 +1575,11 @@
   "46d6eedb8b46": 1796407596.9968643,
   "325227b97e4c": 1796407599.311471,
   "f62905ac1708": 1796407600.0504363,
-  "85c8a9548bd8": 1796407600.0506668
+  "85c8a9548bd8": 1796407600.0506668,
+  "e758d9dd5335": 1796408456.0575461,
+  "d2c59048474c": 1796408456.1929212,
+  "d97f7ab228dc": 1796408456.195725,
+  "e439f467df31": 1796408456.7874203
  },
  "noticias": {
   "97bc8db7067f": {
@@ -9046,6 +9050,58 @@
    "estado": "pendiente",
    "creada": 1796407611.0666363,
    "mensaje": 644
+  },
+  "e758d9dd5335": {
+   "id": "e758d9dd5335",
+   "titulo": "Ricardo Rodríguez, jefe de política de COPE, sobre el futuro del PSOE: \"El sanchismo ya está perdiendo posiciones, prevalece el instinto de supervivencia de un partido que tiene más de 100 años\"",
+   "resumen": "Tras la derrota electoral del pasado domingo, el PSOE se adentra en un complejo proceso de reestructuración interna. La ejecutiva del partido ya se ha despedido y este sábado el Comité Federal designará a la gestora que tomará las riendas durante los próximos meses. En este contexto, el jefe de Nacional de COPE, Ricardo Rodríguez, ha analizado en 'La Tarde' las claves de una transición que se antoja larga y disputada, a pesar de los intentos iniciales por proyectar una imagen de calma. Según Rodríguez, en la reunión del Comité Federal prevalecerá el “instinto de supervivencia de un partido que tiene más de 100 años”. El objetivo es que sea “un comité federal tranquilo, que ofrezca una imagen de unidad interna”, aunque ha matizado que “no quiere decir que eso corresponda a la realidad”. El encuentro se limitará a aprobar la estructura ya pactada de la gestora, que estará bajo el mando de la presidenta del Congreso, Francina Armengol, y contará con la coordinación de la hasta ahora secretaria de organización, Rebeca Torró. A ellas se sumarán perfiles de distintos territorios afines a los barones territoriales. Lo que ya se percibe, ha continuado el periodista, es que esta dirección provisional “va a tener un mandato largo”, estimado en unos ocho meses, antes de que el partido se sumerja en el divisivo proceso de primarias y el posterior congreso extraordinario para elegir a un nuevo líder. Esta prolongada interinidad ha generado dudas incluso dentro del propio partido. De hecho",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/ricardo-rodriguez-jefe-politica-cope-sobre-futuro-psoe-sanchismo-perdiendo-posiciones-prevalece-instinto-supervivencia-partido-100-anos-20261204_3488849.html",
+   "fuente": "COPE",
+   "fecha": 1796407690.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796408458.5203786,
+   "mensaje": 645
+  },
+  "d2c59048474c": {
+   "id": "d2c59048474c",
+   "titulo": "¿Debe prescindir ‘El hormiguero’ de Anas Andaloussi?",
+   "resumen": "El joven empresario y colaborador de El hormiguero, Anas Andaloussi, se ha visto envuelto en una polémica después de que trascendiera su detención en una operación […]",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/debe-prescindir-el-hormiguero-de-anas-andaloussi/",
+   "fuente": "The Objective",
+   "fecha": 1796408049.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796408459.8516576,
+   "mensaje": 646
+  },
+  "d97f7ab228dc": {
+   "id": "d97f7ab228dc",
+   "titulo": "Anas Andaloussi, experto en ‘El hormiguero’, niega su detención pese a haber sido arrestado",
+   "resumen": "El colaborador de El Hormiguero Anas Andaloussi, detenido este miércoles según fuentes policiales consultadas por THE OBJECTIVE, ha publicado un vídeo en sus redes sociales despreciando […]",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/anas-andaloussi-hormiguero-niega-detencion/",
+   "fuente": "The Objective",
+   "fecha": 1796407826.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796408460.9003422,
+   "mensaje": 647
+  },
+  "e439f467df31": {
+   "id": "e439f467df31",
+   "titulo": "Ale Galán cierra su etapa en M3 y lanza AIM Greater, su academia de alto rendimiento",
+   "resumen": "Ale Galán deja M3 tras doce años y estrena su academia AIM Greater en Madrid, un giro técnico y empresarial con proyección internacional.",
+   "enlace": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-04/ale-galan-cierra-su-etapa-en-m3-y-lanza-aim-greater-su-academia-de-alto-rendimiento-7502269/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796400713.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796408461.9913824,
+   "mensaje": 648
   }
  },
  "esperando_edicion": {},
@@ -9131,5 +9187,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796407612.1370707
+ "ultima_busqueda": 1796408463.1326923
 }
