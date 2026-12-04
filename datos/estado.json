@@ -1390,7 +1390,29 @@
   "0778a1e13cd8": 1796389497.7992475,
   "7774d0dd9217": 1796389497.7994132,
   "f160376f9865": 1796389497.7995362,
-  "b23cc42d5e4b": 1796389497.9616632
+  "b23cc42d5e4b": 1796389497.9616632,
+  "1bbf12866148": 1796390465.432153,
+  "a1424c4cd0a7": 1796390465.4365263,
+  "eb01e238f8be": 1796390465.4367926,
+  "5069f651b15f": 1796390465.439235,
+  "c6a3e7dc46e0": 1796390465.439317,
+  "5c968c5c5da5": 1796390465.4418607,
+  "9feace98791c": 1796390465.442132,
+  "11ec745124af": 1796390465.4423656,
+  "8380dc873503": 1796390465.442892,
+  "5a73ad79a3ef": 1796390465.4477167,
+  "f23138ff31d4": 1796390465.4500375,
+  "9b6af9c8cbea": 1796390465.450152,
+  "8a82fffbe9da": 1796390465.4533653,
+  "fa740da438f9": 1796390465.455922,
+  "ecfda373fa60": 1796390465.4560106,
+  "62ff54b92539": 1796390465.4602637,
+  "0614a43ced9c": 1796390465.5971265,
+  "3515e6be7f87": 1796390465.5972326,
+  "5925440cf0e0": 1796390465.6801372,
+  "495f6beaf16e": 1796390465.6803036,
+  "d07f0d3131d4": 1796390465.7297866,
+  "ebd1c33c65c5": 1796390465.7300339
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7509,6 +7531,84 @@
    "estado": "pendiente",
    "creada": 1796389506.437627,
    "mensaje": 540
+  },
+  "1bbf12866148": {
+   "id": "1bbf12866148",
+   "titulo": "Badajoz se sumará al sistema VioGén este próximo año con el refuerzo de nuevos policías locales",
+   "resumen": "La ciudad de Badajoz se sumará al sistema VioGén en 2027 con la incorporación de nuevos policías locales. Así lo ha confirmado el alcalde, Ignacio Gragera, quien ha detallado que la llegada de 22 agentes que han tomado posesión de su cargo y otros seis de movilidad que se esperan en enero permitirá firmar el convenio. Gragera ya había condicionado en julio la adhesión del ayuntamiento a \"tener efectivos suficientes para ello\". Según ha explicado el regidor, el acuerdo no se había materializado hasta ahora por \"una cuestión de falta de personal y de carencia de personal, como era público y notorio\". Con la plantilla reforzada, el alcalde ha asegurado que ha llegado el momento de cumplir el compromiso. \"Ahora que tenemos este gran empuje y este gran apoyo, pues vamos a firmar ese convenio, ahora sí, y prestar el servicio de colaboración a la Policía Nacional\", ha aseverado Gragera. El alcalde también ha solicitado al futuro Gobierno de España que muestre \"la sensibilidad\" de ampliar la Unidad de Familia de la Policía Nacional para que haya más agentes \"al servicio de las mujeres\". La colaboración de la Policía Local será un \"servicio complementario\", ha matizado. El anuncio se ha realizado durante el acto de toma de posesión de 22 nuevos agentes de la Policía Local (siete mujeres y 15 hombres). Con su incorporación y la de los seis agentes de movilidad, la plantilla total rondará los 220 efectivos. En el acto, Gragera se ha dirigido a los nuevos agentes para recordarles la impo",
+   "enlace": "https://www.cope.es/emisoras/extremadura/badajoz-provincia/badajoz/noticias/badajoz-sumara-sistema-viogen-proximo-ano-refuerzo-nuevos-policias-locales-20261204_3488575.html",
+   "fuente": "COPE",
+   "fecha": 1796390335.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796390465.8838897,
+   "mensaje": 541
+  },
+  "a1424c4cd0a7": {
+   "id": "a1424c4cd0a7",
+   "titulo": "Miguel Marín, vicepresidente de Melilla, confirma que tienen testimonios de personas a las que el PSOE ha comprado el voto",
+   "resumen": "El Partido Popular de Melilla estudia tomar medidas legales por supuestas irregularidades en las elecciones del pasado domingo 29 de noviembre, que podrían llegar a la impugnación de los resultados. El primer paso ha sido enviar un escrito a la Junta Electoral para exponer las \"anomalías detectadas\". La denuncia llega después de que, contra todo pronóstico, el PSOE ganara el escaño de diputado y los dos senadores por la ciudad autónoma con el 50% de los votos, un hecho que no ocurría desde hacía 33 años. Las sospechas del PP se fundamentan en una \"afluencia poco habitual\" de personas que cruzaron la frontera desde Marruecos para votar, así como en la presencia de la delegada del Gobierno y líder socialista en Melilla, hermana del candidato electo, \"dando instrucciones\" en un colegio electoral. Además, los socialistas también se han impuesto en el voto CERA (Censo Electoral de Residentes Ausentes), donde con 154 sufragios casi triplican los 60 obtenidos por el PP. El vicepresidente primero de Melilla, Miguel Marín, ha asegurado en 'Mediodía COPE' que están \"totalmente convencidos\" de que se ha producido una compra masiva de votos. Marín ha sido tajante al afirmar que el PSOE ha replicado un fraude electoral de 2008 que ya fue condenado por la justicia. \"Hemos visto cómo han hecho trampas en todos los rincones y en todas las escenas donde ha habido oportunidad de emitir un voto\", ha sentenciado. Según el vicepresidente melillense, \"esta vez han hecho el mismo modus operandi con",
+   "enlace": "https://www.cope.es/programas/mediodia-cope/noticias/miguel-marin-vicepresidente-melilla-confirma-testimonios-personas-psoe-comprado-voto-20261204_3488476.html",
+   "fuente": "COPE",
+   "fecha": 1796390226.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796390472.9379327,
+   "mensaje": 542
+  },
+  "eb01e238f8be": {
+   "id": "eb01e238f8be",
+   "titulo": "Castilla y León celebra 25 años de trasplantes de corazón e hígado con más de 1.100 intervenciones",
+   "resumen": "El consejero de Sanidad, Alejandro Vázquez, ha inaugurado la jornada conmemorativa del 'XXV Aniversario del primer trasplante cardíaco y hepático en Castilla y León', un hito que ha consolidado a la comunidad como un referente en la materia. Desde la puesta en marcha de estos programas, se han realizado un total de 262 trasplantes cardíacos y 886 trasplantes hepáticos, sumando más de 1.100 intervenciones que han ofrecido una nueva oportunidad a los pacientes. Durante el acto, Vázquez ha estado acompañado por la directora de la Organización Nacional de Trasplantes (ONT), la doctora Beatriz Domínguez, y la coordinadora autonómica de trasplantes, María Eugenia Perea. El consejero ha querido destacar también el papel de los pacientes y sus asociaciones, a quienes ha calificado, junto a los sanitarios, como \"los auténticos protagonistas de esta jornada\". El camino se inició hace 25 años, cuando el 31 de julio de 2001 el Insalud autorizó la puesta en marcha de los programas. Pocos meses después, el 12 de noviembre de 2001, se realizó el primer trasplante de corazón en el Hospital Clínico Universitario de Valladolid, y una semana más tarde, el 20 de noviembre, el primer trasplante hepático en el entonces Hospital Río Ortega de la misma ciudad. Vázquez ha descrito el programa de trasplantes de Castilla y León como \"muy bien consolidado\" y acreditado por la ONT en todos sus estándares de calidad. Ha subrayado que su éxito se sustenta en tres pilares: la generosidad de los donantes, la",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/noticias/castilla-leon-celebra-25-anos-trasplantes-corazon-e-higado-1-100-intervenciones-20261204_3488568.html",
+   "fuente": "COPE",
+   "fecha": 1796390202.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796390474.1242445,
+   "mensaje": 543
+  },
+  "0614a43ced9c": {
+   "id": "0614a43ced9c",
+   "titulo": "25 muertos y 50 hospitalizados por consumo de alcohol adulterado en el este de India",
+   "resumen": "Al menos 25 personas han muerto y más de 50 continúan ingresadas en distintos centros sanitarios tras consumir alcohol presuntamente adulterado en Balasore, en el estado […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/25-muertos-50-hospitalizados-alcohol-india/",
+   "fuente": "The Objective",
+   "fecha": 1796389993.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796390475.2634857,
+   "mensaje": 544
+  },
+  "5925440cf0e0": {
+   "id": "5925440cf0e0",
+   "titulo": "Ione Belarra abandona el liderazgo de Podemos tras la debacle electoral",
+   "resumen": "Con la dimisión de Belarra, Podemos concluye la historia de la \"nueva política\" de extrema izquierda.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-04/ione-belarra-abandona-el-liderazgo-de-podemos-tras-la-debacle-electoral-7502125/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796390137.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796390476.4881842,
+   "mensaje": 545
+  },
+  "d07f0d3131d4": {
+   "id": "d07f0d3131d4",
+   "titulo": "Ione Belarra deja la secretaría general de Podemos y convoca una asamblea en marzo para elegir una nueva dirección",
+   "resumen": "Llama a la militancia a abrir \"un proceso profundo de reflexión y reorganización\" tras el desastre electoral del 29-N. Más información: Podemos insta a sus votantes a convertir sus microcréditos en donaciones tras quedarse fuera del Congreso",
+   "enlace": "https://www.elespanol.com/espana/politica/20261204/ione-belarra-deja-secretaria-general-podemos-convoca-asamblea-marzo-elegir-nueva-direccion/1003744484100_0.html",
+   "fuente": "El Español",
+   "fecha": 1796389789.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796390477.6165447,
+   "mensaje": 546
   }
  },
  "esperando_edicion": {},
@@ -7594,5 +7694,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796389507.6351285
+ "ultima_busqueda": 1796390478.850348
 }
