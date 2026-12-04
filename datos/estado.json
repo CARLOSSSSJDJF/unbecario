@@ -1553,7 +1553,15 @@
   "e752afa59a2a": 1796404870.557605,
   "1913479de57b": 1796404870.5584342,
   "f915ceb575fe": 1796404871.0046957,
-  "91f0ac8aaef9": 1796404871.004963
+  "91f0ac8aaef9": 1796404871.004963,
+  "a369e3a8f201": 1796405800.525701,
+  "3d95c40b64d4": 1796405800.6978395,
+  "d8daad90dba2": 1796405800.6990664,
+  "03f0e28bb8a8": 1796405801.3876002,
+  "181b1d17a18b": 1796405801.3878686,
+  "362cda50ad9e": 1796405801.3893309,
+  "53fd8a8f09cc": 1796405801.3903344,
+  "3520423c0126": 1796405801.390481
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8816,6 +8824,71 @@
    "estado": "pendiente",
    "creada": 1796404881.4142883,
    "mensaje": 628
+  },
+  "a369e3a8f201": {
+   "id": "a369e3a8f201",
+   "titulo": "José Hernández, ingeniero de la Agencia Espacial Europea, sobre los nuevos hallazgos de Gaia: \"No se esperaba que este tipo de agujeros negros existieran, no emiten ninguna luz, ni siquiera tampoco en rayos X\"",
+   "resumen": "La misión espacial europea Gaia ha revelado el mapa más detallado de la Vía Láctea hasta la fecha, un tesoro para la arqueología espacial fruto de 11 años recopilando datos. Aunque la nave agotó su combustible en 2023, la información que envió a la Tierra sigue desvelando los secretos de nuestra galaxia. En una entrevista en 'La Tarde de COPE', el ingeniero de calibración de Gaia, José Hernández, ha explicado algunos de los hallazgos más sorprendentes, desde un catálogo estelar sin precedentes hasta el descubrimiento de agujeros negros que se creían imposibles. El satélite funcionaba barriendo el cielo constantemente y guardando las observaciones en su memoria interna. Según Hernández, cada día, durante unas diez horas, la nave apuntaba su antena hacia la Tierra y \"descargaba más o menos unos 50 gigabytes de datos diarios\". Este proceso se repitió durante casi once años y medio, permitiendo que Gaia observara el cielo entero cada seis meses. El fin de la misión llegó al agotarse el gas de nitrógeno que necesitaba para mantenerse en su órbita, siendo depositada en una \"órbita de retiro\". Uno de los grandes hitos de la misión es la caracterización de casi 2.000 millones de estrellas. Determinar su masa, edad o temperatura es un reto, ya que, como explica Hernández, \"están muy lejos\". La clave está en la técnica utilizada por Gaia: \"Lo que hacemos con Gaia es mirar las estrellas durante diferentes tiempos y desde diferentes sitios\". Aprovechando que la Tierra gira alrededor del ",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/jose-hernandez-ingeniero-agencia-espacial-europea-sobre-nuevos-hallazgos-gaia-no-esperaba-tipo-agujeros-negros-existieran-no-emiten-ninguna-luz-siquiera-tampoco-rayos-x-20261204_3488831.html",
+   "fuente": "COPE",
+   "fecha": 1796405167.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796405802.6663678,
+   "mensaje": 629
+  },
+  "3d95c40b64d4": {
+   "id": "3d95c40b64d4",
+   "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
+   "resumen": "La lucha contra los incendios forestales en España se prepara para dar un salto de escala. La compañía salmantina Airworks Helicopters, S.L. ha adquirido dos helicópteros […]",
+   "enlace": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
+   "fuente": "The Objective",
+   "fecha": 1796404914.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796405803.7912314,
+   "mensaje": 630
+  },
+  "d8daad90dba2": {
+   "id": "d8daad90dba2",
+   "titulo": "El futuro del PSOE sin Sánchez",
+   "resumen": "Tras el batacazo del 29-N, el futuro del PSOE se antoja bien difícil. La dimisión de Pedro Sánchez, quien ha aglutinado todo el poder del partido […]",
+   "enlace": "https://theobjective.com/espana/2026-12-04/objetivo-directo-futuro-psoe-sanchez/",
+   "fuente": "The Objective",
+   "fecha": 1796404899.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796405805.029919,
+   "mensaje": 631
+  },
+  "03f0e28bb8a8": {
+   "id": "03f0e28bb8a8",
+   "titulo": "La estrategia del Ayuntamiento para construir 2.000 viviendas: cederá a EMVS Madrid suelo valorado en 91 millones",
+   "resumen": "De cara a 2027, el presupuesto del área superará los 248 millones y la empresa municipal tendrá cerca de 9.000 viviendas en alguna fase de promoción.",
+   "enlace": "https://www.libertaddigital.com/madrid/2026-12-04/la-estrategia-del-ayuntamiento-para-construir-2-000-viviendas-cedera-a-emvs-madrid-suelo-valorado-en-91-millones-7502302/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796404867.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796405806.0591068,
+   "mensaje": 632
+  },
+  "53fd8a8f09cc": {
+   "id": "53fd8a8f09cc",
+   "titulo": "Bruselas destaca a Canarias entre las regiones con mejor modelo de gobernanza sostenible",
+   "resumen": "Un análisis de la Comisión Europea avala los instrumentos del archipiélago para aplicar los objetivos de la ONU pese al aislamiento geográfico.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/bruselas-destaca-a-canarias-entre-las-regiones-con-mejor-modelo-de-gobernanza-sostenible-7502311/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796405203.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796405807.1499107,
+   "mensaje": 633
   }
  },
  "esperando_edicion": {},
@@ -8901,5 +8974,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796404886.252016
+ "ultima_busqueda": 1796405808.3487024
 }
