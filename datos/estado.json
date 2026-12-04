@@ -1056,7 +1056,9 @@
   "f1ec5f3be266": 1796361399.925663,
   "92bb20109a4d": 1796362266.3353934,
   "0ed5a91f069e": 1796362267.3781161,
-  "87d0e72a0e86": 1796362267.378281
+  "87d0e72a0e86": 1796362267.378281,
+  "3cc18787be9f": 1796363192.4982362,
+  "eabc8004b3c5": 1796363192.501621
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4725,6 +4727,34 @@
    "descripcion": "Ucrania ha concluido los ensayos estatales de su sistema de misiles",
    "resumen_ia": true,
    "mensaje": 326
+  },
+  "3cc18787be9f": {
+   "id": "3cc18787be9f",
+   "titulo": "¿Qué es \"slopaganda\"?: Está es la palabra del año elegida por Oxford para este 2026",
+   "resumen": "\"Slopaganda\" es elegida como palabra del año por la Universidad de Oxford, que alude al impacto de la inteligencia artificial.",
+   "enlace": "https://www.libertaddigital.com/cultura/2026-12-04/que-es-slopaganda-esta-es-la-palabra-del-ano-elegida-por-oxford-para-este-2026-7500770/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796362212.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796363193.552987,
+   "descripcion": "La editorial de la Universidad de Oxford ha seleccionado el término slopaganda como la palabra del año 2026. Este concepto define la propaganda de baja calidad elaborada mediante inteligencia artificial generativa y propagada masivamente en la red y las redes sociales. El uso de esta expresión ha experimentado un incremento del 1.300% respecto al periodo anterior tras imponerse en la votación a otras candidatas.",
+   "resumen_ia": true,
+   "mensaje": 327
+  },
+  "eabc8004b3c5": {
+   "id": "eabc8004b3c5",
+   "titulo": "Inés Hernand amenaza con ir a parar desahucios tras ocho años de silencio con más de 270.000 desalojos con Sánchez",
+   "resumen": "Entre 2018 y 2026 se practicaron más de 270.000 lanzamientos en España.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-04/ines-hernand-amenaza-con-ir-a-parar-desahucios-tras-ocho-anos-de-silencio-con-mas-de-270000-desalojos-con-sanchez-7501664/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796359208.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796363196.7201316,
+   "mensaje": 328
   }
  },
  "esperando_edicion": {},
@@ -4808,7 +4838,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 9
+  "peticiones": 11
  },
- "ultima_busqueda": 1796362299.9770548
+ "ultima_busqueda": 1796363258.021923
 }
