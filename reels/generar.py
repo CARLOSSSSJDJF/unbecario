@@ -16,6 +16,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 
@@ -30,7 +31,7 @@ VELOCIDAD = "+14%"
 HUECO = .06          # silencio entre frases: casi nada, ritmo de redes
 COLA = .5            # el último plano aguanta medio segundo
 FPS = 30
-MODELOS = ["gemini-pro-latest", "gemini-flash-latest"]
+MODELOS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
 URL_IA = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
 
@@ -81,19 +82,28 @@ def pedir_ia(mensajes):
     if not clave:
         raise RuntimeError("Falta GEMINI_API_KEY")
     errores = []
-    for modelo in MODELOS:
-        cuerpo = json.dumps({"model": modelo, "messages": mensajes, "temperature": .8,
-                             "max_tokens": 8000}).encode()
-        peticion = urllib.request.Request(URL_IA, data=cuerpo, method="POST", headers={
-            "Authorization": f"Bearer {clave}", "Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(peticion, timeout=180) as r:
-                respuesta = json.loads(r.read())
-            return respuesta["choices"][0]["message"]["content"], modelo
-        except urllib.error.HTTPError as e:
-            errores.append(f"{modelo}: {e.code} {e.read()[:300]!r}")
-        except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError) as e:
-            errores.append(f"{modelo}: {e}")
+    for vuelta in range(3):
+        for modelo in MODELOS:
+            cuerpo = json.dumps({"model": modelo, "messages": mensajes, "temperature": .8,
+                                 "max_tokens": 8000}).encode()
+            peticion = urllib.request.Request(URL_IA, data=cuerpo, method="POST", headers={
+                "Authorization": f"Bearer {clave}", "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(peticion, timeout=180) as r:
+                    respuesta = json.loads(r.read())
+                if isinstance(respuesta, list):
+                    respuesta = respuesta[0]
+                return respuesta["choices"][0]["message"]["content"], modelo
+            except urllib.error.HTTPError as e:
+                detalle = e.read().decode("utf-8", "replace")
+                quota = re.findall(r'"quotaId":\s*"([^"]+)"', detalle)
+                errores.append(f"{modelo}: {e.code} {quota or detalle[:200]}")
+                print(f"  {modelo}: {e.code} {quota or ''}", flush=True)
+            except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError) as e:
+                errores.append(f"{modelo}: {e}")
+        if vuelta < 2:
+            print("  La IA está saturada; espero 40 s y lo vuelvo a intentar…", flush=True)
+            time.sleep(40)
     raise RuntimeError("La IA no respondió: " + " | ".join(errores))
 
 
