@@ -1346,7 +1346,24 @@
   "6169e84fafc5": 1796386957.1030445,
   "941c1bb53a36": 1796386957.1041365,
   "a92991fabbf9": 1796386957.3486722,
-  "ef7ef6060fd2": 1796386957.8288128
+  "ef7ef6060fd2": 1796386957.8288128,
+  "7759c0efa216": 1796387795.3277757,
+  "abdb951c1179": 1796387795.3345308,
+  "b1d85d460b9d": 1796387795.3370001,
+  "bb00c7b3e6d4": 1796387795.3396425,
+  "cd1fd78100b5": 1796387795.339862,
+  "b2bbadb43edb": 1796387795.3419926,
+  "8402eef1d741": 1796387795.3442278,
+  "8e84e8338664": 1796387795.348228,
+  "e6cebbfe8a37": 1796387795.3506927,
+  "6ee396e2f351": 1796387795.3513784,
+  "f579da885f60": 1796387798.9210787,
+  "8a2253f2eb59": 1796387800.0926075,
+  "fd14543ca71c": 1796387800.0928016,
+  "788799cace6f": 1796387800.093066,
+  "23cb1ce12b0c": 1796387800.7353334,
+  "45a6002bdb2c": 1796387800.7362728,
+  "b56a23f0b686": 1796387801.2791777
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7179,6 +7196,110 @@
    "estado": "pendiente",
    "creada": 1796386962.6716561,
    "mensaje": 518
+  },
+  "abdb951c1179": {
+   "id": "abdb951c1179",
+   "titulo": "El buque Med Emre llega remolcado a la dársena de Escombreras tras superar con 'éxito' la primera parte de la operativa marítima",
+   "resumen": "El buque Med Emre ya está siendo remolcado hacia la dársena de Escombreras, en el Puerto de Cartagena, tras superar con éxito la inspección submarina realizada a primera hora de la mañana. Los análisis han confirmado que el barco no presenta daños estructurales significativos, problemas de flotabilidad ni fugas de combustible, lo que ha permitido dar luz verde a la siguiente fase de la operación. La maniobra de traslado se ha iniciado sobre las doce y media del mediodía, con el remolcador Brio tirando de la popa y un segundo remolcador en la proa. Se espera que la operación dure entre una hora y media y dos horas hasta Escombreras, con el objetivo de que \"cuando llegue el ocaso, tengamos el barco amarrado con seguridad\", según ha explicado el director general del Puerto de Cartagena, José María Gómez, director general de la Autoridad Portuaria de Cartagena. Como medida de precaución, se instaló una primera barrera anticontaminación a las 9 de la mañana. Una vez el buque entre en la dársena, se desplegará una segunda barrera para cerrar la zona y, cuando esté finalmente atracado, se rodeará el casco con una doble barrera para prevenir cualquier posible vertido. Gómez ha detallado que la planificación se está realizando \"paso a paso\". Una vez amarrado, los trabajos continuarán este sábado con una inspección profunda, la estabilización del buque y el corte de sus antenas. Esta última tarea es imprescindible, ya que las antenas sobresalen unos 8 metros y deben ser retiradas para ",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/cartagena/noticias/buque-med-emre-llega-remolcado-darsena-escombreras-superar-exito-primera-parte-operativa-maritima-20261204_3488479.html",
+   "fuente": "COPE",
+   "fecha": 1796387618.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796387801.898945,
+   "mensaje": 519
+  },
+  "b1d85d460b9d": {
+   "id": "b1d85d460b9d",
+   "titulo": "El Ademar León celebra sus 70 años de historia con una gran fiesta para su afición",
+   "resumen": "El Ademar León se viste de gala para celebrar sus 70 años de historia con una jornada que combinará deporte, reconocimiento a su masa social y un firme compromiso con la inclusión. El acto central de la conmemoración tendrá lugar este sábado 5 de diciembre, coincidiendo con el partido que enfrentará al equipo ademarista con el Ángel Ximénez Puente Genil a partir de las 18:00 horas. Siete décadas después de su nacimiento, el club pretende convertir este encuentro en una fecha memorable para sus aficionados, consolidándose como una de las grandes referencias del balonmano leonés y nacional. Para ello, ha diseñado una serie de iniciativas con las que busca agradecer el apoyo incondicional de sus seguidores y rendir tributo a quienes han formado parte de su historia. Uno de los principales reclamos del aniversario será la posibilidad de asistir al partido de manera gratuita. El Ademar León ha puesto a disposición de todos los aficionados invitaciones sin coste, con el objetivo de que el equipo sienta el respaldo de las gradas en una cita tan importante y que la celebración sea compartida con el mayor número de seguidores posible. Las invitaciones podrán recogerse de forma presencial en dos ubicaciones. La primera, en la Plaza de San Marcelo, en el edificio del Ayuntamiento, en horario de 17:30 a 20:30 horas; y la segunda, en las oficinas del club, situadas en el Estadio Reino de León, de 11:30 a 13:30 horas. La jornada tendrá también un profundo componente emocional, ya que la en",
+   "enlace": "https://www.cope.es/emisoras/castilla-y-leon/leon-provincia/leon/noticias/ademar-leon-celebra-70-anos-historia-gran-fiesta-aficion-20261204_3488050.html",
+   "fuente": "COPE",
+   "fecha": 1796387535.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796387802.900874,
+   "mensaje": 520
+  },
+  "bb00c7b3e6d4": {
+   "id": "bb00c7b3e6d4",
+   "titulo": "La Unidad de Ictus del Hospital Mancha Centro, premiada con el oro europeo por salvar vidas a contrarreloj: \"Reducir a la mitad el tiempo, duplica el número de pacientes que se consiguen recuperar del ictus\"",
+   "resumen": "El ictus es una de las lesiones cerebrovasculares más graves y comunes, donde una actuación rápida y eficaz es primordial para la supervivencia y recuperación del paciente. La Unidad de Ictus del Hospital Mancha Centro de Alcázar de San Juan ha demostrado su excelencia en este campo, siendo reconocida con el nivel oro de los premios europeos ESO Angels, un galardón que valora la calidad y celeridad en la atención a las personas que sufren esta patología. Este reconocimiento, que coincide con el quinto aniversario de la unidad, es \"fruto de un trabajo de muchos servicios\", ha explicado Enrique Botia, jefe del servicio de Neurología del hospital. Botia ha destacado la implicación de áreas como enfermería, radiología, urgencias, trabajo social y rehabilitación, cuyo esfuerzo conjunto ha sido clave para obtener esta distinción que ha llenado de \"ilusión\" a todo el equipo. El protocolo de actuación comienza en el mismo momento en que una persona detecta síntomas de un posible ictus. Enrique Botia ha detallado que señales como \"que se desvía la boca o tiene dificultad para hablar o de pronto no puede levantar el brazo\" son motivo de alerta inmediata. En ese caso, lo adecuado es llamar al 112, que activa el protocolo de emergencia. El 112 coordina el traslado al hospital y avisa simultáneamente al neurólogo de guardia, que espera al paciente en urgencias para agilizar el proceso. \"A la vez que llega el paciente, nosotros ya estamos preparados para recibirle\", ha afirmado el especial",
+   "enlace": "https://www.cope.es/emisoras/castilla-la-mancha/ciudad-real-provincia/ciudad-real/noticias/unidad-ictus-hospital-mancha-centro-premiada-oro-europeo-salvar-vidas-contrarreloj-reducir-mitad-duplica-numero-pacientes-consiguen-recuperar-ictus-20261204_3488257.html",
+   "fuente": "COPE",
+   "fecha": 1796387400.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796387803.734531,
+   "mensaje": 521
+  },
+  "f579da885f60": {
+   "id": "f579da885f60",
+   "titulo": "Zaragoza-Barça, Ávila-Madrid y Arosa-Atleti, así queda el sorteo de la Copa del Rey",
+   "resumen": "Sigue el torneo del KO con sorpresas. Ya se conocen los cruces de dieciseisavos de final de la Copa del Rey. El sorteo se celebró este […]",
+   "enlace": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-04/sorteo-copa-del-rey-dieciseisavos-2026/",
+   "fuente": "The Objective",
+   "fecha": 1796387130.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796387804.6004174,
+   "mensaje": 522
+  },
+  "8a2253f2eb59": {
+   "id": "8a2253f2eb59",
+   "titulo": "Podemos exprime el bolsillo de sus votantes: tras los microcréditos toca Canal Red",
+   "resumen": "Pablo Iglesias pide más dinero para su proyecto televisivo agitando el miedo a PP y Vox.",
+   "enlace": "https://www.libertaddigital.com/libremercado/2026-12-04/podemos-exprime-el-bolsillo-de-sus-votantes-tras-los-microcreditos-toca-canal-red-7502000/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796387149.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796387805.48354,
+   "mensaje": 523
+  },
+  "fd14543ca71c": {
+   "id": "fd14543ca71c",
+   "titulo": "Un lobo, un rinoceronte y hasta patas de elefante entre los 105 trofeos de caza incautados en Bilbao",
+   "resumen": "La Guardia Civil investiga a un taxidermista que anunciaba trofeos de caza en internet sin la documentación legal necesaria.",
+   "enlace": "https://www.libertaddigital.com/sucesos/2026-12-04/un-lobo-un-rinoceronte-y-hasta-patas-de-elefante-entre-los-105-trofeos-de-caza-incautados-en-bilbao-7502070/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796387205.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796387806.384862,
+   "mensaje": 524
+  },
+  "788799cace6f": {
+   "id": "788799cace6f",
+   "titulo": "El \"estafador de la habitación\" irá a juicio en Burgos : \"No se va a reír más de la gente\"",
+   "resumen": "Un hombre de 82 años que llegó a vivir y sufrir con este presunto estafador ha recibido la citación para la vista, que se llevará a cabo en abril.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-04/el-estafador-de-la-habitacion-ira-a-juicio-en-burgos-no-se-va-a-reir-mas-de-la-gente-7502078/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796387532.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796387807.2507575,
+   "mensaje": 525
+  },
+  "23cb1ce12b0c": {
+   "id": "23cb1ce12b0c",
+   "titulo": "El 82% de los españoles cree que Leonor reinará y el rey Felipe VI encabeza el ranking de simpatía entre 11 líderes internacionales",
+   "resumen": "La última edición del Barómetro del Real Instituto Elcano refleja también un aumento de la percepción de inseguridad entre la población española. Más información: Felipe VI, tras el 29-N: qué papel jugará el Rey en el camino hacia la investidura de Alberto Núñez Feijóo como presidente",
+   "enlace": "https://www.elespanol.com/reportajes/20261204/espanoles-cree-leonor-reinara-rey-felipe-vi-encabeza-ranking-simpatia-lideres-internacionales/1003744483872_0.html",
+   "fuente": "El Español",
+   "fecha": 1796386085.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796387808.192423,
+   "mensaje": 526
   }
  },
  "esperando_edicion": {},
@@ -7264,5 +7385,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796386963.4948184
+ "ultima_busqueda": 1796387809.2242026
 }
