@@ -1587,7 +1587,18 @@
   "a33906dd53bd": 1796409396.9994688,
   "248b6881246d": 1796409396.999655,
   "48b03fa9fb58": 1796409397.3256853,
-  "169a20e6ee05": 1796409397.3848355
+  "169a20e6ee05": 1796409397.3848355,
+  "586c1ffd89f4": 1796410254.839612,
+  "a07500223040": 1796410254.8451142,
+  "23966e8d155a": 1796410254.852496,
+  "57f04a7a909c": 1796410257.363679,
+  "30316b5a087b": 1796410257.3639138,
+  "967ef15dc8e9": 1796410257.3639486,
+  "c2a57ae336b3": 1796410258.2647562,
+  "3a8b4896a955": 1796410258.2649343,
+  "21e3b6561831": 1796410258.2660048,
+  "3ccc0b6af22d": 1796410258.7009082,
+  "b4168427a9be": 1796410258.7011735
  },
  "noticias": {
   "97bc8db7067f": {
@@ -9188,6 +9199,110 @@
    "estado": "pendiente",
    "creada": 1796409401.852733,
    "mensaje": 654
+  },
+  "586c1ffd89f4": {
+   "id": "586c1ffd89f4",
+   "titulo": "\"Ha sido muy emotivo el abrazo entre Edmundo González y María Corina Machado. La gente ha querido recibirle como al ganador de aquellas elecciones de 2024\"",
+   "resumen": "El excandidato presidencial de la oposición de Venezuela, Edmundo González Urrutia, ha regresado este 4 de diciembre a su país tras más de dos años exiliado en España. González Urrutia, sobre quien pesaba una orden de detención, aterrizó en el aeropuerto de Maiquetía, cercano a Caracas, donde fue recibido por la líder opositora María Corina Machado. Con una bandera venezolana en la mano, el político salió del avión entre gritos de \"libertad\" y \"presidente\" por parte de los simpatizantes que lograron acceder al lugar. Tras su llegada, una caravana de más de 200 motos lo acompañó hacia la capital. Edmundo González ha asegurado que su regreso tiene como objetivo \"impulsar una transición democrática\" y ha manifestado su disposición a participar en movilizaciones junto a María Corina Machado. El recibimiento, según ha explicado el corresponsal en Caracas, Jorge Benezra, en el programa 'La Tarde', fue \"muy emotivo\", destacando \"el abrazo con la opositora Machado, el himno y los gritos, sobre todo de libertad a presidente\". A pesar de las restricciones para acceder al aeropuerto, \"algunos simpatizantes buscaron caminos alternativos para poder llegar\", ha añadido. A pesar de haber superado el control migratorio sin ser detenido, lo que Benezra califica como \"un símbolo\" y \"un cambio\", las garantías para retomar su actividad política no están claras. \"No hay constancia pública de que se haya revocado la orden de captura\", ha advertido el corresponsal. De hecho, por la localización de ",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/sido-emotivo-abrazo-edmundo-gonzalez-maria-corina-machado-gente-querido-recibirle-ganador-elecciones-2024-20261204_3488858.html",
+   "fuente": "COPE",
+   "fecha": 1796409900.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796410259.239403,
+   "mensaje": 655
+  },
+  "23966e8d155a": {
+   "id": "23966e8d155a",
+   "titulo": "El dardo de Deco al Real Madrid: \"Quizás cuando llegas a Madrid tienes una cartilla hecha de lo que tienes que decir; incluso los jugadores hablan y no saben qué es Negreira\"",
+   "resumen": "El director deportivo del FC Barcelona, Deco, ha respondido con ironía al ser preguntado por la insistencia del Real Madrid en relación con el ‘caso Negreira’. El ejecutivo azulgrana ha insinuado que las declaraciones que llegan desde el club blanco parecen seguir un guion preestablecido. Para Deco, es llamativo que todo el mundo opine de la misma manera. \"No sé, quizás cuando llegas a Madrid tienes una cartilla hecha para saber lo que tienes que decir\", ha afirmado. Además, ha añadido que \"los jugadores, que no saben ni qué es Negreira, también hablan\". A pesar de sus contundentes declaraciones, el director deportivo ha querido desmarcarse de la polémica y centrar el foco en la actualidad de su equipo. \"Esto ya es cosa de ellos, que tienen que seguir a lo suyo. Nosotros a lo nuestro: trabajar, ganar e intentar hacer lo mejor posible los partidos\", ha explicado. Deco ha reiterando su postura de no querer entrar en un cruce de acusaciones, ya que considera que \"siempre es lo mismo\". Por ello, ha preferido resolver la cuestión con un \"mejor no hablar de los demás\" y sentenciar con un \"en fin, cada uno a lo suyo\". El exfutbolista azulgrana también ha valorado el cruce en la Copa del Rey contra el Real Zaragoza y ha esquivado hablar de las palabras de José Mourinho refiriéndose a los árbitros y al CTA como \"gatos\".",
+   "enlace": "https://www.cope.es/programas/tiempo-de-juego/noticias/dardo-deco-real-madrid-quizas-llegas-madrid-tienes-cartilla-hecha-tienes-decir-jugadores-hablan-no-negreira-20261204_3488860.html",
+   "fuente": "COPE",
+   "fecha": 1796409441.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796410260.617268,
+   "mensaje": 656
+  },
+  "57f04a7a909c": {
+   "id": "57f04a7a909c",
+   "titulo": "Vox mantiene su segundo escaño por Almería tras el recuento del voto CERA",
+   "resumen": "Vox mantiene su segundo diputado por Almería tras el recuento este viernes del voto de los residentes en el extranjero, con lo que el reparto de […]",
+   "enlace": "https://theobjective.com/espana/politica/2026-12-04/vox-segundo-escano-almeria-cera/",
+   "fuente": "The Objective",
+   "fecha": 1796409841.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796410261.842044,
+   "mensaje": 657
+  },
+  "30316b5a087b": {
+   "id": "30316b5a087b",
+   "titulo": "El Foro Económico Mundial nombra presidenta a Christine Lagarde",
+   "resumen": "El consejo de administración del Foro Económico Mundial ha votado por unanimidad este viernes a favor de nombrar presidenta de la organización a Christine Lagarde, con […]",
+   "enlace": "https://theobjective.com/economia/2026-12-04/foro-economico-mundial-christine-lagarde/",
+   "fuente": "The Objective",
+   "fecha": 1796409567.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796410262.9667995,
+   "mensaje": 658
+  },
+  "967ef15dc8e9": {
+   "id": "967ef15dc8e9",
+   "titulo": "Kiev teme que Moscú la culpe de la explosión en un centro nuclear que ha dejado cinco muertos",
+   "resumen": "La Oficina Presidencial de Ucrania ha sugerido este viernes que Rusia podría responsabilizar a Kiev de la explosión que se produjo la noche del jueves en […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/kiev-moscu-culpe-explosion-centro-nuclear-muertos/",
+   "fuente": "The Objective",
+   "fecha": 1796409438.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796410264.1213038,
+   "mensaje": 659
+  },
+  "c2a57ae336b3": {
+   "id": "c2a57ae336b3",
+   "titulo": "Trump se queda sin su \"amigo\": Putin no viajará a EEUU para el G20",
+   "resumen": "Según ordenó el líder ruso, la delegación oficial estará representada por el ministro de Exteriores, Serguéi Lavrov.",
+   "enlace": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-04/putin-declina-la-invitacion-de-trump-para-asistir-a-la-cumbre-del-g20-7502363/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796409772.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796410265.277107,
+   "mensaje": 660
+  },
+  "21e3b6561831": {
+   "id": "21e3b6561831",
+   "titulo": "Abascal planta a Sánchez en el Día de la Constitución pero Vox enviará una delegación al Congreso",
+   "resumen": "Aizcorbe y De Hoces representarán a su grupo el 6 de diciembre en la Cámara Baja tras cuatro años de ausencia institucional frente al Ejecutivo.",
+   "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-04/abascal-planta-a-sanchez-en-el-dia-de-la-constitucion-pero-vox-enviara-una-delegacion-al-congreso-7502359/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796409423.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796410266.574006,
+   "mensaje": 661
+  },
+  "3ccc0b6af22d": {
+   "id": "3ccc0b6af22d",
+   "titulo": "Vivendi pacta con Oughourlian aumentar su participación en Prisa para facilitar una nueva renegociación de su deuda",
+   "resumen": "El acuerdo está pendiente del plácet de Feijóo que ha emplazado a los interesados a discutir la operación tras la formación del nuevo gobierno. Más información: Oughourlian vuelve a hacer caja en Indra vendiendo unos 250 millones de euros en acciones y quedándose por debajo del 5%",
+   "enlace": "https://www.elespanol.com/invertia/medios/20261204/vivendi-pacta-oughourlian-aumentar-participacion-prisa-facilitar-nueva-renegociacion-deuda/1003744483568_0.html",
+   "fuente": "El Español",
+   "fecha": 1796409941.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796410267.761576,
+   "mensaje": 662
   }
  },
  "esperando_edicion": {},
@@ -9273,5 +9388,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796409402.6467998
+ "ultima_busqueda": 1796410268.9228754
 }
