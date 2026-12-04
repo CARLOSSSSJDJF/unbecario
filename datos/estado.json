@@ -1521,7 +1521,13 @@
   "4cf532b37452": 1796400399.151772,
   "e4ef836f55e3": 1796400399.1526752,
   "5aa0339fd9be": 1796400399.152983,
-  "ca1eeaee98a2": 1796400399.1532874
+  "ca1eeaee98a2": 1796400399.1532874,
+  "3646c66c0bdd": 1796401273.216178,
+  "26571217445a": 1796401273.2214086,
+  "e460d115514b": 1796401273.3172438,
+  "97e8a31f2abf": 1796401273.3173847,
+  "f98fb5c7b5c6": 1796401273.5397415,
+  "accffeb9e457": 1796401273.5406141
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8498,6 +8504,71 @@
    "estado": "pendiente",
    "creada": 1796400408.925491,
    "mensaje": 606
+  },
+  "3646c66c0bdd": {
+   "id": "3646c66c0bdd",
+   "titulo": "Javier Tebas: “El Málaga y esta ciudad siguen generando mucho interés para los inversores”",
+   "resumen": "El presidente de LaLiga, Javier Tebas, analizó este viernes en Málaga los grandes retos del fútbol español en la tercera edición de ‘Encuentros de Primera’, el ciclo de diálogos organizado por la Asociación de Periodistas Deportivos de Málaga (APDM) con el patrocinio de Turismo Costa del Sol. Ante más de un centenar de asistentes en el Centro Cultural La Malagueta, Tebas abordó la situación del Málaga CF, los horarios, el arbitraje, la piratería, el límite salarial y el futuro de la Federación y del Mundial 2030. El encuentro, que comenzó a las 11:00 horas, estuvo conducido por los periodistas y asociados a la APDM Rafa Alcaraz y Mar Bianchi. La conversación arrancó en clave local, con el Málaga CF y su evolución tras el regreso al fútbol profesional como temas principales. Tebas destacó el potencial de la ciudad y la importancia de contar con clubes representativos en las principales categorías. Haciendo mención al club blanquiazul el presidente de LaLiga destacó que “es impresionante la masa social que mueve este club independientemente de la categoría en la que juegue. Es de las mejores aficiones que hay. Siempre lo ha sido, pero desde que bajó a 1ºRFEF y hasta su vuelta a Primera ha tenido un apoyo en el estadio impresionante. Este sentimiento de pertenencia es muy importante para la ciudad”. El arbitraje generó el intercambio de opiniones más intenso de la mañana. La independencia de los organismos arbitrales, la presión sobre los colegiados y la influencia de los clubes",
+   "enlace": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/deportes-cope-malaga/noticias/javier-tebas-malaga-ciudad-siguen-generando-interes-inversores-20261204_3488812.html",
+   "fuente": "COPE",
+   "fecha": 1796400731.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796401275.094691,
+   "mensaje": 607
+  },
+  "26571217445a": {
+   "id": "26571217445a",
+   "titulo": "Marta Ruiz, jefa de economía de COPE, sobre las previsiones del puente de diciembre: \"El transporte y el alojamiento durante este puente va a ser un 10% más caro que el año pasado, pero vamos a viajar un 8% más\"",
+   "resumen": "El puente de la Inmaculada ha llegado y, con él, el pistoletazo de salida para las celebraciones navideñas. A pesar de que el coste de la vida sigue siendo elevado, los españoles no renuncian a viajar. La Dirección General de Tráfico (DGT) prevé casi 8 millones de desplazamientos hasta el próximo martes, Aena ha programado un 22% más de vuelos que en 2022 y los viajes en coche compartido han aumentado un 30%. Sin embargo, este incremento de la movilidad se produce en un contexto de precios al alza que afecta a todos los aspectos del viaje. La jefa de economía de COPE, Marta Ruiz, ha analizado la situación en el programa 'La Tarde', donde ha señalado que \"las ganas de salir unos días pueden más que los precios, porque en este puente movernos y dormir fuera de casa nos va a costar más que hace un año\". Según Ruiz, este fenómeno se enmarca en una inflación cercana al 4% que \"calienta aún más los precios\". A pesar de ello, los datos son claros: \"este puente vamos a viajar un 8% más que hace un año, y las reservas registradas por los portales turísticos de referencia han crecido un 15%\", asegura la experta. El aumento de precios es especialmente notable en el alojamiento. Aunque el último dato del INE, correspondiente a octubre, situaba el precio medio por habitación en 130 euros (un 7% más que el año anterior), Marta Ruiz advierte que \"estos días, las tarifas que se están moviendo en esos portales de reservas están entre los 158 y los 210 euros de media\". Además, algunas cadenas ",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/marta-ruiz-jefa-economia-cope-sobre-previsiones-puente-diciembre-transporte-alojamiento-puente-10-caro-ano-pasado-viajar-8-20261204_3488799.html",
+   "fuente": "COPE",
+   "fecha": 1796400257.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796401276.2925973,
+   "mensaje": 608
+  },
+  "e460d115514b": {
+   "id": "e460d115514b",
+   "titulo": "Lula acusa a Bruselas de imponer barreras comerciales «injustificadas» contra el Mercosur",
+   "resumen": "El presidente brasileño, Luiz Inácio Lula da Silva, acusó este viernes a la Unión Europea (UE) de imponer barreras comerciales unilaterales «injustificadas» para frenar las exportaciones […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/lula-bruselas-barreras-comerciales-injustificadas-mercosur/",
+   "fuente": "The Objective",
+   "fecha": 1796400758.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796401277.6711652,
+   "mensaje": 609
+  },
+  "97e8a31f2abf": {
+   "id": "97e8a31f2abf",
+   "titulo": "El Supremo reconoce el derecho periodístico a acceder a información sobre ayudas a Plus Ultra",
+   "resumen": "El Tribunal Supremo ha reconocido el derecho de una periodista a acceder a la información no reservada del expediente de concesión de ayudas concedidas a la […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/supremo-derecho-periodistico-plus-ultra/",
+   "fuente": "The Objective",
+   "fecha": 1796400579.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796401279.2094352,
+   "mensaje": 610
+  },
+  "accffeb9e457": {
+   "id": "accffeb9e457",
+   "titulo": "La unidad de desaparecidos de los Mossos se suma a la investigación del caso Andic",
+   "resumen": "La Audiencia de Barcelona permite a los agentes proponer diligencias y reserva a los jueces la valoración de los indicios contra Jonathan Andic.",
+   "enlace": "https://www.libertaddigital.com/cataluna/2026-12-04/la-unidad-de-desaparecidos-de-los-mossos-se-suma-a-la-investigacion-del-caso-andic-7502270/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796400784.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796401280.5979114,
+   "mensaje": 611
   }
  },
  "esperando_edicion": {},
@@ -8583,5 +8654,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796400409.9306226
+ "ultima_busqueda": 1796401281.9381585
 }
