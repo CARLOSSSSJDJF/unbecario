@@ -1166,7 +1166,14 @@
   "0fb6db0131f7": 1796374252.7425964,
   "250df7e03786": 1796374253.5781035,
   "d24a81a16919": 1796374253.5786123,
-  "d5aac72b0ead": 1796374253.5797234
+  "d5aac72b0ead": 1796374253.5797234,
+  "16f01656f76f": 1796375316.528687,
+  "fbf45a5e74c0": 1796375316.5345273,
+  "4b43521385a0": 1796375320.4326298,
+  "f2f3b6418fbf": 1796375320.4336314,
+  "ce7df2b0201c": 1796375321.4921916,
+  "d0bb50441d50": 1796375322.0404449,
+  "7bc712878eb6": 1796375322.0406137
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5723,6 +5730,66 @@
    "descripcion": "Un niño de cuatro años ha resultado herido tras caer desde un primer piso en la localidad guadalajareña de Azuqueca de Henares. El menor se precipitó al vacío cuando intentaba bajar a la calle sujetándose a una tubería de gas en la fachada del inmueble. Los vecinos habían alertado previamente al servicio de emergencias al ver al pequeño llorando en el balcón. Una UVI móvil le prestó los primeros auxilios en el lugar de los hechos antes de trasladarlo de urgencia al Hospital de Guadalajara.",
    "resumen_ia": true,
    "mensaje": 412
+  },
+  "16f01656f76f": {
+   "id": "16f01656f76f",
+   "titulo": "El Bigsound 2027 suma nuevos artistas a su cartel y anuncia más transporte público",
+   "resumen": "El festival Bigsound Valencia continúa con los preparativos de su séptima edición, que tendrá lugar los próximos 18 y 19 de junio de 2027 en el Parc Central de Torrent. La organización ha anunciado nuevas incorporaciones a su cartel y una serie de mejoras en los servicios de movilidad para facilitar la asistencia de los miles de espectadores que se esperan durante las dos jornadas del evento. Una de las principales novedades será la continuidad del dispositivo especial de transporte público, en colaboración con el Ayuntamiento de Torrent y la Generalitat Valenciana. Los asistentes dispondrán de servicios especiales de metro y autobuses lanzadera. Además, se ampliarán las plazas de aparcamiento, superando las 4.000 que se habilitaron en la pasada edición. La alcaldesa de Torrent, Amparo Folgado, ha subrayado la importancia del evento para la ciudad, afirmando que \"Bigsound se ha convertido en uno de los grandes acontecimientos de Torrent y en una cita musical de referencia para toda la Comunitat Valenciana\". Según Folgado, la elección de Torrent como sede por segundo año consecutivo \"demuestra la capacidad de Torrent para organizar eventos de esta dimensión\". Folgado también ha destacado la repercusión económica del festival: \"Bigsound no es solamente música. Son miles de personas que vienen a Torrent, conocen nuestra ciudad, disfrutan de nuestra oferta comercial y hostelera y generan actividad económica\". La alcaldesa lo considera \"una oportunidad para proyectar Torrent y con",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/bigsound-2027-suma-nuevos-artistas-cartel-anuncia-transporte-publico-20261204_3488266.html",
+   "fuente": "COPE",
+   "fecha": 1796375216.0,
+   "seccion_defecto": "politica",
+   "seccion": "tecnologia",
+   "estado": "pendiente",
+   "creada": 1796375323.316627,
+   "descripcion": "El festival Bigsound ha anunciado nuevas incorporaciones musicales y mejoras en el transporte para su séptima edición, que se celebrará los días 18 y 19 de junio de 2027 en el Parc Central de Torrent. Entre los artistas confirmados figuran Carolina Durante, Siloé, Juan Magán, Samuraï, Maldita Nerea, Albany y Begoña. La organización mantendrá un dispositivo especial de metro y autobuses lanzadera, además de ampliar el número de plazas de aparcamiento por encima de las 4.000 de la edición anterior. Asimismo, el evento ampliará la superficie del recinto, sumará un nuevo escenario y aumentará las zonas de restauración, aseos y sombra.",
+   "resumen_ia": true,
+   "mensaje": 421
+  },
+  "ce7df2b0201c": {
+   "id": "ce7df2b0201c",
+   "titulo": "Arrecife abre la vía a edificios más altos para aumentar la oferta de vivienda asequible",
+   "resumen": "La ordenanza está en consulta previa y condiciona el aumento de altura al destino de los pisos, con controles de seguridad y habitabilidad.",
+   "enlace": "https://www.libertaddigital.com/canarias/2026-12-04/arrecife-abre-la-via-a-edificios-mas-altos-para-aumentar-la-oferta-de-vivienda-asequible-7501882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796374329.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796375325.7669375,
+   "descripcion": "El Ayuntamiento de Arrecife ha comenzado los trámites para aprobar una ordenanza que permitirá construir una planta adicional en edificios residenciales y solares vacíos. Esta medida busca incrementar la oferta de vivienda protegida y de alquiler asequible en el municipio. Para acogerse a esta modificación, los inmuebles deberán cumplir requisitos de accesibilidad, seguridad y habitabilidad. La propuesta se encuentra actualmente en fase de consulta pública previa y todavía no ha entrado en vigor.",
+   "resumen_ia": true,
+   "mensaje": 422
+  },
+  "d0bb50441d50": {
+   "id": "d0bb50441d50",
+   "titulo": "De Boston y París a Madrid y Sevilla: referentes científicos premiados por sus contribuciones a la investigación en cáncer",
+   "resumen": "La Fundación PharmaMar celebra la cuarta edición de los Premios Argonauta, que reconocen la trayectoria investigadora y promueve el talento científico joven para seguir avanzando en la investigación en cáncer.",
+   "enlace": "https://www.elespanol.com/ciencia/salud/20261204/boston-paris-madrid-sevilla-referentes-cientificos-premiados-contribuciones-investigacion-cancer/1003744474820_0.html",
+   "fuente": "El Español",
+   "fecha": 1796373785.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796375331.1440504,
+   "descripcion": "La Fundación PharmaMar ha entregado la cuarta edición de los Premios Argonauta para premiar la trayectoria de cinco figuras clave en la investigación oncológica nacional e internacional. Los galardonados en esta convocatoria son David da Silva Moura, Gregory Cote, Manuel Dómine, Francisco Sánchez Madrid y Guido Kroemer. Además, la entidad ha concedido ayudas económicas dirigidas a residentes y jóvenes especialistas para impulsar proyectos de investigación, ensayos clínicos y formación avanzada en oncología y farmacia hospitalaria.",
+   "resumen_ia": true,
+   "mensaje": 423
+  },
+  "7bc712878eb6": {
+   "id": "7bc712878eb6",
+   "titulo": "La Guardia Civil detiene a dos personas en Albacete por suministrar medicamentos ilegales a un joven que murió",
+   "resumen": "Los arrestados están vinculados a una organización criminal dedicada a fabricar y distribuir fármacos ilegales por toda España. Más información: El 'buen ojo' de un farmacéutico catalán y la denuncia de un dentista de Málaga tumban una red que suplantó a 40 médicos",
+   "enlace": "https://www.elespanol.com/eldigitalcastillalamancha/sociedad/sucesos/20261204/guardia-civil-detiene-personas-albacete-suministrar-medicamentos-ilegales-joven-murio/1003744483507_0.html",
+   "fuente": "El Español",
+   "fecha": 1796374278.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796375334.9863048,
+   "descripcion": "La Guardia Civil ha detenido a dos personas en Albacete acusadas de homicidio por suministrar fármacos ilegales a un joven fallecido. Esta actuación forma parte de una operación más amplia contra una red de distribución de medicamentos ilícitos que se salda con ocho arrestos y 37 investigados en once provincias. Durante la intervención, los agentes desmantelaron dos laboratorios clandestinos y dos centros logísticos en Sevilla y Málaga, donde se incautaron más de 332.000 comprimidos y material valorado en más de tres millones de euros.",
+   "resumen_ia": true,
+   "mensaje": 424
   }
  },
  "esperando_edicion": {},
@@ -5806,7 +5873,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 63
+  "peticiones": 67
  },
- "ultima_busqueda": 1796374433.4035742
+ "ultima_busqueda": 1796375339.8411098
 }
