@@ -1118,7 +1118,14 @@
   "e5aa53a6f65b": 1796368597.3001745,
   "ae374569009a": 1796368598.2220256,
   "22b5f656e8e5": 1796368598.2221503,
-  "d9bbf0031c68": 1796368598.2230499
+  "d9bbf0031c68": 1796368598.2230499,
+  "e2ab698aa3b3": 1796369569.158145,
+  "c83660883b62": 1796369569.171441,
+  "66fd56aff829": 1796369569.2748864,
+  "776cbe3ca21e": 1796369570.6718175,
+  "bb1467a1ea6b": 1796369570.6726341,
+  "ff6c7ee11a80": 1796369570.6735818,
+  "a556e89ea4ed": 1796369570.6745949
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5240,6 +5247,51 @@
    "descripcion": "Los tribunales admiten los mensajes de WhatsApp como prueba válida en caso de conflictos por la Lotería de Navidad. Para garantizar su validez jurídica, la imagen del boleto debe mostrar con nitidez el número, la serie, la fracción y el código, además de reflejar quién lo custodia, los participantes y la cantidad aportada. Es aconsejable realizar el pago mediante transferencia o Bizum especificando el concepto y obtener una confirmación explícita del resto. En caso de premio, todos los ganadores deben acudir juntos a la entidad bancaria para evitar que Hacienda lo considere una donación.",
    "resumen_ia": true,
    "mensaje": 368
+  },
+  "e2ab698aa3b3": {
+   "id": "e2ab698aa3b3",
+   "titulo": "El futuro de los centros de datos, en manos del Gobierno PP-Vox: Feijóo derogará la ley y el sector pide un nuevo marco",
+   "resumen": "El futuro de los centros de datos en España se encuentra en un momento de incertidumbre. El compromiso del Partido Popular de derogar el real decreto aprobado por el Gobierno de Pedro Sánchez ha puesto en alerta al sector, que aunque ve con buenos ojos la medida, insiste en la necesidad de una nueva regulación que aporte seguridad jurídica y permita desarrollar las inversiones previstas. El anuncio de Alberto Núñez Feijóo, que planea incluir esta derogación entre las primeras medidas de un futuro Ejecutivo, abre un nuevo escenario para una industria que considera que las actuales exigencias pueden poner en riesgo proyectos millonarios. La patronal SpainDC ha valorado positivamente el compromiso, pero reclama que la derogación vaya acompañada de una normativa elaborada con la participación del sector para garantizar un crecimiento ordenado. El polémico real decreto fue aprobado por el Consejo de Ministros el pasado 20 de noviembre y entró en vigor dos días después. La normativa establece estrictos requisitos de consumo de energías renovables, eficiencia energética y uso del agua, además de las condiciones para conectarse a la red eléctrica. En Extremadura, la controversia tiene una especial relevancia por las grandes oportunidades de inversión y empleo que representan estas instalaciones. La Junta de Extremadura considera que la normativa actual es desproporcionada y advierte de que puede perjudicar proyectos estratégicos para el desarrollo industrial de la región, que aspira ",
+   "enlace": "https://www.cope.es/emisoras/extremadura/noticias/futuro-centros-datos-manos-nuevo-gobierno-pp-derogara-ley-sector-pide-nuevo-marco-20261204_3488176.html",
+   "fuente": "COPE",
+   "fecha": 1796369044.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796369572.0277176,
+   "descripcion": "El sector de los centros de datos en España afronta incertidumbre ante la promesa del Partido Popular de derogar el real decreto sobre estas instalaciones aprobado por el Ejecutivo central. La normativa vigente, en vigor desde noviembre, impone exigencias estrictas sobre eficiencia energética, consumo de agua y renovables, lo que ha motivado recursos ante el Tribunal Supremo por parte de autonomías, empresas y la patronal SpainDC. Diversos representantes políticos e industriales consideran las actuales condiciones desproporcionadas y reclaman un marco regulatorio consensuado que garantice la seguridad jurídica para las inversiones.",
+   "resumen_ia": true,
+   "mensaje": 369
+  },
+  "c83660883b62": {
+   "id": "c83660883b62",
+   "titulo": "Prisión sin fianza para el jefe de la Policía de Mijas por una presunta trama de corrupción",
+   "resumen": "El juzgado de Instrucción número 1 de Fuengirola (Málaga) ha decretado el ingreso en prisión provisional, comunicada y sin fianza para el jefe de la Policía Local de Mijas y otros dos de los cinco detenidos en el operativo de la Guardia Civil del pasado martes. Según han informado fuentes del Tribunal Superior de Justicia de Andalucía (TSJA), la jueza ha acordado la puesta en libertad provisional para los dos arrestados restantes. A estos dos últimos se les han impuesto medidas cautelares como la obligación de comparecer en sede judicial los días 1 y 15 de cada mes, la retirada del pasaporte y la prohibición de salida del territorio nacional. En la causa se investigan, inicialmente, presuntos delitos de pertenencia a organización criminal, cohecho, prevaricación y tráfico de influencias. Durante la comparecencia judicial, cuatro de los cinco detenidos se han acogido a su derecho a no declarar. El jefe de la Policía Local, por su parte, únicamente ha respondido a las preguntas formuladas por su propio abogado. Además, la jueza ha decidido levantar el secreto de sumario que pesaba sobre las actuaciones. La operación policial se desarrolló el pasado martes con la detención de cinco personas y la ejecución de nueve registros en diferentes localizaciones, incluyendo la propia Jefatura de la Policía Local de Mijas y varias sedes de empresas. Esta causa judicial lleva en investigación aproximadamente dos años. Las pesquisas se centran en presuntos amaños en procesos selectivos de pe",
+   "enlace": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/prision-fianza-jefe-policia-mijas-presunta-trama-corrupcion-20261204_3488178.html",
+   "fuente": "COPE",
+   "fecha": 1796368640.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796369575.4012692,
+   "descripcion": "Un juzgado de Fuengirola ha ordenado prisión provisional y sin fianza para el jefe de la Policía Local de Mijas y otras dos personas tras una operación de la Guardia Civil. La investigación, abierta hace unos dos años, indaga en supuestos delitos de organización criminal, cohecho, prevaricación y tráfico de influencias. Las pesquisas se centran en presuntas irregularidades en oposiciones policiales y en el servicio municipal de grúa. Tras estos arrestos, el Ayuntamiento ha activado los trámites para destituir al mando policial y ha creado una comisión de investigación.",
+   "resumen_ia": true,
+   "mensaje": 370
+  },
+  "66fd56aff829": {
+   "id": "66fd56aff829",
+   "titulo": "Trump promulga una ley para reducir los costes eléctricos y agilizar permisos energéticos",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, ha promulgado oficialmente la Ley Bipartidista de Asequibilidad y Empleo (BAAJA, por sus siglas en inglés), previamente aprobada por […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/trump-ley-costes-electricos/",
+   "fuente": "The Objective",
+   "fecha": 1796369219.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796369578.234574,
+   "descripcion": "El presidente estadounidense, Donald Trump, ha promulgado la Ley Bipartidista de Asequibilidad y Empleo tras recibir el visto bueno del Congreso. La normativa busca simplificar la emisión de permisos para infraestructuras energéticas, recortar los recursos judiciales medioambientales y disminuir las tarifas eléctricas. Según las previsiones oficiales, la aplicación de esta medida generará un ahorro estimado de unos 1.300 dólares anuales por cada hogar en el país.",
+   "resumen_ia": true,
+   "mensaje": 371
   }
  },
  "esperando_edicion": {},
@@ -5323,7 +5375,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 34
+  "peticiones": 37
  },
- "ultima_busqueda": 1796368673.396827
+ "ultima_busqueda": 1796369580.7369723
 }
