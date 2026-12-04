@@ -1,0 +1,18 @@
+{
+  "politica": [
+    {
+      "id": "investidura-2023",
+      "tema": "Por qué ganar las elecciones no te convierte en presidente: lo que pasó en la investidura de 2023",
+      "angulo": "Contarlo en pasado, como un caso cerrado de 2023. No afirmes nada sobre la situación política actual ni sobre quién gobierna hoy.",
+      "datos": [
+        "Elecciones generales del 23 de julio de 2023: el PP fue el partido con más escaños (137); el PSOE obtuvo 121.",
+        "El Congreso tiene 350 diputados. La mayoría absoluta son 176.",
+        "Artículo 99 de la Constitución: tras consultar a los grupos, el Rey propone un candidato. En la primera votación necesita mayoría absoluta; 48 horas después le basta la mayoría simple (más síes que noes). Si en dos meses desde la primera votación nadie es investido, se repiten las elecciones.",
+        "Investidura de Alberto Núñez Feijóo, 27 y 29 de septiembre de 2023: 172 votos a favor (PP 137, Vox 33, UPN 1, Coalición Canaria 1). Fracasó en las dos votaciones (178 noes en la primera y 177 en la segunda).",
+        "Investidura de Pedro Sánchez, 16 de noviembre de 2023: 179 votos a favor (PSOE 121, Sumar 31, ERC 7, Junts 7, EH Bildu 6, PNV 5, BNG 1, Coalición Canaria 1) y 171 en contra. Fue investido presidente."
+      ],
+      "fuentes": ["Congreso de los Diputados, Diario de Sesiones (29/09/2023 y 16/11/2023)", "Constitución Española, art. 99"]
+    }
+  ],
+  "economia": []
+}
