@@ -1442,7 +1442,21 @@
   "0fe4815ab955": 1796393104.002617,
   "4465fdaddd86": 1796393104.0027466,
   "b374b3c6aa11": 1796393104.3002596,
-  "cc9503f62a8b": 1796393104.3009725
+  "cc9503f62a8b": 1796393104.3009725,
+  "7eb39f3f9b7d": 1796394056.3855844,
+  "41968f6bcd11": 1796394056.3936324,
+  "8182f432a10b": 1796394056.3966815,
+  "75682646ee73": 1796394056.3969681,
+  "9c9d5a8105e0": 1796394056.4011645,
+  "eb129ae672bd": 1796394056.4026678,
+  "960c2a78eb52": 1796394056.4064615,
+  "086a10ac73b6": 1796394056.4089646,
+  "6049eb46d0e1": 1796394056.4091098,
+  "aafc98272816": 1796394056.409562,
+  "aa3dff018274": 1796394056.4134004,
+  "61a24c6f956d": 1796394056.4135175,
+  "243cda618d84": 1796394062.010815,
+  "a9f0b3e7d196": 1796394062.0111299
  },
  "noticias": {
   "97bc8db7067f": {
@@ -7860,6 +7874,71 @@
    "estado": "pendiente",
    "creada": 1796393112.4737198,
    "mensaje": 563
+  },
+  "41968f6bcd11": {
+   "id": "41968f6bcd11",
+   "titulo": "Fernando Crespo ensalza la bandera andaluza: \"Bajo tus dos colores nadie se siente extranjero\"",
+   "resumen": "El periodista Fernando Crespo ha recibido con 'profundo agradecimiento y una emoción muy especial' el encargo de elogiar la bandera de Andalucía. Con casi 40 años de trayectoria en los micrófonos de la Cadena COPE, ha considerado este honor como 'un magnífico colofón a una carrera dedicada a contar la vida de esta tierra'. Aunque nació en Alicante, su relación con Andalucía comenzó a los ocho años en La Línea de la Concepción. 'No podía imaginar hasta qué punto esta tierra acabaría formando parte de mi vida', ha confesado. Años más tarde, en El Puerto de Santa María, conoció a su mujer, formó su familia y comenzó su andadura profesional en la radio, afianzando un vínculo que dura hasta hoy. Crespo ha compartido un recuerdo de su adolescencia que, según ha dicho, hoy adquiere 'un significado todavía más especial'. Fue en 1979, en Sevilla, cuando con 14 años presenció en el Teatro Lope de Vega cómo el himno de Andalucía era interpretado por primera vez en un acto público en democracia. 'Los aplausos fueron tantos que la banda municipal lo hizo sonar hasta tres veces', ha rememorado sobre un momento clave en el que 'Andalucía recuperaba uno de sus símbolos y una parte de su identidad'. El periodista también ha recordado la caravana que recorrió la comunidad para animar a la participación en el referéndum del 23 de mayo de 1982, del que salió el primer presidente democrático de la Junta de Andalucía. Para el comunicador, la bandera 'representa también el esfuerzo de muchas genera",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cadiz-provincia/cadiz/noticias/fernando-crespo-ensalza-bandera-andaluza-tus-dos-colores-nadie-siente-extranjero-20261204_3488673.html",
+   "fuente": "COPE",
+   "fecha": 1796393761.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796394062.0958924,
+   "mensaje": 564
+  },
+  "8182f432a10b": {
+   "id": "8182f432a10b",
+   "titulo": "La Generalitat amenaça amb els tribunals si s'aproven noves retallades a la pesca de la UE",
+   "resumen": "El conseller d'Agricultura, Ramaderia, Pesca i Alimentació, Òscar Ordeig, ha anunciat que no descarten recórrer als tribunals si Brussel·les aprova la nova retallada de quotes de pesca al Mediterrani. Durant una visita a la confraria de Roses (Alt Empordà), Ordeig ha assegurat que estaran \"sempre al costat dels pescadors\" i ha qualificat la proposta de \"tisorada sense sentit\". El conseller ha defensat les mesures que el sector ja ha implementat i ha mostrat el seu desacord amb els criteris de la Comissió Europea. \"No podem fer més passos enrere perquè no els recuperarem\", ha afirmat Ordeig, subratllant la necessitat de protegir una indústria vital per a la regió. Aquest any la flota d'arrossegament disposa de 143 dies de feina,la proposta de la Comissió Europea, que es negociarà en el Consell d'Agricultura i Pesca de la UE el 14 i 15 de desembre, planteja reduir-los un 32% de cara a l'any 2027, deixant-los en només 97 dies, es a dir 46 jornades menys. La Comissió argumenta que la recuperació dels estocs pesquers al Mediterrani continua sent insuficient i assenyala que el 93% de les poblacions avaluades encara pateixen sobrepesca. L'executiu europeu contempla que la flota pugui arribar fins als 131 dies l'any vinent només si s'apliquen estrictes mesures de conservació ambiental i de selectivitat . El president de la Federació de Confraries de Catalunya, Antoni Abad, ha criticat durament la posició de la UE. Abad lamenta que, tot i els esforços del sector durant anys, com tanca",
+   "enlace": "https://www.cope.es/emisoras/catalunya/girona-provincia/girona/noticias/generalitat-amenaca-amb-els-tribunals-s-aproven-noves-retallades-pesca-ue-20261204_3488543.html",
+   "fuente": "COPE",
+   "fecha": 1796393731.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796394063.1832337,
+   "mensaje": 565
+  },
+  "75682646ee73": {
+   "id": "75682646ee73",
+   "titulo": "Fallece a los 96 años Maruja Arnanz de las Heras, entrañable referente del histórico comercio ‘Mary’ de Talavera",
+   "resumen": "La ciudad de la cerámica despide con profundo cariño a una de sus vecinas más queridas y respetadas. En la madrugada de ayer falleció en su domicilio, a los 96 años de edad, Maruja Arnanz de las Heras, figura inseparable de la memoria comercial y afectiva de Talavera de la Reina. Maruja pertenecía a una familia muy apreciada en la ciudad, ligada durante décadas al emblemático establecimiento ‘Mary’, todo un referente de la moda talaverana. Desde la misma apertura de la tienda y hasta el momento de su jubilación, Maruja dedicó su vida laboral a atender con esmero una de sus secciones, ganándose el afecto sincero de generaciones de clientes y vecinos. Quienes tuvieron la suerte de compartir camino con ella la recuerdan como una mujer sencilla, profundamente humana y un auténtico ejemplo de generosidad y altruismo. Su cercanía y su trato amable dejaron una huella imborrable más allá del mostrador, convirtiéndola en una persona muy querida. En la jornada de hoy se ha celebrado la misa por su eterno descanso en el Tanatorio Hermanos Agüero de Talavera, donde familiares, amigos y allegados se han reunido para darle el último adiós. Posteriormente, sus restos mortales recibirán sepultura en el panteón familiar del cementerio talaverano. Allí descansará para siempre junto a sus padres y sus hermanos varones ya fallecidos: José, Paco, Nicolás y Ángel. En estos momentos de dolor, sus hermanas —Tere, Cere, Isabel y Conchi— quieren expresar su más sincero agradecimiento por todas las mue",
+   "enlace": "https://www.cope.es/emisoras/castilla-la-mancha/toledo-provincia/talavera/noticias/fallece-96-anos-maruja-arnanz-heras-entranable-referente-historico-comercio-mary-talavera-20261204_3488687.html",
+   "fuente": "COPE",
+   "fecha": 1796393660.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796394064.2159693,
+   "mensaje": 566
+  },
+  "243cda618d84": {
+   "id": "243cda618d84",
+   "titulo": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO en el 'caso Cloacas'",
+   "resumen": "La Sala de lo Penal indica que no basta con que el partido presente un extracto de ese documento de la Guardis Civil y que el mismo asunto ya se está tramitando en la Audiencia Nacional Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12bfd7e85ecefe4f8b459b.html",
+   "fuente": "El Mundo",
+   "fecha": 1796391246.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796394065.293729,
+   "mensaje": 567
+  },
+  "a9f0b3e7d196": {
+   "id": "a9f0b3e7d196",
+   "titulo": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
+   "resumen": "El ex asesor de Ábalos dijo que el abogado Alberto Durán le habría ofrecido un millón de euros y que habría recibido de 'Okdiario' al menos 240.000 euros para sufragar su defensa Leer",
+   "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html",
+   "fuente": "El Mundo",
+   "fecha": 1796390753.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796394067.512071,
+   "mensaje": 568
   }
  },
  "esperando_edicion": {},
@@ -7945,5 +8024,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796393118.4463513
+ "ultima_busqueda": 1796394068.5744312
 }
