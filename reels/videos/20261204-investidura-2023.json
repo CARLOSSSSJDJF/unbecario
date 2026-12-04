@@ -2,75 +2,74 @@
  "id": "20261204-investidura-2023",
  "tema": "investidura-2023",
  "estado": "pendiente",
- "duracion": 28.758730158730156,
+ "duracion": 29.260566893424038,
  "titulo": "Investidura 2023",
  "beats": [
   {
-   "texto": "Ganar las elecciones en España no te asegura la presidencia.",
+   "texto": "Ganar unas elecciones en España no garantiza ser presidente.",
    "escena": "titular",
    "datos": {
-    "texto": "Ganar no asegura gobernar",
-    "resalta": "asegura",
+    "texto": "Ganar no es gobernar",
+    "resalta": "gobernar",
     "color": "tinta"
    }
   },
   {
-   "texto": "El 23 de julio de 2023 el Partido Popular logró 137 escaños.",
-   "escena": "hemiciclo",
-   "datos": {
-    "grupos": [
-     {
-      "nombre": "PP",
-      "escaños": 137,
-      "color": "azul"
-     }
-    ],
-    "marca": 176,
-    "etiqueta": "Elecciones 2023"
-   }
-  },
-  {
-   "texto": "Fueron los más votados pero no bastaba.",
-   "escena": "icono",
-   "datos": {
-    "icono": "grafico",
-    "texto": "Faltaban votos"
-   }
-  },
-  {
-   "texto": "Para la investidura hacían falta 176 votos.",
-   "escena": "cifra",
-   "datos": {
-    "valor": 176,
-    "etiqueta": "Mayoría absoluta",
-    "prefijo": "",
-    "sufijo": "escaños",
-    "color": "teal"
-   }
-  },
-  {
-   "texto": "Alberto Núñez Feijóo se presentó el 27 de septiembre.",
+   "texto": "En julio de 2023 el Partido Popular logró 137 escaños.",
    "escena": "personaje",
    "datos": {
     "nombre": "FEIJÓO",
     "color": "azul",
     "gesto": "normal",
-    "cartel": "Septiembre 2023"
+    "cartel": "137 escaños"
    }
   },
   {
-   "texto": "Consiguió 172 síes con el apoyo de Vox y otros partidos.",
+   "texto": "El Partido Socialista se quedó en 121.",
+   "escena": "hemiciclo",
+   "datos": {
+    "grupos": [
+     {
+      "nombre": "PSOE",
+      "escaños": 121,
+      "color": "rojo"
+     }
+    ],
+    "marca": 176,
+    "etiqueta": "Diputados"
+   }
+  },
+  {
+   "texto": "Pero el Congreso tiene 350 asientos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "350 diputados"
+   }
+  },
+  {
+   "texto": "Para la investidura hacían falta 176 votos favorables.",
    "escena": "cifra",
    "datos": {
-    "valor": 172,
-    "etiqueta": "Votos a favor",
+    "valor": 176,
+    "etiqueta": "Mayoría absoluta",
     "prefijo": "",
-    "sufijo": "votos",
-    "color": "azul"
+    "sufijo": "",
+    "color": "teal"
    }
   },
   {
-   "texto": "Fracasó al no alcanzar la mayoría necesaria.",
+   "texto": "Feijóo se presentó en septiembre sumando 172.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "triste",
+    "cartel": "172 votos"
+   }
+  },
+  {
+   "texto": "Fracasó en sus dos intentos en el Congreso.",
    "escena": "icono",
    "datos": {
     "icono": "mazo",
@@ -78,37 +77,35 @@
    }
   },
   {
-   "texto": "Pedro Sánchez reunió 179 apoyos el 16 de noviembre.",
+   "texto": "Sánchez negoció con otros partidos y reunió 179.",
    "escena": "cifra",
    "datos": {
     "valor": 179,
-    "etiqueta": "Apoyos logrados",
+    "etiqueta": "Votos a favor",
     "prefijo": "",
-    "sufijo": "votos",
+    "sufijo": "",
     "color": "rojo"
    }
   },
   {
-   "texto": "Superó la votación y fue investido presidente.",
-   "escena": "personaje",
+   "texto": "Fue investido presidente en noviembre de 2023.",
+   "escena": "icono",
    "datos": {
-    "nombre": "SÁNCHEZ",
-    "color": "rojo",
-    "gesto": "contento",
-    "cartel": "Presidente"
+    "icono": "documento",
+    "texto": "Nombramiento oficial"
    }
   },
   {
-   "texto": "En España gobierna quien suma más apoyos en el Congreso.",
+   "texto": "En el Parlamento español no gana el más votado, gana quien suma.",
    "escena": "titular",
    "datos": {
-    "texto": "Gobierna quien suma",
+    "texto": "Gana quien suma",
     "resalta": "suma",
     "color": "teal"
    }
   }
  ],
- "descripcion": "En las elecciones generales de 2023 el PP fue el partido con más escaños, pero Alberto Núñez Feijóo no logró la investidura. Pedro Sánchez consiguió los apoyos necesarios en noviembre y fue investido presidente. Fuentes: Congreso de los Diputados, Diario de Sesiones y Constitución Española art. 99.",
- "hashtags": "#politica #espana #congreso #elecciones2023 #actualidad",
+ "descripcion": "Repasamos qué ocurrió en las investiduras de 2023 en España, donde Feijóo ganó las elecciones pero no logró los apoyos necesarios y Sánchez fue investido tras sumar 179 votos. Fuentes: Congreso de los Diputados, Diario de Sesiones y Constitución Española.",
+ "hashtags": "#España #Política #Congreso #Elecciones #Instituciones",
  "modelo": "gemini-flash-lite-latest"
 }
