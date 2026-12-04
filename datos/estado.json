@@ -1478,7 +1478,11 @@
   "32b36c92b297": 1796396800.8197174,
   "f2473c867104": 1796396800.8672798,
   "5629def922df": 1796396800.8675454,
-  "6a6067e9f312": 1796396801.4940665
+  "6a6067e9f312": 1796396801.4940665,
+  "57df3165e7dc": 1796397659.0686734,
+  "43795dc5538b": 1796397659.0757499,
+  "4cb319e6033b": 1796397659.4222884,
+  "69d13f886da9": 1796397659.423902
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8169,6 +8173,45 @@
    "estado": "pendiente",
    "creada": 1796396808.1898925,
    "mensaje": 584
+  },
+  "57df3165e7dc": {
+   "id": "57df3165e7dc",
+   "titulo": "Osasuna cierra la temporada con un beneficio récord de 5,6 millones contando con las ventas de Areso y Víctor Muñoz: la deuda neta se queda en 62,7 millones de euros",
+   "resumen": "Osasuna ha cerrado la temporada 2025-2026 con un beneficio después de impuestos de 5.602.997 euros. Esta cifra es la más alta lograda por el club desde la campaña 2017-2018 y consolida un balance de 30 millones de euros de beneficio en la última década. Los ingresos ordinarios del club, recogidos en la cifra de negocios, se elevaron a 73,2 millones de euros, 5,3 millones más que la temporada anterior. Este crecimiento se ha visto impulsado por la mejora en todos los apartados, especialmente en los ingresos por derechos de televisión, que pasaron de 48,9 a 53,9 millones de euros. Sin embargo, el dato clave de la temporada ha sido la plusvalía por la venta de jugadores, que alcanzó los 26,7 millones de euros. Los traspasos de Jesús Areso al Athletic Club y de Víctor Muñoz al Liverpool elevaron los ingresos totales de la pasada temporada por encima de los 100 millones. En el apartado de gastos, estos fueron superiores a lo presupuestado, en parte porque las ventas permitieron incrementar el límite salarial ante LaLiga. El gasto en la primera plantilla alcanzó los 41,6 millones de euros, mientras que las amortizaciones por fichajes llegaron a 7,2 millones y los gastos en agentes superaron los 8 millones, impulsados por las comisiones de las ventas. La deuda neta de la entidad a 30 de junio de 2026 se situó en 62,7 millones de euros. Esta cifra supone una reducción de 3 millones de euros desde diciembre de 2025 y de 1,3 millones con respecto a junio de 2025. La mayor parte de la d",
+   "enlace": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/osasuna-cierra-temporada-beneficio-record-5-6-millones-contando-ventas-areso-victor-munoz-deuda-neta-queda-62-7-millones-euros-20261204_3488772.html",
+   "fuente": "COPE",
+   "fecha": 1796397358.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796397660.0606766,
+   "mensaje": 585
+  },
+  "43795dc5538b": {
+   "id": "43795dc5538b",
+   "titulo": "El narcopiso de Agra da Bragua (A Coruña) ya es historia tras una operación policial con cuatro detenidos: \"El mejor regalo\"",
+   "resumen": "La Policía Nacional ha puesto fin esta mañana a la pesadilla de los vecinos de O Ventorrillo, en A Coruña, al desmantelar el narcopiso que mantenía en alerta al barrio desde hace meses. La operación, que ha tenido lugar este viernes en la calle Agra da Bragua, se ha saldado con al menos cuatro hombres detenidos, dos de ellos usuarios habituales del punto de venta de droga, y el precinto de la vivienda. Durante la intervención, los agentes han incautado diversa cantidad de droga, aunque por el momento no han trascendido más detalles del operativo. Además de las sustancias estupefacientes, se han requisado bicicletas y patinetes eléctricos, posiblemente robados, que se encontraban en el interior del inmueble. El operativo ha sido recibido con alivio en el vecindario. Patricia, que regenta un negocio en uno de los bajos de la zona, ha sido testigo de la llegada de los agentes. \"Hoy tenemos motivo de alegría, porque han desalojado el piso\", asegura.\"Ya vi pasar un montón de antidisturbios, mucha policía nacional con las caras tapadas y se dirigían a desalojar el piso\", ha relatado. Según ha explicado, fue el dueño del piso quien interpuso la denuncia que ha culminado con el desalojo: \"Queda precintado y, bueno, pues que haya suerte\". El desalojo llega después de meses de sufrimiento para los residentes, que convivían a diario con una procesión de cientos de toxicómanos. En los últimos meses han sufrido robos, peleas y hasta un incendio que dejó inutilizada la caja de contadores d",
+   "enlace": "https://www.cope.es/emisoras/galicia/a-coruna-provincia/a-coruna/noticias/narcopiso-agra-da-bragua-coruna-historia-operacion-policial-cuatro-detenidos-mejor-regalo-20261204_3488724.html",
+   "fuente": "COPE",
+   "fecha": 1796397043.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796397660.7799566,
+   "mensaje": 586
+  },
+  "4cb319e6033b": {
+   "id": "4cb319e6033b",
+   "titulo": "La Sala tampoco cree a Zapatero: le afea que entregase otros regalos oficiales y no las joyas y duda de su origen saudí",
+   "resumen": "El tribunal jerárquicamente superior al juez Calama también desoye la petición del expresidente de pedir a Arabia Saudí que corrobore su versión sobre las joyas. Más información: El juez interrogará por segunda vez a Zapatero en febrero acerca de sus joyas y su intermediación ante el Gobierno de Bolivia",
+   "enlace": "https://www.elespanol.com/espana/tribunales/20261204/sala-cree-zapatero-afea-entregase-regalos-oficiales-no-joyas-duda-origen-saudi/1003744484376_0.html",
+   "fuente": "El Español",
+   "fecha": 1796396790.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796397661.6815813,
+   "mensaje": 587
   }
  },
  "esperando_edicion": {},
@@ -8254,5 +8297,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796396808.9491372
+ "ultima_busqueda": 1796397662.421768
 }
