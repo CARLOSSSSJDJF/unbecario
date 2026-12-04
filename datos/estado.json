@@ -1053,7 +1053,10 @@
   "5976fb19417e": 1796361399.905666,
   "89d0d240d2ac": 1796361399.9239638,
   "c84f1ca2f977": 1796361399.9250154,
-  "f1ec5f3be266": 1796361399.925663
+  "f1ec5f3be266": 1796361399.925663,
+  "92bb20109a4d": 1796362266.3353934,
+  "0ed5a91f069e": 1796362267.3781161,
+  "87d0e72a0e86": 1796362267.378281
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4707,6 +4710,21 @@
    "descripcion": "El medio Libertad Digital publica una información sobre la preocupación generada en el PSOE tras conocerse el papel de Leire en un asunto político. Las fuentes señalan que el partido atraviesa un momento de inquietud interna ante este descubrimiento.",
    "resumen_ia": true,
    "mensaje": 317
+  },
+  "0ed5a91f069e": {
+   "id": "0ed5a91f069e",
+   "titulo": "Ucrania finaliza los ensayos del Vilkha-M, el lanzacohetes múltiple con el que quiere hacer competencia al Himars",
+   "resumen": "Kiev culmina el desarrollo de su artillería guiada de largo alcance para no depender del suministro de Washington.",
+   "enlace": "https://www.libertaddigital.com/defensa/2026-12-04/ucrania-finaliza-los-ensayos-del-vilkha-m-el-lanzacohetes-multiple-con-el-que-quiere-hacer-competencia-al-himars-7501483/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796361309.0,
+   "seccion_defecto": "politica",
+   "seccion": "europa",
+   "estado": "pendiente",
+   "creada": 1796362268.338784,
+   "descripcion": "Ucrania ha concluido los ensayos estatales de su sistema de misiles",
+   "resumen_ia": true,
+   "mensaje": 326
   }
  },
  "esperando_edicion": {},
@@ -4790,7 +4808,7 @@
  "briefing_hecho": "2026-12-03",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 8
+  "peticiones": 9
  },
- "ultima_busqueda": 1796361401.6760056
+ "ultima_busqueda": 1796362299.9770548
 }
