@@ -1482,7 +1482,19 @@
   "57df3165e7dc": 1796397659.0686734,
   "43795dc5538b": 1796397659.0757499,
   "4cb319e6033b": 1796397659.4222884,
-  "69d13f886da9": 1796397659.423902
+  "69d13f886da9": 1796397659.423902,
+  "37573b955d92": 1796398596.1501338,
+  "5e049aeff402": 1796398596.1571872,
+  "2920a9941375": 1796398596.1611235,
+  "b6c346819d26": 1796398596.1618783,
+  "740888614a7c": 1796398596.166539,
+  "04b526614fd5": 1796398596.1677592,
+  "40144be51c6f": 1796398596.16883,
+  "3370491713d5": 1796398596.2403533,
+  "1a06c31d02b0": 1796398596.2406602,
+  "2cc4f3c38e50": 1796398596.978798,
+  "3d1c99f8bca6": 1796398596.9799302,
+  "2df3c4e6c9d0": 1796398596.9810972
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8212,6 +8224,58 @@
    "estado": "pendiente",
    "creada": 1796397661.6815813,
    "mensaje": 587
+  },
+  "37573b955d92": {
+   "id": "37573b955d92",
+   "titulo": "Aunque el 'finde' de la Inmaculada sea gigante, planes no te van a faltar",
+   "resumen": "Primer fin de semana del mes más mágico del año. Diciembre llega con el encendido de Navidad y muchas propuestas. Esta semana ampliamos nuestro recorrido cultural hasta el martes 8 de diciembre. El puente festivo nos regala unos días más para disfrutar de buenos espectáculos. Hoy Valencia dará la bienvenida a la Navidad con Hallelujah, un espectáculo de música en directo que se celebrará esta tarde a partir de las 19:30 horas, en la plaza de L’Ajuntament. La propuesta se celebra bajo el lema de La música encén el Nadal y convertirá los balcones y la fachada de la Casa Consistorial en el escenario de una propuesta que unirá voces solistas, coros, piano y orquesta con iluminación y proyecciones para acompañar el encendido navideño. El Ayuntamiento vuelve a situar la música en el centro de esta celebración como expresión de la manera de ser y de vivir las fiestas de la ciudad. El espectáculo contará con la niña solista valenciana Mila Lo Coco, finalista del talent show La Voz Kids 2026 y el cantante Dani Diges, acompañados al piano por Eduard Marquina. También intervendrán las voces infantiles de la Coral Juan Bautista Comes, el Cor Jove de la Comunitat Valenciana y, por primera vez, contará con la presencia de una orquesta sinfónica en directo, la Orquesta Sinfónica de la UPV. Un espectáculo para no perderse. Comenzamos nuestro recorrido en el Teatro Olympia, donde hasta el martes 8 de diciembre podemos disfrutar de Gigante, con un extraordinario José María Pou en la piel del e",
+   "enlace": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/finde-inmaculada-sea-gigante-planes-no-te-faltar-20261204_3488791.html",
+   "fuente": "COPE",
+   "fecha": 1796398537.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796398598.034172,
+   "mensaje": 588
+  },
+  "5e049aeff402": {
+   "id": "5e049aeff402",
+   "titulo": "Las alfombras florales del Corpus Christi de Ponteareas, Patrimonio Inmaterial de la Humanidad: \"es la tradición de este tipo más antigua de la península, es del año 1778\"",
+   "resumen": "Las alfombras florales del Corpus Christi de Ponteareas ya son Patrimonio Cultural Inmaterial de la Humanidad. La UNESCO ha reconocido oficialmente esta espectacular y efímera tradición gallega, un hito celebrado por toda la localidad. Para conocer los detalles de este logro, el programa 'La Tarde de COPE', en la sección 'Te doy mi palabra' de Jon Uriarte junto a Pilar Cisneros, ha conversado con Miguel Ángel García Correas, presidente de la Asociación de Alfombristas del Corpus Christi de Ponteareas. García Correas ha explicado que recibieron la noticia el martes, mientras seguían en directo la resolución desde China. Este reconocimiento tiene sus raíces en una iniciativa global de la UNESCO que comenzó en 1959, cuando el gobierno de Egipto proyectó la presa de Asuán, amenazando tesoros como los templos de Abu Simbel. La campaña internacional para salvarlos, desmontándolos y reconstruyéndolos pieza a pieza en un lugar más alto, fue el germen de la lista de Patrimonios de la Humanidad, que a fecha de 2026 ya suma 1.280 lugares, construcciones y tradiciones en todo el mundo. El presidente de los alfombristas ha subrayado que se trata de un acto de justicia para una costumbre centenaria. \"El Corpus Christi de Ponteareas, que es la tradición más antigua que hay en la península Ibérica de alfombras, tenemos que remontarnos al año 1778\", ha señalado. Es un legado que ha pasado de generación en generación. \"Yo soy ya la cuarta generación, y mis hijas, que estuvieron en Madrid hacie",
+   "enlace": "https://www.cope.es/programas/la-tarde/noticias/alfombras-florales-corpus-christi-ponteareas-patrimonio-inmaterial-humanidad-tradicion-tipo-antigua-peninsula-ano-1778-20261204_3488778.html",
+   "fuente": "COPE",
+   "fecha": 1796398398.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796398598.8005402,
+   "mensaje": 589
+  },
+  "2920a9941375": {
+   "id": "2920a9941375",
+   "titulo": "El RCD Mallorca incorpora al entrenador mental de John Ram, Joseba del Carmen",
+   "resumen": "El RCD Mallorca ha hecho un fichaje sorprendente en este momento de dudas deportivas, o quizá precisamente por ello. Sin director deportivo todavía, con un entrenador cuestionado, con un equipo que no gana partidos y está dando mala imagen, el club ha incorporado a Joseba del Carmen como mentor del equipo. Lo que se conoce como un \"coach deportivo\" que trabajará en el aspecto mental de los jugadores y apoyo al cuerpo técnico. Es urgente mejorar el rendimiento deportivo del Mallorca, de una plantilla que parece perdida, que está totalmente bloqueada en el campo, sin ningún jugador que ofrezca una buena versión. El Mallorca ahora mismo es un alma en pena en el campo, no hay varitas mágicas, no es tocar una tecla y que todo funcione, habrá que trabajar bastante para mejorar el rendimiento. Hay una bajada de rendimiento de todos los jugadores que está desbordando al entrenador, Luis García Fernández. El fichaje de Joseba del Carmen puede ser un refuerzo para el entrenador, que no está consiguiendo mejorar el rendimiento individual de los jugadores. Una trayectoria vital impactante.- Del Carmen fue jugador de baloncesto y golfista, ingresó en 1994 en la Ertzaintza, la policía autonómica vasca, se incorporó nada menos que a la unidad de desactivación de explosivos. En la época de terrorismo activo de ETA, fue miembro de esta unidad hasta 2010. Una experiencia dura en la que los profesionales saben que un error puede significar el final de la vida. \"Aprender a rendir bajo presión, p",
+   "enlace": "https://www.cope.es/emisoras/illes-balears/baleares/mallorca/deportes-mallorca/noticias/rcd-mallorca-incorpora-entrenador-mental-john-ram-joseba-carmen-20261204_3488786.html",
+   "fuente": "COPE",
+   "fecha": 1796398383.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796398599.5444434,
+   "mensaje": 590
+  },
+  "3370491713d5": {
+   "id": "3370491713d5",
+   "titulo": "Detenido el patrón de una patera que trasladó desde Marruecos a Lanzarote a 52 inmigrantes",
+   "resumen": "La Policía Nacional ha detenido al presunto patrón de una embarcación que trasladó de forma ilegal, desde la zona de Agadir (Marruecos) hasta la isla de […]",
+   "enlace": "https://theobjective.com/sociedad/suceso/2026-12-04/detenido-patron-patera-traslado-desde-marruecos-a-lanzarote-52-inmigrantes/",
+   "fuente": "The Objective",
+   "fecha": 1796397881.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796398600.315617,
+   "mensaje": 591
   }
  },
  "esperando_edicion": {},
@@ -8297,5 +8361,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796397662.421768
+ "ultima_busqueda": 1796398601.1124814
 }
