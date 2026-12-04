@@ -1505,7 +1505,23 @@
   "7ccf6daefc32": 1796399458.1666672,
   "4b760e2d9708": 1796399458.1674805,
   "36df2ff43c5e": 1796399458.168306,
-  "7b0a115ccabf": 1796399458.5966837
+  "7b0a115ccabf": 1796399458.5966837,
+  "1509a3765ae6": 1796400397.9434936,
+  "d6f9b1276713": 1796400397.9449155,
+  "084f7a749e4c": 1796400397.950987,
+  "ccacfd8e55ca": 1796400397.9514592,
+  "62c841bd7c31": 1796400397.9517593,
+  "3a764148392d": 1796400397.9518747,
+  "819fdc99cc64": 1796400397.9547398,
+  "aa4920729903": 1796400398.0827525,
+  "b1dccae093d4": 1796400398.0829396,
+  "8c50bc463226": 1796400399.1492858,
+  "41e1fe0a1849": 1796400399.1495457,
+  "4ea4a36defee": 1796400399.1507983,
+  "4cf532b37452": 1796400399.151772,
+  "e4ef836f55e3": 1796400399.1526752,
+  "5aa0339fd9be": 1796400399.152983,
+  "ca1eeaee98a2": 1796400399.1532874
  },
  "noticias": {
   "97bc8db7067f": {
@@ -8378,6 +8394,110 @@
    "estado": "pendiente",
    "creada": 1796399465.2726834,
    "mensaje": 598
+  },
+  "1509a3765ae6": {
+   "id": "1509a3765ae6",
+   "titulo": "El Granada CF ya conoce su próximo rival en la Copa del Rey y es un equipo de Primera División",
+   "resumen": "El sorteo de la Copa ha deparado que el próximo rival del Granada sea el Athletic de Bilbao. La eliminatoria tiene señaladas las fechas del martes 15 al jueves 17 de este mes de diciembre, pero, dado que ambos equipos juegan el domingo anterior, las fechas que se barajan son las dos últimas. El encuentro reedita el de la temporada 20-21, cuando el Granada estuvo a punto de llegar a las semifinales, siendo eliminado precisamente por el conjunto vasco. Esta ronda se disputa a un solo partido y será en el Nuevo Los Cármenes. Este domingo el Granada juega en El Molinón ante el Sporting de Gijón. Se enfrentará a un equipo en horas bajas, aunque en el último partido de Copa ha vencido (0-3) al Sabadell. Sin embargo, en Liga los números no son buenos. En los últimos doce partidos solo ha sumado un punto. No obstante, para este encuentro puede recuperar a futbolistas importantes. En el sistema de juego del Sporting llama la atención el hecho de actuar con tres centrales. La mayoría accionarial de este club es de origen mexicano y en su banquillo se sienta el argentino que está debutando de esta manera en el fútbol españo Nicolás Lamarcón. Dadas las rotaciones tradicionales provocadas por la Copa, es muy difícil aventurar el once de los asturianos Para este encuentro, el Granada tendrá las bajas seguras de Rubén Alcaraz, sancionado, Owen, que continúa con la selección española sub-17 y Casadesús, lesionado. También es casi baja segura, por lesión, Sergio. Esto quiere decir que, otra v",
+   "enlace": "https://www.cope.es/emisoras/andalucia/granada-provincia/deportes-granada/noticias/granada-cf-conoce-proximo-rival-copa-rey-equipo-primera-division-20261204_3488808.html",
+   "fuente": "COPE",
+   "fecha": 1796400032.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796400401.4386747,
+   "mensaje": 599
+  },
+  "d6f9b1276713": {
+   "id": "d6f9b1276713",
+   "titulo": "Primer día de esquí en Astún- Candanchú: \"Estamos muy contentos por estar abiertos e intentaremos aguantar todo el puente festivo\"",
+   "resumen": "El buen tiempo ha marcado este viernes el inicio de la temporada de esquí en Astún - Candanchú, que han abierto sus instalaciones coincidiendo con el puente de la Constitución y la Inmaculada. Los primeros aficionados han podido disfrutar de una jornada soleada, con una afluencia moderada y buenas condiciones de visibilidad en las estaciones de la Jacetania. El estreno de la campaña invernal llega con una oferta conjunta de 44 kilómetros esquiables y 54 pistas abiertas entre ambos dominios. Además, no se han producido nuevas precipitaciones de nieve en las últimas 24 horas y ambas estaciones registran cuatro grados de temperatura y buena visibilidad. En la estación de Astún, los esquiadores disponen de 20 centímetros de nieve de calidad polvo-dura, con 27 pistas y diez remontes operativos. Por su parte, Candanchú presenta espesores que oscilan entre los 15 y los 50 centímetros de nieve dura, también con 27 pistas abiertas y 14 remontes en funcionamiento. El responsable de la estación de Astún, Andrés Pita, ha reconocido que, pese a todo, la temporada comienza con \"espesores escasos\", aunque ha valorado muy positivamente que haya sido posible poner en marcha las instalaciones en estas fechas. Pita ha explicado que actualmente es posible realizar el recorrido desde las cotas más altas hasta las zonas bajas de ambas estaciones, aunque todavía no se encuentran disponibles todas las pistas. La apertura progresiva durante la temporada dependerá de cómo evolucionen las temperaturas ",
+   "enlace": "https://www.cope.es/emisoras/aragon/huesca-provincia/jaca/noticias/primer-dia-esqui-astun-candanchu-contentos-abiertos-e-intentaremos-aguantar-puente-festivo-20261204_3488802.html",
+   "fuente": "COPE",
+   "fecha": 1796399966.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796400402.4989235,
+   "mensaje": 600
+  },
+  "084f7a749e4c": {
+   "id": "084f7a749e4c",
+   "titulo": "Tierra Viva organiza en Velada (Toledo) su primer mercadillo de artesanía para impulsar el desarrollo rural",
+   "resumen": "El colectivo Tierra Viva, una iniciativa sin ánimo de lucro impulsada por un grupo de mujeres comprometidas con el desarrollo rural, organiza este sábado, 5 de diciembre, su primer mercadillo de artesanía. El evento tendrá lugar en el histórico Convento de los Franciscanos de Velada (Toledo) en horario de 11:00 a 19:00 horas, con el objetivo de dinamizar la vida social y comercial del municipio. El propósito fundamental de esta jornada es potenciar la economía circular, la soberanía alimentaria y la cultura tradicional, dando visibilidad a los pequeños productores y artesanos de la comarca. Desde Tierra Viva afirman estar convencidas de que si se actúa ahora, \"las próximas generaciones podrán disfrutar y vivir en un entorno más saludable y enriquecedor, del que todos nos podamos sentir orgullosos\". La filosofía del colectivo reivindica el valor del campo como \"un lugar excelente para vivir, que da salud, tranquilidad y una alternativa real y recomendable a la vida acelerada que se desarrolla en las ciudades\". Consideran que lo rural y lo urbano se complementan, pero ven necesario dar más visibilidad a la realidad de los pueblos. En sus propias palabras, entienden lo rural como \"una forma de vivir sin tanto estrés ni ansiedad, sin tantas prisas, sin tanta competencia acelerada, y sobre todo, como lugares donde el ser humano vive conectado con el resto de la naturaleza de la que somos parte\". Esta primera edición ha contado con el apoyo incondicional del Ayuntamiento de Velada,",
+   "enlace": "https://www.cope.es/emisoras/castilla-la-mancha/toledo-provincia/talavera/noticias/tierra-viva-organiza-velada-toledo-primer-mercadillo-artesania-impulsar-desarrollo-rural-20261204_3488796.html",
+   "fuente": "COPE",
+   "fecha": 1796399912.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796400403.492762,
+   "mensaje": 601
+  },
+  "aa4920729903": {
+   "id": "aa4920729903",
+   "titulo": "El colegio religioso de Getafe donde estudió Carmen Machi: sus travesuras, sus excusas para no examinarse y una infancia de lo más peculiar",
+   "resumen": "Carmen Machi es hoy una de las actrices más queridas y reconocibles de nuestro país. Pero mucho antes de convertirse en Aída y conquistar a millones […]",
+   "enlace": "https://theobjective.com/gente/2026-12-04/colegio-religioso-getafe-estudio-carmen-machi-travesuras-excusas-infancia/",
+   "fuente": "The Objective",
+   "fecha": 1796400000.0,
+   "seccion_defecto": "politica",
+   "seccion": "ciencia",
+   "estado": "pendiente",
+   "creada": 1796400404.5482042,
+   "mensaje": 602
+  },
+  "b1dccae093d4": {
+   "id": "b1dccae093d4",
+   "titulo": "Condenado a 17 años un hombre por agredir sexualmente a cuatro menores en Sevilla",
+   "resumen": "Un hombre ha sido condenado a 17 años de prisión por agredir sexualmente a cuatro niñas menores, entre ellas su hijastra, de su entorno familiar, vecinal […]",
+   "enlace": "https://theobjective.com/espana/tribunales/2026-12-04/condenado-17-anos-agredir-sexualmente-cuatro-menores/",
+   "fuente": "The Objective",
+   "fecha": 1796399919.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796400405.5718415,
+   "mensaje": 603
+  },
+  "8c50bc463226": {
+   "id": "8c50bc463226",
+   "titulo": "Page pide perdón tras bromear sobre la Ley Trans para suceder a Pedro Sánchez",
+   "resumen": "El presidente de Castilla-La Mancha admite su error televisivo mientras el líder popular regional, Paco Núñez, reprocha sus habituales chascarrillos.",
+   "enlace": "https://www.libertaddigital.com/espana/2026-12-04/page-pide-perdon-tras-bromear-sobre-la-ley-trans-para-suceder-a-pedro-sanchez-7502221/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796400095.0,
+   "seccion_defecto": "politica",
+   "seccion": "politica",
+   "estado": "pendiente",
+   "creada": 1796400406.5824242,
+   "mensaje": 604
+  },
+  "e4ef836f55e3": {
+   "id": "e4ef836f55e3",
+   "titulo": "Rueda reivindica \"el talento y la capacidad de innovación\" de la artesanía gallega",
+   "resumen": "Un sector estratégico que genera empleo, dinamiza el rural y proyecta el sello de excelencia de Galicia Calidade",
+   "enlace": "https://esradio.libertaddigital.com/galicia/2026-12-04/rueda-reivindica-el-talento-y-la-capacidad-de-innovacion-de-la-artesania-gallega-7502255/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796399995.0,
+   "seccion_defecto": "politica",
+   "seccion": "historias",
+   "estado": "pendiente",
+   "creada": 1796400407.8232563,
+   "mensaje": 605
+  },
+  "5aa0339fd9be": {
+   "id": "5aa0339fd9be",
+   "titulo": "Marruecos condena a dos jóvenes a 20 años de cárcel por intentar entrar en Melilla",
+   "resumen": "Un tercer acusado ha recibido ocho años de prisión por su participación en los intentos de entrada masiva en la frontera el pasado verano.",
+   "enlace": "https://www.libertaddigital.com/internacional/mundo/2026-12-04/marruecos-condena-a-dos-jovenes-a-20-anos-de-carcel-por-intentar-entrar-en-melilla-7502254/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796399986.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796400408.925491,
+   "mensaje": 606
   }
  },
  "esperando_edicion": {},
@@ -8463,5 +8583,5 @@
   "fecha": "2026-12-04",
   "peticiones": 120
  },
- "ultima_busqueda": 1796399466.1764638
+ "ultima_busqueda": 1796400409.9306226
 }
