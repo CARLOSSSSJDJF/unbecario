@@ -1064,7 +1064,10 @@
   "807d3e63ea02": 1796364080.1289496,
   "c382f2e0876b": 1796364081.0006008,
   "1d3ce8785287": 1796364081.0013957,
-  "06c6a6e4f77c": 1796364081.0023985
+  "06c6a6e4f77c": 1796364081.0023985,
+  "cd30c7cba176": 1796364998.026947,
+  "01da9e35f4d8": 1796364998.0334604,
+  "52598d7cc275": 1796364998.1709569
  },
  "noticias": {
   "97bc8db7067f": {
@@ -4884,6 +4887,51 @@
    "descripcion": "El alcalde de San Juan de la Rambla, Jesús Ezequiel Domínguez González, será denunciado ante la Fiscalía Anticorrupción de Santa Cruz de Tenerife por una presunta falsificación de documento público. El regidor habría alterado supuestamente un certificado para conseguir la liberación de su plaza docente en la Consejería de Educación. La normativa exige una dedicación exclusiva del 100% para obtener dicha situación, mientras que el Ayuntamiento solo le aprobó una dedicación parcial del 75%. El documento entregado incluía elementos de validación de otro certificado distinto para simular el cumplimiento del requisito legal.",
    "resumen_ia": true,
    "mensaje": 342
+  },
+  "cd30c7cba176": {
+   "id": "cd30c7cba176",
+   "titulo": "La Feria de Navidad del Puerto de Almería arranca con atracciones, música y la Nao Victoria",
+   "resumen": "La Feria de Navidad del Puerto de Almería abrirá oficialmente sus puertas este viernes a las 19:15 horas con el tradicional encendido en el Tinglado. El acto correrá a cargo de José María Gallart, gerente de la Asociación de Empresarios de la Pesca en Almería (ASOPESCA). Durante la jornada inaugural, los asistentes disfrutarán de precios reducidos en las atracciones, una chocolatada solidaria a favor de la asociación ALTEA y la actuación del Coro Infantil Pedro Mena a las 21:00 horas. Ubicada en un espacio renovado en el Muelle de Ribera I y la entrada al Muelle de Levante, la feria será fácilmente accesible a pie desde Reina Regente. El recinto, que contará con más de 600 plazas de aparcamiento, permanecerá abierto todos los días hasta el 6 de enero, a excepción del 24 y 31 de diciembre. El horario será de lunes a sábados desde las 17:00 horas y los domingos a partir de las 12:00 horas. El parque navideño, organizado por Indalferiapark, dispondrá de más de 15 atracciones para todas las edades y 6 puestos de minijuegos. Como novedad, se han programado cuatro 'Días del Niño' con descuentos especiales y cuatro días con horario sin ruido para garantizar una experiencia inclusiva. Además, la grúa y la locomotora históricas del puerto seguirán abiertas a las visitas. El Tinglado será el epicentro de la programación artística y gastronómica. Este espacio acogerá una zona con 15 puestos de alimentación y actuaciones para toda la familia. Entre los eventos más destacados se encuentra",
+   "enlace": "https://www.cope.es/emisoras/andalucia/almeria-provincia/almeria/noticias/feria-navidad-puerto-almeria-arranca-atracciones-musica-nao-victoria-20261203_3487432.html",
+   "fuente": "COPE",
+   "fecha": 1796364660.0,
+   "seccion_defecto": "politica",
+   "seccion": "economia",
+   "estado": "pendiente",
+   "creada": 1796365000.3940225,
+   "descripcion": "La Feria de Navidad del Puerto de Almería comienza este viernes con el encendido oficial en el Tinglado a cargo de José María Gallart. El recinto, ubicado en el Muelle de Ribera I y la entrada al Muelle de Levante, abrirá diariamente hasta el 6 de enero, excepto el 24 y 31 de diciembre. La programación incluye más de 15 atracciones, puestos de alimentación, una chocolatada solidaria, actuaciones musicales y la visita de la réplica de la Nao Victoria.",
+   "resumen_ia": true,
+   "mensaje": 343
+  },
+  "01da9e35f4d8": {
+   "id": "01da9e35f4d8",
+   "titulo": "Jesús Azurmendi y las claves del éxito del Cádiz Virgili: de la paciencia a la madurez competitiva",
+   "resumen": "El Cádiz Virgili de fútbol sala está viviendo un gran momento. La reciente victoria en Granada ha aupado al equipo de Jesús Azurmendi a la zona alta de la clasificación, consolidando un proyecto que, aunque nuevo, ya recoge los frutos del trabajo bien hecho. El propio entrenador se muestra satisfecho no solo por los resultados recientes, sino por toda la trayectoria del equipo desde el inicio de la temporada. Como en todo proyecto nuevo, el técnico destaca que \"el proceso es importante\" y subraya la necesidad de \"tener esa paciencia para que el equipo se complemente y adquiera esa madurez competitiva tan importante\". Azurmendi insiste en que el buen estado de forma del equipo \"no es solo una racha, sino que es una dinámica desde el principio hasta el día de hoy\", recordando que, a excepción de la derrota contra Mengíbar, solo han perdido dos partidos por la mínima. La comunión con la afición es otro de los pilares que el club quiere reforzar. Aunque Azurmendi confiesa que esperaba una mayor afluencia en los partidos en casa, lanza una invitación a los seguidores: \"Yo invito a la gente que venga, porque este año nos lo vamos a pasar en grande, estoy conventidísimo\". El entrenador destaca la enorme competitividad de la categoría esta temporada, afirmando que hay \"mucha mayor igualdad que en años anteriores\". Según explica, hasta cinco equipos, incluyendo Imperio Rosales, Bujalance, Menjíbar, Jimmy Cartagena y el propio Virgili, se encuentran en una horquilla de apenas cuatro pu",
+   "enlace": "https://www.cope.es/emisoras/andalucia/cadiz-provincia/cadiz/deportes-cadiz/noticias/jesus-azurmendi-claves-exito-cadiz-virgili-paciencia-madurez-competitiva-20261204_3487814.html",
+   "fuente": "COPE",
+   "fecha": 1796364300.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796365009.4636326,
+   "descripcion": "El Cádiz Virgili de fútbol sala ocupa la zona alta de la clasificación tras su último triunfo en Granada. Su entrenador, Jesús Azurmendi, atribuye esta buena trayectoria a la paciencia y a una dinámica positiva mantenida desde el inicio del curso. El técnico valora la alta igualdad en la categoría y señala que los pequeños detalles decidirán los próximos encuentros. El conjunto gaditano se enfrentará este sábado al Dos Hermanas en el pabellón Ciudad de Cádiz.",
+   "resumen_ia": true,
+   "mensaje": 344
+  },
+  "52598d7cc275": {
+   "id": "52598d7cc275",
+   "titulo": "Ecuador y EEUU incautan más de dos toneladas de droga en una operación conjunta",
+   "resumen": "La Armada de Ecuador ha anunciado este jueves la incautación conjunta con la Guardia Costera de Estados Unidos de más de dos toneladas a bordo de […]",
+   "enlace": "https://theobjective.com/internacional/2026-12-04/ecuador-eeuu-toneladas-droga/",
+   "fuente": "The Objective",
+   "fecha": 1796364926.0,
+   "seccion_defecto": "politica",
+   "seccion": "sucesos",
+   "estado": "pendiente",
+   "creada": 1796365013.707797,
+   "descripcion": "La Armada de Ecuador y la Guardia Costera de Estados Unidos han interceptado más de dos toneladas de droga en una embarcación. Durante la intervención en aguas marítimas, las autoridades han arrestado a tres hombres de nacionalidad presumiblemente ecuatoriana. La operación se ha llevado a cabo mediante mecanismos de cooperación internacional contra el narcotráfico. El valor estimado de la mercancía supera los 46 millones de euros en Estados Unidos y alcanza los 65 millones en Europa.",
+   "resumen_ia": true,
+   "mensaje": 345
   }
  },
  "esperando_edicion": {},
@@ -4967,7 +5015,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 14
+  "peticiones": 17
  },
- "ultima_busqueda": 1796364090.7239053
+ "ultima_busqueda": 1796365016.5513556
 }
