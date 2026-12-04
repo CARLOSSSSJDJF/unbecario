@@ -1136,7 +1136,10 @@
   "b8864fc60bb8": 1796371273.553261,
   "23b9c9d4e045": 1796371274.057385,
   "bb2930cb065b": 1796371274.057658,
-  "673fa7e5b3e3": 1796371274.5291893
+  "673fa7e5b3e3": 1796371274.5291893,
+  "aef500ff61cc": 1796372190.419538,
+  "4fe4aba92e88": 1796372191.3650122,
+  "a39bdb717bff": 1796372191.81726
  },
  "noticias": {
   "97bc8db7067f": {
@@ -5438,6 +5441,36 @@
    "descripcion": "El PSOE valenciano afronta críticas internas tras los resultados de las elecciones del 29-N en la capital. La formación liderada por Pilar Bernabé cosechó el tercer peor porcentaje para el partido en las capitales de provincia del país, situándose en el 24,76% de los votos. Varios sectores socialistas cuestionan la estrategia de centrar la campaña en la gestión de la dana y en las críticas al Partido Popular. Por su parte, la dirigente socialista atribuyó el resultado a un contexto de votación en clave nacional para censurar al Ejecutivo central.",
    "resumen_ia": true,
    "mensaje": 380
+  },
+  "aef500ff61cc": {
+   "id": "aef500ff61cc",
+   "titulo": "Archena se vuelca con el baloncesto solidario en el 'All Star La Fede-Canastas Solidarias'",
+   "resumen": "La localidad de Archena acoge este martes 8 de diciembre la cuarta edición del 'All Star La Fede-Canastas Solidarias', una cita social y deportiva impulsada por la Federación de Baloncesto de la Región de Murcia (FBRM). El objetivo principal del evento es recoger alimentos no perecederos que serán destinados a familias sin recursos, con Cáritas como entidad encargada de su distribución. La iniciativa, que se ha convertido en una tradición navideña, se celebrará en el pabellón Joaquín López Fontes y cuenta con el respaldo del Ayuntamiento de Archena, el club Unión Baloncesto Archena y la Comunidad Autónoma. Para poder acceder y disfrutar del espectáculo, el público deberá aportar al menos un kilo de alimentos no perecederos en la entrada. La jornada arrancará a las diez de la mañana con el concurso de mates, seguido a las once por el de triples. El plato fuerte llegará a las doce del mediodía con la disputa de un partido mixto que enfrentará a dos combinados de jugadores y jugadoras de la FBRM. Los nombres de los participantes en los concursos individuales se darán a conocer en los próximos días. El equipo Gesa Azul estará dirigido por Xavi Alarcón (Inversus Aceitunas Fruyper AD Costera Sur). Contará en sus filas con María Alarcón y Lucía Liarte (BFCB Cartagena), Alejandro Tendero (Manibús CB Lumbreras), Bego Rodríguez (Heygaz Molina Basket), Carlos Manzano (AD Inversus Infante), Paula Navarro (Nuut Gourmet Infante), Claudia García (Hozono Global Jairis), Alberto Calabuig (Mes",
+   "enlace": "https://www.cope.es/emisoras/region-de-murcia/murcia-provincia/murcia-san-javier/deportes-cope-en-murcia/noticias/archena-vuelca-baloncesto-solidario-all-star-fede-canastas-solidarias-20261204_3487344.html",
+   "fuente": "COPE",
+   "fecha": 1796371200.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796372191.9027364,
+   "descripcion": "La localidad murciana de Archena acoge la cuarta edición del evento de baloncesto solidario organizado por la federación regional. El objetivo de la cita es la recogida de alimentos no perecederos para familias sin recursos a través de Cáritas. Para acceder al pabellón, los asistentes deben entregar al menos un kilo de comida en la entrada. La jornada incluye concursos de mates y triples, además de un encuentro mixto entre dos combinados de jugadores de la federación.",
+   "resumen_ia": true,
+   "mensaje": 388
+  },
+  "4fe4aba92e88": {
+   "id": "4fe4aba92e88",
+   "titulo": "Marc Márquez se disculpa con el Rey y revela la ayuda que pidió a ChatGPT",
+   "resumen": "El piloto recordó su inesperada conversación con Felipe VI y contó cómo recurrió a la IA para preparar los carteles con los que anunció su retirada.",
+   "enlace": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-04/marc-marquez-se-disculpa-con-el-rey-y-revela-la-ayuda-que-pidio-a-chatgpt-7501866/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+   "fuente": "Libertad Digital",
+   "fecha": 1796371839.0,
+   "seccion_defecto": "politica",
+   "seccion": "deportes",
+   "estado": "pendiente",
+   "creada": 1796372207.8953557,
+   "descripcion": "Marc Márquez acudió a un programa de televisión tras anunciar su retirada de MotoGP y relató una anécdota con el rey Felipe VI. El piloto le había respondido con una fórmula informal tras recibir su llamada de felicitación por el campeonato y aprovechó para pedirle disculpas públicamente. Además, explicó que recurrió a la inteligencia artificial de ChatGPT para localizar copisterías donde imprimir los carteles con los que comunicó su adiós a la competición.",
+   "resumen_ia": true,
+   "mensaje": 389
   }
  },
  "esperando_edicion": {},
@@ -5521,7 +5554,7 @@
  "briefing_hecho": "2026-12-04",
  "ia_uso": {
   "fecha": "2026-12-04",
-  "peticiones": 46
+  "peticiones": 48
  },
- "ultima_busqueda": 1796371363.0902512
+ "ultima_busqueda": 1796372272.1252575
 }
