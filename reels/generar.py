@@ -442,8 +442,32 @@ def enviar_lote(lote, hora=None, con_pendientes=False):
     print(f"Enviados {len(nuevos)} reels nuevos y {len(viejos)} de días anteriores")
 
 
+def avisar_fallo(serie, ruta_log):
+    """Te avisa por Telegram de que un reel no se pudo fabricar, y de si parece falta de saldo en Gemini."""
+    sys.path.insert(0, RAIZ)
+    from unbecario import telegram
+    try:
+        with open(ruta_log, encoding="utf-8", errors="replace") as f:
+            log = f.read()
+    except FileNotFoundError:
+        log = ""
+    ultima = next((l.strip() for l in reversed(log.splitlines()) if l.strip()), "sin detalles")
+    saldo = re.search(r"credit|billing|prepay|insufficient|balance|RESOURCE_EXHAUSTED|quota|\b429\b|\b402\b",
+                      log, re.I)
+    rotulo = SERIES.get(serie, {}).get("rotulo", serie.upper())
+    texto = f"⚠️ No se pudo fabricar el reel de {rotulo}."
+    if saldo:
+        texto += ("\n\nParece que Gemini se ha quedado sin saldo o sin cupo. Recarga en Google AI Studio "
+                  "(aistudio.google.com → Facturación) y, si quieres, relánzalo desde GitHub.")
+    texto += f"\n\nÚltimo mensaje: {ultima[:300]}"
+    telegram.mensaje(texto)
+
+
 def main(args):
     opcion = lambda nombre, defecto=None: args[args.index(nombre) + 1] if nombre in args else defecto
+    if args and args[0] == "avisar-fallo":
+        avisar_fallo(opcion("--serie", "?"), opcion("--log", "fallo.log"))
+        return 0
     if args and args[0] == "--local":
         with open(args[1], encoding="utf-8") as f:
             guion = json.load(f)
