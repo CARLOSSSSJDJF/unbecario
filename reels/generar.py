@@ -25,7 +25,6 @@ import numpy as np
 from reels import audio, dibujo
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CARPETA_VIDEOS = os.path.join(RAIZ, "reels", "videos")
 VOZ = "es-ES-AlvaroNeural"
 VELOCIDAD = "+14%"
 HUECO = .06          # silencio entre frases: casi nada, ritmo de redes
@@ -51,12 +50,21 @@ CATALOGO = """ESCENAS DISPONIBLES (elige una por frase; "datos" con estos campos
 INSTRUCCIONES = """Eres el guionista de UnBecario, un medio informativo español en Instagram. Escribes guiones de Reels
 de 25-40 segundos que explican política y economía a gente joven, con ritmo de redes sociales.
 
-FÓRMULA OBLIGATORIA:
-1. Frase 1 = GANCHO: un hecho concreto y sorprendente, con nombre o cifra. Nada de «¿Sabías que…?» ni preguntas de examen.
-2. Una idea por frase. Frases de 4 a 12 palabras. Lenguaje de calle, sin tecnicismos (o explicándolos en la misma frase).
-3. Caso real con nombres y cifras, no teoría.
-4. Última frase = REMATE: la idea que se lleva el que lo ve, corta y redonda. Sin «síguenos», sin despedidas.
-5. Entre 8 y 13 frases; entre 70 y 115 palabras en total.
+FÓRMULA OBLIGATORIA (estilo shorts de historias que enganchan):
+1. GANCHO (frase 1): una contradicción o un hecho que parece imposible, que deja una pregunta abierta en la cabeza.
+   Formas que funcionan: «Ganó las elecciones… y no pudo gobernar.» / «No ganó nada vendiendo su casa. Y aun así le cobraron.» /
+   «Dos personas heredan la misma casa. Una paga 0. La otra, miles.» Nunca empieces explicando contexto, definiendo
+   un concepto ni con «¿Sabías que…?».
+2. CONTEXTO MÍNIMO (1-2 frases): solo lo justo para entender. Nombres, fechas y cifras concretas.
+3. TENSIÓN: cada frase añade UN dato nuevo y empuja a la siguiente («Pero…», «Y entonces…», «Aquí viene lo bueno.»).
+   Cuenta una historia en orden, no una lista de datos.
+4. GIRO o REVELACIÓN: el dato que resuelve el gancho.
+5. REMATE (última frase): corta y redonda, que cierre la pregunta del gancho. Si es de economía, un consejo práctico.
+   Sin «síguenos», sin despedidas.
+- Una idea por frase. Frases de 4 a 12 palabras. Lenguaje de calle, como se lo contarías a un amigo; si usas un término
+  técnico, explícalo en la misma frase.
+- Entre 8 y 13 frases; entre 70 y 115 palabras en total.
+- Si el tema trae un AVISO (p. ej. «Depende de tu ayuntamiento»), mételo con naturalidad en una frase.
 
 REGLAS DE VERDAD (las más importantes):
 - Usa SOLO los datos verificados que te paso. No añadas cifras, fechas, nombres ni hechos que no estén ahí.
@@ -70,6 +78,7 @@ REGLAS DE VERDAD (las más importantes):
 Elige la escena que MEJOR ilustre cada frase y varíalas: no repitas la misma escena dos veces seguidas.
 TODAS las frases llevan "datos" completos. En "personaje" el "nombre" es obligatorio (apellido en mayúsculas).
 Los rótulos de las escenas son de 1 a 5 palabras y deben reforzar lo que dice la voz, no repetirlo entero.
+En temas de economía, los personajes pueden ser genéricos: «TÚ», «HACIENDA», «AYUNTAMIENTO», «HEREDERO», «CASERO».
 La escena "lista" solo si hay 2-8 cosas concretas que enumerar (partidos, pasos); nunca para ideas abstractas.
 
 EJEMPLO DE ESTILO (OTRO TEMA; copia el ritmo, no el contenido):
@@ -171,7 +180,8 @@ def validar(guion, tema):
 def escribir_guion(tema):
     sistema = INSTRUCCIONES.format(catalogo=CATALOGO)
     usuario = (f"TEMA: {tema['tema']}\nENFOQUE: {tema.get('angulo', '')}\n\nDATOS VERIFICADOS:\n- "
-               + "\n- ".join(tema["datos"]) + "\n\nFUENTES: " + "; ".join(tema.get("fuentes", [])))
+               + "\n- ".join(tema["datos"]) + "\n\nFUENTES: " + "; ".join(tema.get("fuentes", []))
+               + (f"\n\nAVISO: {tema['aviso']}" if tema.get("aviso") else ""))
     mensajes = [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]
     ultimo = None
     for intento in range(1, 6):
@@ -293,12 +303,28 @@ def render(guion, salida, simulada=False):
 
 # --- 4. Telegram --------------------------------------------------------------------
 
-def enviar_telegram(guion, tema, ruta_video, duracion, reel_id):
+SERIES = {
+    "politica": {"rotulo": "POLÍTICA", "franja": "16:00"},
+    "economia": {"rotulo": "ECONOMÍA", "franja": "19:00"},
+}
+CARPETA_LOTES = os.path.join(RAIZ, "reels", "lotes")
+USADOS = os.path.join(RAIZ, "reels", "usados.json")
+ZONA = "Europe/Madrid"
+
+
+def ahora_madrid():
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo(ZONA))
+
+
+def enviar_telegram(guion, tema, ruta_video, duracion, reel_id, serie="politica", reserva=False, cabecera=""):
     sys.path.insert(0, RAIZ)
     from unbecario import telegram
-    manana = dt.date.today() + dt.timedelta(days=1)
-    franja = "16:00"
-    pie = (f"🎬 REEL · POLÍTICA\n«{guion.get('titulo', tema['tema'])}»\n\n"
+    info = SERIES[serie]
+    manana = (ahora_madrid() + dt.timedelta(days=1)).date()
+    franja = info["franja"]
+    etiqueta = f"REEL · {info['rotulo']}" + (" · RESERVA" if reserva else "")
+    pie = (f"{cabecera}🎬 {etiqueta}\n«{guion.get('titulo', tema['tema'])}»\n\n"
            f"Si lo apruebas, sale el {manana:%d/%m} a las {franja}.")
     telegram._llamar("sendVideo", {"chat_id": telegram.config.TELEGRAM_ADMIN, "caption": pie,
                                    "supports_streaming": "true", "width": 1080, "height": 1920,
@@ -314,38 +340,116 @@ def enviar_telegram(guion, tema, ruta_video, duracion, reel_id):
     telegram.mensaje(texto, teclado_botones=botones)
 
 
-# --- Todo junto ---------------------------------------------------------------------
+# --- Banco de temas -------------------------------------------------------------------
 
-def elegir_tema(serie="politica", tema_id=None):
+def cargar_banco():
     with open(os.path.join(RAIZ, "reels", "temas.json"), encoding="utf-8") as f:
-        banco = json.load(f)
-    temas = banco[serie]
+        return json.load(f)
+
+
+def cargar_usados():
+    try:
+        with open(USADOS, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def elegir_tema(serie="politica", tema_id=None, n=0):
+    """El n-ésimo tema de la serie que aún no se ha mandado (si se acaban, vuelve a los más antiguos)."""
+    temas = cargar_banco()[serie]
     if tema_id:
         return next(t for t in temas if t["id"] == tema_id)
-    return temas[0]
+    usados = cargar_usados()
+    frescos = [t for t in temas if t["id"] not in usados]
+    viejos = sorted((t for t in temas if t["id"] in usados), key=lambda t: usados[t["id"]])
+    cola = frescos + viejos
+    return cola[n % len(cola)]
+
+
+def plan_noche(fecha):
+    """Los 3 reels de la noche: uno de política, uno de economía y una reserva que alterna de serie cada día."""
+    extra = "politica" if fecha.toordinal() % 2 == 0 else "economia"
+    return [("politica", 0, False), ("economia", 0, False), (extra, 1, True)]
+
+
+# --- Órdenes ------------------------------------------------------------------------
+
+def fabricar(serie, n, reserva, lote, tema_id=None):
+    """Hace un reel y lo deja en la carpeta del lote, sin mandarlo."""
+    os.makedirs(lote, exist_ok=True)
+    tema = elegir_tema(serie, tema_id, n)
+    guion = escribir_guion(tema)
+    reel_id = f"{ahora_madrid():%Y%m%d}-{tema['id']}"
+    salida = os.path.join(lote, f"{reel_id}.mp4")
+    dur = render(guion, salida)
+    meta = {"id": reel_id, "tema": tema["id"], "serie": serie, "reserva": reserva, "estado": "pendiente",
+            "duracion": dur, **guion}
+    with open(os.path.join(lote, f"{reel_id}.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    print(f"Reel listo: {salida} · {dur:.1f} s · tema {tema['id']}")
+    return meta, salida
+
+
+def esperar_hasta(hora):
+    h, m = map(int, hora.split(":"))
+    ahora = ahora_madrid()
+    objetivo = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
+    falta = (objetivo - ahora).total_seconds()
+    if falta > 0:
+        print(f"Reels listos a las {ahora:%H:%M}. Espero {falta / 60:.0f} min hasta las {hora}…", flush=True)
+        time.sleep(falta)
+
+
+def enviar_lote(lote, hora=None):
+    """Manda juntos todos los reels del lote (política, economía y reserva) y apunta los temas como usados."""
+    metas = []
+    for nombre in sorted(os.listdir(lote)):
+        if nombre.endswith(".json"):
+            with open(os.path.join(lote, nombre), encoding="utf-8") as f:
+                metas.append(json.load(f))
+    if not metas:
+        raise RuntimeError("No hay ningún reel en el lote: falló la fabricación de los tres")
+    metas.sort(key=lambda m: (m.get("reserva", False), m["serie"] != "politica"))
+    if hora:
+        esperar_hasta(hora)
+    banco = cargar_banco()
+    usados = cargar_usados()
+    for i, m in enumerate(metas):
+        tema = next(t for t in banco[m["serie"]] if t["id"] == m["tema"])
+        cabecera = f"🗓️ REELS PARA MAÑANA ({len(metas)})\nElige uno para las 16:00 y otro para las 19:00.\n\n" if i == 0 else ""
+        enviar_telegram(m, tema, os.path.join(lote, f"{m['id']}.mp4"), m["duracion"], m["id"],
+                        m["serie"], m.get("reserva", False), cabecera)
+        usados[m["tema"]] = f"{ahora_madrid():%Y-%m-%d}"
+    with open(USADOS, "w", encoding="utf-8") as f:
+        json.dump(usados, f, ensure_ascii=False, indent=1)
+    print(f"Enviados {len(metas)} reels a Telegram")
 
 
 def main(args):
-    os.makedirs(CARPETA_VIDEOS, exist_ok=True)
+    opcion = lambda nombre, defecto=None: args[args.index(nombre) + 1] if nombre in args else defecto
     if args and args[0] == "--local":
         with open(args[1], encoding="utf-8") as f:
             guion = json.load(f)
-        salida = os.path.join(CARPETA_VIDEOS, "prueba-local.mp4")
+        salida = os.path.join(RAIZ, "reels", "prueba-local.mp4")
         dur = render(guion, salida, simulada=True)
         print(f"Vídeo de prueba (sin voz): {salida} · {dur:.1f} s")
         return 0
-    tema_id = args[args.index("--tema") + 1] if "--tema" in args else None
-    tema = elegir_tema("politica", tema_id)
-    guion = escribir_guion(tema)
-    reel_id = f"{dt.date.today():%Y%m%d}-{tema['id']}"
-    salida = os.path.join(CARPETA_VIDEOS, f"{reel_id}.mp4")
-    dur = render(guion, salida)
-    with open(os.path.join(CARPETA_VIDEOS, f"{reel_id}.json"), "w", encoding="utf-8") as f:
-        json.dump({"id": reel_id, "tema": tema["id"], "estado": "pendiente", "duracion": dur, **guion},
-                  f, ensure_ascii=False, indent=1)
-    print(f"Reel listo: {salida} · {dur:.1f} s")
-    enviar_telegram(guion, tema, salida, dur, reel_id)
-    print("Enviado a Telegram")
+    if args and args[0] == "plan":
+        # imprime la matriz de la noche para GitHub Actions
+        print(json.dumps([{"serie": s, "n": n, "reserva": r} for s, n, r in plan_noche(ahora_madrid().date())]))
+        return 0
+    if args and args[0] == "fabricar":
+        fabricar(opcion("--serie", "politica"), int(opcion("--n", "0")), opcion("--reserva", "no") == "si",
+                 opcion("--lote"), opcion("--tema"))
+        return 0
+    if args and args[0] == "enviar":
+        enviar_lote(opcion("--lote"), opcion("--hora"))
+        return 0
+    # un reel suelto, ya: python -m reels.generar --serie economia [--tema id]
+    lote = os.path.join(CARPETA_LOTES, f"suelto-{ahora_madrid():%Y%m%d-%H%M}")
+    fabricar(opcion("--serie", "politica"), 0, False, lote, opcion("--tema"))
+    enviar_lote(lote)
     return 0
 
 

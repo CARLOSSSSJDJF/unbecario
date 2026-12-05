@@ -12,7 +12,132 @@
         "Investidura de Pedro Sánchez, 16 de noviembre de 2023: 179 votos a favor (PSOE 121, Sumar 31, ERC 7, Junts 7, EH Bildu 6, PNV 5, BNG 1, Coalición Canaria 1) y 171 en contra. Fue investido presidente."
       ],
       "fuentes": ["Congreso de los Diputados, Diario de Sesiones (29/09/2023 y 16/11/2023)", "Constitución Española, art. 99"]
+    },
+    {
+      "id": "mocion-censura-2018",
+      "tema": "El día que echaron a un presidente en 24 horas: la moción de censura de 2018",
+      "angulo": "Explicar cómo funciona una moción de censura (constructiva: para echar al presidente hay que proponer otro) con el caso real de 2018. Neutral; solo hechos.",
+      "datos": [
+        "Artículo 113 de la Constitución: la moción de censura debe incluir un candidato a la Presidencia del Gobierno y aprobarse por mayoría absoluta del Congreso (176 de 350 diputados).",
+        "El 24 de mayo de 2018 la Audiencia Nacional hizo pública la sentencia de la primera época del caso Gürtel, que condenó al PP como partícipe a título lucrativo.",
+        "El 25 de mayo de 2018 el PSOE registró una moción de censura contra el Gobierno de Mariano Rajoy, con Pedro Sánchez como candidato.",
+        "El debate fue el 31 de mayo y el 1 de junio de 2018.",
+        "Votación del 1 de junio de 2018: 180 a favor (PSOE, Unidos Podemos, ERC, PNV, PDeCAT, Compromís, EH Bildu y Nueva Canarias), 169 en contra (PP, Ciudadanos, UPN y Foro) y 1 abstención (Coalición Canaria).",
+        "Fue la primera moción de censura que salió adelante desde la Constitución de 1978. Rajoy dejó de ser presidente y Pedro Sánchez pasó a serlo."
+      ],
+      "fuentes": ["Congreso de los Diputados, Diario de Sesiones n.º 127 (1/06/2018)", "Constitución Española, art. 113"]
+    },
+    {
+      "id": "gurtel-epoca-1",
+      "tema": "Gürtel en 30 segundos: la trama que acabó tumbando a un Gobierno",
+      "angulo": "Contar la trama y las condenas firmes de la primera época (1999-2005). Distinguir bien: el PP no fue condenado penalmente, sino como partícipe a título lucrativo (responsable civil por beneficiarse). Neutral, sin adjetivos.",
+      "datos": [
+        "La primera época del caso Gürtel juzgó la actividad de la red empresarial liderada por Francisco Correa entre 1999 y 2005.",
+        "Sentencia de la Audiencia Nacional (fechada el 17 de mayo de 2018 y hecha pública el 24 de mayo de 2018): condenó a 29 de los 37 acusados por delitos como cohecho, falsedad, fraude a la administración y asociación ilícita.",
+        "Francisco Correa fue condenado a 51 años y 11 meses de prisión. El extesorero del PP Luis Bárcenas, a 33 años y 4 meses de prisión.",
+        "El PP fue condenado como partícipe a título lucrativo a devolver 245.492 euros: no por cometer delitos, sino por haberse beneficiado económicamente de la trama.",
+        "El 14 de octubre de 2020 el Tribunal Supremo confirmó en lo esencial la sentencia, incluida la responsabilidad a título lucrativo del PP. Rebajó algunas penas (Correa quedó en 51 años).",
+        "La sentencia de la Audiencia Nacional de 2018 fue el detonante de la moción de censura que presentó el PSOE al día siguiente."
+      ],
+      "fuentes": ["Poder Judicial: nota de la Audiencia Nacional (24/05/2018)", "Tribunal Supremo, STS 507/2020, de 14 de octubre"]
+    },
+    {
+      "id": "amnistia-2024",
+      "tema": "La ley de amnistía: qué es, cómo se aprobó y qué dijo el Constitucional",
+      "angulo": "Explicar qué hace una amnistía (borrar la responsabilidad penal, no solo la pena) y el recorrido de la ley. Totalmente neutral: no valorar si es justa o no; si mencionas posturas, la de ambos lados en una frase.",
+      "datos": [
+        "Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña. Se publicó en el BOE el 11 de junio de 2024 y entró en vigor ese mismo día.",
+        "Una amnistía extingue la responsabilidad penal, administrativa o contable por los hechos amnistiados (art. 3 de la ley); un indulto, en cambio, solo perdona la pena.",
+        "El Senado la vetó el 14 de mayo de 2024. El 30 de mayo de 2024 el Congreso levantó el veto por 177 votos a favor y 172 en contra.",
+        "El PP y varias comunidades autónomas presentaron recursos de inconstitucionalidad.",
+        "En junio de 2025 el Tribunal Constitucional avaló la ley en lo esencial (STC 137/2025), por 6 votos a 4, desestimando prácticamente todo el recurso del PP."
+      ],
+      "fuentes": ["BOE núm. 141, de 11/06/2024 (LO 1/2024)", "Congreso, Diario de Sesiones (30/05/2024)", "Tribunal Constitucional, STC 137/2025"]
+    },
+    {
+      "id": "reparto-escanos",
+      "tema": "Por qué tu voto no vale lo mismo en Soria que en Madrid: cómo se reparten los escaños",
+      "angulo": "Explicar el sistema electoral del Congreso de forma sencilla: circunscripción provincial, mínimo por provincia y método D'Hondt. Sin valorar si es justo; puedes decir que es un debate recurrente.",
+      "datos": [
+        "El Congreso tiene 350 diputados (Ley Orgánica 5/1985 del Régimen Electoral General, art. 162).",
+        "La circunscripción es la provincia. Cada provincia tiene de entrada un mínimo de 2 diputados; Ceuta y Melilla eligen 1 cada una. El resto se reparte según población.",
+        "Dentro de cada provincia, los escaños se asignan con el método D'Hondt: se dividen los votos de cada partido entre 1, 2, 3… y se dan los escaños a los cocientes más altos (art. 163).",
+        "Para entrar en el reparto de una provincia, un partido necesita al menos el 3% de los votos válidos de esa provincia (art. 163).",
+        "Como hay un mínimo fijo por provincia, en las provincias poco pobladas se necesitan menos votos por cada escaño que en las muy pobladas."
+      ],
+      "fuentes": ["Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, arts. 161-163"]
     }
   ],
-  "economia": []
+  "economia": [
+    {
+      "id": "ibi",
+      "tema": "El IBI: el impuesto que pagas cada año solo por tener una casa",
+      "angulo": "Educación financiera para independizarse: qué es, cómo se calcula y por qué varía tanto de un municipio a otro. Cerrar con un consejo práctico (mirar el recibo y el valor catastral). Divulgación, no asesoramiento.",
+      "datos": [
+        "El Impuesto sobre Bienes Inmuebles (IBI) es un impuesto municipal obligatorio que se paga cada año por ser propietario de un inmueble.",
+        "Se calcula sobre el valor catastral del inmueble (no sobre el precio de mercado), que fija el Catastro.",
+        "Cuota = valor catastral × tipo de gravamen. Para inmuebles urbanos, cada ayuntamiento fija el tipo entre un mínimo del 0,4% y un máximo del 1,10% (art. 72 de la Ley Reguladora de las Haciendas Locales), con algunos recargos posibles.",
+        "Ejemplo: con un valor catastral de 100.000 euros, al 0,4% se pagan 400 euros al año y al 1,10%, 1.100 euros.",
+        "Lo paga quien es propietario a 1 de enero del año. Si vives de alquiler, el obligado es el propietario, aunque el contrato puede pactar que lo repercuta al inquilino."
+      ],
+      "fuentes": ["Real Decreto Legislativo 2/2004 (Ley Reguladora de las Haciendas Locales), arts. 60-77"],
+      "aviso": "Depende de tu ayuntamiento."
+    },
+    {
+      "id": "tasa-basuras",
+      "tema": "La tasa de basuras: por qué desde 2025 te llega (o te sube) un recibo nuevo",
+      "angulo": "Explicar el origen (ley de 2022), qué cubre y por qué cambia según el municipio. Neutral: es una obligación legal para los ayuntamientos.",
+      "datos": [
+        "La Ley 7/2022, de 8 de abril, de residuos y suelos contaminados, obliga a las entidades locales a tener una tasa específica, diferenciada y no deficitaria que refleje el coste real de recoger, transportar y tratar la basura (art. 11.3).",
+        "La ley entró en vigor el 10 de abril de 2022 y daba 3 años: el plazo terminó el 10 de abril de 2025.",
+        "Antes, muchos ayuntamientos no tenían tasa o cobraban menos de lo que costaba el servicio y lo cubrían con otros impuestos como el IBI.",
+        "Cada ayuntamiento fija el importe, así que varía mucho entre municipios. La ley recomienda sistemas de pago por generación (quien más basura genera, más paga), pero no los impone.",
+        "En julio de 2025 la OCU denunció que la normativa de 17 capitales de provincia incumplía la nueva ley."
+      ],
+      "fuentes": ["Ley 7/2022, de 8 de abril, art. 11.3", "OCU, nota de prensa (07/07/2025)"],
+      "aviso": "Depende de tu ayuntamiento."
+    },
+    {
+      "id": "plusvalia-municipal",
+      "tema": "La plusvalía municipal: el impuesto que te cobran al vender (o heredar) una casa… y cuándo no tienes que pagarlo",
+      "angulo": "Explicar qué es y el gran cambio de 2021: si vendes sin ganar dinero, no pagas, y si ganas, eliges el método que te salga más barato. Consejo práctico: guardar escrituras de compra y venta.",
+      "datos": [
+        "La plusvalía municipal (Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana) la cobra el ayuntamiento cuando un inmueble urbano cambia de dueño: venta, herencia o donación.",
+        "El 26 de octubre de 2021 el Tribunal Constitucional (STC 182/2021) anuló la forma de calcularla porque el método objetivo no podía ser el único admitido.",
+        "El Real Decreto-ley 26/2021, de 8 de noviembre, rehízo el impuesto: si no hay ganancia (vendes por menos de lo que compraste), no se paga.",
+        "Si hay ganancia, el contribuyente puede elegir el método que le resulte más favorable: el objetivo (valor catastral del suelo por unos coeficientes según los años) o el real (la ganancia efectiva).",
+        "En una venta, lo paga normalmente quien vende; en una herencia, quien hereda."
+      ],
+      "fuentes": ["Real Decreto-ley 26/2021, de 8 de noviembre (BOE 9/11/2021)", "Tribunal Constitucional, STC 182/2021"],
+      "aviso": "Depende de tu ayuntamiento."
+    },
+    {
+      "id": "plan-pensiones",
+      "tema": "Plan de pensiones: el truco legal para pagar menos IRPF (y su letra pequeña)",
+      "angulo": "Explicar cómo reduce el IRPF, los límites y la letra pequeña: el dinero queda bloqueado hasta la jubilación (salvo supuestos) y al rescatarlo tributa. Divulgación, no recomendación de producto.",
+      "datos": [
+        "Lo que aportas a un plan de pensiones individual se resta de tu base imponible del IRPF, con un límite de 1.500 euros al año o el 30% de tus rendimientos netos del trabajo y de actividades económicas (el menor de los dos).",
+        "Si tu empresa aporta a un plan de empleo, el límite conjunto puede subir hasta 10.000 euros al año (1.500 + hasta 8.500 más).",
+        "El ahorro depende de tu tipo marginal: con un tipo del 30%, aportar 1.500 euros reduce el IRPF hasta 450 euros ese año (1.500 × 30%).",
+        "Hasta 2020 el límite era de 8.000 euros; en 2021 bajó a 2.000 y desde 2022 es de 1.500.",
+        "Letra pequeña: el dinero no se puede sacar cuando quieras (en general, hasta la jubilación o supuestos tasados), y al rescatarlo tributa en el IRPF como rendimiento del trabajo."
+      ],
+      "fuentes": ["Ley 35/2006 del IRPF, arts. 51-52", "Agencia Tributaria"],
+      "aviso": "Divulgación, no asesoramiento financiero."
+    },
+    {
+      "id": "sucesiones",
+      "tema": "Heredar la misma casa: casi gratis en una comunidad y caro en otra. El impuesto de sucesiones",
+      "angulo": "Explicar que es un impuesto estatal pero cedido a las comunidades, que pueden bonificarlo, y por eso heredar cuesta muy distinto según dónde. Neutral: no opinar sobre si debe existir.",
+      "datos": [
+        "El Impuesto sobre Sucesiones y Donaciones grava lo que recibes en una herencia o donación. Es un impuesto estatal, pero su gestión y recaudación están cedidas a las comunidades autónomas.",
+        "Las comunidades pueden aprobar sus propias reducciones y bonificaciones, por eso lo que se paga por la misma herencia cambia mucho según la comunidad.",
+        "La Comunidad de Madrid aplica una bonificación del 99% de la cuota a hijos, padres y cónyuges (grupos I y II de parentesco).",
+        "Otras comunidades como Andalucía, Murcia, Castilla y León o La Rioja también tienen bonificaciones que dejan el impuesto cerca de cero para familiares directos, con condiciones propias.",
+        "Las bonificaciones suelen ser menores para hermanos, tíos o sobrinos y para personas sin parentesco."
+      ],
+      "fuentes": ["Ley 29/1987 del Impuesto sobre Sucesiones y Donaciones", "Ley 22/2009 de financiación autonómica"],
+      "aviso": "Depende de tu comunidad autónoma."
+    }
+  ]
 }
