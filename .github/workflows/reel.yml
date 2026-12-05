@@ -1,12 +1,30 @@
 name: Reel
 
+# Cada noche (domingo a viernes) fabrica 3 reels en paralelo y los manda juntos a Telegram a las 22:30 (hora de Madrid).
+# Arranca con tiempo de sobra: GitHub puede retrasar los avisos programados y el envío espera a su hora exacta.
 on:
+  schedule:
+    - cron: "10 19 * * 0-5"   # 20:10 en invierno / 21:10 en verano (hora de Madrid)
   workflow_dispatch:
     inputs:
+      modo:
+        description: "noche = los 3 reels de la noche · suelto = uno solo"
+        type: choice
+        options: [noche, suelto]
+        default: noche
+      serie:
+        description: "Solo para «suelto»"
+        type: choice
+        options: [politica, economia]
+        default: politica
       tema:
-        description: "id del tema (vacío = el siguiente del banco)"
+        description: "Solo para «suelto»: id del tema (vacío = el siguiente sin usar)"
         required: false
         default: ""
+      esperar:
+        description: "En «noche», esperar a las 22:30 para mandarlos"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -15,14 +33,40 @@ concurrency:
   group: reel
   cancel-in-progress: false
 
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+  TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
+
 jobs:
-  reel:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-      TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
+    outputs:
+      matriz: ${{ steps.plan.outputs.matriz }}
+      lote: ${{ steps.plan.outputs.lote }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: plan
+        run: |
+          if [ "${{ inputs.modo }}" = "suelto" ]; then
+            echo 'matriz=[{"serie":"${{ inputs.serie }}","n":0,"reserva":false}]' >> "$GITHUB_OUTPUT"
+            echo "lote=suelto-$(TZ=Europe/Madrid date +%Y%m%d-%H%M)" >> "$GITHUB_OUTPUT"
+          else
+            echo "matriz=$(python -m reels.generar plan)" >> "$GITHUB_OUTPUT"
+            echo "lote=noche-$(TZ=Europe/Madrid date +%Y%m%d)" >> "$GITHUB_OUTPUT"
+          fi
+
+  fabricar:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        reel: ${{ fromJson(needs.plan.outputs.matriz) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,19 +74,45 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install Pillow numpy edge-tts
-      - name: Guion, voz, animación y envío a Telegram
+      - name: Guion, voz y animación
         run: |
-          if [ -n "${{ inputs.tema }}" ]; then
-            python -m reels.generar --tema "${{ inputs.tema }}"
+          python -m reels.generar fabricar --serie "${{ matrix.reel.serie }}" --n "${{ matrix.reel.n }}" \
+            --reserva "${{ matrix.reel.reserva && 'si' || 'no' }}" --lote "reels/lotes/${{ needs.plan.outputs.lote }}" \
+            ${{ inputs.tema != '' && format('--tema {0}', inputs.tema) || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ matrix.reel.serie }}-${{ matrix.reel.n }}
+          path: reels/lotes/${{ needs.plan.outputs.lote }}/
+          retention-days: 7
+
+  enviar:
+    needs: [plan, fabricar]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reel-*
+          merge-multiple: true
+          path: reels/lotes/${{ needs.plan.outputs.lote }}/
+      - name: Mandar los reels juntos a Telegram
+        run: |
+          if [ "${{ inputs.modo }}" = "suelto" ] || [ "${{ inputs.esperar }}" = "false" ]; then
+            python -m reels.generar enviar --lote "reels/lotes/${{ needs.plan.outputs.lote }}"
           else
-            python -m reels.generar
+            python -m reels.generar enviar --lote "reels/lotes/${{ needs.plan.outputs.lote }}" --hora 22:30
           fi
-      - name: Guardar el vídeo en el proyecto
+      - name: Guardar guiones y temas usados
         if: always()
         run: |
           git config user.name "UnBecario bot"
           git config user.email "bot@users.noreply.github.com"
-          git add reels/videos || true
-          git commit -m "Reel generado" || exit 0
+          git add reels/usados.json reels/lotes/*/*.json || true
+          git commit -m "Reels ${{ needs.plan.outputs.lote }}" || exit 0
           git pull --rebase --autostash
           git push
