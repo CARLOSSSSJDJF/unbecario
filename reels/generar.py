@@ -22,7 +22,7 @@ import urllib.request
 
 import numpy as np
 
-from reels import audio, dibujo
+from reels import audio, dibujo, registro
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOZ = "es-ES-AlvaroNeural"
@@ -287,28 +287,30 @@ def ahora_madrid():
     return dt.datetime.now(ZoneInfo(ZONA))
 
 
-def enviar_telegram(guion, tema, ruta_video, duracion, reel_id, serie="politica", reserva=False, cabecera=""):
+def enviar_telegram(meta, video, cabecera="", dia=None):
+    """Manda el vídeo y, debajo, el guion con los botones. `video` es la ruta del MP4 o el file_id
+    de Telegram (para volver a mandar uno que ya se envió). Devuelve lo que hay que guardar en la ficha."""
     sys.path.insert(0, RAIZ)
     from unbecario import telegram
-    info = SERIES[serie]
-    manana = (ahora_madrid() + dt.timedelta(days=1)).date()
-    franja = info["franja"]
-    etiqueta = f"REEL · {info['rotulo']}"
-    pie = (f"{cabecera}🎬 {etiqueta}\n«{guion.get('titulo', tema['tema'])}»\n\n"
-           f"Elige si sale el {manana:%d/%m} a las 16:00 o a las 19:00.")
-    telegram._llamar("sendVideo", {"chat_id": telegram.config.TELEGRAM_ADMIN, "caption": pie,
-                                   "supports_streaming": "true", "width": 1080, "height": 1920,
-                                   "duration": int(round(duracion))}, {"video": ruta_video})
-    lineas = "\n".join(f"{i}. {b['texto']}" for i, b in enumerate(guion["beats"], 1))
-    texto = (f"📝 GUION\n{lineas}\n\n📲 DESCRIPCIÓN PARA INSTAGRAM\n{guion.get('descripcion', '')}\n\n"
-             f"{guion.get('hashtags', '')}")
-    botones = {"inline_keyboard": [
-        [{"text": "✅ Publicar 16:00", "callback_data": f"rp16:{reel_id}"},
-         {"text": "✅ Publicar 19:00", "callback_data": f"rp19:{reel_id}"}],
-        [{"text": "🔄 Rehacer", "callback_data": f"rreh:{reel_id}"},
-         {"text": "❌ Descartar", "callback_data": f"rdes:{reel_id}"}],
-    ]}
-    telegram.mensaje(texto, teclado_botones=botones)
+    info = SERIES[meta["serie"]]
+    if dia == "proxima":
+        cuando = "Elige la hora: sale en la próxima franja de las 16:00 o de las 19:00."
+    else:
+        dia = dia or registro.proximo_dia_con_reels((ahora_madrid() + dt.timedelta(days=1)).date())
+        cuando = f"Elige si sale el {registro.fecha_bonita(dia)} a las 16:00 o a las 19:00."
+    pie = f"{cabecera}🎬 REEL · {info['rotulo']}\n«{meta.get('titulo', meta['tema'])}»\n\n{cuando}"
+    datos = {"chat_id": telegram.config.TELEGRAM_ADMIN, "caption": pie[:1024], "supports_streaming": "true",
+             "width": 1080, "height": 1920, "duration": int(round(meta["duracion"]))}
+    if os.path.exists(str(video)):
+        msg = telegram._llamar("sendVideo", datos, {"video": video})
+    else:
+        msg = telegram._llamar("sendVideo", {**datos, "video": video})
+    lineas = "\n".join(f"{i}. {b['texto']}" for i, b in enumerate(meta["beats"], 1))
+    texto = (f"📝 GUION\n{lineas}\n\n📲 DESCRIPCIÓN PARA INSTAGRAM\n{meta.get('descripcion', '')}\n\n"
+             f"{meta.get('hashtags', '')}")
+    msg_texto = telegram.mensaje(texto, teclado_botones=registro.teclado_pendiente(meta["id"]))
+    archivo = msg.get("video") or msg.get("document") or {}
+    return {"file_id": archivo.get("file_id"), "msg_video": msg["message_id"], "msg_texto": msg_texto}
 
 
 # --- Banco de temas -------------------------------------------------------------------
@@ -347,9 +349,15 @@ def temas_restantes():
 
 
 def plan_noche(fecha):
-    """Los 3 reels de la noche: uno de política, uno de economía y una reserva que alterna de serie cada día."""
-    extra = "politica" if fecha.toordinal() % 2 == 0 else "economia"
-    return [("politica", 0, False), ("economia", 0, False), (extra, 1, True)]
+    """Los reels que hay que fabricar esta noche: uno de política y uno de economía, más una reserva
+    que alterna de serie cada día. Si ya hay reels sin publicar de otras noches, la reserva no se hace:
+    te vuelven a llegar esos y no se gasta un tema nuevo."""
+    if os.path.isdir(os.path.join(CARPETA_LOTES, f"noche-{fecha:%Y%m%d}")):
+        return []                       # esta noche ya se hizo (aviso repetido)
+    plan = [("politica", 0, False), ("economia", 0, False)]
+    if not registro.sin_publicar():
+        plan.append(("politica" if fecha.toordinal() % 2 == 0 else "economia", 1, True))
+    return plan
 
 
 # --- Órdenes ------------------------------------------------------------------------
@@ -359,7 +367,7 @@ def fabricar(serie, n, reserva, lote, tema_id=None):
     os.makedirs(lote, exist_ok=True)
     tema = elegir_tema(serie, tema_id, n)
     guion = escribir_guion(tema)
-    reel_id = f"{ahora_madrid():%Y%m%d}-{tema['id']}"
+    reel_id = f"{ahora_madrid():%Y%m%d%H%M}-{tema['id']}"
     salida = os.path.join(lote, f"{reel_id}.mp4")
     dur = render(guion, salida)
     meta = {"id": reel_id, "tema": tema["id"], "serie": serie, "reserva": reserva, "estado": "pendiente",
@@ -380,37 +388,58 @@ def esperar_hasta(hora):
         time.sleep(falta)
 
 
-def enviar_lote(lote, hora=None):
-    """Manda juntos todos los reels del lote (política, economía y reserva) y apunta los temas como usados."""
-    metas = []
+def enviar_lote(lote, hora=None, con_pendientes=False):
+    """Manda juntos los reels nuevos del lote y, detrás, los de noches anteriores que sigan sin
+    programar ni descartar. Apunta los temas como usados y guarda en cada ficha cómo encontrar el vídeo."""
+    sys.path.insert(0, RAIZ)
+    from unbecario import telegram
+    nuevos = []
+    os.makedirs(lote, exist_ok=True)
     for nombre in sorted(os.listdir(lote)):
         if nombre.endswith(".json"):
-            with open(os.path.join(lote, nombre), encoding="utf-8") as f:
-                metas.append(json.load(f))
-    if not metas:
-        raise RuntimeError("No hay ningún reel en el lote: falló la fabricación de los tres")
-    metas.sort(key=lambda m: (m.get("reserva", False), m["serie"] != "politica"))
+            ruta = os.path.join(lote, nombre)
+            with open(ruta, encoding="utf-8") as f:
+                nuevos.append((json.load(f), ruta))
+    nuevos.sort(key=lambda par: (par[0].get("reserva", False), par[0]["serie"] != "politica"))
     if hora:
         esperar_hasta(hora)
-    banco = cargar_banco()
+    hoy = f"{ahora_madrid():%Y-%m-%d}"
+    viejos = [(m, m.pop("_ruta")) for m in registro.sin_publicar(antes_de=hoy)] if con_pendientes else []
+    if not nuevos and not viejos:
+        raise RuntimeError("No hay ningún reel en el lote: falló la fabricación")
     usados = cargar_usados()
-    for i, m in enumerate(metas):
-        tema = next(t for t in banco[m["serie"]] if t["id"] == m["tema"])
+    total = len(nuevos) + len(viejos)
+    for i, (m, ruta) in enumerate(nuevos + viejos):
+        reenvio = i >= len(nuevos)
         cabecera = ""
-        if i == 0:
+        if i == 0 and con_pendientes:
             quedan = temas_restantes()
             aviso = ""
             if min(quedan.values()) < 8:
                 aviso = (f"\n⚠️ Quedan temas preparados para pocos días (política {quedan.get('politica', 0)}, "
                          f"economía {quedan.get('economia', 0)}). Hay que rellenar más.")
-            cabecera = (f"🗓️ REELS PARA MAÑANA ({len(metas)})\nElige uno para las 16:00 y otro para las 19:00."
-                        f"{aviso}\n\n")
-        enviar_telegram(m, tema, os.path.join(lote, f"{m['id']}.mp4"), m["duracion"], m["id"],
-                        m["serie"], m.get("reserva", False), cabecera)
-        usados[m["tema"]] = f"{ahora_madrid():%Y-%m-%d}"
+            recuperados = f"\n♻️ {len(viejos)} de ellos son de días anteriores y siguen sin publicar." if viejos else ""
+            cabecera = (f"🗓️ REELS PARA MAÑANA ({total})\nElige uno para las 16:00 y otro para las 19:00."
+                        f"{recuperados}{aviso}\n\n")
+        if reenvio:
+            cabecera += "♻️ SIN PUBLICAR TODAVÍA\n"
+            for clave in ("msg_texto",):
+                if m.get(clave):           # quita los botones del mensaje viejo para no liarte
+                    telegram.cambiar_botones(m[clave], {"inline_keyboard": [[
+                        {"text": "↪️ Te lo he vuelto a mandar más abajo", "callback_data": "rnop:"}]]})
+            video = m["file_id"]
+        else:
+            video = os.path.join(lote, f"{m['id']}.mp4")
+        datos = enviar_telegram(m, video, cabecera, None if con_pendientes else "proxima")
+        m.update({k: v for k, v in datos.items() if v})
+        m["enviado"] = m.get("enviado") or hoy
+        if reenvio:
+            m["reenvios"] = m.get("reenvios", 0) + 1
+        registro.guardar_ficha(m, ruta)
+        usados.setdefault(m["tema"], hoy)
     with open(USADOS, "w", encoding="utf-8") as f:
         json.dump(usados, f, ensure_ascii=False, indent=1)
-    print(f"Enviados {len(metas)} reels a Telegram")
+    print(f"Enviados {len(nuevos)} reels nuevos y {len(viejos)} de días anteriores")
 
 
 def main(args):
@@ -430,8 +459,11 @@ def main(args):
         fabricar(opcion("--serie", "politica"), int(opcion("--n", "0")), opcion("--reserva", "no") == "si",
                  opcion("--lote"), opcion("--tema"))
         return 0
+    if args and args[0] == "esperar":
+        esperar_hasta(opcion("--hora", "22:30"))
+        return 0
     if args and args[0] == "enviar":
-        enviar_lote(opcion("--lote"), opcion("--hora"))
+        enviar_lote(opcion("--lote"), opcion("--hora"), opcion("--pendientes", "no") == "si")
         return 0
     # un reel suelto, ya: python -m reels.generar --serie economia [--tema id]
     lote = os.path.join(CARPETA_LOTES, f"suelto-{ahora_madrid():%Y%m%d-%H%M}")
