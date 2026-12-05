@@ -263,6 +263,29 @@ def _graph(metodo, ruta, datos=None):
     return r
 
 
+def _subir_bytes(uri, contenido):
+    """POST del vídeo a rupload.facebook.com con las cabeceras exactas que pide Meta."""
+    import http.client
+    import urllib.parse
+    destino = urllib.parse.urlsplit(uri)
+    conexion = http.client.HTTPSConnection(destino.netloc, timeout=180)
+    conexion.putrequest("POST", destino.path + (f"?{destino.query}" if destino.query else ""),
+                        skip_accept_encoding=True)
+    for nombre, valor in (("Authorization", f"OAuth {config.INSTAGRAM_TOKEN}"), ("offset", "0"),
+                          ("file_size", str(len(contenido))), ("Content-Type", "application/octet-stream"),
+                          ("Content-Length", str(len(contenido)))):
+        conexion.putheader(nombre, valor)
+    conexion.endheaders()
+    conexion.send(contenido)
+    resp = conexion.getresponse()
+    cuerpo = resp.read()
+    conexion.close()
+    try:
+        return json.loads(cuerpo or b"{}")
+    except ValueError:
+        return {"success": False, "respuesta": cuerpo[:300].decode("utf-8", "replace"), "http": resp.status}
+
+
 def subir_a_instagram(meta, ruta_video):
     """Crea el contenedor del reel, sube el vídeo (subida reanudable, sin necesitar enlace público)
     y espera a que Instagram lo procese. Devuelve el id del contenedor, listo para publicar."""
@@ -274,15 +297,9 @@ def subir_a_instagram(meta, ruta_video):
     uri = r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API.rsplit('/', 1)[-1]}/{contenedor}"
     with open(ruta_video, "rb") as f:
         contenido = f.read()
-    peticion = urllib.request.Request(uri, data=contenido, method="POST", headers={
-        "Authorization": f"OAuth {config.INSTAGRAM_TOKEN}", "offset": "0", "file_size": str(len(contenido)),
-        "User-Agent": red.AGENTE})
-    try:
-        with urllib.request.urlopen(peticion, timeout=180) as resp:
-            respuesta = json.loads(resp.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Instagram (subida): {e.read()[:300].decode('utf-8', 'replace')}") from None
-    if respuesta.get("success") is False:
+    _log(f"Subiendo {len(contenido) / 1e6:.1f} MB a {uri.split('?')[0]}")
+    respuesta = _subir_bytes(uri, contenido)
+    if not respuesta.get("success"):
         raise RuntimeError(f"Instagram (subida): {respuesta}")
     for _ in range(60):                       # hasta 10 minutos procesando
         r = _graph("GET", contenedor, {"fields": "status_code,status"})

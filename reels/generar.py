@@ -267,7 +267,7 @@ def render(guion, salida, simulada=False):
     if ff.wait() != 0:
         raise RuntimeError("ffmpeg falló al crear el vídeo")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", ruta_audio, "-c:v", "copy",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", salida], check=True)
+                    "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", salida], check=True)
     return total
 
 
