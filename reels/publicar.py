@@ -187,12 +187,15 @@ def boton(estado, cb):
 
 def rehacer(meta):
     """Lanza en GitHub una versión nueva del mismo tema (modo «suelto»)."""
+    lanzar_reel({"modo": "suelto", "serie": meta["serie"], "tema": meta["tema"], "esperar": "false"})
+
+
+def lanzar_reel(entradas):
     token = os.environ.get("GITHUB_TOKEN")
     repo = os.environ.get("GITHUB_REPOSITORY")
     if not (token and repo):
         raise RuntimeError("falta GITHUB_TOKEN")
-    cuerpo = json.dumps({"ref": "main", "inputs": {"modo": "suelto", "serie": meta["serie"],
-                                                   "tema": meta["tema"], "esperar": "false"}}).encode()
+    cuerpo = json.dumps({"ref": "main", "inputs": entradas}).encode()
     peticion = urllib.request.Request(
         f"https://api.github.com/repos/{repo}/actions/workflows/reel.yml/dispatches", data=cuerpo, method="POST",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
@@ -361,10 +364,31 @@ def probar(reel_id=None):
     return 0
 
 
+def lanzar_noche(estado):
+    """De domingo a viernes, a partir de las 20:00, arranca la fabricación de los reels de la noche
+    (una sola vez). Así no depende del reloj de GitHub, que a veces se retrasa o no salta."""
+    momento = registro.ahora()
+    hoy = momento.date().isoformat()
+    if momento.weekday() == 5 or not ("20:00" <= momento.strftime("%H:%M") < "21:30"):
+        return
+    if estado.get("noche_lanzada") == hoy or \
+            os.path.isdir(os.path.join(registro.CARPETA_LOTES, f"noche-{momento:%Y%m%d}")):
+        return
+    try:
+        lanzar_reel({"modo": "noche", "esperar": "true"})
+    except Exception as e:  # noqa: BLE001
+        _log(f"No pude lanzar los reels de la noche: {e}")
+        return
+    estado["noche_lanzada"] = hoy
+    subir_estado(estado, "lanzados los reels de la noche")
+    _log("Lanzados los reels de la noche")
+
+
 def main(args):
     if args and args[0] == "probar":
         return probar(args[1] if len(args) > 1 else None)
     estado = registro.cargar_estado()
+    lanzar_noche(estado)
     publicar_lo_que_toque(estado)
     escuchar(estado, ESCUCHA)
     subir_estado(estado, "pasada")
