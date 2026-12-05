@@ -263,52 +263,63 @@ def _graph(metodo, ruta, datos=None):
     return r
 
 
-def _subir_bytes(uri, contenido):
-    """POST del vídeo a rupload.facebook.com con las cabeceras exactas que pide Meta."""
-    import http.client
-    import urllib.parse
-    destino = urllib.parse.urlsplit(uri)
-    conexion = http.client.HTTPSConnection(destino.netloc, timeout=180)
-    conexion.putrequest("POST", destino.path + (f"?{destino.query}" if destino.query else ""),
-                        skip_accept_encoding=True)
-    for nombre, valor in (("Authorization", f"OAuth {config.INSTAGRAM_TOKEN}"), ("offset", "0"),
-                          ("file_size", str(len(contenido))), ("Content-Type", "application/octet-stream"),
-                          ("Content-Length", str(len(contenido)))):
-        conexion.putheader(nombre, valor)
-    conexion.endheaders()
-    conexion.send(contenido)
-    resp = conexion.getresponse()
-    cuerpo = resp.read()
-    conexion.close()
-    try:
-        return json.loads(cuerpo or b"{}")
-    except ValueError:
-        return {"success": False, "respuesta": cuerpo[:300].decode("utf-8", "replace"), "http": resp.status}
+def enlace_publico(meta, ruta_video):
+    """Deja el vídeo en una rama aparte del proyecto («videos-ig», sin historial: cada vez la
+    sustituye) y devuelve enlaces públicos para que Instagram lo descargue."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        raise RuntimeError("solo funciona dentro de GitHub Actions")
+    nombre = f"{meta['id']}.mp4"
+    quien = {"GIT_AUTHOR_NAME": "UnBecario bot", "GIT_AUTHOR_EMAIL": "bot@users.noreply.github.com",
+             "GIT_COMMITTER_NAME": "UnBecario bot", "GIT_COMMITTER_EMAIL": "bot@users.noreply.github.com"}
+    git = lambda *a, entrada=None: subprocess.run(["git", *a], cwd=RAIZ, capture_output=True, text=True,
+                                                  input=entrada, check=True,
+                                                  env={**os.environ, **quien}).stdout.strip()
+    blob = git("hash-object", "-w", ruta_video)
+    arbol = git("mktree", entrada=f"100644 blob {blob}\t{nombre}\n")
+    commit = git("commit-tree", arbol, "-m", f"Vídeo para Instagram: {meta['id']}")
+    git("push", "-f", "origin", f"{commit}:refs/heads/videos-ig")
+    cdn = f"https://cdn.jsdelivr.net/gh/{repo}@{commit}/{nombre}"
+    crudo = f"https://raw.githubusercontent.com/{repo}/{commit}/{nombre}"
+    for _ in range(6):                        # que el CDN ya lo tenga antes de pedírselo a Instagram
+        try:
+            with urllib.request.urlopen(urllib.request.Request(cdn, headers={"User-Agent": red.AGENTE}),
+                                        timeout=60) as r:
+                if r.status == 200 and len(r.read()) == os.path.getsize(ruta_video):
+                    break
+        except (urllib.error.URLError, TimeoutError):
+            pass
+        time.sleep(10)
+    return [cdn, crudo]
 
 
-def subir_a_instagram(meta, ruta_video):
-    """Crea el contenedor del reel, sube el vídeo (subida reanudable, sin necesitar enlace público)
-    y espera a que Instagram lo procese. Devuelve el id del contenedor, listo para publicar."""
-    if not (config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID):
-        raise RuntimeError("faltan INSTAGRAM_TOKEN o INSTAGRAM_USER_ID en GitHub")
-    r = _graph("POST", f"{config.INSTAGRAM_USER_ID}/media", {
-        "media_type": "REELS", "upload_type": "resumable", "caption": descripcion(meta), "share_to_feed": "true"})
-    contenedor = r["id"]
-    uri = r.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API.rsplit('/', 1)[-1]}/{contenedor}"
-    with open(ruta_video, "rb") as f:
-        contenido = f.read()
-    _log(f"Subiendo {len(contenido) / 1e6:.1f} MB a {uri.split('?')[0]}")
-    respuesta = _subir_bytes(uri, contenido)
-    if not respuesta.get("success"):
-        raise RuntimeError(f"Instagram (subida): {respuesta}")
+def _esperar_contenedor(contenedor):
     for _ in range(60):                       # hasta 10 minutos procesando
         r = _graph("GET", contenedor, {"fields": "status_code,status"})
         if r.get("status_code") == "FINISHED":
-            return contenedor
+            return None
         if r.get("status_code") in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram no pudo procesar el vídeo: {r.get('status', r.get('status_code'))}")
+            return r.get("status") or r.get("status_code")
         time.sleep(10)
-    raise RuntimeError("Instagram tardó demasiado en procesar el vídeo")
+    return "Instagram tardó demasiado en procesar el vídeo"
+
+
+def subir_a_instagram(meta, ruta_video):
+    """Crea el contenedor del reel a partir de un enlace público al vídeo y espera a que Instagram
+    lo procese. Devuelve el id del contenedor, listo para publicar."""
+    if not (config.INSTAGRAM_TOKEN and config.INSTAGRAM_USER_ID):
+        raise RuntimeError("faltan INSTAGRAM_TOKEN o INSTAGRAM_USER_ID en GitHub")
+    fallos = []
+    for url in enlace_publico(meta, ruta_video):
+        _log(f"Instagram descarga el vídeo de {url}")
+        r = _graph("POST", f"{config.INSTAGRAM_USER_ID}/media", {
+            "media_type": "REELS", "video_url": url, "caption": descripcion(meta), "share_to_feed": "true"})
+        fallo = _esperar_contenedor(r["id"])
+        if not fallo:
+            return r["id"]
+        fallos.append(str(fallo))
+        _log(f"Falló: {fallo}")
+    raise RuntimeError(f"Instagram no pudo procesar el vídeo: {' / '.join(fallos)}")
 
 
 def publicar_reel(meta):
