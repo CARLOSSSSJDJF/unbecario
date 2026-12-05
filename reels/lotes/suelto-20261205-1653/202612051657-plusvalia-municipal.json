@@ -1,0 +1,146 @@
+{
+ "id": "202612051657-plusvalia-municipal",
+ "tema": "plusvalia-municipal",
+ "serie": "economia",
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.0395238095238,
+ "titulo": "Plusvalía municipal",
+ "beats": [
+  {
+   "texto": "Vendiste un piso perdiendo dinero y el ayuntamiento te cobró igual.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Perdió dinero y pagó",
+    "resalta": "cobró",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo te van a cobrar impuestos si no has ganado ni un euro?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "Impuestos sin ganar"
+   }
+  },
+  {
+   "texto": "Hablamos de la plusvalía municipal, el impuesto al cambiar de dueño una casa.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Impuesto municipal"
+   }
+  },
+  {
+   "texto": "Lo cobra el ayuntamiento al vender, heredar o donar un inmueble.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AYUNTAMIENTO",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "cobra el cambio"
+   }
+  },
+  {
+   "texto": "El Constitucional anuló el 26 de octubre de 2021 la antigua fórmula.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Anulado en 2021"
+   }
+  },
+  {
+   "texto": "El 8 de noviembre llegó el Real Decreto-ley 26/2021 para cambiar las reglas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GOBIERNO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "reforma el impuesto"
+   }
+  },
+  {
+   "texto": "Si vendes por menos de lo que compraste, ahora no pagas nada.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "si no hay ganancia",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero si hay beneficio, la ley te deja elegir entre 2 métodos de cálculo.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Métodos de pago",
+    "elementos": [
+     "Método objetivo",
+     "Método real"
+    ]
+   }
+  },
+  {
+   "texto": "El objetivo multiplica el valor del suelo por coeficientes según los años.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Cálculo por coeficientes"
+   }
+  },
+  {
+   "texto": "El real calcula la diferencia exacta entre lo que costó y lo que ingresaste.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2,
+    "etiqueta": "opciones disponibles",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Puedes comparar ambos y elegir el que te resulte más barato.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "eliges el menor"
+   }
+  },
+  {
+   "texto": "En una venta lo paga el vendedor, y en una herencia quien hereda.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "según el caso"
+   }
+  },
+  {
+   "texto": "Aviso: los detalles exactos dependen de cada ayuntamiento.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Depende del ayuntamiento"
+   }
+  },
+  {
+   "texto": "Guarda siempre las escrituras para demostrar los datos de tu caso.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "NOTARIO",
+    "color": "malva",
+    "gesto": "senala",
+    "cartel": "guarda escrituras"
+   }
+  }
+ ],
+ "descripcion": "La plusvalía municipal es un impuesto que se paga al vender, heredar o donar una casa. Desde 2021, si vendes perdiendo dinero no se paga, y si hay ganancia puedes elegir el método más económico. Fuentes: Real Decreto-ley 26/2021 y Tribunal Constitucional (STC 182/2021).",
+ "hashtags": "#economia #impuestos #vivienda #hacienda #becario",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICpWsUNW4pWpgxyHvTyK9GT51TzkwKAALgIQACvDepUMXYEoTIPJnyPQQ",
+ "msg_video": 677,
+ "msg_texto": 678,
+ "enviado": "2026-12-05"
+}
