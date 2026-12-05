@@ -235,8 +235,6 @@ def publicar_aprobadas(estado):
             estado["publicadas"].insert(0, n["id"])
             prueba = " (SIMULADO: estás en modo prueba)" if config.MODO_PRUEBA else ""
             _cambiar(n, f"✅ Publicada{prueba}: {n['titulo']}")
-            if n.get("tipo") != "briefing":
-                telegram.mensaje("Para X (cópialo en Buffer):\n\n" + redes.texto_x(n))
             _log(f"Publicada {n['id']}")
         elif n["intentos"] >= 3:
             n["estado"] = "fallida"

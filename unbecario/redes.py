@@ -1,4 +1,4 @@
-"""Publicación en Instagram, Threads y el canal de Telegram, y texto listo para X."""
+"""Publicación en Instagram, Threads y el canal de Telegram."""
 
 import os
 import time
@@ -55,14 +55,6 @@ def texto_canal(n):
         cuerpo = cuerpo[:-sobra].rsplit(" ", 1)[0] + "…"
         texto = f"{n['titulo']}\n\n{cuerpo}\n\nFuente: {n['fuente']}\n{n['enlace']}"
     return texto
-
-
-def texto_x(n):
-    """X cuenta cada enlace como 23 caracteres."""
-    pie = f"\n\nFuente: {n['fuente']}"
-    disponible = 280 - 23 - 2 - len(pie)
-    titulo = n["titulo"] if len(n["titulo"]) <= disponible else n["titulo"][:disponible - 1] + "…"
-    return f"{titulo}{pie}\n{n['enlace']}"
 
 
 # --- Instagram ----------------------------------------------------------------
