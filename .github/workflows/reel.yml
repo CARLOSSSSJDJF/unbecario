@@ -81,9 +81,13 @@ jobs:
       - run: pip install Pillow numpy edge-tts
       - name: Guion, voz y animación
         run: |
-          python -m reels.generar fabricar --serie "${{ matrix.reel.serie }}" --n "${{ matrix.reel.n }}" \
+          set -o pipefail
+          python -u -m reels.generar fabricar --serie "${{ matrix.reel.serie }}" --n "${{ matrix.reel.n }}" \
             --reserva "${{ matrix.reel.reserva && 'si' || 'no' }}" --lote "reels/lotes/${{ needs.plan.outputs.lote }}" \
-            ${{ inputs.tema != '' && format('--tema {0}', inputs.tema) || '' }}
+            ${{ inputs.tema != '' && format('--tema {0}', inputs.tema) || '' }} 2>&1 | tee fallo.log
+      - name: Avisar por Telegram si ha fallado
+        if: failure()
+        run: python -m reels.generar avisar-fallo --serie "${{ matrix.reel.serie }}" --log fallo.log
       - uses: actions/upload-artifact@v4
         with:
           name: reel-${{ matrix.reel.serie }}-${{ matrix.reel.n }}
