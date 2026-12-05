@@ -2,9 +2,11 @@ name: Reel
 
 # Cada noche (domingo a viernes) fabrica 3 reels en paralelo y los manda juntos a Telegram a las 22:30 (hora de Madrid).
 # Arranca con tiempo de sobra: GitHub puede retrasar los avisos programados y el envío espera a su hora exacta.
+# Lo arranca a las 20:00 el trabajo de los botones (reels-botones.yml, que lanza cron-job.org).
+# El aviso de GitHub queda de respaldo: si los dos arrancan, el segundo ve que ya se hizo y no repite.
 on:
   schedule:
-    - cron: "10 19 * * 0-5"   # 20:10 en invierno / 21:10 en verano (hora de Madrid)
+    - cron: "40 19 * * 0-5"   # 20:40 en invierno / 21:40 en verano (hora de Madrid)
   workflow_dispatch:
     inputs:
       modo:
