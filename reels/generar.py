@@ -352,8 +352,9 @@ def plan_noche(fecha):
     """Los reels que hay que fabricar esta noche: uno de política y uno de economía, más una reserva
     que alterna de serie cada día. Si ya hay reels sin publicar de otras noches, la reserva no se hace:
     te vuelven a llegar esos y no se gasta un tema nuevo."""
-    if os.path.isdir(os.path.join(CARPETA_LOTES, f"noche-{fecha:%Y%m%d}")):
-        return []                       # esta noche ya se hizo (aviso repetido)
+    carpeta = os.path.join(CARPETA_LOTES, f"noche-{fecha:%Y%m%d}")
+    if any(m.get("enviado") for m in registro.todas_las_fichas() if os.path.dirname(m["_ruta"]) == carpeta):
+        return []                       # esta noche ya se mandó (aviso repetido)
     plan = [("politica", 0, False), ("economia", 0, False)]
     if not registro.sin_publicar():
         plan.append(("politica" if fecha.toordinal() % 2 == 0 else "economia", 1, True))
@@ -396,15 +397,16 @@ def enviar_lote(lote, hora=None, con_pendientes=False):
     nuevos = []
     os.makedirs(lote, exist_ok=True)
     for nombre in sorted(os.listdir(lote)):
-        if nombre.endswith(".json"):
-            ruta = os.path.join(lote, nombre)
+        if nombre.endswith(".json") and os.path.exists(os.path.join(lote, nombre[:-5] + ".mp4")):
+            ruta = os.path.join(lote, nombre)   # solo los fabricados ahora (con su vídeo)
             with open(ruta, encoding="utf-8") as f:
                 nuevos.append((json.load(f), ruta))
     nuevos.sort(key=lambda par: (par[0].get("reserva", False), par[0]["serie"] != "politica"))
     if hora:
         esperar_hasta(hora)
     hoy = f"{ahora_madrid():%Y-%m-%d}"
-    viejos = [(m, m.pop("_ruta")) for m in registro.sin_publicar(antes_de=hoy)] if con_pendientes else []
+    viejos = [(m, m.pop("_ruta")) for m in registro.sin_publicar()
+              if os.path.dirname(m["_ruta"]) != os.path.abspath(lote)] if con_pendientes else []
     if not nuevos and not viejos:
         raise RuntimeError("No hay ningún reel en el lote: falló la fabricación")
     usados = cargar_usados()
