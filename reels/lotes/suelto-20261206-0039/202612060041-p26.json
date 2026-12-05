@@ -1,0 +1,143 @@
+{
+ "id": "202612060041-p26",
+ "tema": "p26",
+ "serie": "politica",
+ "datos_usados": [
+  "El 28 de agosto de 1789, en la Asamblea Nacional Constituyente francesa, los diputados se sentaron a la derecha del presidente si defendían el veto absoluto del rey Luis XVI y a la izquierda si apoyaban limitar el poder del monarca.",
+  "En España, el Centro de Investigaciones Sociológicas (CIS) mide esta adscripción en sus barómetros mensuales mediante una escala oficial de autoubicación ideológica del 1 («extrema izquierda») al 10 («extrema derecha»).",
+  "En materia económica, la izquierda prioriza la redistribución y el sostenimiento de los servicios públicos mediante el sistema tributario progresivo recogido en el artículo 31 de la Constitución Española.",
+  "La derecha defiende en lo económico la libre empresa reconocida en el artículo 38 de la Constitución Española, priorizando la bajada impositiva, el control del déficit y la reducción de trabas regulatorias.",
+  "En el marco laboral, las fuerzas de izquierda impulsan la intervención del Estado en salarios y derechos, apoyándose en herramientas como el Salario Mínimo Interprofesional fijado en el artículo 27 del Estatuto de los Trabajadores.",
+  "En el plano social, la izquierda suele liderar la ampliación de nuevos derechos civiles y secularización, mientras la derecha prima el orden público, la preservación de instituciones tradicionales y la libertad de elección de las familias en áreas como la educación."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 57.64496598639455,
+ "titulo": "El origen de la izquierda y la derecha",
+ "beats": [
+  {
+   "texto": "Tu etiqueta política nació por el sitio de unas sillas en 1789.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El origen de las etiquetas",
+    "resalta": "etiquetas",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Por qué usamos dos direcciones físicas para hablar de política?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué izquierda o derecha?"
+   }
+  },
+  {
+   "texto": "El 28 de agosto de 1789, los diputados franceses debatían el veto real.",
+   "escena": "icono",
+   "datos": {
+    "icono": "corona",
+    "texto": "Veto de Luis XVI"
+   }
+  },
+  {
+   "texto": "Quienes defendían el veto absoluto del monarca se sentaron a la derecha.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DERECHA",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Veto absoluto"
+   }
+  },
+  {
+   "texto": "Y los que apoyaban limitar el poder del rey, a la izquierda.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La izquierda limitaba al rey",
+    "resalta": "izquierda",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Hoy en España, el CIS mide esta posición del 1 al 10.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 10,
+    "etiqueta": "Escala oficial CIS",
+    "prefijo": "1 al ",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "En economía, la izquierda prioriza redistribuir con los impuestos progresivos del artículo 31.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Artículo 31: Impuestos"
+   }
+  },
+  {
+   "texto": "E interviene en el mercado con herramientas como el Salario Mínimo Interprofesional.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Eje de izquierda",
+    "elementos": [
+     "Redistribución",
+     "Salario mínimo",
+     "Derechos civiles"
+    ]
+   }
+  },
+  {
+   "texto": "La derecha defiende la libre empresa del artículo 38, bajando impuestos y trabas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DERECHA",
+    "color": "azul",
+    "gesto": "contento",
+    "cartel": "Artículo 38 BOE"
+   }
+  },
+  {
+   "texto": "En lo social, la izquierda amplía derechos civiles y la derecha prima el orden.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Nuevos derechos o tradición",
+    "resalta": "derechos",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Conviene recordar que este eje es una simplificación con muchas corrientes intermedias.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Matices ideológicos"
+   }
+  },
+  {
+   "texto": "La izquierda confía en la regulación pública; la derecha, en la iniciativa privada.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Estado o mercado"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El uso de los términos izquierda y derecha surgió en 1789 según el asiento que eligió cada diputado en la Asamblea francesa. Hoy articulan dos visiones contrapuestas del papel del Estado en la economía y la sociedad civil. Este eje es una simplificación: existen corrientes liberales o socialdemócratas que combinan elementos de ambos lados.\n\nFuentes: Asamblea Nacional Constituyente de Francia (1789), Centro de Investigaciones Sociológicas (CIS) y Boletín Oficial del Estado (BOE).",
+ "hashtags": "#política #España #historia #economía #educación",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICqmsUogrOxJ6Pbso2zdhnxNW3oddLAAKMIgACvDepUJxMHqQAAbqBFT0E",
+ "msg_video": 682,
+ "msg_texto": 683,
+ "enviado": "2026-12-06"
+}
