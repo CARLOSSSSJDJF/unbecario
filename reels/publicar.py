@@ -4,7 +4,7 @@
     python -m reels.publicar probar <id>     # sube el vídeo a Instagram SIN publicarlo (comprueba la clave)
 
 Botones (en el mensaje del guion):
-  ✅ Publicar 16:00 / 19:00  -> se programa para la próxima vez que llegue esa hora (los domingos no hay reels)
+  ✅ Publicar 16:00 / 19:00  -> se programa para la próxima vez que llegue esa hora
   ❌ Descartar               -> no se publica ni vuelve a llegarte (con «Recuperar» por si te equivocas)
   🔄 Rehacer                 -> se fabrica otra versión del mismo tema y te llega en unos minutos
   ↩️ Deshacer                -> quita la programación y vuelve a estar pendiente
@@ -417,11 +417,11 @@ def probar(reel_id=None):
 
 
 def lanzar_noche(estado):
-    """De domingo a viernes, a partir de las 20:00, arranca la fabricación de los reels de la noche
+    """Todos los días, a partir de las 20:00, arranca la fabricación de los reels de la noche
     (una sola vez). Así no depende del reloj de GitHub, que a veces se retrasa o no salta."""
     momento = registro.ahora()
     hoy = momento.date().isoformat()
-    if momento.weekday() == 5 or not ("20:00" <= momento.strftime("%H:%M") < "21:30"):
+    if not ("20:00" <= momento.strftime("%H:%M") < "21:30"):
         return
     if estado.get("noche_lanzada") == hoy or \
             os.path.isdir(os.path.join(registro.CARPETA_LOTES, f"noche-{momento:%Y%m%d}")):

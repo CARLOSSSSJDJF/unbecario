@@ -30,8 +30,8 @@ def fecha_bonita(fecha):
 
 
 def proximo_dia_con_reels(desde):
-    """Los domingos no salen reels: si cae en domingo, pasa al lunes."""
-    return desde + dt.timedelta(days=1) if desde.weekday() == 6 else desde
+    """Hay reels todos los días, también los domingos."""
+    return desde
 
 
 def fecha_para(franja, momento=None):
