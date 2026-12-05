@@ -99,6 +99,29 @@ def avisar(texto, meta=None):
             _log(f"Telegram: {e}")
 
 
+# --- Separador de días --------------------------------------------------------------------
+
+DIAS_LARGOS = ["LUNES", "MARTES", "MIÉRCOLES", "JUEVES", "VIERNES", "SÁBADO", "DOMINGO"]
+MESES = ["ENERO", "FEBRERO", "MARZO", "ABRIL", "MAYO", "JUNIO", "JULIO", "AGOSTO", "SEPTIEMBRE",
+         "OCTUBRE", "NOVIEMBRE", "DICIEMBRE"]
+
+
+def separador_dia(estado):
+    """Lo primero de cada día en Telegram: un mensaje con la fecha, para que no se mezclen los días."""
+    hoy = registro.ahora().date()
+    if estado.get("separador") == hoy.isoformat():
+        return
+    raya = "━━━━━━━━━━━━━━━━"
+    texto = f"{raya}\n📅 {DIAS_LARGOS[hoy.weekday()]} {hoy.day} DE {MESES[hoy.month - 1]}\n{raya}"
+    try:
+        telegram.mensaje(texto)
+    except telegram.ErrorTelegram as e:
+        _log(f"Telegram: {e}")
+        return
+    estado["separador"] = hoy.isoformat()
+    subir_estado(estado, f"separador {hoy.isoformat()}")
+
+
 # --- Botones ----------------------------------------------------------------------------
 
 def _es_admin(cb):
@@ -209,6 +232,7 @@ def escuchar(estado, segundos):
     """Atiende los botones durante un rato (Telegram avisa al instante con la espera larga)."""
     limite = time.time() + segundos
     while True:
+        separador_dia(estado)
         queda = int(limite - time.time())
         espera = max(0, min(25, queda))
         try:
@@ -416,6 +440,7 @@ def main(args):
     if args and args[0] == "probar":
         return probar(args[1] if len(args) > 1 else None)
     estado = registro.cargar_estado()
+    separador_dia(estado)
     lanzar_noche(estado)
     publicar_lo_que_toque(estado)
     escuchar(estado, ESCUCHA)
