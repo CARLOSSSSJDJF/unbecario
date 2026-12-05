@@ -293,9 +293,9 @@ def enviar_telegram(guion, tema, ruta_video, duracion, reel_id, serie="politica"
     info = SERIES[serie]
     manana = (ahora_madrid() + dt.timedelta(days=1)).date()
     franja = info["franja"]
-    etiqueta = f"REEL · {info['rotulo']}" + (" · RESERVA" if reserva else "")
+    etiqueta = f"REEL · {info['rotulo']}"
     pie = (f"{cabecera}🎬 {etiqueta}\n«{guion.get('titulo', tema['tema'])}»\n\n"
-           f"Si lo apruebas, sale el {manana:%d/%m} a las {franja}.")
+           f"Elige si sale el {manana:%d/%m} a las 16:00 o a las 19:00.")
     telegram._llamar("sendVideo", {"chat_id": telegram.config.TELEGRAM_ADMIN, "caption": pie,
                                    "supports_streaming": "true", "width": 1080, "height": 1920,
                                    "duration": int(round(duracion))}, {"video": ruta_video})
@@ -303,9 +303,10 @@ def enviar_telegram(guion, tema, ruta_video, duracion, reel_id, serie="politica"
     texto = (f"📝 GUION\n{lineas}\n\n📲 DESCRIPCIÓN PARA INSTAGRAM\n{guion.get('descripcion', '')}\n\n"
              f"{guion.get('hashtags', '')}")
     botones = {"inline_keyboard": [
-        [{"text": f"✅ Publicar ({franja})", "callback_data": f"rpub:{reel_id}"},
-         {"text": "🔄 Rehacer", "callback_data": f"rreh:{reel_id}"}],
-        [{"text": "❌ Descartar", "callback_data": f"rdes:{reel_id}"}],
+        [{"text": "✅ Publicar 16:00", "callback_data": f"rp16:{reel_id}"},
+         {"text": "✅ Publicar 19:00", "callback_data": f"rp19:{reel_id}"}],
+        [{"text": "🔄 Rehacer", "callback_data": f"rreh:{reel_id}"},
+         {"text": "❌ Descartar", "callback_data": f"rdes:{reel_id}"}],
     ]}
     telegram.mensaje(texto, teclado_botones=botones)
 
@@ -326,15 +327,23 @@ def cargar_usados():
 
 
 def elegir_tema(serie="politica", tema_id=None, n=0):
-    """El n-ésimo tema de la serie que aún no se ha mandado (si se acaban, vuelve a los más antiguos)."""
+    """El n-ésimo tema de la serie (en el orden mezclado de temas.json) que tenga datos y no se haya usado.
+    Si se acaban, vuelve a los más antiguos."""
     temas = cargar_banco()[serie]
     if tema_id:
         return next(t for t in temas if t["id"] == tema_id)
+    listos = [t for t in temas if t.get("datos")]
     usados = cargar_usados()
-    frescos = [t for t in temas if t["id"] not in usados]
-    viejos = sorted((t for t in temas if t["id"] in usados), key=lambda t: usados[t["id"]])
+    frescos = [t for t in listos if t["id"] not in usados]
+    viejos = sorted((t for t in listos if t["id"] in usados), key=lambda t: usados[t["id"]])
     cola = frescos + viejos
     return cola[n % len(cola)]
+
+
+def temas_restantes():
+    usados = cargar_usados()
+    return {s: sum(1 for t in v if t.get("datos") and t["id"] not in usados)
+            for s, v in cargar_banco().items() if isinstance(v, list)}
 
 
 def plan_noche(fecha):
@@ -387,7 +396,15 @@ def enviar_lote(lote, hora=None):
     usados = cargar_usados()
     for i, m in enumerate(metas):
         tema = next(t for t in banco[m["serie"]] if t["id"] == m["tema"])
-        cabecera = f"🗓️ REELS PARA MAÑANA ({len(metas)})\nElige uno para las 16:00 y otro para las 19:00.\n\n" if i == 0 else ""
+        cabecera = ""
+        if i == 0:
+            quedan = temas_restantes()
+            aviso = ""
+            if min(quedan.values()) < 8:
+                aviso = (f"\n⚠️ Quedan temas preparados para pocos días (política {quedan.get('politica', 0)}, "
+                         f"economía {quedan.get('economia', 0)}). Hay que rellenar más.")
+            cabecera = (f"🗓️ REELS PARA MAÑANA ({len(metas)})\nElige uno para las 16:00 y otro para las 19:00."
+                        f"{aviso}\n\n")
         enviar_telegram(m, tema, os.path.join(lote, f"{m['id']}.mp4"), m["duracion"], m["id"],
                         m["serie"], m.get("reserva", False), cabecera)
         usados[m["tema"]] = f"{ahora_madrid():%Y-%m-%d}"
