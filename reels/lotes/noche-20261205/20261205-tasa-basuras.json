@@ -1,0 +1,100 @@
+{
+ "id": "20261205-tasa-basuras",
+ "tema": "tasa-basuras",
+ "serie": "economia",
+ "reserva": true,
+ "estado": "pendiente",
+ "duracion": 23.65424036281179,
+ "titulo": "Por qué sube la tasa de basuras",
+ "beats": [
+  {
+   "texto": "Tirabas la basura gratis. O eso creías.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tirabas basura gratis",
+    "resalta": "gratis",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Desde abril de 2025 todo ha cambiado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Abril 2025"
+   }
+  },
+  {
+   "texto": "Una ley de 2022 dio 3 años de plazo.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 3,
+    "etiqueta": "años de margen",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Ahora los ayuntamientos están obligados a cobrarte.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AYUNTAMIENTO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "OBLIGATORIO"
+   }
+  },
+  {
+   "texto": "El recibo debe cubrir recogida, transporte y tratamiento.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Coste real",
+    "elementos": [
+     "Recogida",
+     "Transporte",
+     "Tratamiento"
+    ]
+   }
+  },
+  {
+   "texto": "Antes, muchos municipios lo cubrían con el IBI.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Se pagaba con IBI"
+   }
+  },
+  {
+   "texto": "La cuantía exacta depende de tu ayuntamiento.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Depende de tu ayuntamiento",
+    "resalta": "ayuntamiento",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "En julio de 2025, la OCU denunció a 17 capitales.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 17,
+    "etiqueta": "capitales denunciadas",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Si te llega un recibo nuevo, ya sabes el motivo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Recibo de basuras"
+   }
+  }
+ ],
+ "descripcion": "La Ley 7/2022 dio a los ayuntamientos hasta abril de 2025 para aplicar una tasa específica que cubra el coste real del servicio de basuras. Cada municipio fija la cuota, por lo que el importe varía según dónde vivas.\n\nFuentes: Ley 7/2022 de residuos y suelos contaminados (art. 11.3); OCU.",
+ "hashtags": "#economía #ayuntamientos #impuestos #España #basuras",
+ "modelo": "gemini-flash-latest"
+}

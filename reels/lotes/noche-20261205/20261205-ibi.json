@@ -1,0 +1,102 @@
+{
+ "id": "20261205-ibi",
+ "tema": "ibi",
+ "serie": "economia",
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 32.36408163265306,
+ "titulo": "Cómo funciona el IBI",
+ "beats": [
+  {
+   "texto": "Compraste tu casa y la pagaste entera. Pero sigues pagando cada año.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas cada año por tu casa",
+    "resalta": "Pagas",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Es el IBI, el impuesto municipal obligatorio por tener un inmueble.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "IMPUESTO IBI"
+   }
+  },
+  {
+   "texto": "No se calcula sobre el precio de mercado, sino sobre el valor catastral.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CATASTRO",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "VALOR OFICIAL"
+   }
+  },
+  {
+   "texto": "Y aquí viene el lío: la factura final depende de tu ayuntamiento.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "DEPENDE DEL MUNICIPIO"
+   }
+  },
+  {
+   "texto": "Cada municipio fija un tipo entre el 0,4% y el 1,10%.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Del 0,4% al 1,10%",
+    "resalta": "1,10%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Con 100.000 euros catastrales, pagas 400 euros o 1.100 según el pueblo.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "IBI ANUAL",
+    "izq": {
+     "nombre": "AL 0,4%",
+     "valor": 400,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "AL 1,10%",
+     "valor": 1100,
+     "color": "rojo"
+    }
+   }
+  },
+  {
+   "texto": "Lo paga siempre quien sea el propietario a 1 de enero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "1 DE ENERO"
+   }
+  },
+  {
+   "texto": "Si alquilas, revisa tu contrato: el casero puede repercutirte el pago.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CASERO",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "SEGÚN CONTRATO"
+   }
+  },
+  {
+   "texto": "Consejo práctico: revisa siempre el valor catastral en tu recibo del IBI.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Revisa siempre tu recibo",
+    "resalta": "Revisa",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El IBI es el impuesto que pagas cada año simplemente por tener una vivienda en propiedad. No depende de lo que pagaste por ella en el mercado, sino del valor catastral y del porcentaje que decida aplicar tu ayuntamiento. Si estás de alquiler, revisa bien las cláusulas de tu contrato por si te lo repercuten.\n\nFuentes: Real Decreto Legislativo 2/2004 (Ley Reguladora de las Haciendas Locales), arts. 60-77.",
+ "hashtags": "#economía #vivienda #impuestos #IBI #finanzaspersonales",
+ "modelo": "gemini-flash-latest"
+}
