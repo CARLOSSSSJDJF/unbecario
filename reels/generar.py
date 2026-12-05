@@ -34,6 +34,86 @@ MODELOS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 URL_IA = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
 
+# --- 0. Investigación (para temas sin datos preparados) ---------------------------
+
+URL_NATIVA = "https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+
+INVESTIGAR = """Eres documentalista de UnBecario, un medio informativo español. Busca en Google información actual y
+fiable (hoy es {hoy}) sobre este tema y prepara los datos con los que otro redactor escribirá un reel de 50 segundos.
+
+TEMA: {tema}
+IDEA: {idea}
+
+Reglas:
+- Entre 5 y 7 datos concretos y comprobables: fechas, cifras, nombres, cargos, normas. Cada dato, una frase.
+- Prioriza fuentes oficiales (BOE, tribunales, CGPJ, INE, Banco de España, CNMV, Congreso) y medios serios.
+- Si un dato no lo encuentras confirmado en la búsqueda, no lo pongas.
+- Si hay un ejemplo con números inventados, empieza la frase por «Ejemplo inventado:».
+{extra}
+Devuelve SOLO un JSON válido, sin explicaciones ni ```:
+{{"tema": "titular del reel, máx. 10 palabras", "angulo": "qué debe entender quien lo vea",
+  "datos": ["...", "..."], "fuentes": ["organismo o medio, documento"], "aviso": "matiz que debe decirse o vacío"}}"""
+
+JUDICIAL = """- CASO JUDICIAL: di en qué punto está HOY (investigación/instrucción, procesamiento, juicio, sentencia
+  recurrida, sentencia firme, archivo o absolución) con la fecha de la última novedad.
+- Usa los términos exactos: investigado, procesado, acusado, condenado (y si la condena es firme o no).
+- Nadie es culpable sin sentencia firme: no lo insinúes. Si hay absueltos o piezas archivadas, dilo.
+- Atribuye las acusaciones a quien las hace (la Fiscalía, el juez, la UCO, una acusación popular…).
+- Ninguna opinión ni adjetivo valorativo; los mismos criterios para cualquier partido.
+- En "aviso" escribe siempre el estado judicial y la presunción de inocencia si hay personas sin condena firme.
+"""
+
+JUDICIAL_IDS = {"p56","p58","p59","p60","p61","p62","p63","p64","p65","p66","p67","p68","p69","p70","p71",
+                "p72","p73","p74","p75","p76","p78","p79","p80","p81","p84","p85","p86","p89","p90"}
+
+
+def investigar(tema):
+    """Gemini con búsqueda de Google prepara los datos de un tema que aún no los tiene."""
+    clave = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not clave:
+        raise RuntimeError("Falta GEMINI_API_KEY")
+    judicial = tema["id"] in JUDICIAL_IDS or tema.get("judicial")
+    texto = INVESTIGAR.format(hoy=f"{ahora_madrid():%d/%m/%Y}", tema=tema.get("tema", ""),
+                              idea=tema.get("idea", tema.get("tema", "")), extra=JUDICIAL if judicial else "")
+    cuerpo = json.dumps({"contents": [{"role": "user", "parts": [{"text": texto}]}],
+                         "tools": [{"google_search": {}}],
+                         "generationConfig": {"temperature": .3, "maxOutputTokens": 4000}}).encode()
+    errores = []
+    for vuelta in range(3):
+        for modelo in ["gemini-flash-latest", "gemini-2.5-flash"]:
+            peticion = urllib.request.Request(URL_NATIVA.format(modelo=modelo), data=cuerpo, method="POST",
+                                              headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(peticion, timeout=240) as r:
+                    resp = json.loads(r.read())
+                cand = resp["candidates"][0]
+                salida = "".join(p.get("text", "") for p in cand["content"]["parts"])
+                nuevo = extraer_json(salida)
+                datos = [str(d).strip() for d in nuevo.get("datos") or [] if str(d).strip()]
+                if len(datos) < 4:
+                    raise ValueError(f"solo {len(datos)} datos")
+                webs = [c["web"].get("title", "") for c in (cand.get("groundingMetadata") or {}).get("groundingChunks", [])
+                        if c.get("web")]
+                fuentes = list(dict.fromkeys([f for f in nuevo.get("fuentes") or [] if f] + [w for w in webs if w]))[:6]
+                aviso = (nuevo.get("aviso") or "").strip()
+                if judicial and "inocencia" not in aviso.lower():
+                    aviso = (aviso + " Recuerda que toda persona sin condena firme es inocente.").strip()
+                tema = {**tema, "datos": datos, "fuentes": fuentes or ["Búsqueda de Google (Gemini)"],
+                        "angulo": nuevo.get("angulo") or tema.get("angulo", ""),
+                        "tema": nuevo.get("tema") or tema.get("tema", "")}
+                if aviso:
+                    tema["aviso"] = aviso
+                print(f"Investigado con {modelo}: {len(datos)} datos, {len(fuentes)} fuentes", flush=True)
+                return tema
+            except urllib.error.HTTPError as e:
+                errores.append(f"{modelo}: {e.code} {e.read().decode('utf-8', 'replace')[:200]}")
+            except (urllib.error.URLError, TimeoutError, KeyError, IndexError, ValueError) as e:
+                errores.append(f"{modelo}: {e}")
+        if vuelta < 2:
+            time.sleep(30)
+    raise RuntimeError("No se pudo investigar el tema: " + " | ".join(errores))
+
+
 # --- 1. Guion ---------------------------------------------------------------------
 
 CATALOGO = """ESCENAS DISPONIBLES (elige una por frase; "datos" con estos campos exactos):
@@ -334,9 +414,10 @@ def elegir_tema(serie="politica", tema_id=None, n=0):
     temas = cargar_banco()[serie]
     if tema_id:
         return next(t for t in temas if t["id"] == tema_id)
-    listos = [t for t in temas if t.get("datos")]
+    listos = temas                      # los que no tienen datos los investiga Gemini al fabricarlos
     usados = cargar_usados()
     frescos = [t for t in listos if t["id"] not in usados]
+    frescos.sort(key=lambda t: -int(t.get("prioridad", 0)))   # estable: dentro de cada nivel, orden del banco
     viejos = sorted((t for t in listos if t["id"] in usados), key=lambda t: usados[t["id"]])
     cola = frescos + viejos
     return cola[n % len(cola)]
@@ -344,7 +425,7 @@ def elegir_tema(serie="politica", tema_id=None, n=0):
 
 def temas_restantes():
     usados = cargar_usados()
-    return {s: sum(1 for t in v if t.get("datos") and t["id"] not in usados)
+    return {s: sum(1 for t in v if t["id"] not in usados)
             for s, v in cargar_banco().items() if isinstance(v, list)}
 
 
@@ -367,11 +448,19 @@ def fabricar(serie, n, reserva, lote, tema_id=None):
     """Hace un reel y lo deja en la carpeta del lote, sin mandarlo."""
     os.makedirs(lote, exist_ok=True)
     tema = elegir_tema(serie, tema_id, n)
+    if not tema.get("datos"):
+        try:
+            tema = investigar(tema)
+        except Exception as e:         # si la búsqueda falla, que no se pierda la noche: tema ya preparado
+            print(f"No pude investigar {tema['id']} ({e}); uso un tema con datos ya preparados.", flush=True)
+            usados = cargar_usados()
+            listos = [t for t in cargar_banco()[serie] if t.get("datos")]
+            tema = sorted(listos, key=lambda t: (t["id"] in usados, usados.get(t["id"], "")))[n % len(listos)]
     guion = escribir_guion(tema)
     reel_id = f"{ahora_madrid():%Y%m%d%H%M}-{tema['id']}"
     salida = os.path.join(lote, f"{reel_id}.mp4")
     dur = render(guion, salida)
-    meta = {"id": reel_id, "tema": tema["id"], "serie": serie, "reserva": reserva, "estado": "pendiente",
+    meta = {"id": reel_id, "tema": tema["id"], "serie": serie, "datos_usados": tema["datos"], "reserva": reserva, "estado": "pendiente",
             "duracion": dur, **guion}
     with open(os.path.join(lote, f"{reel_id}.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
