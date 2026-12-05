@@ -26,8 +26,8 @@ from reels import audio, dibujo
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOZ = "es-ES-AlvaroNeural"
-VELOCIDAD = "+14%"
-HUECO = .06          # silencio entre frases: casi nada, ritmo de redes
+VELOCIDAD = "+3%"
+HUECO = .28          # respiro entre frases para que dé tiempo a entenderlas
 COLA = .5            # el último plano aguanta medio segundo
 FPS = 30
 MODELOS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
@@ -48,7 +48,8 @@ CATALOGO = """ESCENAS DISPONIBLES (elige una por frase; "datos" con estos campos
 - "icono": un objeto grande. datos: {"icono": "balanza|billetes|casa|reloj|calendario|corona|mazo|congreso|grafico|documento", "texto": "rótulo corto"}"""
 
 INSTRUCCIONES = """Eres el guionista de UnBecario, un medio informativo español en Instagram. Escribes guiones de Reels
-de 25-40 segundos que explican política y economía a gente joven, con ritmo de redes sociales.
+de 40-60 segundos que EXPLICAN política y economía a gente joven que no sabe nada del tema. Eres profesor antes que
+showman: el gancho atrapa, pero lo que importa es que al final lo hayan ENTENDIDO.
 
 FÓRMULA OBLIGATORIA (estilo shorts de historias que enganchan):
 1. GANCHO (frase 1): una contradicción o un hecho que parece imposible, que deja una pregunta abierta en la cabeza.
@@ -61,9 +62,21 @@ FÓRMULA OBLIGATORIA (estilo shorts de historias que enganchan):
 4. GIRO o REVELACIÓN: el dato que resuelve el gancho.
 5. REMATE (última frase): corta y redonda, que cierre la pregunta del gancho. Si es de economía, un consejo práctico.
    Sin «síguenos», sin despedidas.
-- Una idea por frase. Frases de 4 a 12 palabras. Lenguaje de calle, como se lo contarías a un amigo; si usas un término
+- Una idea por frase. Frases de 5 a 16 palabras. Lenguaje de calle, como se lo contarías a un amigo; si usas un término
   técnico, explícalo en la misma frase.
-- Entre 8 y 13 frases; entre 70 y 115 palabras en total.
+- Entre 10 y 16 frases; entre 100 y 160 palabras en total.
+
+MODO DIDÁCTICO (obligatorio):
+- No des NADA por sabido. Imagina que quien lo ve tiene 18 años y nunca ha oído hablar del tema.
+- Cada concepto (investidura, moción de censura, valor catastral, base imponible, título lucrativo…) se explica
+  con palabras sencillas LA PRIMERA VEZ que aparece, en esa misma frase o en la siguiente.
+- Explica el PORQUÉ, no solo el qué: por qué existe esa norma, por qué pasó lo que pasó.
+- Usa al menos un ejemplo cotidiano o una comparación («es como…») y, en economía, un ejemplo con números de los datos.
+- Sin saltos: cada frase se entiende gracias a la anterior. Nada de frases de relleno o genéricas
+  («todo cambió rápido», «según los registros…»): si una frase no enseña algo, sobra.
+- Termina dejando claro qué significa para quien lo ve (en política: cómo funciona el sistema; en economía: qué hacer).
+- Sé fiel al matiz de cada dato: si un dato dice «denunció que la normativa de 17 capitales incumple la ley», no lo
+  resumas como «denunció a 17 capitales».
 - Si el tema trae un AVISO (p. ej. «Depende de tu ayuntamiento»), mételo con naturalidad en una frase.
 
 REGLAS DE VERDAD (las más importantes):
@@ -81,15 +94,18 @@ Los rótulos de las escenas son de 1 a 5 palabras y deben reforzar lo que dice l
 En temas de economía, los personajes pueden ser genéricos: «TÚ», «HACIENDA», «AYUNTAMIENTO», «HEREDERO», «CASERO».
 La escena "lista" solo si hay 2-8 cosas concretas que enumerar (partidos, pasos); nunca para ideas abstractas.
 
-EJEMPLO DE ESTILO (OTRO TEMA; copia el ritmo, no el contenido):
+EJEMPLO DE ESTILO (OTRO TEMA; copia el tono y el ritmo, no el contenido):
 1. «Rajoy era presidente un jueves. El viernes ya no.» (titular)
-2. «Junio de 2018: el PSOE presenta una moción de censura.» (personaje SÁNCHEZ, gesto senala)
-3. «Para echar a un presidente hacen falta 176 votos.» (cifra 176)
-4. «Y además, tienes que proponer a otro.» (personaje con cartel «CANDIDATO»)
-5. «Sánchez sumó 180. Rajoy, 169.» (duelo)
-6. «Primera moción que triunfa en democracia.» (icono congreso)
-7. «Moraleja: en España no gobierna quien gana, gobierna quien suma.» (titular)
-Fíjate: frases cortas, cada una avanza la historia, gancho que choca y remate que se queda.
+2. «¿Cómo se echa a un presidente sin votar unas elecciones? Con una moción de censura.» (pregunta)
+3. «Es una votación en el Congreso para retirarle la confianza al Gobierno.» (icono congreso)
+4. «Pero en España tiene truco: tienes que proponer a otro presidente a la vez.» (personaje «CANDIDATO»)
+5. «Así el país nunca se queda sin Gobierno. Es como cambiar de capitán sin parar el barco.» (icono)
+6. «Y ese candidato necesita mayoría absoluta: 176 de los 350 diputados.» (cifra 176)
+7. «En 2018, el PSOE propuso a Pedro Sánchez tras la sentencia de Gürtel.» (personaje SÁNCHEZ)
+8. «Votaron 180 diputados a favor y 169 en contra.» (duelo)
+9. «Era la primera vez que una moción de censura salía adelante desde 1978.» (icono)
+10. «La clave: en España un presidente solo cae si hay una mayoría dispuesta a poner a otro.» (titular)
+Fíjate: gancho que choca, cada concepto explicado al aparecer, una comparación cotidiana, y un final que enseña.
 
 Devuelve SOLO un JSON válido, sin explicaciones ni ```:
 {{"titulo": "título interno corto",
@@ -142,11 +158,11 @@ def validar(guion, tema):
     """Devuelve la lista de problemas (vacía = guion bueno)."""
     problemas = []
     beats = guion.get("beats") or []
-    if not 7 <= len(beats) <= 15:
-        problemas.append(f"tiene {len(beats)} frases; deben ser entre 8 y 13")
+    if not 9 <= len(beats) <= 18:
+        problemas.append(f"tiene {len(beats)} frases; deben ser entre 10 y 16")
     palabras = sum(len(str(b.get("texto", "")).split()) for b in beats)
-    if not 60 <= palabras <= 125:
-        problemas.append(f"tiene {palabras} palabras; deben ser entre 70 y 115")
+    if not 90 <= palabras <= 175:
+        problemas.append(f"tiene {palabras} palabras; deben ser entre 100 y 160")
     permitidos = set()
     for d in tema["datos"]:
         permitidos |= numeros(d)
@@ -154,7 +170,7 @@ def validar(guion, tema):
         texto = str(b.get("texto", "")).strip()
         if not texto:
             problemas.append(f"la frase {i} está vacía")
-        if len(texto.split()) > 16:
+        if len(texto.split()) > 19:
             problemas.append(f"la frase {i} es demasiado larga")
         if b.get("escena") not in dibujo.ESCENAS:
             problemas.append(f"la frase {i} usa una escena que no existe ({b.get('escena')})")
