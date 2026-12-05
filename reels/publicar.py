@@ -423,8 +423,7 @@ def lanzar_noche(estado):
     hoy = momento.date().isoformat()
     if not ("20:00" <= momento.strftime("%H:%M") < "21:30"):
         return
-    if estado.get("noche_lanzada") == hoy or \
-            os.path.isdir(os.path.join(registro.CARPETA_LOTES, f"noche-{momento:%Y%m%d}")):
+    if estado.get("noche_lanzada") == hoy:   # si ya se mandó, el propio reel.yml lo detecta y no repite
         return
     try:
         lanzar_reel({"modo": "noche", "esperar": "true"})
