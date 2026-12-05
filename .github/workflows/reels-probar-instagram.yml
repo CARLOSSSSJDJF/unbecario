@@ -1,6 +1,6 @@
 name: Reels · probar Instagram (no publica)
 
-# Coge el último reel enviado a Telegram y lo sube a Instagram hasta dejarlo listo, pero SIN publicarlo.
+# Coge el último reel enviado a Telegram y lo prepara en Instagram hasta dejarlo listo, pero SIN publicarlo.
 on:
   workflow_dispatch:
     inputs:
@@ -10,7 +10,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write   # deja el vídeo en la rama «videos-ig» para que Instagram lo descargue
 
 jobs:
   probar:
