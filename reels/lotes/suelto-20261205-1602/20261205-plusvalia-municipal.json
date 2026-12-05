@@ -1,0 +1,126 @@
+{
+ "id": "20261205-plusvalia-municipal",
+ "tema": "plusvalia-municipal",
+ "serie": "economia",
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.87555555555556,
+ "titulo": "La plusvalía municipal explicada",
+ "beats": [
+  {
+   "texto": "Vendió su piso perdiendo dinero. Y el ayuntamiento le cobró igual.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Vendió con pérdidas y pagó",
+    "resalta": "pagó",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo te van a cobrar impuestos si no has ganado ni un euro?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Pagar impuestos perdiendo dinero?"
+   }
+  },
+  {
+   "texto": "Ocurría por la plusvalía municipal: el tributo del ayuntamiento cuando una casa cambia de dueño.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AYUNTAMIENTO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "COBRA EL TRIBUTO"
+   }
+  },
+  {
+   "texto": "En una venta lo paga el vendedor, y en una herencia, quien recibe el piso.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "¿Quién paga?",
+    "elementos": [
+     "Venta: paga quien vende",
+     "Herencia: paga quien hereda"
+    ]
+   }
+  },
+  {
+   "texto": "El 26 de octubre de 2021, el Tribunal Constitucional anuló esa forma de calcularlo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Sentencia del Constitucional"
+   }
+  },
+  {
+   "texto": "Con el Real Decreto-ley 26/2021 de noviembre, las reglas cambiaron por completo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La ley cambió en 2021",
+    "resalta": "cambió",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Primera gran novedad: si vendes por menos de lo que compraste, pagas exactamente 0.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "Si no hay ganancia",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y si ganas dinero, la ley te permite elegir entre dos métodos de cálculo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "ELIGES EL MÉTODO"
+   }
+  },
+  {
+   "texto": "Puedes calcularlo por la ganancia real o por el método objetivo del valor catastral.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Métodos disponibles",
+    "elementos": [
+     "Real: ganancia efectiva",
+     "Objetivo: valor catastral"
+    ]
+   }
+  },
+  {
+   "texto": "Simplemente eliges la fórmula que te salga más barata de las dos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Eliges la más barata"
+   }
+  },
+  {
+   "texto": "Eso sí, ten en cuenta que el porcentaje final depende de tu ayuntamiento.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AYUNTAMIENTO",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "FIJA EL TIPO"
+   }
+  },
+  {
+   "texto": "Consejo práctico para no pagar de más: guarda siempre las escrituras de compra y venta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Guarda tus escrituras"
+   }
+  }
+ ],
+ "descripcion": "¿Sabías que ya no tienes que pagar la plusvalía municipal si vendes una vivienda perdiendo dinero? Desde la reforma de 2021, si no hay ganancia no pagas, y si ganas, puedes elegir la fórmula de cálculo más favorable. Guarda siempre las escrituras para demostrar los precios.\n\nFuentes: Real Decreto-ley 26/2021, de 8 de noviembre (BOE); Tribunal Constitucional, STC 182/2021.",
+ "hashtags": "#economía #impuestos #vivienda #plusvalía #España #consejos",
+ "modelo": "gemini-flash-latest"
+}
