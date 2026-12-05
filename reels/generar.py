@@ -457,6 +457,7 @@ def fabricar(serie, n, reserva, lote, tema_id=None):
             listos = [t for t in cargar_banco()[serie] if t.get("datos")]
             tema = sorted(listos, key=lambda t: (t["id"] in usados, usados.get(t["id"], "")))[n % len(listos)]
     guion = escribir_guion(tema)
+    guion["beats"].append(cierre(guion["beats"]))
     reel_id = f"{ahora_madrid():%Y%m%d%H%M}-{tema['id']}"
     salida = os.path.join(lote, f"{reel_id}.mp4")
     dur = render(guion, salida)
@@ -466,6 +467,17 @@ def fabricar(serie, n, reserva, lote, tema_id=None):
         json.dump(meta, f, ensure_ascii=False, indent=1)
     print(f"Reel listo: {salida} · {dur:.1f} s · tema {tema['id']}")
     return meta, salida
+
+
+CIERRE = "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo."
+
+
+def cierre(beats):
+    """La frase fija con la que acaban todos los reels (no la escribe la IA)."""
+    if beats and beats[-1].get("escena") == "titular":
+        return {"texto": CIERRE, "escena": "icono", "datos": {"icono": "documento", "texto": "Escríbenos por DM"}}
+    return {"texto": CIERRE, "escena": "titular",
+            "datos": {"texto": "¿Web con IA? Hablemos", "resalta": "IA", "color": "teal"}}
 
 
 def esperar_hasta(hora):
