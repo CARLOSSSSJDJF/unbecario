@@ -1,0 +1,29 @@
+name: Reels · probar Instagram (no publica)
+
+# Coge el último reel enviado a Telegram y lo sube a Instagram hasta dejarlo listo, pero SIN publicarlo.
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "id del reel (vacío = el último)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_ADMIN: ${{ secrets.TELEGRAM_ADMIN }}
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m reels.publicar probar ${{ inputs.reel }}

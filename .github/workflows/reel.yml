@@ -30,7 +30,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: reel
+  group: reel-${{ inputs.modo || 'noche' }}   # un «Rehacer» no espera a que acabe la noche
   cancel-in-progress: false
 
 env:
@@ -63,6 +63,7 @@ jobs:
 
   fabricar:
     needs: plan
+    if: needs.plan.outputs.matriz != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
@@ -89,7 +90,7 @@ jobs:
 
   enviar:
     needs: [plan, fabricar]
-    if: always() && needs.plan.result == 'success'
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.matriz != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -99,16 +100,21 @@ jobs:
           python-version: "3.12"
       - run: pip install Pillow numpy
       - uses: actions/download-artifact@v4
+        continue-on-error: true   # si fallaron todos, aún se mandan los pendientes de otros días
         with:
           pattern: reel-*
           merge-multiple: true
           path: reels/lotes/${{ needs.plan.outputs.lote }}/
+      - name: Esperar a las 22:30
+        if: inputs.modo != 'suelto' && (github.event_name == 'schedule' || inputs.esperar)
+        run: python -m reels.generar esperar --hora 22:30
       - name: Mandar los reels juntos a Telegram
         run: |
-          if [ "${{ inputs.modo }}" = "suelto" ] || [ "${{ inputs.esperar }}" = "false" ]; then
+          git pull --rebase --autostash   # lo último que has decidido con los botones
+          if [ "${{ inputs.modo }}" = "suelto" ]; then
             python -m reels.generar enviar --lote "reels/lotes/${{ needs.plan.outputs.lote }}"
           else
-            python -m reels.generar enviar --lote "reels/lotes/${{ needs.plan.outputs.lote }}" --hora 22:30
+            python -m reels.generar enviar --lote "reels/lotes/${{ needs.plan.outputs.lote }}" --pendientes si
           fi
       - name: Guardar guiones y temas usados
         if: always()
