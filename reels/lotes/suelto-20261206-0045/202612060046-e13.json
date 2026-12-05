@@ -1,0 +1,137 @@
+{
+ "id": "202612060046-e13",
+ "tema": "e13",
+ "serie": "economia",
+ "datos_usados": [
+  "Trabajar 'en B' es cobrar sin contrato ni alta en la Seguridad Social, o cobrar parte del sueldo en negro.",
+  "Si no estás dado de alta, no cotizas: ese tiempo no cuenta para el paro, la baja por enfermedad o la jubilación.",
+  "Si tienes un accidente laboral sin alta, la cobertura y las indemnizaciones se complican.",
+  "El Estado deja de ingresar impuestos y cotizaciones con los que paga sanidad, pensiones o educación.",
+  "Por ley, en España no se pueden pagar en efectivo operaciones de 1.000 euros o más si una de las partes es un empresario o profesional (Ley 11/2021).",
+  "No dar de alta a un trabajador es una infracción grave para la empresa, sancionada por la Inspección de Trabajo."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 51.43705215419501,
+ "titulo": "El coste de trabajar en B",
+ "beats": [
+  {
+   "texto": "Cobras todo tu sueldo en mano, sin impuestos. Y aun así estás perdiendo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cobras todo y sales perdiendo",
+    "resalta": "perdiendo",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo vas a perder dinero si nadie te quita nada de la nómina?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo vas a perder dinero?"
+   }
+  },
+  {
+   "texto": "Trabajar en B significa cobrar sin contrato ni alta en la Seguridad Social.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Sin contrato laboral"
+   }
+  },
+  {
+   "texto": "O tener un contrato oficial, pero cobrar otra parte en dinero negro.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "JEFE",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Sueldo en sobre"
+   }
+  },
+  {
+   "texto": "Es como conducir sin seguro: ahorras la cuota, pero ante un accidente estás solo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Conducir sin seguro"
+   }
+  },
+  {
+   "texto": "Al no estar de alta, acumulas cero días cotizados para tu futuro.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "Días cotizados",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Ese tiempo no cuenta para cobrar el paro, una baja ni tu jubilación.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Derechos que pierdes",
+    "elementos": [
+     "Paro",
+     "Baja médica",
+     "Jubilación"
+    ]
+   }
+  },
+  {
+   "texto": "Y el Estado deja de ingresar cotizaciones para pagar sanidad o pensiones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Menos cotizaciones"
+   }
+  },
+  {
+   "texto": "Por ley, están prohibidos los pagos en efectivo de 1.000 euros o más entre empresas.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1000,
+    "etiqueta": "Límite en efectivo",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Para el negocio, no dar de alta a un trabajador es una infracción grave.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Infracción grave"
+   }
+  },
+  {
+   "texto": "Cobrar en negro parece un atajo hoy, pero te deja completamente desprotegido mañana.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin red para el futuro",
+    "resalta": "futuro",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cobrar en mano o sin contrato puede parecer un alivio inmediato al no pagar impuestos, pero tiene consecuencias directas sobre tus derechos laborales. Si no cotizas, ese tiempo trabajado no existirá para tu paro, tu baja médica o tu futura jubilación, y deja a la empresa expuesta a sanciones graves.\n\nFuentes: Ley 11/2021 de prevención del fraude fiscal, Real Decreto Legislativo 5/2000 (LISOS) y Seguridad Social.",
+ "hashtags": "#economía #empleo #laboral #SeguridadSocial #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICrGsUo1yQUBppKz55YGcLPV4PTea8AAKPIgACvDepUFhnwY9ZE2wMPQQ",
+ "msg_video": 684,
+ "msg_texto": 685,
+ "enviado": "2026-12-06"
+}
