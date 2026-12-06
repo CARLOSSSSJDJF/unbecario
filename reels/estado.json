@@ -14,10 +14,13 @@
    "enlace": "https://www.instagram.com/reel/DgnIMbphG7s/"
   },
   "202612060046-e13": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-06",
    "hora": "19:00",
-   "elegido": "2026-12-06T00:55:30.590148+01:00"
+   "elegido": "2026-12-06T00:55:30.590148+01:00",
+   "publicado": "2026-12-06T19:02:56.142478+01:00",
+   "media": "18112873580152218",
+   "enlace": "https://www.instagram.com/reel/Dgnc4j3hSzk/"
   }
  },
  "separador": "2026-12-06"
