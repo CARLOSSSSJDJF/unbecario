@@ -139,8 +139,9 @@
  "descripcion": "La plusvalía municipal es un impuesto que se paga al vender, heredar o donar una casa. Desde 2021, si vendes perdiendo dinero no se paga, y si hay ganancia puedes elegir el método más económico. Fuentes: Real Decreto-ley 26/2021 y Tribunal Constitucional (STC 182/2021).",
  "hashtags": "#economia #impuestos #vivienda #hacienda #becario",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAICpWsUNW4pWpgxyHvTyK9GT51TzkwKAALgIQACvDepUMXYEoTIPJnyPQQ",
- "msg_video": 677,
- "msg_texto": 678,
- "enviado": "2026-12-05"
+ "file_id": "BAACAgQAAxkDAAICtmsV0972Cb9bCfHzYA-NJnJIrrFiAALgIQACvDepUMXYEoTIPJnyPQQ",
+ "msg_video": 694,
+ "msg_texto": 695,
+ "enviado": "2026-12-05",
+ "reenvios": 1
 }

@@ -1,0 +1,135 @@
+{
+ "id": "202612062002-p54",
+ "tema": "p54",
+ "serie": "politica",
+ "datos_usados": [
+  "El Defensor del Pueblo es un alto comisionado de las Cortes para defender los derechos de los ciudadanos frente a las administraciones (artículo 54 de la Constitución).",
+  "Lo eligen el Congreso y el Senado por mayoría de tres quintos para cinco años.",
+  "Cualquier persona puede presentarle una queja gratis, también por internet.",
+  "Investiga y hace recomendaciones, pero no puede anular decisiones ni imponer multas: su fuerza es la presión pública y su informe anual a las Cortes.",
+  "También es el Mecanismo Nacional de Prevención de la Tortura desde 2009 y puede recurrir leyes al Tribunal Constitucional.",
+  "Ángel Gabilondo terminó su mandato el 18 de noviembre de 2026; desde entonces ejerce como Defensora en funciones Teresa Jiménez-Becerril, su adjunta primera."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.78063492063493,
+ "titulo": "El Defensor del Pueblo",
+ "beats": [
+  {
+   "texto": "Te atienden gratis, investigan a cualquier ministerio... y no pueden poner ni una multa.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigan pero no pueden multar",
+    "resalta": "multar",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Para qué sirve entonces quejarte al Defensor del Pueblo?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Para qué sirve el Defensor?"
+   }
+  },
+  {
+   "texto": "Es una figura de la Constitución para defender tus derechos frente a las administraciones públicas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Artículo 54 de la Constitución"
+   }
+  },
+  {
+   "texto": "Es como un árbitro independiente que vigila los fallos y abusos del Estado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DEFENSOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Árbitro ciudadano"
+   }
+  },
+  {
+   "texto": "Lo eligen el Congreso y el Senado por tres quintos para 5 años.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 5,
+    "etiqueta": "Años de mandato",
+    "prefijo": "",
+    "sufijo": " años",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Cualquier persona puede presentarle una queja gratis, también por internet.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Trámite gratis por internet",
+    "resalta": "gratis",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Investiga el caso y pide explicaciones directas al organismo afectado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Investigación a la Administración"
+   }
+  },
+  {
+   "texto": "Pero no anula decisiones ni pone multas: su labor es emitir recomendaciones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Solo emite recomendaciones públicas",
+    "resalta": "recomendaciones",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "También previene la tortura desde 2009 y puede recurrir leyes ante el Constitucional.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Otras competencias",
+    "elementos": [
+     "Recurrir leyes al Constitucional",
+     "Prevención de la tortura desde 2009"
+    ]
+   }
+  },
+  {
+   "texto": "Tras terminar su mandato Ángel Gabilondo en 2026, Teresa Jiménez-Becerril ejerce en funciones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "JIMÉNEZ-BECERRIL",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Defensora en funciones"
+   }
+  },
+  {
+   "texto": "Su fuerza real no es castigar, sino exponer cada fallo ante las Cortes.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Informe anual a las Cortes"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Alguna vez has tenido un problema con la Administración y no te han respondido? Para protegerte existe el Defensor del Pueblo. Cualquier persona puede acudir gratis, aunque sus decisiones no obligan a los organismos públicos. Te explicamos cómo funciona y cuál es su alcance real.\n\nFuentes: Constitución Española (art. 54), Ley Orgánica 3/1981 del Defensor del Pueblo y defensordelpueblo.es.",
+ "hashtags": "#DefensorDelPueblo #política #España #derechos #Constitución #administración",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICsmsV09rBaOGhYySYD9BNF9i3OjSWAAKyHwAC-7SxUFJhSMyuMTVIPQQ",
+ "msg_video": 690,
+ "msg_texto": 691,
+ "enviado": "2026-12-06"
+}

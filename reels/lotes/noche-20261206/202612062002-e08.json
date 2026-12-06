@@ -1,0 +1,148 @@
+{
+ "id": "202612062002-e08",
+ "tema": "e08",
+ "serie": "economia",
+ "datos_usados": [
+  "Los impuestos especiales gravan consumos concretos: hidrocarburos, alcohol y bebidas alcohólicas, tabaco y electricidad, entre otros (Ley 38/1992).",
+  "Persiguen dos fines: recaudar y desincentivar consumos dañinos para la salud o el medio ambiente.",
+  "Se suelen cobrar por cantidad (por litro, por cajetilla) y además se aplica el IVA sobre el precio: un impuesto sobre otro.",
+  "El impuesto de matriculación depende de las emisiones de CO2 del coche: 0% hasta 120 gramos por kilómetro, 4,75% hasta 160, 9,75% hasta 200 y 14,75% por encima."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.983151927437646,
+ "titulo": "Por qué gasolina y tabaco pagan más",
+ "beats": [
+  {
+   "texto": "Echas gasolina y pagas un impuesto dentro de otro impuesto.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un impuesto dentro de otro",
+    "resalta": "impuesto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué el alcohol o el tabaco tienen impuestos extra que un libro no tiene?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué pagan más?"
+   }
+  },
+  {
+   "texto": "Se llaman impuestos especiales y gravan consumos como gasolina, tabaco, alcohol o electricidad.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Impuestos especiales",
+    "elementos": [
+     "Gasolina",
+     "Tabaco",
+     "Alcohol",
+     "Electricidad"
+    ]
+   }
+  },
+  {
+   "texto": "No se cobran por porcentaje del precio, sino por cada litro o cajetilla.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "triste",
+    "cartel": "Cobro por cantidad"
+   }
+  },
+  {
+   "texto": "Y encima, al precio final con ese impuesto se le suma el IVA.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Impuesto sobre impuesto"
+   }
+  },
+  {
+   "texto": "Tienen dos objetivos claros: recaudar dinero y desincentivar consumos que dañan la salud o el planeta.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Recaudar y frenar daño",
+    "resalta": "daño",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Un ejemplo directo es el impuesto de matriculación al comprar un coche nuevo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Impuesto de matriculación"
+   }
+  },
+  {
+   "texto": "Si el coche emite hasta 120 gramos de CO2 por kilómetro, pagas un 0%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "Hasta 120 g CO2",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Si sube a 160 pagas el 4,75%, y hasta 200 un 9,75%.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Tramos por emisiones",
+    "elementos": [
+     "Hasta 160 g: 4,75%",
+     "Hasta 200 g: 9,75%"
+    ]
+   }
+  },
+  {
+   "texto": "Y si supera los 200 gramos, el impuesto se dispara al 14,75%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 14,
+    "etiqueta": "Más de 200 g CO2",
+    "prefijo": "",
+    "sufijo": ",75%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Cuanto más daño o contaminación causa un producto, más caro te sale consumirlo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Frenar consumos dañinos"
+   }
+  },
+  {
+   "texto": "El mensaje es sencillo: quien más contamina o arriesga su salud, más paga.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Quien más contamina más paga",
+    "resalta": "paga",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Gasolina, alcohol o tabaco no solo llevan IVA: también soportan impuestos especiales. Están diseñados para recaudar, pero sobre todo para frenar consumos perjudiciales para la salud o el medio ambiente.\n\nFuentes: Ley 38/1992 de Impuestos Especiales; Agencia Tributaria.",
+ "hashtags": "#economía #impuestos #España #gasolina #coches #educacionfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICtGsV09y-8sXsIh2jUAGAQaW5689uAAK0HwAC-7SxUP9BieYnGgRxPQQ",
+ "msg_video": 692,
+ "msg_texto": 693,
+ "enviado": "2026-12-06"
+}
