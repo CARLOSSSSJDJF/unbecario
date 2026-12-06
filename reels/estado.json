@@ -5,10 +5,13 @@
    "estado": "pendiente"
   },
   "202612060041-p26": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-06",
    "hora": "16:00",
-   "elegido": "2026-12-06T00:53:18.081869+01:00"
+   "elegido": "2026-12-06T00:53:18.081869+01:00",
+   "publicado": "2026-12-06T16:02:25.781113+01:00",
+   "media": "18102909830659903",
+   "enlace": "https://www.instagram.com/reel/DgnIMbphG7s/"
   },
   "202612060046-e13": {
    "estado": "programado",
