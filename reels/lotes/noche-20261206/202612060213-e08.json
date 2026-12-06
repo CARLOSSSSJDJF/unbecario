@@ -1,0 +1,130 @@
+{
+ "id": "202612060213-e08",
+ "tema": "e08",
+ "serie": "economia",
+ "datos_usados": [
+  "Los impuestos especiales gravan consumos concretos: hidrocarburos, alcohol y bebidas alcohólicas, tabaco y electricidad, entre otros (Ley 38/1992).",
+  "Persiguen dos fines: recaudar y desincentivar consumos dañinos para la salud o el medio ambiente.",
+  "Se suelen cobrar por cantidad (por litro, por cajetilla) y además se aplica el IVA sobre el precio: un impuesto sobre otro.",
+  "El impuesto de matriculación depende de las emisiones de CO2 del coche: 0% hasta 120 gramos por kilómetro, 4,75% hasta 160, 9,75% hasta 200 y 14,75% por encima."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.53573696145125,
+ "titulo": "Por qué la gasolina y el tabaco pagan más",
+ "beats": [
+  {
+   "texto": "Cuando pagas una cajetilla de tabaco, casi todo lo que pagas son impuestos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Casi todo son impuestos",
+    "resalta": "impuestos",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué fumar o echar gasolina paga muchísimo más que comprar comida?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué pagan más?"
+   }
+  },
+  {
+   "texto": "Porque llevan impuestos especiales, un tributo creado para consumos muy concretos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Consumos gravados",
+    "elementos": [
+     "Gasolina",
+     "Tabaco",
+     "Alcohol",
+     "Electricidad"
+    ]
+   }
+  },
+  {
+   "texto": "La ley fija dos objetivos: recaudar dinero y desincentivar hábitos dañinos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Recaudar y frenar daños"
+   }
+  },
+  {
+   "texto": "Es una forma de compensar el gasto sanitario o el impacto ambiental que generan.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Salud y clima"
+   }
+  },
+  {
+   "texto": "Suelen cobrarse por cantidad física, como una cuota fija por litro o cajetilla.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Cuota por cantidad"
+   }
+  },
+  {
+   "texto": "Y encima de esa cuota se aplica el IVA: pagas un impuesto sobre otro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Impuesto sobre impuesto",
+    "resalta": "sobre",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "El impuesto de matriculación de los coches funciona bajo esta misma lógica.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONDUCTOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "¿Cuánto contamina?"
+   }
+  },
+  {
+   "texto": "Si el coche emite hasta 120 gramos de CO2 por kilómetro, pagas un 0%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "Hasta 120 g/km CO2",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero si supera los 200 gramos, el gravamen sube al 14,75%.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Hasta el 14,75%"
+   }
+  },
+  {
+   "texto": "La regla del sistema: si perjudica la salud o el planeta, sale más caro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Quien daña paga más",
+    "resalta": "más",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Gasolina, tabaco, alcohol o electricidad no solo pagan IVA: soportan los llamados impuestos especiales. Esta figura tributaria no solo busca engordar las arcas públicas, sino también desincentivar consumos con impacto directo en la salud y el medio ambiente.\n\nFuentes: Ley 38/1992 de Impuestos Especiales; Agencia Tributaria.",
+ "hashtags": "#economía #impuestos #gasolina #tabaco #España",
+ "modelo": "gemini-flash-latest"
+}

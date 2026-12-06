@@ -1,0 +1,140 @@
+{
+ "id": "202612060213-p54",
+ "tema": "p54",
+ "serie": "politica",
+ "datos_usados": [
+  "El Defensor del Pueblo es un alto comisionado de las Cortes para defender los derechos de los ciudadanos frente a las administraciones (artículo 54 de la Constitución).",
+  "Lo eligen el Congreso y el Senado por mayoría de tres quintos para cinco años.",
+  "Cualquier persona puede presentarle una queja gratis, también por internet.",
+  "Investiga y hace recomendaciones, pero no puede anular decisiones ni imponer multas: su fuerza es la presión pública y su informe anual a las Cortes.",
+  "También es el Mecanismo Nacional de Prevención de la Tortura desde 2009 y puede recurrir leyes al Tribunal Constitucional.",
+  "Ángel Gabilondo terminó su mandato el 18 de noviembre de 2026; desde entonces ejerce como Defensora en funciones Teresa Jiménez-Becerril, su adjunta primera."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.4490022675737,
+ "titulo": "El Defensor del Pueblo",
+ "beats": [
+  {
+   "texto": "Hay un cargo público cuyo único trabajo es defenderte del propio Estado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Defenderte del propio Estado",
+    "resalta": "Estado",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Quién te protege gratis cuando la Administración ignora tus derechos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién te protege gratis?"
+   }
+  },
+  {
+   "texto": "Se llama el Defensor del Pueblo, y está en el artículo 54 de la Constitución.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Defensor del Pueblo"
+   }
+  },
+  {
+   "texto": "Es como un árbitro independiente entre los ciudadanos y los organismos públicos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DEFENSOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Árbitro ciudadano"
+   }
+  },
+  {
+   "texto": "Lo eligen el Congreso y el Senado por tres quintos para un mandato de 5 años.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 5,
+    "etiqueta": "Años de mandato",
+    "prefijo": "",
+    "sufijo": " años",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Cualquier persona puede presentar una queja formal por internet y sin pagar un euro.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Queja gratuita"
+   }
+  },
+  {
+   "texto": "El Defensor investiga el caso y exige explicaciones a la administración responsable.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ADMINISTRACIÓN",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Bajo investigación"
+   }
+  },
+  {
+   "texto": "Pero tiene un gran límite: no puede anular decisiones ni poner sanciones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "No impone multas",
+    "resalta": "multas",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Su fuerza es la presión pública y el informe anual que presenta a las Cortes.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Informe a las Cortes"
+   }
+  },
+  {
+   "texto": "Además, puede recurrir leyes ante el Constitucional y vigilar la prevención de torturas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Otras funciones",
+    "elementos": [
+     "Recurso ante el TC",
+     "Prevención de la tortura"
+    ]
+   }
+  },
+  {
+   "texto": "Tras Ángel Gabilondo, hoy ejerce el cargo en funciones Teresa Jiménez-Becerril.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "JIMÉNEZ-BECERRIL",
+    "color": "malva",
+    "gesto": "normal",
+    "cartel": "En funciones"
+   }
+  },
+  {
+   "texto": "El Defensor no puede obligar a la Administración, pero sí sonrojarla.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Presión sin castigo directo",
+    "resalta": "Presión",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Si la Administración vulnera tus derechos o te ignora, acudir al Defensor del Pueblo es un trámite gratuito y al alcance de cualquiera. Aunque no puede multar ni anular decisiones, su presión y sus informes obligan a dar explicaciones.\n\nFuentes: Constitución Española (art. 54), Ley Orgánica 3/1981 y defensordelpueblo.es",
+ "hashtags": "#política #España #derechos #DefensordelPueblo #Constitución",
+ "modelo": "gemini-flash-latest"
+}
