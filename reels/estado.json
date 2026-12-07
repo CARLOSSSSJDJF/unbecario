@@ -29,10 +29,13 @@
    "estado": "descartado"
   },
   "202612062002-e08": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-07",
    "hora": "16:00",
-   "elegido": "2026-12-07T09:20:36.840166+01:00"
+   "elegido": "2026-12-07T09:20:36.840166+01:00",
+   "publicado": "2026-12-07T16:02:04.089853+01:00",
+   "media": "17937788235417213",
+   "enlace": "https://www.instagram.com/reel/Dgps_BYtPNu/"
   }
  },
  "separador": "2026-12-07",
