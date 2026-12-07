@@ -1,5 +1,5 @@
 {
- "ultimo_update": 763110728,
+ "ultimo_update": 763110729,
  "reels": {
   "202612051657-plusvalia-municipal": {
    "estado": "publicado",
@@ -48,6 +48,12 @@
   },
   "202612072002-e79": {
    "estado": "rehecho"
+  },
+  "202612072002-e03": {
+   "estado": "programado",
+   "fecha": "2026-12-08",
+   "hora": "19:00",
+   "elegido": "2026-12-08T00:23:16.808754+01:00"
   }
  },
  "separador": "2026-12-08",
