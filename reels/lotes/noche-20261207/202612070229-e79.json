@@ -1,0 +1,130 @@
+{
+ "id": "202612070229-e79",
+ "tema": "e79",
+ "serie": "economia",
+ "datos_usados": [
+  "Una blockchain es un libro de registro compartido entre miles de ordenadores a la vez.",
+  "Cada nuevo bloque de anotaciones se encadena al anterior, por eso es muy difícil cambiar el pasado.",
+  "No hay un dueño central: los participantes se ponen de acuerdo con reglas automáticas.",
+  "Bitcoin, creado en 2009, fue su primera gran aplicación.",
+  "Se estudia para otros usos: trazabilidad de alimentos, registros o pagos entre empresas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 49.96628117913833,
+ "titulo": "Blockchain sin tecnicismos",
+ "beats": [
+  {
+   "texto": "Guardan miles de millones sin bancos, sin notarías y sin un solo jefe.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "SIN BANCOS NI JEFES"
+   }
+  },
+  {
+   "texto": "¿Cómo confías en tu dinero si nadie manda?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿CÓMO EVITAR TRAMPAS?"
+   }
+  },
+  {
+   "texto": "La solución se llama blockchain, traducido como cadena de bloques.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Qué es la blockchain",
+    "resalta": "blockchain",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Es como un libro de cuentas fotocopiado en miles de ordenadores a la vez.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "CUADERNO COMPARTIDO"
+   }
+  },
+  {
+   "texto": "Cuando alguien hace una anotación, todos los ordenadores la registran al instante.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "REGISTRO SIMULTÁNEO"
+   }
+  },
+  {
+   "texto": "Cada nuevo grupo de apuntes se encadena de forma matemática al anterior.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Bloques unidos en cadena",
+    "resalta": "cadena",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Para falsear un dato pasado, tendrías que modificar miles de máquinas a la vez.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "DATOS IMBORRABLES"
+   }
+  },
+  {
+   "texto": "No existe un dueño central: el sistema sigue unas reglas automáticas pactadas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "RED",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "REGLAS AUTOMÁTICAS"
+   }
+  },
+  {
+   "texto": "Su primera gran aplicación real llegó en 2009 con el Bitcoin.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2009,
+    "etiqueta": "Nace Bitcoin",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Hoy se prueba para certificar alimentos, gestionar registros oficiales o pagos entre empresas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "OTROS USOS",
+    "elementos": [
+     "Trazabilidad de alimentos",
+     "Registros oficiales",
+     "Pagos entre empresas"
+    ]
+   }
+  },
+  {
+   "texto": "La confianza ya no depende de intermediarios, sino de un registro que nadie puede cambiar.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Confianza en las matemáticas",
+    "resalta": "matemáticas",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "La tecnología blockchain suele sonar compleja, pero su funcionamiento se basa en una idea muy simple: un libro de registro repartido entre miles de ordenadores donde nadie puede alterar el pasado. Nació con Bitcoin en 2009 y hoy se estudian aplicaciones que van mucho más allá de las criptomonedas.\n\nFuentes: Banco de España y Nakamoto (2008).",
+ "hashtags": "#blockchain #economía #tecnología #bitcoin #educaciónfinanciera",
+ "modelo": "gemini-flash-latest"
+}

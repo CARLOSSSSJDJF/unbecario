@@ -1,0 +1,119 @@
+{
+ "id": "202612070229-p44",
+ "tema": "p44",
+ "serie": "politica",
+ "datos_usados": [
+  "Un tránsfuga es un cargo electo que abandona el partido o grupo con el que se presentó y apoya a otro, a menudo para cambiar una mayoría.",
+  "Según el Tribunal Constitucional, el escaño pertenece a la persona elegida, no al partido: no se le puede obligar a dejarlo.",
+  "Los partidos firmaron un Pacto Antitransfuguismo en 1998, renovado después, para no aceptar ni premiar a tránsfugas.",
+  "La ley electoral se reformó en 2011: si en una moción de censura municipal firma un concejal que ha dejado su grupo, se exige una mayoría más alta para que salga adelante.",
+  "En ayuntamientos pequeños un solo concejal puede decidir quién es alcalde, por eso el transfuguismo ha sido más frecuente en lo local."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 48.532108843537415,
+ "titulo": "Qué es un tránsfuga y por qué no pierde el escaño",
+ "beats": [
+  {
+   "texto": "Votaste a un partido y tu concejal hizo alcalde al rival.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu concejal vota al rival",
+    "resalta": "rival",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede un político cambiar de bando sin perder el escaño?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué no pierde el escaño?"
+   }
+  },
+  {
+   "texto": "A esto se le llama transfuguismo: abandonar tu grupo para apoyar al contrario.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TRÁNSFUGA",
+    "color": "malva",
+    "gesto": "saluda",
+    "cartel": "cambio de bando"
+   }
+  },
+  {
+   "texto": "Y es legal, porque en España el escaño pertenece a la persona y no al partido.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "El escaño es personal"
+   }
+  },
+  {
+   "texto": "Lo fijó el Tribunal Constitucional: nadie puede obligar a un cargo electo a dimitir.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Nadie le puede obligar a dimitir",
+    "resalta": "dimitir",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Ocurre sobre todo en ayuntamientos, donde un solo concejal puede cambiar una mayoría.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "concejal decide la alcaldía",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Para frenarlo, en 1998 los partidos firmaron un pacto para no premiar a tránsfugas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Pacto Antitransfuguismo (1998)"
+   }
+  },
+  {
+   "texto": "Y en 2011 se reformó la ley electoral para blindar las mociones de censura.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2011,
+    "etiqueta": "reforma de la ley electoral",
+    "prefijo": "Año ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Si un concejal tránsfuga firma para echar al alcalde, la mayoría exigida sube.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Exigen una mayoría más alta",
+    "resalta": "alta",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La clave: en las urnas votas una lista, pero el escaño es del político.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "El voto y el acta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Por qué un político puede cambiarse de bando y mantener su escaño para dar el gobierno a otro? Según el Tribunal Constitucional, el acta pertenece al representante y no a la formación con la que se presentó. Te explicamos qué es el transfuguismo y qué límites marca la ley.\n\nFuentes: Ley Orgánica 2/2011 de reforma de la LOREG (art. 197), Pacto Antitransfuguismo y jurisprudencia del Tribunal Constitucional.",
+ "hashtags": "#política #España #elecciones #democracia #ayuntamientos",
+ "modelo": "gemini-flash-latest"
+}
