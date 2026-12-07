@@ -1,0 +1,139 @@
+{
+ "id": "202612072003-p44",
+ "tema": "p44",
+ "serie": "politica",
+ "datos_usados": [
+  "Un tránsfuga es un cargo electo que abandona el partido o grupo con el que se presentó y apoya a otro, a menudo para cambiar una mayoría.",
+  "Según el Tribunal Constitucional, el escaño pertenece a la persona elegida, no al partido: no se le puede obligar a dejarlo.",
+  "Los partidos firmaron un Pacto Antitransfuguismo en 1998, renovado después, para no aceptar ni premiar a tránsfugas.",
+  "La ley electoral se reformó en 2011: si en una moción de censura municipal firma un concejal que ha dejado su grupo, se exige una mayoría más alta para que salga adelante.",
+  "En ayuntamientos pequeños un solo concejal puede decidir quién es alcalde, por eso el transfuguismo ha sido más frecuente en lo local."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.12537414965987,
+ "titulo": "Qué es un tránsfuga y por qué no pierde su escaño",
+ "beats": [
+  {
+   "texto": "Votas a un partido y tu concejal le da la alcaldía al rival.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Votas a uno. Gobierna el rival.",
+    "resalta": "rival",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué un político puede cambiarse de bando sin perder su puesto?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué no pierde el escaño?"
+   }
+  },
+  {
+   "texto": "A quien hace esto se le llama tránsfuga.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TRÁNSFUGA",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "CAMBIO DE BANDO"
+   }
+  },
+  {
+   "texto": "Ocurre cuando un cargo electo deja su grupo y apoya al contrario para cambiar mayorías.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Cambio de mayoría"
+   }
+  },
+  {
+   "texto": "Y su propio partido no puede quitarle el escaño para impedirlo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El partido no manda ahí",
+    "resalta": "manda",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El Tribunal Constitucional dictó que el acta es de la persona, no del partido.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TRIBUNAL",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "EL ACTA ES PERSONAL"
+   }
+  },
+  {
+   "texto": "Es como un título profesional: pertenece al trabajador, no a la empresa que lo contrató.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Título personal"
+   }
+  },
+  {
+   "texto": "Esto pasa mucho en ayuntamientos pequeños, donde un solo concejal decide quién gobierna.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONCEJAL",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "VOTO CLAVE"
+   }
+  },
+  {
+   "texto": "En 1998, los partidos crearon un pacto para no aceptar ni premiar a tránsfugas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Pacto Antitransfuguismo (1998)",
+    "elementos": [
+     "No aceptar tránsfugas",
+     "No premiar apoyos"
+    ]
+   }
+  },
+  {
+   "texto": "Además, en 2011 se reformó la ley electoral.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Reforma de 2011"
+   }
+  },
+  {
+   "texto": "Si en una moción municipal firma quien dejó su grupo, se exige una mayoría más alta.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Moción de censura"
+   }
+  },
+  {
+   "texto": "La clave: votamos siglas, pero el escaño pertenece a quien se sienta en él.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El escaño tiene dueño propio",
+    "resalta": "propio",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando un concejal o diputado rompe con su partido y vota con el bloque contrario, la ley no permite expulsarlo de su puesto. El Tribunal Constitucional estableció que el escaño pertenece a la persona elegida y no a las siglas con las que se presentó. Aunque existen acuerdos y reformas legales para desincentivarlo, el representante conserva su voto.\n\nFuentes: Ley Orgánica 2/2011 de reforma de la LOREG (art. 197), Pacto Antitransfuguismo y jurisprudencia del Tribunal Constitucional.",
+ "hashtags": "#política #España #democracia #elecciones #Congreso",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICvWsXJVrwfN7q0tFdd2k1zpaR68SMAAJUJAACZyi5UMEx_Nrb10WmPQQ",
+ "msg_video": 701,
+ "msg_texto": 702,
+ "enviado": "2026-12-07"
+}

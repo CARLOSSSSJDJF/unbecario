@@ -1,0 +1,151 @@
+{
+ "id": "202612072002-e03",
+ "tema": "e03",
+ "serie": "economia",
+ "datos_usados": [
+  "El IRPF (Impuesto sobre la Renta de las Personas Físicas) grava lo que ganas en un año: sueldo, alquileres, intereses, ganancias de inversiones…",
+  "La base imponible es la cantidad sobre la que se calcula el impuesto, después de restar algunos gastos y reducciones.",
+  "Hay dos bases: la general (sueldo, alquileres) y la del ahorro (intereses, dividendos, ganancias al vender inversiones), con escalas distintas.",
+  "La mitad del IRPF va al Estado y la otra mitad a tu comunidad autónoma, que puede fijar sus propios tipos; por eso se paga distinto según dónde vivas.",
+  "Se calcula por años y se ajusta en la declaración de la renta, que en 2026 (sobre lo ganado en 2025) se presentó del 8 de abril al 30 de junio."
+ ],
+ "reserva": true,
+ "estado": "pendiente",
+ "duracion": 55.39492063492064,
+ "titulo": "Cómo funciona el IRPF",
+ "beats": [
+  {
+   "texto": "Dos personas cobran el mismo sueldo. Y una paga bastantes más impuestos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mismo sueldo, impuestos muy distintos",
+    "resalta": "distintos",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué ocurre esto si hacen el mismo trabajo? Por el IRPF.",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué pagas diferente?"
+   }
+  },
+  {
+   "texto": "Es el impuesto que grava todo lo que ganas en un año.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "IRPF ANUAL"
+   }
+  },
+  {
+   "texto": "Cuenta tu nómina, un alquiler cobrado o lo ganado al invertir.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Ingresos que gravan",
+    "elementos": [
+     "Sueldo",
+     "Alquileres",
+     "Inversiones"
+    ]
+   }
+  },
+  {
+   "texto": "Pero no tributas por el total, sino por la base imponible.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Base imponible"
+   }
+  },
+  {
+   "texto": "La base imponible es lo que queda al restar reducciones y gastos permitidos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Gastos y reducciones"
+   }
+  },
+  {
+   "texto": "Es como pagar un peaje descontando los tramos que no has usado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas solo por lo neto",
+    "resalta": "neto",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Hacienda separa tus ingresos en dos cestas: la general y la del ahorro.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Dos bases",
+    "elementos": [
+     "Base general",
+     "Base del ahorro"
+    ]
+   }
+  },
+  {
+   "texto": "Tu nómina va a la general; los intereses e inversiones van al ahorro.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Escalas distintas"
+   }
+  },
+  {
+   "texto": "La mitad del dinero recaudado va al Estado y la otra mitad a tu comunidad.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mitad al Estado, mitad comunidad",
+    "resalta": "comunidad",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Como cada región fija sus tipos, pagar más o menos depende de tu comunidad autónoma.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Depende de tu región"
+   }
+  },
+  {
+   "texto": "Las cuentas se ajustan cada año a través de la declaración de la renta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Ajuste anual"
+   }
+  },
+  {
+   "texto": "El IRPF no solo mira cuánto ganas, sino dónde vives.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cuánto ganas y dónde vives",
+    "resalta": "dónde",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El IRPF es el impuesto que grava las rentas que generas cada año, pero no tributas por todo lo ganado en bruto, sino por tu base imponible. Además, la recaudación se reparte a partes iguales entre el Estado y tu comunidad autónoma, lo que hace que lo que pagas cambie según dónde residas.\n\nFuentes: Ley 35/2006 del IRPF; Agencia Tributaria.",
+ "hashtags": "#economía #IRPF #impuestos #España #Hacienda",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICwWsXJWCqrDMbRdSTM8O7MNkxcAHGAAJWJAACZyi5UETUkkvG5CzAPQQ",
+ "msg_video": 705,
+ "msg_texto": 706,
+ "enviado": "2026-12-07"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "202612072002-e79",
+ "tema": "e79",
+ "serie": "economia",
+ "datos_usados": [
+  "Una blockchain es un libro de registro compartido entre miles de ordenadores a la vez.",
+  "Cada nuevo bloque de anotaciones se encadena al anterior, por eso es muy difícil cambiar el pasado.",
+  "No hay un dueño central: los participantes se ponen de acuerdo con reglas automáticas.",
+  "Bitcoin, creado en 2009, fue su primera gran aplicación.",
+  "Se estudia para otros usos: trazabilidad de alimentos, registros o pagos entre empresas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.11353741496599,
+ "titulo": "Blockchain sin tecnicismos",
+ "beats": [
+  {
+   "texto": "Miles de desconocidos mueven dinero sin bancos y nadie puede hacer trampas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero seguro sin bancos",
+    "resalta": "bancos",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Cómo te vas a fiar de una lista si nadie manda sobre ella?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo fiarse de desconocidos?"
+   }
+  },
+  {
+   "texto": "La clave es la blockchain: un libro de registro compartido entre miles de ordenadores.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Registro compartido"
+   }
+  },
+  {
+   "texto": "Es como si en un grupo de amigos todos apuntaran los mismos gastos a la vez.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AMIGOS",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Misma libreta"
+   }
+  },
+  {
+   "texto": "No existe un dueño central: la lista está en miles de pantallas a la vez.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin ningún dueño central",
+    "resalta": "dueño",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Cada nuevo bloque de anotaciones se encadena al anterior de forma fija.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Bloques encadenados"
+   }
+  },
+  {
+   "texto": "Por eso resulta muy difícil cambiar el pasado: la red entera rechazaría cualquier alteración.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACKER",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Cambio rechazado"
+   }
+  },
+  {
+   "texto": "Los propios participantes se ponen de acuerdo mediante reglas automáticas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Acuerdo con reglas automáticas",
+    "resalta": "automáticas",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Bitcoin, creado en 2009, fue su primera gran aplicación para pagos digitales.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2009,
+    "etiqueta": "Nace Bitcoin",
+    "prefijo": "Año ",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Hoy se estudia para trazabilidad de alimentos, registros y pagos entre empresas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Usos en estudio",
+    "elementos": [
+     "Trazabilidad de alimentos",
+     "Registros",
+     "Pagos entre empresas"
+    ]
+   }
+  },
+  {
+   "texto": "La idea de fondo: sustituir al intermediario de siempre por una libreta que vigilan todos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Libreta vigilada por todos",
+    "resalta": "todos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "La tecnología blockchain suele sonar compleja, pero su base es muy sencilla: un libro de registro compartido entre miles de ordenadores donde nadie puede alterar el pasado. Nació en 2009 con Bitcoin y hoy se explora para gestionar registros o pagos de empresas.\n\nFuentes: Banco de España y whitepaper de Bitcoin (Nakamoto, 2008).",
+ "hashtags": "#economía #blockchain #bitcoin #tecnología #educaciónfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICv2sXJV1IevtfZodqOzAKO1Osv067AAJVJAACZyi5UHjwWYOSb5yMPQQ",
+ "msg_video": 703,
+ "msg_texto": 704,
+ "enviado": "2026-12-07"
+}
