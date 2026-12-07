@@ -1,0 +1,129 @@
+{
+ "id": "202612080023-e79",
+ "tema": "e79",
+ "serie": "economia",
+ "datos_usados": [
+  "Una blockchain es un libro de registro compartido entre miles de ordenadores a la vez.",
+  "Cada nuevo bloque de anotaciones se encadena al anterior, por eso es muy difícil cambiar el pasado.",
+  "No hay un dueño central: los participantes se ponen de acuerdo con reglas automáticas.",
+  "Bitcoin, creado en 2009, fue su primera gran aplicación.",
+  "Se estudia para otros usos: trazabilidad de alimentos, registros o pagos entre empresas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 48.58993197278912,
+ "titulo": "Blockchain sin tecnicismos",
+ "beats": [
+  {
+   "texto": "Un banco sin director, sin oficina y donde nadie puede hacer trampas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un banco sin ningún jefe",
+    "resalta": "jefe",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Cómo funciona un sistema donde todos confían sin conocerse de nada?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo confiar entre desconocidos?"
+   }
+  },
+  {
+   "texto": "Eso es la blockchain: un cuaderno digital de notas que miles de ordenadores tienen duplicado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Cuaderno digital compartido"
+   }
+  },
+  {
+   "texto": "Es como si en un grupo de amigos todos apuntaran a la vez exactamente lo mismo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "USUARIO",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Mismo apunte"
+   }
+  },
+  {
+   "texto": "Cada página de anotaciones se llama bloque y se encadena matemáticamente a la anterior.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "CADENA DE BLOQUES",
+    "elementos": [
+     "Bloque 1",
+     "Bloque 2",
+     "Bloque 3"
+    ]
+   }
+  },
+  {
+   "texto": "Por eso es casi imposible cambiar algo que ya se ha escrito en el pasado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Imposible de alterar"
+   }
+  },
+  {
+   "texto": "No hay un dueño central: unas reglas automáticas deciden qué apunte es válido.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "RED",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Reglas automáticas"
+   }
+  },
+  {
+   "texto": "Su primera gran aplicación fue Bitcoin, creado en 2009 para enviar dinero.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2009,
+    "etiqueta": "nacimiento de Bitcoin",
+    "prefijo": "Año ",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Hoy también se estudia para rastrear alimentos desde el campo o tramitar pagos entre empresas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "OTROS USOS",
+    "elementos": [
+     "Trazabilidad de alimentos",
+     "Registros oficiales",
+     "Pagos entre empresas"
+    ]
+   }
+  },
+  {
+   "texto": "La clave: la seguridad ya no depende de un intermediario, sino del registro compartido.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La fuerza del registro compartido",
+    "resalta": "compartido",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "La tecnología blockchain suele explicarse con palabras raras, pero la idea básica es sencilla: un libro de cuentas público que todos vigilan a la vez. Al no depender de una sola empresa o servidor, cambiar el pasado es prácticamente imposible.\n\nFuentes: Banco de España y whitepaper original de Bitcoin (2008).",
+ "hashtags": "#tecnologia #blockchain #bitcoin #economia #finanzas",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICyGsXQO6GWodDhZ_94VTNDWonW_ZpAAJlJAACZyi5UD8bp2EM8yGyPQQ",
+ "msg_video": 712,
+ "msg_texto": 713,
+ "enviado": "2026-12-08"
+}
