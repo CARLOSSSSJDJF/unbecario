@@ -2,10 +2,13 @@
  "ultimo_update": 763110724,
  "reels": {
   "202612051657-plusvalia-municipal": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-07",
    "hora": "19:00",
-   "elegido": "2026-12-07T09:20:48.716959+01:00"
+   "elegido": "2026-12-07T09:20:48.716959+01:00",
+   "publicado": "2026-12-07T19:02:04.286196+01:00",
+   "media": "18123317093048122",
+   "enlace": "https://www.instagram.com/reel/DgqBlP_z2fg/"
   },
   "202612060041-p26": {
    "estado": "publicado",
