@@ -1,0 +1,121 @@
+{
+ "id": "202612080734-e40",
+ "tema": "e40",
+ "serie": "economia",
+ "datos_usados": [
+  "El coste de oportunidad es lo que dejas de ganar o de hacer al elegir una opción en lugar de otra.",
+  "Ejemplo de tiempo: si estudias 2 horas, el coste de oportunidad es lo mejor que habrías hecho con esas 2 horas, por ejemplo trabajar o descansar.",
+  "Ejemplo de dinero: si gastas 600 euros en un móvil nuevo, el coste de oportunidad es lo que podrías haber hecho con esos 600, como ahorrarlos para un viaje o un fondo de emergencia.",
+  "No significa que gastar esté mal: significa decidir sabiendo a qué renuncias.",
+  "Es un concepto básico de economía que se aplica igual a personas, empresas y gobiernos: lo que un Estado gasta en una cosa no lo puede gastar en otra."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 46.2250566893424,
+ "titulo": "El coste de oportunidad",
+ "beats": [
+  {
+   "texto": "Comprarte un móvil de 600 euros no te cuesta solo 600 euros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El coste invisible del dinero",
+    "resalta": "invisible",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo vas a pagar de más si es el precio de la etiqueta?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué cuesta más?"
+   }
+  },
+  {
+   "texto": "Por un principio básico de la economía: el coste de oportunidad.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Coste de oportunidad"
+   }
+  },
+  {
+   "texto": "Es el valor de lo que dejas de ganar o hacer al elegir una opción.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "¿Qué eliges?"
+   }
+  },
+  {
+   "texto": "Pasa con el tiempo: si estudias 2 horas, renuncias a trabajar o a descansar.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "2 horas de estudio"
+   }
+  },
+  {
+   "texto": "Y pasa con el dinero: al gastar 600 euros en un móvil, te quedas sin ellos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 600,
+    "etiqueta": "Móvil nuevo",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El coste real es no poder destinarlos a un viaje o a tu fondo de emergencia.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "A qué renuncias",
+    "elementos": [
+     "Viaje",
+     "Fondo de emergencia",
+     "Ahorro"
+    ]
+   }
+  },
+  {
+   "texto": "Le pasa igual a un Estado: lo que gasta en una partida, no puede gastarlo en otra.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Presupuesto público"
+   }
+  },
+  {
+   "texto": "No significa que gastar esté mal, sino saber a qué renuncias al tomar una decisión.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Decisión informada"
+   }
+  },
+  {
+   "texto": "Porque cada vez que dices que sí a algo, le estás diciendo que no a todo lo demás.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Elegir siempre es renunciar",
+    "resalta": "renunciar",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El coste de oportunidad es uno de los conceptos más importantes de la economía y lo aplicas todos los días sin darte cuenta. Cada decisión que tomas con tu dinero o con tu tiempo implica renunciar a la mejor alternativa que tenías. Entenderlo te ayuda a tomar decisiones mucho más conscientes.\n\nFuentes: Conceptos básicos de economía",
+ "hashtags": "#economía #finanzaspersonales #educacionfinanciera #dinero #aprender",
+ "modelo": "gemini-flash-latest"
+}

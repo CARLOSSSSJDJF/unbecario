@@ -1,0 +1,144 @@
+{
+ "id": "202612080734-p38",
+ "tema": "p38",
+ "serie": "politica",
+ "datos_usados": [
+  "El PSOE defiende avanzar hacia una estructura federal y reformar la Ley 22/2009 de financiación autonómica, caducada desde 2014, avalando una financiación singular para Cataluña acordada entre el PSC y ERC en agosto de 2024.",
+  "El Partido Popular, presidido por Alberto Núñez Feijóo, rechaza conciertos singulares y exige negociar el sistema de financiación de forma multilateral en el Consejo de Política Fiscal y Financiera con un fondo de nivelación transitorio.",
+  "Vox propone la derogación del Título VIII de la Constitución Española para eliminar el Estado de las autonomías, recentralizar competencias como Educación y Sanidad y suprimir los regímenes forales.",
+  "Sumar plantea blindar un modelo de Estado plurinacional y asimétrico, garantizando suelos de inversión en servicios públicos y transformando el Senado en una cámara territorial efectiva.",
+  "ERC y Junts reclaman un modelo de concierto económico en el que la Agencia Tributaria de Cataluña recaude el 100 % de los tributos antes de aportar una cuota de solidaridad e inversión al Estado.",
+  "El PNV y EH Bildu defienden blindar el Concierto Económico vasco y el Convenio navarro reconocidos en la Disposición Adicional Primera de la Constitución Española, exigiendo culminar las transferencias del Estatuto de Gernika de 1979."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 65.59780045351474,
+ "titulo": "El modelo territorial de cada partido",
+ "beats": [
+  {
+   "texto": "Unos quieren eliminar las comunidades autónomas y otros quieren convertirlas casi en Estados independientes.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Cómo organizar el país?",
+    "resalta": "organizar",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Qué propone exactamente cada partido político para el modelo territorial de España?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué propone cada partido?"
+   }
+  },
+  {
+   "texto": "Según sus programas electorales registrados, el debate gira sobre cuánto poder dar a las regiones.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Programas electorales"
+   }
+  },
+  {
+   "texto": "Vox propone derogar las autonomías, recentralizar Sanidad y Educación y suprimir los regímenes forales.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "VOX",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Recentralizar"
+   }
+  },
+  {
+   "texto": "El Partido Popular defiende negociar una financiación común multilateral y rechaza conciertos singulares.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Propuesta del PP",
+    "elementos": [
+     "Financiación común",
+     "Consejo multilateral",
+     "Fondo transitorio"
+    ]
+   }
+  },
+  {
+   "texto": "El PSOE plantea un modelo federal y avala una financiación singular para Cataluña.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "España federal"
+   }
+  },
+  {
+   "texto": "Sumar defiende blindar un Estado plurinacional y convertir el Senado en una cámara territorial.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Senado territorial"
+   }
+  },
+  {
+   "texto": "ERC y Junts exigen un concierto donde Cataluña recaude el 100 % de tributos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 100,
+    "etiqueta": "Tributos reclamados",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "PNV y Bildu piden blindar su concierto foral y completar las transferencias autonómicas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PNV",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "Concierto vasco"
+   }
+  },
+  {
+   "texto": "Recuerda que País Vasco y Navarra ya cuentan con un régimen foral específico.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Régimen foral específico",
+    "resalta": "específico",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Este choque surge porque el actual sistema de financiación autonómica caducó en 2014.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2014,
+    "etiqueta": "Sistema caducado",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El modelo territorial define quién gestiona tu dinero y tus servicios públicos diarios.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Poder territorial"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Desde la recentralización hasta el federalismo o la recaudación total de tributos: así se posiciona cada partido sobre el modelo autonómico y la financiación en España. Un debate abierto tras una década con el sistema caducado.\n\nFuentes: Constitución Española, BOE (Ley 22/2009) y programas electorales registrados.",
+ "hashtags": "#política #España #autonomías #financiación #Congreso",
+ "modelo": "gemini-flash-latest"
+}
