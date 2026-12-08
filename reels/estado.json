@@ -53,10 +53,13 @@
    "estado": "rehecho"
   },
   "202612072002-e03": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-08",
    "hora": "19:00",
-   "elegido": "2026-12-08T00:23:16.808754+01:00"
+   "elegido": "2026-12-08T00:23:16.808754+01:00",
+   "publicado": "2026-12-08T19:01:54.469581+01:00",
+   "media": "17948430957089566",
+   "enlace": "https://www.instagram.com/reel/DgsmYXNzoEW/"
   }
  },
  "separador": "2026-12-08",
