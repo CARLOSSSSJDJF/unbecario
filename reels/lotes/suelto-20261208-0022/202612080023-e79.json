@@ -122,8 +122,9 @@
  "descripcion": "La tecnología blockchain suele explicarse con palabras raras, pero la idea básica es sencilla: un libro de cuentas público que todos vigilan a la vez. Al no depender de una sola empresa o servidor, cambiar el pasado es prácticamente imposible.\n\nFuentes: Banco de España y whitepaper original de Bitcoin (2008).",
  "hashtags": "#tecnologia #blockchain #bitcoin #economia #finanzas",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAICyGsXQO6GWodDhZ_94VTNDWonW_ZpAAJlJAACZyi5UD8bp2EM8yGyPQQ",
- "msg_video": 712,
- "msg_texto": 713,
- "enviado": "2026-12-08"
+ "file_id": "BAACAgQAAxkDAAIC0WsYdt-K5ZMSnG34DaGA3fk3fQ_mAAJlJAACZyi5UD8bp2EM8yGyPQQ",
+ "msg_video": 721,
+ "msg_texto": 722,
+ "enviado": "2026-12-08",
+ "reenvios": 1
 }

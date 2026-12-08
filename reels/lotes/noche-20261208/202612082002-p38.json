@@ -1,0 +1,130 @@
+{
+ "id": "202612082002-p38",
+ "tema": "p38",
+ "serie": "politica",
+ "datos_usados": [
+  "El PSOE defiende el Estado autonómico de base federal, una inyección de 21.000 millones de euros adicionales para el régimen común y el despliegue del pacto con ERC para una financiación singular que permita a Cataluña recaudar el 100 % de sus impuestos mediante su agencia tributaria.",
+  "El Partido Popular de Alberto Núñez Feijóo exige que cualquier cambio en la financiación se apruebe de forma multilateral en el Consejo de Política Fiscal y Financiera sin pactos bilaterales ni cupo catalán, manteniendo únicamente los regímenes forales amparados por la Disposición Adicional Primera de la Constitución.",
+  "Vox propone la derogación del Título VIII de la Constitución Española para liquidar el Estado de las Autonomías, recentralizar de forma exclusiva las competencias de Sanidad, Educación, Justicia y Seguridad, y rechaza cualquier trato fiscal diferenciado.",
+  "Sumar plantea una reforma territorial hacia un Estado plurinacional con un aumento de recursos para las autonomías equivalente al 2,3 % del PIB (unos 38.000 millones de euros anuales), límites comunes para evitar el dumping fiscal y la condonación de deuda autonómica.",
+  "Junts per Catalunya y ERC reclaman reformar la Ley Orgánica de Financiación de las Comunidades Autónomas (LOFCA) de 1980 para extraer a Cataluña del régimen común y dotarla de un concierto económico propio con soberanía fiscal plena.",
+  "El PNV condiciona su respaldo a blindar y ampliar las competencias normativas forales del Concierto Económico vasco y la fijación bilateral del Cupo frente a cualquier intento de recentralización."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 57.57761904761905,
+ "titulo": "El mapa territorial de los partidos",
+ "beats": [
+  {
+   "texto": "Vivimos en el mismo país, pero los partidos imaginan cuatro Españas completamente distintas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cuatro ideas de país opuestas",
+    "resalta": "opuestas",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Cómo cambiaría tu comunidad autónoma según quién consiga gobernar?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Hacia dónde va nuestro mapa?"
+   }
+  },
+  {
+   "texto": "El modelo territorial define qué servicios gestiona cada región y cómo se reparten los impuestos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Competencias e impuestos"
+   }
+  },
+  {
+   "texto": "Según sus programas, Vox propone derogar el Título VIII y recentralizar Sanidad y Educación.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Recentralización total"
+   }
+  },
+  {
+   "texto": "El Partido Popular defiende el modelo autonómico actual mediante acuerdos multilaterales entre todas las comunidades.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Propuesta del PP",
+    "elementos": [
+     "Sin cupo catalán",
+     "Reparto multilateral",
+     "Fueros constitucionales"
+    ]
+   }
+  },
+  {
+   "texto": "El PSOE plantea una vía federal, inyectar 21.000 millones y una financiación singular para Cataluña.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Vía federal"
+   }
+  },
+  {
+   "texto": "Sumar propone un Estado plurinacional y elevar los recursos autonómicos en 38.000 millones de euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 38000,
+    "etiqueta": "Recursos autonómicos Sumar",
+    "prefijo": "+",
+    "sufijo": "M€",
+    "color": "malva"
+   }
+  },
+  {
+   "texto": "Y las fuerzas nacionalistas exigen soberanía fiscal propia o blindar su concierto económico.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Partidos nacionalistas",
+    "elementos": [
+     "Concierto económico",
+     "Soberanía tributaria",
+     "Cupo bilateral"
+    ]
+   }
+  },
+  {
+   "texto": "Para aplicar estos cambios se necesitan amplias mayorías para reformar leyes orgánicas o la Constitución.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Reforma legal obligatoria"
+   }
+  },
+  {
+   "texto": "En España, cambiar el reparto del poder exige siempre pactar con quien piensa distinto.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El mapa exige grandes pactos",
+    "resalta": "pactos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El debate territorial abarca desde la recentralización unitaria hasta el modelo federal o el concierto fiscal. Cada alternativa figura en los programas electorales oficiales y depende de complejas mayorías parlamentarias en las Cortes Generales.\n\nFuentes: Constitución Española, Ley Orgánica de Financiación de las Comunidades Autónomas (LOFCA) y programas electorales de PSOE, PP, Vox, Sumar, ERC, Junts y PNV.",
+ "hashtags": "#política #España #comunidadesautonomas #financiacion #Congreso",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICzWsYdtrdlzqAX-fXGz5jgVppA7JIAAL3HgACZyjJUECahLwwzsaGPQQ",
+ "msg_video": 717,
+ "msg_texto": 718,
+ "enviado": "2026-12-08"
+}

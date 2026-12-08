@@ -1,0 +1,142 @@
+{
+ "id": "202612082002-e40",
+ "tema": "e40",
+ "serie": "economia",
+ "datos_usados": [
+  "El coste de oportunidad es lo que dejas de ganar o de hacer al elegir una opción en lugar de otra.",
+  "Ejemplo de tiempo: si estudias 2 horas, el coste de oportunidad es lo mejor que habrías hecho con esas 2 horas, por ejemplo trabajar o descansar.",
+  "Ejemplo de dinero: si gastas 600 euros en un móvil nuevo, el coste de oportunidad es lo que podrías haber hecho con esos 600, como ahorrarlos para un viaje o un fondo de emergencia.",
+  "No significa que gastar esté mal: significa decidir sabiendo a qué renuncias.",
+  "Es un concepto básico de economía que se aplica igual a personas, empresas y gobiernos: lo que un Estado gasta en una cosa no lo puede gastar en otra."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 49.653129251700676,
+ "titulo": "El coste de oportunidad",
+ "beats": [
+  {
+   "texto": "Comprarte un móvil de 600 euros no te cuesta solo 600 euros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "No te cuesta solo 600 euros",
+    "resalta": "solo",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo te va a costar más si la etiqueta marcaba exactamente ese precio?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué cuesta más?"
+   }
+  },
+  {
+   "texto": "En economía existe el coste de oportunidad: lo que dejas de ganar al elegir una opción.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ECONOMÍA",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Coste de oportunidad"
+   }
+  },
+  {
+   "texto": "Funciona también con el tiempo: si estudias 2 horas, el coste es renunciar a trabajar o descansar.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "2 horas de tiempo"
+   }
+  },
+  {
+   "texto": "Con tu dinero pasa exactamente lo mismo.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "¿En qué gastas?",
+    "izq": {
+     "nombre": "MÓVIL",
+     "valor": 600,
+     "color": "rojo"
+    },
+    "der": {
+     "nombre": "AHORRO",
+     "valor": 600,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Al gastar 600 euros en ese teléfono, renuncias a ahorrarlos para un viaje o una emergencia.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 600,
+    "etiqueta": "Gasto en el móvil",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Esto no solo se aplica a las personas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Se aplica a:",
+    "elementos": [
+     "Personas",
+     "Empresas",
+     "Gobiernos"
+    ]
+   }
+  },
+  {
+   "texto": "Un Estado funciona igual: el dinero que destina a una cosa ya no puede gastarlo en otra.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Presupuesto público"
+   }
+  },
+  {
+   "texto": "Este concepto no significa que gastar dinero esté mal.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Decidir con cabeza"
+   }
+  },
+  {
+   "texto": "Simplemente te ayuda a decidir sabiendo siempre a qué estás renunciando.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Saber qué renuncias"
+   }
+  },
+  {
+   "texto": "Porque cada vez que dices que sí a algo, le estás diciendo que no a todo lo demás.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Elegir es siempre renunciar",
+    "resalta": "renunciar",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El coste de oportunidad es la base de cómo tomamos decisiones en el día a día y en la economía. Cada vez que eliges un camino, estás renunciando a la mejor alternativa que tenías con ese mismo tiempo o dinero. Entenderlo no te impide gastar, sino que te ayuda a decidir con criterio.\n\nFuentes: Conceptos básicos de economía.",
+ "hashtags": "#economía #educaciónfinanciera #dinero #finanzaspersonales #aprendizaje",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAICz2sYdt2g_qWgxS419v1GIFz__P33AAL4HgACZyjJUDvaM4EVyNOEPQQ",
+ "msg_video": 719,
+ "msg_texto": 720,
+ "enviado": "2026-12-08"
+}
