@@ -65,10 +65,13 @@
    "estado": "rehecho"
   },
   "202612082002-e40": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-09",
    "hora": "19:00",
-   "elegido": "2026-12-09T14:45:37.431913+01:00"
+   "elegido": "2026-12-09T14:45:37.431913+01:00",
+   "publicado": "2026-12-09T19:02:02.060109+01:00",
+   "media": "18204262357390126",
+   "enlace": "https://www.instagram.com/reel/DgvLL-uTYG4/"
   },
   "202612080023-e79": {
    "estado": "publicado",
