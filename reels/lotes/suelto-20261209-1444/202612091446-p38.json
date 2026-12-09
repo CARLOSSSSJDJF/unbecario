@@ -1,0 +1,135 @@
+{
+ "id": "202612091446-p38",
+ "tema": "p38",
+ "serie": "politica",
+ "datos_usados": [
+  "El sistema de financiación autonómica de régimen común fijado en la Ley 22/2009 lleva caducado desde 2014 para 15 comunidades autónomas, mientras País Vasco y Navarra mantienen sus conciertos forales bajo la Disposición Adicional Primera de la Constitución.",
+  "El PSOE de Pedro Sánchez propone avanzar hacia una estructura federal cooperativa y firmó el 30 de julio de 2024 un acuerdo con ERC para articular una «financiación singular» que delegue la gestión y recaudación del 100% de los tributos en la Agencia Tributaria de Cataluña.",
+  "El Partido Popular de Alberto Núñez Feijóo rechaza cualquier concierto singular para Cataluña, defiende reformar la financiación de forma multilateral en el Consejo de Política Fiscal y Financiera y apoya la continuidad de los fueros vasco y navarro.",
+  "Vox, presidido por Santiago Abascal, aboga por la derogación del Estado de las autonomías, la recentralización inmediata de competencias en Educación, Sanidad, Justicia y Seguridad, y la supresión de los regímenes forales para unificar la fiscalidad nacional.",
+  "Sumar propone reconocer formalmente a España como un Estado plurinacional, reformar la financiación fijando un suelo fiscal común contra la competencia a la baja entre comunidades y respaldar la bilateralidad fiscal siempre que preserve la solidaridad.",
+  "Fuerzas nacionalistas e independentistas exigen mayor soberanía económica: ERC y Junts reclaman sacar a Cataluña de la LOFCA mediante soberanía fiscal plena, mientras el PNV exige completar las competencias pendientes del Estatuto de Gernika de 1979 y blindar el Concierto Económico."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 58.9647619047619,
+ "titulo": "El modelo territorial de España",
+ "beats": [
+  {
+   "texto": "Quince comunidades autónomas pagan sus servicios con una ley caducada desde 2014.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una ley caducada desde 2014",
+    "resalta": "caducada",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo propone organizar los impuestos y el territorio cada partido político?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué modelo territorial proponen?"
+   }
+  },
+  {
+   "texto": "Es el modelo territorial: fijar quién recauda los tributos y quién los gestiona.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Reparto de tributos"
+   }
+  },
+  {
+   "texto": "Esa norma afecta a 15 comunidades, mientras País Vasco y Navarra tienen conciertos forales.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 15,
+    "etiqueta": "comunidades en régimen común",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El PSOE pactó en 2024 delegar el 100% de los tributos a Cataluña.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Financiación singular"
+   }
+  },
+  {
+   "texto": "El PP de Feijóo rechaza pactos singulares y defiende una reforma multilateral manteniendo fueros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Reforma multilateral entre comunidades",
+    "resalta": "multilateral",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Vox aboga por derogar autonomías, suprimir fueros y recentralizar Sanidad, Educación y Justicia.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Recentralizar"
+   }
+  },
+  {
+   "texto": "Sumar propone reconocer un Estado plurinacional y fijar un suelo fiscal común.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Suelo fiscal común"
+   }
+  },
+  {
+   "texto": "ERC y Junts exigen soberanía fiscal, mientras el PNV pide blindar su régimen.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Demandas",
+    "elementos": [
+     "Soberanía fiscal plena",
+     "Blindar concierto",
+     "Estatuto de Gernika"
+    ]
+   }
+  },
+  {
+   "texto": "Aviso: cualquier cesión exige mayoría absoluta en el Congreso o reformar la Constitución.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Mayoría absoluta requerida"
+   }
+  },
+  {
+   "texto": "El debate territorial decide quién recauda tu dinero y cómo se pagan tus servicios.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Quién recauda tu dinero",
+    "resalta": "recauda",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El modelo territorial y la financiación autonómica dividen al Congreso entre recentralizar competencias, mantener el modelo multilateral o pactar cesiones fiscales bilaterales. La norma común lleva caducada desde 2014 para 15 comunidades autónomas.\n\nFuentes: Constitución Española de 1978, Ley 22/2009 de financiación autonómica, acuerdo PSC-ERC de 2024 y programas de PSOE, PP, Vox, Sumar, EAJ-PNV y ERC.",
+ "hashtags": "#política #España #economía #autonomías #Congreso",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC12sZXGMDq3SgUQT34SA4M2zaPXInAAIHIwACqu7QUFFjuLFL6Q8PPQQ",
+ "msg_video": 727,
+ "msg_texto": 728,
+ "enviado": "2026-12-09"
+}
