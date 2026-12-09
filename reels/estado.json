@@ -71,10 +71,13 @@
    "elegido": "2026-12-09T14:45:37.431913+01:00"
   },
   "202612080023-e79": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-09",
    "hora": "16:00",
-   "elegido": "2026-12-09T14:45:38.511413+01:00"
+   "elegido": "2026-12-09T14:45:38.511413+01:00",
+   "publicado": "2026-12-09T16:02:18.889363+01:00",
+   "media": "18137371096786314",
+   "enlace": "https://www.instagram.com/reel/Dgu2lPiy7ak/"
   }
  },
  "separador": "2026-12-09",
