@@ -1,0 +1,140 @@
+{
+ "id": "202612090520-p75",
+ "tema": "p75",
+ "serie": "politica",
+ "datos_usados": [
+  "La Ley 9/2017 de Contratos del Sector Público restringe en sus artículos 204 y 205 las modificaciones presupuestarias de una obra pública a un límite ordinario del 20 % si estaban previstas en los pliegos de licitación.",
+  "Los atestados de la Unidad Central Operativa de la Guardia Civil describen que el método habitual de amaño consiste en ofertar a la baja para ganar la adjudicación y compensar posteriormente los márgenes mediante modificados técnicos y certificaciones de obra infladas.",
+  "«Ejemplo inventado: Una constructora gana la licitación de un tramo de carretera presupuestado en 10 millones de euros aplicando una rebaja inicial y luego tramita un modificado del 15 % por falsas incidencias geológicas para financiar un 3 % de comisión irregular.»",
+  "En el ámbito judicial español, el Tribunal Supremo y la Audiencia Nacional investigan una presunta trama de mordidas en contratos de obra pública licitados entre 2019 y 2021 por Adif y la Dirección General de Carreteras por más de 500 millones de euros.",
+  "El procedimiento penal se encuentra actualmente en fase de instrucción judicial bajo la dirección del magistrado del Tribunal Supremo Leopoldo Puente, cuya última novedad procesal data de finales de 2026 tras los recientes informes patrimoniales remitidos por la Guardia Civil.",
+  "En esta causa judicial constan en condición de personas investigadas el exministro de Transportes José Luis Ábalos y su exasesor Koldo García, a quienes la Fiscalía Anticorrupción y la Guardia Civil atribuyen presuntos delitos de cohecho, organización criminal y tráfico de influencias."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 63.63444444444445,
+ "titulo": "Cómo funcionan los sobrecostes en la obra pública",
+ "beats": [
+  {
+   "texto": "Una empresa gana una obra cobrando poquísimo. Y luego acaba ganando millones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Gana cobrando poco y gana millones",
+    "resalta": "millones",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Cómo se inflan costes legales para pagar comisiones irregulares?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo camuflan los sobrecostes?"
+   }
+  },
+  {
+   "texto": "La Guardia Civil explica que el método habitual consiste en ofertar a la baja.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Oferta a la baja"
+   }
+  },
+  {
+   "texto": "Al ganar la licitación, compensan márgenes con modificados técnicos e informes inflados.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONSTRUCTORA",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Modificados técnicos"
+   }
+  },
+  {
+   "texto": "Imagina presupuestar 10 millones y añadir un 15 % por falsas incidencias geológicas.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 15,
+    "etiqueta": "Modificado de obra",
+    "prefijo": "+",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Con ese sobrecoste público se financia, por ejemplo, una mordida del 3 % .",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Mordida irregular"
+   }
+  },
+  {
+   "texto": "La ley restringe estas modificaciones ordinarias a un tope previsto del 20 % .",
+   "escena": "cifra",
+   "datos": {
+    "valor": 20,
+    "etiqueta": "Límite legal ordinario",
+    "prefijo": "máx. ",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Hoy la Justicia instruye una presunta trama en contratos de Adif y Carreteras.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Instrucción judicial"
+   }
+  },
+  {
+   "texto": "El juez Leopoldo Puente investiga licitaciones adjudicadas por más de 500 millones de euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 500,
+    "etiqueta": "Licitaciones bajo sospecha",
+    "prefijo": "+",
+    "sufijo": " M€",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Entre los investigados figuran el exministro José Luis Ábalos y su exasesor Koldo García.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ÁBALOS",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Investigado"
+   }
+  },
+  {
+   "texto": "Anticorrupción les atribuye cohecho u organización criminal, amparados por la presunción de inocencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "La clave: vigilar cada modificado técnico para evitar que los sobrecostes financien presuntas mordidas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Vigilar cada modificado técnico",
+    "resalta": "modificado",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El mecanismo de los modificados técnicos permite entender cómo se encarecen proyectos públicos sobre el papel. La Justicia investiga contratos de infraestructuras licitados entre 2019 y 2021 bajo la premisa constitucional de presunción de inocencia para todos los implicados.\nFuentes: BOE (Ley 9/2017 de Contratos del Sector Público), Tribunal Supremo y Unidad Central Operativa de la Guardia Civil.",
+ "hashtags": "#política #España #TribunalSupremo #economía #justicia",
+ "modelo": "gemini-flash-latest"
+}

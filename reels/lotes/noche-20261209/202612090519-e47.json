@@ -1,0 +1,141 @@
+{
+ "id": "202612090519-e47",
+ "tema": "e47",
+ "serie": "economia",
+ "datos_usados": [
+  "Hacer market timing es intentar comprar justo antes de que suba la bolsa y vender justo antes de que baje.",
+  "Para acertar hay que adivinar dos veces: cuándo salir y cuándo volver a entrar.",
+  "Los mejores días de la bolsa suelen llegar muy cerca de los peores, en plena crisis, cuando más miedo da estar invertido.",
+  "Ejemplo real: el IBEX 35 cayó un 39,4% en 2008 y subió alrededor de un 30% en 2009.",
+  "Por eso muchos inversores a largo plazo prefieren aportar periódicamente y mantener la inversión, en lugar de entrar y salir."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.32789115646259,
+ "titulo": "Por qué adivinar la bolsa sale mal",
+ "beats": [
+  {
+   "texto": "Intentas vender antes de que la bolsa caiga... y acabas perdiendo más dinero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Intentas esquivar caídas y pierdes",
+    "resalta": "pierdes",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo vas a perder dinero si tu objetivo era proteger tus ahorros?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué falla esquivar?"
+   }
+  },
+  {
+   "texto": "A esa estrategia se la conoce en finanzas como market timing.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Market timing"
+   }
+  },
+  {
+   "texto": "Consiste en comprar justo antes de que suba y vender antes de caer.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Comprar y vender"
+   }
+  },
+  {
+   "texto": "Para que funcione debes acertar dos veces: cuándo salirte y cuándo volver a entrar.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Los dos aciertos",
+    "elementos": [
+     "1. Cuándo salir",
+     "2. Cuándo entrar"
+    ]
+   }
+  },
+  {
+   "texto": "Es como intentar adivinar el minuto exacto en el que empezará a llover.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Predecir el momento exacto",
+    "resalta": "exacto",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Además, los mejores días de la bolsa llegan en plena crisis, con máximo miedo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Pánico en crisis"
+   }
+  },
+  {
+   "texto": "En 2008, por ejemplo, el IBEX 35 se hundió un 39,4%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 39,
+    "etiqueta": "Caída en 2008",
+    "prefijo": "-",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Pero al año siguiente, en 2009, rebotó alrededor de un 30%.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Rebote de 2009"
+   }
+  },
+  {
+   "texto": "Quien vendió asustado en el peor momento se perdió toda la subida.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Te pierdes toda la subida",
+    "resalta": "subida",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Por eso muchos inversores prefieren aportar periódicamente y mantener, sin intentar adivinar.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "A largo plazo",
+    "elementos": [
+     "Aportar poco a poco",
+     "Mantener la calma"
+    ]
+   }
+  },
+  {
+   "texto": "Recuerda que es divulgación: rentabilidades pasadas no garantizan rentabilidades futuras.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Divulgación financiera"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Intentar adivinar cuándo subirá o bajará el mercado se llama 'market timing' y suele salir caro. Como los mejores días bursátiles suelen concentrarse en plenas crisis, muchos inversores prefieren mantener su estrategia a largo plazo en lugar de intentar predecir el futuro.\n\nFuentes: CNMV (Guías del inversor) y Bolsas y Mercados Españoles (BME).",
+ "hashtags": "#economía #inversión #finanzaspersonales #bolsa #educaciónfinanciera",
+ "modelo": "gemini-flash-latest"
+}
