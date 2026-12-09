@@ -1,0 +1,153 @@
+{
+ "id": "202612092259-p75",
+ "tema": "p75",
+ "serie": "politica",
+ "datos_usados": [
+  "La Ley 9/2017 de Contratos del Sector Público (LCSP) regula en sus artículos 203 a 205 los modificados de obra, permitiendo ampliaciones presupuestarias sobrevenidas que por norma general no deben superar el 20 % del precio original del contrato.",
+  "Ejemplo inventado: una constructora gana un concurso público presupuestado en 10 millones de euros ofertando una rebaja hasta 8 millones, y posteriormente pacta en obra un modificado del 20 % (1,6 millones de euros adicionales) que encarece la factura final a 9,6 millones de euros para absorber comisiones y compensar la oferta inicial a la baja.",
+  "La Fiscalía Anticorrupción y la Audiencia Nacional han detallado en diversos procesos que el cauce utilizado para desviar fondos son los proyectos modificados de obra, las certificaciones ficticias y las liquidaciones infladas acordadas entre directivos públicos y contratistas.",
+  "En el caso Acuamed, el titular del Juzgado Central de Instrucción n.º 6 de la Audiencia Nacional, Manuel García-Castellón, dictó el 25 de abril de 2023 auto de procesamiento contra 42 personas, entre ellas el exdirector general de la entidad estatal Arcadio Mateo, por supuestos delitos de cohecho, fraude, malversación, prevaricación y falsedad documental.",
+  "El procedimiento de Acuamed registró anteriormente sobreseimientos provisionales y archivos decretados por el juzgado y confirmados en apelación para otros altos cargos y directivos empresariales investigados entre 2016 y 2021.",
+  "A fecha de 9 de diciembre de 2026, el caso Acuamed se mantiene formalmente en fase intermedia tras acordarse el procesamiento de 42 personas, a la espera del auto de apertura de juicio oral y sin sentencia condenatoria.",
+  "En paralelo, el Juzgado Central de Instrucción n.º 2 de la Audiencia Nacional mantiene abierta desde marzo de 2026 una pieza unificada con 14 personas en condición de investigadas por supuestas mordidas en licitaciones de obra pública de Carreteras y Adif tras informes de la Unidad Central Operativa (UCO) de la Guardia Civil."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.44993197278911,
+ "titulo": "Cómo se inflan las obras públicas",
+ "beats": [
+  {
+   "texto": "Una constructora gana por ser la más barata. Y acaba cobrando millones extra.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La obra barata sale cara",
+    "resalta": "cara",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo se desvía dinero si la oferta inicial era la más baja?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo inflan el precio final?"
+   }
+  },
+  {
+   "texto": "El truco no está al adjudicar la obra, sino en los modificados de contrato.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Modificados"
+   }
+  },
+  {
+   "texto": "Son reformas técnicas que se aprueban ante supuestos imprevistos sobre la marcha.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Imprevistos en la obra"
+   }
+  },
+  {
+   "texto": "Imagina una obra de 10 millones de euros adjudicada por 8 millones.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Presupuesto en millones",
+    "izq": {
+     "nombre": "LICITACIÓN",
+     "valor": 10,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "ADJUDICADO",
+     "valor": 8,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Durante la ejecución, se pactan obras extra para engordar el presupuesto.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONSTRUCTOR",
+    "color": "ocre",
+    "gesto": "contento",
+    "cartel": "Obras adicionales"
+   }
+  },
+  {
+   "texto": "La ley permite ampliar por imprevistos hasta un 20 % del precio original.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 20,
+    "etiqueta": "Límite legal de aumento",
+    "prefijo": "Hasta ",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Ese 20 % suma 1,6 millones de euros más a la factura final.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "+1,6 millones extra"
+   }
+  },
+  {
+   "texto": "Con ese sobrecoste se compensa la rebaja y presuntamente se pagan mordidas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "piensa",
+    "cartel": "Sospecha de mordidas"
+   }
+  },
+  {
+   "texto": "La Audiencia Nacional procesó a 42 personas en Acuamed por este esquema.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 42,
+    "etiqueta": "Procesados en Acuamed",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Los casos siguen tramitándose sin sentencia y rige la presunción de inocencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "La clave: la trampa no suele verse al adjudicar, sino en lo que añaden después.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El sobrecoste llega después",
+    "resalta": "después",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El desvío de dinero público y el cobro de comisiones ilegales rara vez ocurren al firmar la adjudicación más barata. La mecánica investigada por la Justicia suele apoyarse en los modificados técnicos de obra pactados durante la ejecución de los contratos para inflar el coste final. Todas las causas judiciales continúan en trámite sin sentencia firme y bajo presunción de inocencia.\n\nFuentes: Ley 9/2017 de Contratos del Sector Público (BOE) y autos de la Audiencia Nacional.",
+ "hashtags": "#España #economía #política #justicia #obrapública",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC5GsZ0G7E3ZPPmVqMfmtwPYh6nGYvAAInJAACqu7QUMVE7c1mi44XPQQ",
+ "msg_video": 740,
+ "msg_texto": 741,
+ "enviado": "2026-12-09"
+}
