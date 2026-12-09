@@ -1,0 +1,154 @@
+{
+ "id": "202612092003-e47",
+ "tema": "e47",
+ "serie": "economia",
+ "datos_usados": [
+  "Hacer market timing es intentar comprar justo antes de que suba la bolsa y vender justo antes de que baje.",
+  "Para acertar hay que adivinar dos veces: cuándo salir y cuándo volver a entrar.",
+  "Los mejores días de la bolsa suelen llegar muy cerca de los peores, en plena crisis, cuando más miedo da estar invertido.",
+  "Ejemplo real: el IBEX 35 cayó un 39,4% en 2008 y subió alrededor de un 30% en 2009.",
+  "Por eso muchos inversores a largo plazo prefieren aportar periódicamente y mantener la inversión, en lugar de entrar y salir."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 57.06065759637188,
+ "titulo": "Por qué adivinar la bolsa sale mal",
+ "beats": [
+  {
+   "texto": "Intentar esquivar las caídas de la bolsa suele hacerte perder dinero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Esquivar caídas suele salir mal",
+    "resalta": "mal",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo vas a perder si vendes justo antes de que se desplome?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué vender antes falla?"
+   }
+  },
+  {
+   "texto": "Esa idea se llama market timing: intentar adivinar qué hará el mercado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Market timing"
+   }
+  },
+  {
+   "texto": "Consiste en comprar antes de que suba y vender antes de que baje.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Market timing",
+    "elementos": [
+     "Comprar antes de subir",
+     "Vender antes de caer"
+    ]
+   }
+  },
+  {
+   "texto": "Pero tiene trampa: para acertar tienes que adivinar el futuro dos veces.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tienes que acertar dos veces",
+    "resalta": "dos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Debes acertar cuándo salir de la bolsa... y también cuándo volver a entrar.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Entrar y salir a tiempo"
+   }
+  },
+  {
+   "texto": "Y los mejores días de subidas suelen llegar pegados a los peores.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MERCADO",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Crisis y rebote"
+   }
+  },
+  {
+   "texto": "En 2008, en plena crisis, el IBEX 35 cayó un 39,4%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 39,
+    "etiqueta": "Caída del IBEX en 2008",
+    "prefijo": "-",
+    "sufijo": ",4%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Pero al año siguiente, en 2009, subió alrededor de un 30%.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Subida del 30% en 2009"
+   }
+  },
+  {
+   "texto": "Quien vendió por miedo se quedó fuera del mayor rebote.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "malva",
+    "gesto": "triste",
+    "cartel": "Fuera de la subida"
+   }
+  },
+  {
+   "texto": "Por eso muchos inversores a largo plazo prefieren aportar periódicamente y mantener.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Estrategia a largo plazo",
+    "elementos": [
+     "Aportar periódicamente",
+     "Mantener la inversión"
+    ]
+   }
+  },
+  {
+   "texto": "Como aviso legal: rentabilidades pasadas nunca garantizan rentabilidades futuras.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Divulgación financiera"
+   }
+  },
+  {
+   "texto": "En bolsa, la paciencia suele ser mucho más rentable que intentar ser adivino.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Paciencia antes que adivinar",
+    "resalta": "Paciencia",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Intentar adivinar cuándo comprar y vender en bolsa se conoce como 'market timing'. Aunque parece lógico vender cuando hay crisis, los mejores días de subida suelen concentrarse justo después de las grandes caídas, por lo que salir del mercado suele salir caro. Este contenido es meramente divulgativo y no constituye asesoramiento financiero; rentabilidades pasadas no garantizan rendimientos futuros.\n\nFuentes: CNMV (Guías del inversor), Bolsas y Mercados Españoles.",
+ "hashtags": "#economía #bolsa #finanzaspersonales #inversión #educaciónfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC3WsZyF2nzt_1-wN9ELBAAuPir1h9AAIXJAACqu7QUC1HcZqM4loBPQQ",
+ "msg_video": 733,
+ "msg_texto": 734,
+ "enviado": "2026-12-09"
+}

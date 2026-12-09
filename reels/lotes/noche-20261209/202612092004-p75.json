@@ -1,0 +1,137 @@
+{
+ "id": "202612092004-p75",
+ "tema": "p75",
+ "serie": "politica",
+ "datos_usados": [
+  "La Ley 9/2017 de Contratos del Sector Público regula en su artículo 205 las modificaciones de contratos vigentes, fijando un tope cuantitativo general que no puede exceder el 20 % del precio inicial.",
+  "A fecha de 9 de diciembre de 2026, la causa judicial relativa a presuntas mordidas en adjudicaciones de obra pública del Ministerio de Transportes entre 2019 y 2021 permanece en fase de instrucción en la Audiencia Nacional y el Tribunal Supremo.",
+  "En la última novedad registrada el 26 de noviembre de 2026, la Unidad Central Operativa (UCO) de la Guardia Civil remitió un informe a la Audiencia Nacional alertando de posibles irregularidades en un modificado presupuestario de 7,5 millones de euros sobre el contrato de 62,8 millones de las obras del túnel de Belate.",
+  "La UCO atribuye en sus atestados la condición de investigados al exministro José Luis Ábalos, al exsecretario de Organización Santos Cerdán y al exasesor Koldo García por la presunta reclamación de comisiones de entre el 1 % y el 2 % a adjudicatarias de obra pública.",
+  "Las resoluciones judiciales y los oficios policiales de la causa sitúan el volumen total de adjudicaciones bajo investigación en la Dirección General de Carreteras y Adif entre los 537 y los 637 millones de euros.",
+  "Ejemplo inventado: En una licitación de 10 millones de euros que se adjudica con rebaja, se tramita después un modificado del 10 % (1 millón extra) con el que se compensa el coste de facturas ficticias para desviar una comisión del 2 % (200.000 euros)."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 57.8092970521542,
+ "titulo": "El truco de los modificados de obra",
+ "beats": [
+  {
+   "texto": "Una constructora gana una obra cobrando menos... y luego se lleva millones extra.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Ganar a la baja, cobrar más",
+    "resalta": "más",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo se infla el precio de un contrato público ya firmado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo inflar un contrato firmado?"
+   }
+  },
+  {
+   "texto": "Con los modificados presupuestarios: sobrecostes legales pensados solo para imprevistos técnicos reales.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "MODIFICADO DE OBRA"
+   }
+  },
+  {
+   "texto": "La ley fija que este dinero extra no puede superar el 20 %.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 20,
+    "etiqueta": "límite legal máximo",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La Audiencia Nacional y el Supremo investigan si se usaron para encubrir mordidas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Audiencia Nacional y Supremo investigan",
+    "resalta": "investigan",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Entre los investigados figuran exresponsables públicos como José Luis Ábalos o Santos Cerdán.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ÁBALOS",
+    "color": "rojo",
+    "gesto": "piensa",
+    "cartel": "INVESTIGADO"
+   }
+  },
+  {
+   "texto": "Todos mantienen la condición de investigados, amparados por la presunción de inocencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "PRESUNCIÓN DE INOCENCIA"
+   }
+  },
+  {
+   "texto": "La UCO rastrea contratos de carreteras y trenes de entre 537 y 637 millones.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 637,
+    "etiqueta": "millones bajo sospecha",
+    "prefijo": "",
+    "sufijo": "M€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "En el túnel de Belate, detectaron un modificado presupuestario de 7,5 millones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Túnel de Belate: 7,5 millones",
+    "resalta": "7,5",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La sospecha: compensar con sobrecostes facturas ficticias para desviar comisiones del 2 %.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "MECÁNICA SOSPECHOSA",
+    "elementos": [
+     "Sobrecoste de obra",
+     "Facturas ficticias",
+     "Mordida del 1 al 2 %"
+    ]
+   }
+  },
+  {
+   "texto": "En obra pública, la trampa a veces no está al adjudicar, sino en lo añadido después.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "OBRA PÚBLICA"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Los modificados de obra permiten encarecer un contrato público si surgen imprevistos técnicos, con un tope general del 20 % fijado por ley. La Audiencia Nacional y el Tribunal Supremo investigan si esta fórmula sirvió para desviar comisiones ilícitas en contratos de Transportes entre 2019 y 2021. La causa sigue en fase de instrucción y sobre todos los investigados rige la presunción de inocencia.\n\nFuentes: Ley 9/2017 de Contratos del Sector Público; Juzgado Central de Instrucción n.º 2; Tribunal Supremo; informes UCO de la Guardia Civil.",
+ "hashtags": "#política #España #Tribunales #Economía #ObraPública",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC22sZyFo-0pFWTX2VjYzjqsC9tsohAAIWJAACqu7QUFbChflTKZqUPQQ",
+ "msg_video": 731,
+ "msg_texto": 732,
+ "enviado": "2026-12-09"
+}
