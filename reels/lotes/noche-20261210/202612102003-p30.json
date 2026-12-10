@@ -1,0 +1,134 @@
+{
+ "id": "202612102003-p30",
+ "tema": "p30",
+ "serie": "politica",
+ "datos_usados": [
+  "Según el Ministerio de Sanidad, al cierre de 2025 un total de 853.740 personas aguardaban una intervención quirúrgica con una demora media de 122 días en el Sistema Nacional de Salud.",
+  "El PSOE propone fijar la inversión sanitaria pública en torno al 7 % del PIB y establecer la gestión pública directa como modelo preferente frente a los conciertos sanitarios.",
+  "El Partido Popular se compromete a incorporar al menos 4.500 médicos a la Atención Primaria y supeditar los nuevos recursos sanitarios a la reforma del sistema de financiación autonómica.",
+  "Sumar plantea blindar por ley un gasto sanitario del 8 % del PIB y derogar la Ley 15/1997 sobre nuevas formas de gestión para frenar la privatización hospitalaria.",
+  "Vox defiende recurrir activamente a convenios con la sanidad privada para aligerar las listas de espera y unificar el sistema mediante una tarjeta sanitaria única nacional.",
+  "El Consejo Interterritorial del SNS bloqueó la propuesta del Ministerio de Sanidad para unificar el registro de esperas computando los días desde la prescripción médica inicial."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.10238095238096,
+ "titulo": "Planes contra las listas de espera",
+ "beats": [
+  {
+   "texto": "853.740 personas esperan una operación en la sanidad pública.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 853740,
+    "etiqueta": "en lista de espera",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo proponen solucionar estas listas de espera los principales partidos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo reducir la espera?"
+   }
+  },
+  {
+   "texto": "La demora media para entrar a quirófano ya alcanza los 122 días.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "122 días de media"
+   }
+  },
+  {
+   "texto": "El PSOE plantea situar la inversión sanitaria en el 7 % del PIB con gestión pública directa.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "7 % del PIB"
+   }
+  },
+  {
+   "texto": "Sumar busca blindar por ley un 8 % y derogar la norma que permite privatizaciones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sumar: 8 % por ley",
+    "resalta": "ley",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "El Partido Popular se compromete a incorporar al menos 4.500 médicos a Primaria.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 4500,
+    "etiqueta": "médicos en Primaria",
+    "prefijo": "+",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Y Vox defiende convenios con la sanidad privada y una tarjeta sanitaria única nacional.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Convenios privados"
+   }
+  },
+  {
+   "texto": "Pero el Gobierno central no puede aplicar estas medidas por su cuenta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Mando repartido"
+   }
+  },
+  {
+   "texto": "La gestión directa de los hospitales reside en las comunidades autónomas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Hospitales en manos autonómicas",
+    "resalta": "autonómicas",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "De hecho, el Consejo Interterritorial ya bloqueó unificar el registro de esperas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Registro bloqueado"
+   }
+  },
+  {
+   "texto": "Más gasto público o conciertos privados: cualquier reforma exige pactar con las autonomías.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Todo depende de las autonomías",
+    "resalta": "autonomías",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Las listas de espera quirúrgicas alcanzaron el récord de 853.740 pacientes y 122 días de demora media al cierre de 2025. Mientras la izquierda apuesta por blindar la inversión pública directa entre el 7 % y el 8 % del PIB, la derecha propone reforzar médicos en Primaria y recurrir a la sanidad privada. Sin embargo, al estar transferida la sanidad, cualquier cambio depende del acuerdo con las comunidades autónomas.\n\nFuentes: Ministerio de Sanidad (SISLE), programas electorales de PSOE, PP, Vox y Sumar, y Boletín Oficial de las Cortes Generales.",
+ "hashtags": "#sanidad #política #España #listasdeespera #economía",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC6WsbGdqa6lgqVk_7gYxFJeRcTIFKAALaIQACoEnYUFwUN-2oOs0KPQQ",
+ "msg_video": 745,
+ "msg_texto": 746,
+ "enviado": "2026-12-10"
+}

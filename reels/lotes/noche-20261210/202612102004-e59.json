@@ -1,0 +1,140 @@
+{
+ "id": "202612102004-e59",
+ "tema": "e59",
+ "serie": "economia",
+ "datos_usados": [
+  "Un fondo de gestión activa tiene gestores que eligen qué comprar y vender para intentar hacerlo mejor que el mercado.",
+  "Un fondo indexado copia un índice (por ejemplo, el S&P 500 o el IBEX 35): no intenta ganarle, solo replicarlo.",
+  "La gestión activa suele cobrar más comisiones, porque paga el trabajo de análisis.",
+  "Los informes SPIVA, de S&P Dow Jones Indices, muestran año tras año que la mayoría de fondos activos no logra batir a su índice a largo plazo, en buena parte por las comisiones.",
+  "Hay gestores activos que sí lo consiguen, pero es difícil saber de antemano quiénes."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 58.992290249433104,
+ "titulo": "Gestión activa vs indexada",
+ "beats": [
+  {
+   "texto": "Pagas a un profesional para ganar más dinero. Y suele perder frente a un robot.",
+   "escena": "titular",
+   "datos": {
+    "texto": "PAGAS MÁS Y GANAS MENOS",
+    "resalta": "MENOS",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede ser que un ordenador sin ideas gane a un analista experto?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Un robot bate al analista?"
+   }
+  },
+  {
+   "texto": "En un fondo de gestión activa, un equipo elige qué acciones comprar para superar al mercado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "BUSCA GANAR"
+   }
+  },
+  {
+   "texto": "En un fondo indexado nadie elige: solo copian un índice, como el IBEX 35.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "COPIAR EL MERCADO",
+    "elementos": [
+     "IBEX 35",
+     "S&P 500"
+    ]
+   }
+  },
+  {
+   "texto": "Es como pagar a un chef exclusivo o comprar el menú cerrado del súper.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "DOS FILOSOFÍAS"
+   }
+  },
+  {
+   "texto": "Y ese análisis del equipo humano se paga con comisiones mucho más caras.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "MÁS COMISIONES"
+   }
+  },
+  {
+   "texto": "Los informes SPIVA de S&P Dow Jones estudian estos resultados año tras año.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "INFORMES SPIVA"
+   }
+  },
+  {
+   "texto": "A largo plazo, la gran mayoría de fondos activos no logra superar a su índice.",
+   "escena": "titular",
+   "datos": {
+    "texto": "NO BATEN AL ÍNDICE",
+    "resalta": "NO",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El motivo principal son las comisiones, que van mordiendo las ganancias cada año.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "COSTE ACUMULADO"
+   }
+  },
+  {
+   "texto": "Algunos gestores sí lo consiguen, pero es dificilísimo adivinar cuáles antes de invertir.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MERCADO",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "DIFÍCIL PREDECIR"
+   }
+  },
+  {
+   "texto": "Recuerda que esto es divulgación económica y en ningún caso asesoramiento financiero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "SOLO DIVULGACIÓN"
+   }
+  },
+  {
+   "texto": "Al invertir, no solo importa cuánto ganas: importa cuánto pagas por intentarlo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "EL COSTE SIEMPRE CUENTA",
+    "resalta": "COSTE",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Gestión activa o fondos indexados? Mientras unos intentan batir al mercado seleccionando activos, otros simplemente lo copian con comisiones mucho más bajas. Los informes SPIVA demuestran que, a largo plazo, la mayoría de fondos activos no supera a su índice de referencia debido al impacto de esos costes. Fuentes: S&P Dow Jones Indices (SPIVA) y CNMV.",
+ "hashtags": "#finanzas #economía #inversión #fondosindexados #educaciónfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC62sbGd24bMQyNakZcqj3bqOkbMalAALbIQACoEnYUHVv5H9txxHJPQQ",
+ "msg_video": 747,
+ "msg_texto": 748,
+ "enviado": "2026-12-10"
+}
