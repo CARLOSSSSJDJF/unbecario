@@ -1,0 +1,135 @@
+{
+ "id": "202612100936-p30",
+ "tema": "p30",
+ "serie": "politica",
+ "datos_usados": [
+  "El PSOE propone consolidar la financiación pública sanitaria en torno al 7 % del PIB y priorizar por ley la gestión directa frente a las externalizaciones.",
+  "El Consejo de Ministros remitió a las Cortes en mayo de 2026 el Proyecto de Ley de Gestión Pública e Integridad del SNS para derogar la Ley 15/1997 y restringir los conciertos privados.",
+  "El Partido Popular de Alberto Núñez Feijóo propone un Pacto de Estado por la Sanidad Pública y sumar al menos 4.500 médicos a la Atención Primaria en coordinación con las autonomías.",
+  "El PP plantea crear una partida específica sanitaria en la financiación autonómica y facultar a las mutuas para realizar pruebas y gestionar bajas laborales.",
+  "Vox, liderado por Santiago Abascal, defiende recurrir a la colaboración público-privada para acortar demoras e implantar una tarjeta sanitaria e historial clínico únicos nacionales.",
+  "El Ministerio de Sanidad cifró en 853.509 los pacientes en lista de espera para cirugías no urgentes en España, con una demora media de 121 días."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 58.630702947845805,
+ "titulo": "Planes para la sanidad pública",
+ "beats": [
+  {
+   "texto": "853.509 personas esperan hoy una operación no urgente en la sanidad pública española.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 853509,
+    "etiqueta": "pacientes en espera",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Qué propone cada partido para recortar meses de listas de espera?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo arreglar las listas?"
+   }
+  },
+  {
+   "texto": "La demora media para entrar a quirófano en España alcanza los 121 días.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "121 días de media"
+   }
+  },
+  {
+   "texto": "El PSOE propone priorizar por ley la gestión directa frente a las externalizaciones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "PSOE"
+   }
+  },
+  {
+   "texto": "Tramita derogar la ley de 1997 y consolidar la financiación sanitaria en el 7 % del PIB.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Plan del PSOE",
+    "elementos": [
+     "Gestión pública directa",
+     "7 % del PIB",
+     "Limitar conciertos"
+    ]
+   }
+  },
+  {
+   "texto": "El PP de Feijóo propone sumar al menos 4.500 médicos a la Atención Primaria.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "PP"
+   }
+  },
+  {
+   "texto": "Plantea un Pacto de Estado y facultar a las mutuas para pruebas y bajas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Pacto y mutuas"
+   }
+  },
+  {
+   "texto": "Vox defiende recurrir a la colaboración público-privada para acortar demoras.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "VOX"
+   }
+  },
+  {
+   "texto": "Su plan incluye implantar una tarjeta sanitaria y un historial clínico únicos nacionales.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Plan de Vox",
+    "elementos": [
+     "Colaboración privada",
+     "Historial clínico único",
+     "Tarjeta nacional"
+    ]
+   }
+  },
+  {
+   "texto": "Aviso clave: la gestión de la sanidad corresponde a las comunidades autónomas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Gestión autonómica"
+   }
+  },
+  {
+   "texto": "Cualquier plan nacional solo funcionará si los gobiernos autonómicos pactan aplicarlo en sus territorios.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La sanidad exige consenso autonómico",
+    "resalta": "consenso",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Con 853.509 pacientes en lista de espera quirúrgica según el Ministerio de Sanidad, los partidos plantean recetas distintas: el PSOE prioriza blindar por ley la gestión pública directa frente a las externalizaciones, el PP propone sumar 4.500 médicos y apoyarse en mutuas, y Vox defiende la colaboración público-privada con un historial clínico único. Todas las medidas dependen de la coordinación con las comunidades autónomas, titulares de las competencias sanitarias.\n\nFuentes: Ministerio de Sanidad, Congreso de los Diputados, programas electorales de PSOE, PP y Vox.",
+ "hashtags": "#sanidad #política #España #salud #economía",
+ "modelo": "gemini-flash-latest"
+}

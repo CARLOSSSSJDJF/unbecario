@@ -1,0 +1,145 @@
+{
+ "id": "202612100935-e59",
+ "tema": "e59",
+ "serie": "economia",
+ "datos_usados": [
+  "Un fondo de gestión activa tiene gestores que eligen qué comprar y vender para intentar hacerlo mejor que el mercado.",
+  "Un fondo indexado copia un índice (por ejemplo, el S&P 500 o el IBEX 35): no intenta ganarle, solo replicarlo.",
+  "La gestión activa suele cobrar más comisiones, porque paga el trabajo de análisis.",
+  "Los informes SPIVA, de S&P Dow Jones Indices, muestran año tras año que la mayoría de fondos activos no logra batir a su índice a largo plazo, en buena parte por las comisiones.",
+  "Hay gestores activos que sí lo consiguen, pero es difícil saber de antemano quiénes."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 55.08011337868481,
+ "titulo": "Fondos activos frente a indexados",
+ "beats": [
+  {
+   "texto": "Pagas a un experto para ganar más. Y casi siempre gana el que copia.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas más para ganar menos",
+    "resalta": "menos",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo va a ser mejor copiar que contratar a profesionales?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué copiar funciona?"
+   }
+  },
+  {
+   "texto": "En la gestión activa, analistas eligen qué comprar para batir al mercado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Gestión activa"
+   }
+  },
+  {
+   "texto": "Es como pagar a un guía para buscar atajos y llegar antes.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Buscar atajos"
+   }
+  },
+  {
+   "texto": "El fondo indexado hace lo contrario: copia un índice como el S&P 500.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Índices copiados",
+    "elementos": [
+     "S&P 500",
+     "IBEX 35"
+    ]
+   }
+  },
+  {
+   "texto": "No intenta ganarle a nadie, solo imita al mercado en piloto automático.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "Piloto automático"
+   }
+  },
+  {
+   "texto": "La gran diferencia entre ambos está en las comisiones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El peso de las comisiones",
+    "resalta": "comisiones",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La gestión activa cobra más para pagar todo ese trabajo de análisis.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Costes de análisis"
+   }
+  },
+  {
+   "texto": "Los informes SPIVA muestran que la mayoría de fondos activos no bate a su índice.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Informes SPIVA"
+   }
+  },
+  {
+   "texto": "A largo plazo, esas comisiones más altas se comen la rentabilidad.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Menos rentabilidad"
+   }
+  },
+  {
+   "texto": "Algunos gestores sí lo consiguen, pero es difícil saber de antemano quiénes.",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién ganará al mercado?"
+   }
+  },
+  {
+   "texto": "Recuerda que esto es divulgación y no un asesoramiento financiero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Solo divulgación"
+   }
+  },
+  {
+   "texto": "La clave: pagar más comisiones no te asegura ganar más.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagar más no asegura ganar",
+    "resalta": "no",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Intentar batir al mercado o limitarse a copiarlo? Explicamos las dos filosofías de inversión más conocidas y por qué las comisiones juegan un papel decisivo según los datos históricos. Recuerda que este contenido es divulgativo y no constituye asesoramiento financiero.\n\nFuentes: S&P Dow Jones Indices (informes SPIVA) y CNMV.",
+ "hashtags": "#economía #finanzas #inversión #fondosindexados #educaciónfinanciera",
+ "modelo": "gemini-flash-latest"
+}
