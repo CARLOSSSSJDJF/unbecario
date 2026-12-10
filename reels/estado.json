@@ -86,10 +86,13 @@
    "estado": "rehecho"
   },
   "202612092003-e47": {
-   "estado": "programado",
+   "estado": "publicado",
    "fecha": "2026-12-10",
    "hora": "16:00",
-   "elegido": "2026-12-09T22:58:28.308431+01:00"
+   "elegido": "2026-12-09T22:58:28.308431+01:00",
+   "publicado": "2026-12-10T16:02:19.116030+01:00",
+   "media": "18139053638498342",
+   "enlace": "https://www.instagram.com/reel/DgxbZo1BAhY/"
   },
   "202612091446-p38": {
    "estado": "rehecho"
