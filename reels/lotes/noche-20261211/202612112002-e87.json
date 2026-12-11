@@ -1,0 +1,127 @@
+{
+ "id": "202612112002-e87",
+ "tema": "e87",
+ "serie": "economia",
+ "datos_usados": [
+  "ESG son las siglas en inglés de criterios ambientales, sociales y de buen gobierno.",
+  "Los fondos ESG intentan invertir en empresas que cumplen mejor esos criterios o excluyen sectores como armas o carbón.",
+  "En la UE, el Reglamento SFDR obliga a clasificar los fondos según cuánto tienen en cuenta la sostenibilidad (artículos 6, 8 y 9).",
+  "Crítica habitual: el greenwashing, presentarse como sostenible sin serlo.",
+  "Ser ESG no garantiza más ni menos rentabilidad."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 49.88714285714286,
+ "titulo": "Inversión ESG y greenwashing",
+ "beats": [
+  {
+   "texto": "Un fondo se vende como ecológico… y tiene acciones de petroleras.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Fondo verde con trampa",
+    "resalta": "trampa",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede llamarse sostenible si invierte en combustibles fósiles?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Verde con petroleras?"
+   }
+  },
+  {
+   "texto": "La clave está en las siglas ESG: criterios ambientales, sociales y de buen gobierno.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Criterios ESG",
+    "elementos": [
+     "Ambiental (E)",
+     "Social (S)",
+     "Buen gobierno (G)"
+    ]
+   }
+  },
+  {
+   "texto": "Es como una nota que evalúa su impacto en el planeta o en sus trabajadores.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRESA",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "Nota de sostenibilidad"
+   }
+  },
+  {
+   "texto": "Con esa nota, los fondos eligen mejores empresas o excluyen sectores como armas o carbón.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Filtro de inversión"
+   }
+  },
+  {
+   "texto": "El problema llega con el greenwashing: presentarse como sostenible sin serlo de verdad.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El peligro del postureo verde",
+    "resalta": "postureo",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Para regularlo, la normativa europea SFDR obliga a clasificar cada fondo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EUROPA",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Reglamento SFDR"
+   }
+  },
+  {
+   "texto": "Los divide según cuánto tienen en cuenta la sostenibilidad: artículos 6, 8 y 9.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Categorías SFDR",
+    "elementos": [
+     "Artículo 6",
+     "Artículo 8",
+     "Artículo 9"
+    ]
+   }
+  },
+  {
+   "texto": "Y ten en cuenta un dato: ser ESG no garantiza tener más ni menos rentabilidad.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Rentabilidad no garantizada"
+   }
+  },
+  {
+   "texto": "La lección: no te fíes solo del nombre y comprueba siempre en qué invierten.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Revisa siempre la cartera",
+    "resalta": "Revisa",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Muchos fondos prometen invertir con conciencia bajo las siglas ESG, pero no todo lo que se vende como sostenible lo es. Para evitar el greenwashing, la normativa europea clasifica los productos según cuánto tienen en cuenta los criterios de sostenibilidad.\n\nFuentes: Reglamento (UE) 2019/2088 (SFDR) y CNMV.",
+ "hashtags": "#finanzas #economía #inversión #ESG #sostenibilidad #UnBecario",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC8msca11SmOQNO8hX3f-ry1tUbmM2AAKhJQACoEnoUOAr1TlwasLfPQQ",
+ "msg_video": 754,
+ "msg_texto": 755,
+ "enviado": "2026-12-11"
+}

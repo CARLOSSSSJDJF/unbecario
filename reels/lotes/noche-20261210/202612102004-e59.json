@@ -133,8 +133,9 @@
  "descripcion": "¿Gestión activa o fondos indexados? Mientras unos intentan batir al mercado seleccionando activos, otros simplemente lo copian con comisiones mucho más bajas. Los informes SPIVA demuestran que, a largo plazo, la mayoría de fondos activos no supera a su índice de referencia debido al impacto de esos costes. Fuentes: S&P Dow Jones Indices (SPIVA) y CNMV.",
  "hashtags": "#finanzas #economía #inversión #fondosindexados #educaciónfinanciera",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIC62sbGd24bMQyNakZcqj3bqOkbMalAALbIQACoEnYUHVv5H9txxHJPQQ",
- "msg_video": 747,
- "msg_texto": 748,
- "enviado": "2026-12-10"
+ "file_id": "BAACAgQAAxkDAAIC9msca2CMnDZz_WplzCn-Oek_lkcHAALbIQACoEnYUHVv5H9txxHJPQQ",
+ "msg_video": 758,
+ "msg_texto": 759,
+ "enviado": "2026-12-10",
+ "reenvios": 1
 }

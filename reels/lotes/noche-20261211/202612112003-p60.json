@@ -1,0 +1,142 @@
+{
+ "id": "202612112003-p60",
+ "tema": "p60",
+ "serie": "politica",
+ "datos_usados": [
+  "El Juzgado Central de Instrucción número 4 de la Audiencia Nacional, a cargo del magistrado José Luis Calama, mantiene la condición de investigado a José Luis Rodríguez Zapatero por presunto tráfico de influencias en el marco de la causa sobre el rescate de 53 millones de euros a la aerolínea Plus Ultra.",
+  "El procedimiento se encuentra hoy en fase de instrucción penal, prorrogada formalmente el 11 de noviembre de 2026 por seis meses hasta mayo de 2027 a instancias de la Fiscalía Anticorrupción y la acusación popular ejercida por el Partido Popular.",
+  "El 2 de diciembre de 2026, el magistrado instructor dictó providencia citando a declarar como investigado al expresidente para el 26 de febrero de 2027 por supuestos cobros de 200.000 euros vinculados al Grupo Gloria y por una pieza separada sobre joyas intervenidas en su despacho.",
+  "El expresidente compareció el 2 de marzo de 2026 ante la comisión de investigación del Senado sobre la trama de Koldo García, donde negó haber realizado gestiones para el rescate público concedido en marzo de 2021 por el Consejo de Ministros y defendió la legalidad de sus ingresos privados por consultoría.",
+  "En el ámbito de la diplomacia no oficial, Zapatero ejerce labores de mediación en Venezuela desde 2015 y confirmó públicamente el 24 de septiembre de 2024 haber facilitado la salida del país y acogida en España del candidato opositor Edmundo González Urrutia.",
+  "El Juzgado Central de Instrucción número 6 de la Audiencia Nacional abrió diligencias previas en enero de 2026 tras una querella de la asociación Hazte Oír sobre presuntos vínculos con el régimen de Nicolás Maduro, trámite supeditado al informe de la Fiscalía."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 63.82226757369615,
+ "titulo": "Zapatero ante la Audiencia Nacional",
+ "beats": [
+  {
+   "texto": "Un expresidente del Gobierno citado a declarar en la Audiencia Nacional como investigado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Zapatero citado como investigado",
+    "resalta": "investigado",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Qué investigan los jueces y qué forma parte del debate político?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Justicia o debate político?"
+   }
+  },
+  {
+   "texto": "Según resoluciones de la Audiencia Nacional, estar investigado no equivale a ser culpable.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Audiencia Nacional"
+   }
+  },
+  {
+   "texto": "El Juzgado Cuatro indaga un presunto tráfico de influencias en el rescate de Plus Ultra.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CALAMA",
+    "color": "oliva",
+    "gesto": "piensa",
+    "cartel": "Juzgado Central 4"
+   }
+  },
+  {
+   "texto": "El Gobierno concedió una ayuda pública de 53 millones de euros a esta aerolínea.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 53,
+    "etiqueta": "rescate a aerolínea",
+    "prefijo": "",
+    "sufijo": "M€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El juez citó a Zapatero para febrero de 2027 por supuestos cobros de 200.000 euros.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Cita febrero 2027"
+   }
+  },
+  {
+   "texto": "En el Senado, el expresidente negó cualquier gestión en el rescate y defendió su consultoría.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ZAPATERO",
+    "color": "rojo",
+    "gesto": "saluda",
+    "cartel": "Comisión del Senado"
+   }
+  },
+  {
+   "texto": "En el plano diplomático, ejerce como mediador en Venezuela desde el año 2015.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mediación internacional en Venezuela",
+    "resalta": "Venezuela",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "En 2024 facilitó la salida de Venezuela del opositor Edmundo González hacia España.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Acogida en España"
+   }
+  },
+  {
+   "texto": "El Juzgado Seis también abrió diligencias previas por una querella sobre sus vínculos internacionales.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "JUEZ",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Juzgado Central 6"
+   }
+  },
+  {
+   "texto": "Todas estas causas siguen en fase preliminar, sin apertura de juicio oral contra él.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Instrucción preliminar sin juicio",
+    "resalta": "preliminar",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La clave: una investigación judicial esclarece hechos, mientras que la mediación pertenece al terreno político.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Justicia y política"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "La Audiencia Nacional mantiene diligencias sobre José Luis Rodríguez Zapatero en el marco del rescate a la aerolínea Plus Ultra. Mientras el expresidente defiende la legalidad de su actividad privada y su labor de mediación internacional, el proceso judicial se encuentra en fase de instrucción preliminar sin acusación formal de juicio oral.\n\nFuentes: Audiencia Nacional (Juzgados Centrales de Instrucción nº 4 y nº 6), CGPJ y Diario de Sesiones del Senado.",
+ "hashtags": "#política #España #AudienciaNacional #Zapatero #Justicia",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC8Gsca1p0DpySTSoBXEZzZuci70o-AAKgJQACoEnoUCUfrOSpTTC2PQQ",
+ "msg_video": 752,
+ "msg_texto": 753,
+ "enviado": "2026-12-11"
+}
