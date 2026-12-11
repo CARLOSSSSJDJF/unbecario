@@ -1,0 +1,124 @@
+{
+ "id": "202612111053-e87",
+ "tema": "e87",
+ "serie": "economia",
+ "datos_usados": [
+  "ESG son las siglas en inglés de criterios ambientales, sociales y de buen gobierno.",
+  "Los fondos ESG intentan invertir en empresas que cumplen mejor esos criterios o excluyen sectores como armas o carbón.",
+  "En la UE, el Reglamento SFDR obliga a clasificar los fondos según cuánto tienen en cuenta la sostenibilidad (artículos 6, 8 y 9).",
+  "Crítica habitual: el greenwashing, presentarse como sostenible sin serlo.",
+  "Ser ESG no garantiza más ni menos rentabilidad."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 46.78442176870748,
+ "titulo": "Inversión ESG y greenwashing",
+ "beats": [
+  {
+   "texto": "Pones tus ahorros en un fondo verde y acaba financiando carbón.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu fondo verde financia carbón",
+    "resalta": "carbón",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede llamarse sostenible algo que contamina?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Realmente es inversión verde?"
+   }
+  },
+  {
+   "texto": "Hablamos de la inversión ESG: criterios ambientales, sociales y de buen gobierno.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Criterios ESG",
+    "elementos": [
+     "E: Ambiental",
+     "S: Social",
+     "G: Buen gobierno"
+    ]
+   }
+  },
+  {
+   "texto": "Es como ponerle una nota de civismo a cada empresa antes de invertir.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Nota de civismo"
+   }
+  },
+  {
+   "texto": "Estos fondos suelen descartar sectores polémicos como las armas o el carbón.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Sectores excluidos"
+   }
+  },
+  {
+   "texto": "Pero a veces surge el greenwashing: presentarse como ecológico sin serlo de verdad.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El truco del greenwashing",
+    "resalta": "greenwashing",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Para vigilarlo, la Unión Europea clasifica los fondos en tres categorías.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Reglamento SFDR"
+   }
+  },
+  {
+   "texto": "Son los artículos 6, 8 y 9, según su grado real de sostenibilidad.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Clasificación UE",
+    "elementos": [
+     "Art. 6: Sin sostenibilidad",
+     "Art. 8: Promueve ESG",
+     "Art. 9: Objetivo sostenible"
+    ]
+   }
+  },
+  {
+   "texto": "Y recuerda: invertir con criterios ESG no garantiza ganar más dinero, ni menos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 0,
+    "etiqueta": "Garantía de rentabilidad extra",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "La clave: antes de invertir en verde, revisa siempre la letra pequeña.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Mira la cartera"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Inviertes según tus valores o te están vendiendo humo? Te explicamos qué significan las siglas ESG, cómo clasifica Europa estos productos y el riesgo del greenwashing.\nFuentes: Reglamento (UE) 2019/2088 (SFDR); CNMV.",
+ "hashtags": "#finanzas #economía #ESG #sostenibilidad #inversión",
+ "modelo": "gemini-flash-latest"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "202612111054-p60",
+ "tema": "p60",
+ "serie": "politica",
+ "datos_usados": [
+  "A fecha de 11 de diciembre de 2026, el procedimiento judicial que atañe a José Luis Rodríguez Zapatero se encuentra en fase de instrucción en la Audiencia Nacional, tras acordar el magistrado instructor José Luis Calama el 2 de diciembre de 2026 citarle de nuevo como investigado para el 26 de febrero de 2027.",
+  "El titular del Juzgado Central de Instrucción número 4 imputó formalmente al expresidente en mayo de 2026 por presuntos delitos de tráfico de influencias, organización criminal y blanqueo de capitales vinculados al rescate público de 53 millones de euros concedido a la aerolínea Plus Ultra en 2021.",
+  "Rodríguez Zapatero compareció por primera vez a declarar como investigado ante la Audiencia Nacional el 17 de junio de 2026, rechazando haber ejercido intermediación o influencia ilícita en favor del rescate gubernamental.",
+  "El juzgado abrió una pieza separada por presuntos delitos fiscal y de contrabando tras intervenir en el registro de su despacho bienes de joyería tasados preliminarmente en más de un millón de euros, cuyo origen el expresidente atribuyó a un regalo diplomático saudí de 2007.",
+  "Un informe de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional atribuyó a Zapatero la percepción de 200.000 euros a través de la consultora Focus por presuntas gestiones ante el Gobierno de Bolivia en favor del conglomerado peruano Grupo Gloria.",
+  "En el ámbito exterior, el expresidente actúa desde 2016 como facilitador político en Venezuela, donde intervino como observador internacional en los comicios presidenciales del 28 de julio de 2024."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 64.2295918367347,
+ "titulo": "Zapatero en la Audiencia Nacional",
+ "beats": [
+  {
+   "texto": "Un expresidente del Gobierno citado como investigado en la Audiencia Nacional.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un expresidente investigado",
+    "resalta": "investigado",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Qué investigan exactamente los jueces sobre José Luis Rodríguez Zapatero?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué investiga la justicia?"
+   }
+  },
+  {
+   "texto": "Según autos de la Audiencia Nacional, el expresidente está en fase de instrucción judicial.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Audiencia Nacional"
+   }
+  },
+  {
+   "texto": "Estar investigado no es una condena: rige plenamente la presunción de inocencia.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ZAPATERO",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "El juzgado indaga un presunto tráfico de influencias en el rescate a Plus Ultra.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Plus Ultra"
+   }
+  },
+  {
+   "texto": "Hablamos de un rescate público de 53 millones concedido a la aerolínea en 2021.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 53,
+    "etiqueta": "rescate público",
+    "prefijo": "",
+    "sufijo": "M€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Zapatero declaró ante el juez rechazando haber ejercido cualquier intermediación ilícita.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ZAPATERO",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "Rechaza los cargos"
+   }
+  },
+  {
+   "texto": "El juzgado abrió otra pieza por joyas valoradas en más de un millón de euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "joyas tasadas",
+    "prefijo": "",
+    "sufijo": "M€",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "El expresidente afirmó que procedían de un regalo diplomático saudí de 2007.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Regalo diplomático"
+   }
+  },
+  {
+   "texto": "Aparte, la UDEF le atribuye 200.000 euros por presuntas gestiones sobre Bolivia.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 200000,
+    "etiqueta": "informe de la UDEF",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "En el exterior, Zapatero ejerce también de facilitador en Venezuela desde 2016.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Mediación exterior",
+    "elementos": [
+     "Gestiones en Bolivia",
+     "Facilitador en Venezuela"
+    ]
+   }
+  },
+  {
+   "texto": "El magistrado instructor ha fijado una nueva comparecencia para febrero de 2027.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Citación en 2027"
+   }
+  },
+  {
+   "texto": "La instrucción judicial decidirá en el futuro si archiva la causa o abre juicio.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La instrucción sigue abierta",
+    "resalta": "instrucción",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El Juzgado Central de Instrucción número 4 de la Audiencia Nacional mantiene abierta una investigación sobre el expresidente José Luis Rodríguez Zapatero por presunto tráfico de influencias, contrabando y delitos fiscales, mientras el expresidente rechaza las acusaciones y defiende su inocencia. Al encontrarse en fase de instrucción, el proceso determinará si los indicios se archivan o van a juicio.\n\nFuentes: Juzgado Central de Instrucción n.º 4 de la Audiencia Nacional y Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional.",
+ "hashtags": "#política #España #justicia #AudienciaNacional #actualidad",
+ "modelo": "gemini-flash-latest"
+}
