@@ -1,0 +1,139 @@
+{
+ "id": "202612122002-e83",
+ "tema": "e83",
+ "serie": "economia",
+ "datos_usados": [
+  "Una wallet guarda las claves que dan acceso a tus criptomonedas; las monedas en sí están en la blockchain.",
+  "La clave privada es como la contraseña maestra: quien la tiene controla los fondos.",
+  "Si la pierdes, no hay banco al que llamar: el dinero queda inaccesible.",
+  "Un exchange es una plataforma para comprar y vender; si dejas ahí tus criptos, la custodia es suya.",
+  "Caso conocido: la quiebra de FTX en 2022 dejó a muchos clientes sin poder retirar sus fondos."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 48.94179138321996,
+ "titulo": "Dónde se guardan las criptos",
+ "beats": [
+  {
+   "texto": "Compraste criptomonedas, pero en tu móvil no guardas ninguna moneda.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tus criptos no están en tu móvil",
+    "resalta": "móvil",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Dónde está entonces tu dinero si no está en tu cartera?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Dónde se guarda tu dinero?"
+   }
+  },
+  {
+   "texto": "Las criptomonedas viven en la cadena de bloques, una red pública de datos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Blockchain pública"
+   }
+  },
+  {
+   "texto": "Tu monedero digital o wallet solo guarda una clave privada.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Wallet digital"
+   }
+  },
+  {
+   "texto": "Esa clave es como la llave secreta de una caja fuerte.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Clave privada"
+   }
+  },
+  {
+   "texto": "Quien tiene la clave controla los fondos; no hay nombres ni titulares.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DUEÑO",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Control total"
+   }
+  },
+  {
+   "texto": "Y si la pierdes, no hay ningún banco al que puedas llamar.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin banco al que reclamar",
+    "resalta": "banco",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "La mayoría empieza comprando en un exchange, una plataforma de intercambio.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Exchange"
+   }
+  },
+  {
+   "texto": "Pero si dejas ahí tus criptomonedas, la custodia real es suya.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EXCHANGE",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Tiene tus claves"
+   }
+  },
+  {
+   "texto": "En 2022, la plataforma de criptomonedas FTX quebró de repente.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Quiebra FTX 2022"
+   }
+  },
+  {
+   "texto": "Muchos clientes se quedaron de golpe sin poder retirar sus fondos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CLIENTE",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Fondos bloqueados"
+   }
+  },
+  {
+   "texto": "La regla de oro: si tú no tienes las claves, el dinero no es tuyo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin claves no hay dinero",
+    "resalta": "claves",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Sabes realmente dónde están tus criptomonedas cuando compras en internet? Las monedas nunca salen de la blockchain: lo que posees son las claves que dan acceso a ellas. Si las dejas en una plataforma o exchange, la custodia no es tuya, con el riesgo de perderlo todo si quiebra.\n\nFuentes: Banco de España y CNMV (advertencias sobre criptoactivos); Reglamento (UE) 2023/1114 (MiCA).",
+ "hashtags": "#economía #criptomonedas #bitcoin #educacionfinanciera #finanzas #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC_WsdvN0JmPBMQ0M2KLmWybaZhkbQAAKsJgACVJrxUJHpQjdK9jSSPQQ",
+ "msg_video": 765,
+ "msg_texto": 766,
+ "enviado": "2026-12-12"
+}

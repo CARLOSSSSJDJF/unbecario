@@ -135,8 +135,9 @@
  "descripcion": "La Audiencia Nacional mantiene diligencias sobre José Luis Rodríguez Zapatero en el marco del rescate a la aerolínea Plus Ultra. Mientras el expresidente defiende la legalidad de su actividad privada y su labor de mediación internacional, el proceso judicial se encuentra en fase de instrucción preliminar sin acusación formal de juicio oral.\n\nFuentes: Audiencia Nacional (Juzgados Centrales de Instrucción nº 4 y nº 6), CGPJ y Diario de Sesiones del Senado.",
  "hashtags": "#política #España #AudienciaNacional #Zapatero #Justicia",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIC8Gsca1p0DpySTSoBXEZzZuci70o-AAKgJQACoEnoUCUfrOSpTTC2PQQ",
- "msg_video": 752,
- "msg_texto": 753,
- "enviado": "2026-12-11"
+ "file_id": "BAACAgQAAxkDAAIDBWsdvOIIc6nMd-zPj3JNDq62a84VAAKgJQACoEnoUCUfrOSpTTC2PQQ",
+ "msg_video": 773,
+ "msg_texto": 774,
+ "enviado": "2026-12-11",
+ "reenvios": 1
 }

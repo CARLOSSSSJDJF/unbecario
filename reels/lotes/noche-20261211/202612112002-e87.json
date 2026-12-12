@@ -120,8 +120,9 @@
  "descripcion": "Muchos fondos prometen invertir con conciencia bajo las siglas ESG, pero no todo lo que se vende como sostenible lo es. Para evitar el greenwashing, la normativa europea clasifica los productos según cuánto tienen en cuenta los criterios de sostenibilidad.\n\nFuentes: Reglamento (UE) 2019/2088 (SFDR) y CNMV.",
  "hashtags": "#finanzas #economía #inversión #ESG #sostenibilidad #UnBecario",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIC8msca11SmOQNO8hX3f-ry1tUbmM2AAKhJQACoEnoUOAr1TlwasLfPQQ",
- "msg_video": 754,
- "msg_texto": 755,
- "enviado": "2026-12-11"
+ "file_id": "BAACAgQAAxkDAAIDA2sdvOHZw01wMTRwB6RkL8sCNGtBAAKhJQACoEnoUOAr1TlwasLfPQQ",
+ "msg_video": 771,
+ "msg_texto": 772,
+ "enviado": "2026-12-11",
+ "reenvios": 1
 }

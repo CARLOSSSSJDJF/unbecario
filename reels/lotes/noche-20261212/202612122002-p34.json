@@ -1,0 +1,139 @@
+{
+ "id": "202612122002-p34",
+ "tema": "p34",
+ "serie": "politica",
+ "datos_usados": [
+  "El PSOE defiende la hoja de ruta del Real Decreto 986/2024 (PNIEC 2023-2030), que fija alcanzar un 81 % de generación eléctrica renovable y poner en circulación 5,5 millones de vehículos eléctricos en 2030.",
+  "El Gobierno socialista mantiene el calendario pactado con las empresas titulares para el cese escalonado y definitivo de los siete reactores nucleares operativos en España entre 2027 y 2035.",
+  "El Partido Popular propone derogar el calendario de cierre nuclear para extender la vida útil de las centrales y defender la neutralidad tecnológica ante la prohibición comunitaria de vender vehículos de combustión en 2035.",
+  "El PP plantea un Pacto Nacional del Agua dotado con inversiones públicas para modernizar regadíos tradicionales, construir presas y acometer la interconexión de cuencas hidrológicas.",
+  "Vox exige derogar la Ley 7/2021 de Cambio Climático, suprimir las Zonas de Bajas Emisiones obligatorias, frenar las directivas del Pacto Verde y aplicar un Plan Nacional del Agua con interconexión de todas las cuencas fluviales mediante trasvases.",
+  "Sumar aboga por alcanzar el 100 % de electricidad renovable para 2040, suprimir los vuelos peninsulares con alternativa ferroviaria inferior a 2,5 horas y prohibir nuevas macrogranjas para proteger acuíferos sobreexplotados."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 65.82428571428572,
+ "titulo": "Modelos enfrentados de transición ecológica",
+ "beats": [
+  {
+   "texto": "En 2035 España podría apagar todos sus reactores nucleares... o alargarlos décadas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El futuro de tu energía",
+    "resalta": "energía",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Cómo cambiará tu energía y tu coche según quién gobierne?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Hacia dónde vamos?"
+   }
+  },
+  {
+   "texto": "La transición ecológica busca sustituir los combustibles fósiles, pero cada bloque plantea un rumbo distinto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Dos bloques"
+   }
+  },
+  {
+   "texto": "El PSOE fija un 81 % de electricidad renovable y 5,5 millones de coches eléctricos para 2030.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 81,
+    "etiqueta": "Renovables 2030 (PSOE)",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y defiende el calendario pactado para cerrar de forma escalonada los 7 reactores nucleares.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Cierre nuclear"
+   }
+  },
+  {
+   "texto": "Sumar pide 100 % de renovables en 2040 y suprimir vuelos con alternativa en tren rápida.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 100,
+    "etiqueta": "Renovables 2040 (Sumar)",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "malva"
+   }
+  },
+  {
+   "texto": "El PP propone lo contrario: frenar ese cierre para extender la vida de las centrales.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Mantener nucleares"
+   }
+  },
+  {
+   "texto": "Además, plantea un Pacto del Agua con presas, modernización de regadíos e interconexión de cuencas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Pacto del Agua (PP)",
+    "elementos": [
+     "Nuevas presas",
+     "Regadíos",
+     "Interconexión cuencas"
+    ]
+   }
+  },
+  {
+   "texto": "Vox exige derogar la Ley de Cambio Climático, suprimir las Zonas de Bajas Emisiones y aprobar trasvases.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "normal",
+    "cartel": "Derogar ley climática"
+   }
+  },
+  {
+   "texto": "Ojo al aviso: alargar las nucleares exige modificar los planes técnicos y fiscales pactados con el sector.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Pacto con eléctricas"
+   }
+  },
+  {
+   "texto": "La clave: no solo se discute de clima, sino del modelo industrial y energético del país.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El modelo de país en juego",
+    "resalta": "modelo",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "La transición energética divide de lleno a los partidos españoles. Mientras la izquierda apuesta por acelerar el cierre nuclear y disparar la cuota renovable, la derecha defiende prolongar los reactores, frenar restricciones a los vehículos de combustión y ampliar infraestructuras hídricas.\n\nFuentes: BOE (Real Decreto 986/2024 y Ley 7/2021), MITECO y programas electorales de PSOE, PP, Vox y Sumar.",
+ "hashtags": "#política #España #energía #clima #renovables #nucleares",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIC-2sdvNpatbbKk08xpqWOLXmEHrFIAAKrJgACVJrxUDTGopTZb1I3PQQ",
+ "msg_video": 763,
+ "msg_texto": 764,
+ "enviado": "2026-12-12"
+}
