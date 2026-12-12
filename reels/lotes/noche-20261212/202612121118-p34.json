@@ -1,0 +1,148 @@
+{
+ "id": "202612121118-p34",
+ "tema": "p34",
+ "serie": "politica",
+ "datos_usados": [
+  "En energía nuclear, el PSOE mantiene el calendario oficial del PNIEC para el cierre ordenado entre 2027 y 2035, mientras que el PP y Vox reclaman cancelar dicho apagón y prorrogar la vida operativa del parque nuclear.",
+  "Respecto a las renovables, el PSOE y el Gobierno fijan en el Real Decreto 986/2024 llegar al 81 % de electricidad limpia en 2030, frente a Sumar y Podemos, que exigen acelerar la meta hasta superar el 95 % en 2035.",
+  "Sobre el vehículo eléctrico, los partidos de izquierda respaldan la senda de la Unión Europea para vender solo coches de cero emisiones en 2035, mientras que Vox pide anular de raíz este veto y el PP plantea revisar sus plazos para proteger a la automoción española.",
+  "En la gestión del agua, el PP y Vox defienden un Plan Nacional del Agua enfocado en nuevos embalses e interconexión de cuencas mediante trasvases, en contraste con el PSOE y Sumar, que apuestan por la desalación, la reutilización y el blindaje de caudales ecológicos.",
+  "Para el campo, Vox y el PP reclaman rebajar las exigencias ambientales de la Política Agraria Común (PAC) y de la Agenda 2030, mientras la izquierda defiende mantener las normativas verdes vinculadas a la Ley de Cadena Alimentaria."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 68.41022675736961,
+ "titulo": "Transición ecológica: el choque de modelos",
+ "beats": [
+  {
+   "texto": "El cierre de las nucleares o del coche de combustión divide a España.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dos modelos ecológicos enfrentados",
+    "resalta": "enfrentados",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Según los programas electorales y los planes del Gobierno, ¿qué defiende cada bloque?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué propone cada bloque?"
+   }
+  },
+  {
+   "texto": "La transición ecológica busca bajar emisiones, pero existen dos proyectos muy distintos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Modelos opuestos"
+   }
+  },
+  {
+   "texto": "En energía nuclear, el PSOE mantiene el cierre escalonado entre 2027 y 2035.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Cierre 2027-2035"
+   }
+  },
+  {
+   "texto": "Por contra, el PP y Vox piden anular ese apagón y prorrogar su uso.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "Prorrogar nucleares"
+   }
+  },
+  {
+   "texto": "En renovables, el plan gubernamental fija un 81 % de electricidad limpia en 2030.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 81,
+    "etiqueta": "Renovables en 2030",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Sumar y Podemos exigen acelerar el objetivo hasta superar el 95 % en 2035.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DÍAZ",
+    "color": "malva",
+    "gesto": "senala",
+    "cartel": "95 % en 2035"
+   }
+  },
+  {
+   "texto": "En automoción, la izquierda respalda vender solo coches cero emisiones en 2035.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cero emisiones en 2035",
+    "resalta": "2035",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El PP pide revisar los plazos y Vox reclama cancelar esa prohibición.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Anular veto"
+   }
+  },
+  {
+   "texto": "Para el agua, PP y Vox defienden nuevos embalses e interconexión de cuencas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Embalses y trasvases"
+   }
+  },
+  {
+   "texto": "PSOE y Sumar apuestan antes por desalación, reutilización y blindar caudales ecológicos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "PSOE y Sumar",
+    "elementos": [
+     "Desalación",
+     "Reutilización",
+     "Caudales ecológicos"
+    ]
+   }
+  },
+  {
+   "texto": "Atención: varias metas sobre el motor y el campo dependen de la Unión Europea.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Normativa europea"
+   }
+  },
+  {
+   "texto": "Al final, cada partido defiende un ritmo distinto para transformar la economía.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El futuro económico en juego",
+    "resalta": "económico",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El modelo energético, el automóvil y el agua marcan profundas diferencias entre los bloques políticos en España. Mientras el Gobierno y los partidos de izquierda apuestan por acelerar el cierre nuclear y cumplir los plazos verdes comunitarios, la derecha plantea prorrogar las centrales, frenar exigencias ambientales y revisar las restricciones al motor tradicional.\n\nFuentes: BOE (Real Decreto 986/2024 - PNIEC), MITECO y programas electorales de PSOE, PP, Vox, Sumar y Podemos.",
+ "hashtags": "#política #España #energía #medioambiente #Congreso",
+ "modelo": "gemini-flash-latest"
+}

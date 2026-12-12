@@ -1,0 +1,131 @@
+{
+ "id": "202612121118-e83",
+ "tema": "e83",
+ "serie": "economia",
+ "datos_usados": [
+  "Una wallet guarda las claves que dan acceso a tus criptomonedas; las monedas en sí están en la blockchain.",
+  "La clave privada es como la contraseña maestra: quien la tiene controla los fondos.",
+  "Si la pierdes, no hay banco al que llamar: el dinero queda inaccesible.",
+  "Un exchange es una plataforma para comprar y vender; si dejas ahí tus criptos, la custodia es suya.",
+  "Caso conocido: la quiebra de FTX en 2022 dejó a muchos clientes sin poder retirar sus fondos."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.58605442176871,
+ "titulo": "Dónde se guardan tus criptomonedas",
+ "beats": [
+  {
+   "texto": "Compras un bitcoin y crees que está en tu móvil. Pero no.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tus bitcoins no están aquí",
+    "resalta": "aquí",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Dónde se guardan realmente tus criptomonedas si no están ahí?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Dónde se guardan realmente?"
+   }
+  },
+  {
+   "texto": "Las monedas nunca salen de la blockchain, un registro digital público en internet.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Blockchain pública"
+   }
+  },
+  {
+   "texto": "Lo que tú guardas en tu wallet es únicamente tu clave privada.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "Tu wallet"
+   }
+  },
+  {
+   "texto": "Esa clave es tu contraseña maestra: quien la tiene en su poder, controla los fondos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Quien tiene la clave manda",
+    "resalta": "clave",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y si la pierdes, no existe ningún banco al que llamar para recuperar ese dinero.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BANCO",
+    "color": "azul",
+    "gesto": "triste",
+    "cartel": "Sin soporte"
+   }
+  },
+  {
+   "texto": "Muchos usuarios compran en un exchange, una plataforma digital pensada para intercambiar criptos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Exchange de criptos"
+   }
+  },
+  {
+   "texto": "Pero si las dejas ahí guardadas, la custodia real de las claves la tiene la empresa.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Custodia en exchange",
+    "elementos": [
+     "Plataforma de compra",
+     "Ellos tienen la clave"
+    ]
+   }
+  },
+  {
+   "texto": "En 2022, el exchange FTX quebró y miles de clientes no pudieron retirar sus fondos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2022,
+    "etiqueta": "Quiebra de FTX",
+    "prefijo": "Año ",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La diferencia es clara: en un exchange dependes de un tercero; con tu wallet, mandas tú.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Custodia propia"
+   }
+  },
+  {
+   "texto": "En el mundo cripto tú eres tu propio banco, para lo bueno y para lo malo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tú eres tu propio banco",
+    "resalta": "tú",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando compras criptomonedas, no guardas monedas físicas ni archivos en tu teléfono: tus fondos residen en la blockchain y se gestionan mediante claves privadas. Dejar tus activos en un exchange implica delegar su custodia en una empresa privada, mientras que gestionarlos con una wallet propia traslada toda la responsabilidad del acceso a ti mismo.\n\nFuentes: Banco de España y CNMV, advertencias sobre criptoactivos; Reglamento (UE) 2023/1114 (MiCA).",
+ "hashtags": "#criptomonedas #bitcoin #educaciónfinanciera #economía #finanzas",
+ "modelo": "gemini-flash-latest"
+}
