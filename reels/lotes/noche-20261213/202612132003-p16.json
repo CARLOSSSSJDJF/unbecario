@@ -1,0 +1,144 @@
+{
+ "id": "202612132003-p16",
+ "tema": "p16",
+ "serie": "politica",
+ "datos_usados": [
+  "En España hay más de 8.100 municipios.",
+  "Los vecinos eligen a los concejales cada cuatro años; las últimas municipales fueron en mayo de 2023.",
+  "El alcalde lo eligen los concejales: si nadie logra mayoría absoluta, es alcalde el cabeza de la lista más votada.",
+  "El pleno (todos los concejales) aprueba presupuestos, ordenanzas e impuestos locales y controla al alcalde.",
+  "Servicios típicamente municipales: alumbrado, recogida de basuras, limpieza viaria, agua potable, pavimentación y cementerios (Ley de Bases de Régimen Local).",
+  "Ingresos propios: IBI, impuesto de circulación, impuesto de actividades económicas, impuesto de construcciones y plusvalía municipal, además de tasas y transferencias del Estado."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.41068027210885,
+ "titulo": "Cómo funciona tu ayuntamiento",
+ "beats": [
+  {
+   "texto": "Votas en las elecciones municipales, pero jamás votas a tu alcalde directamente.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Elecciones municipales"
+   }
+  },
+  {
+   "texto": "¿Cómo llega entonces alguien a gobernar tu ayuntamiento?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién elige al alcalde?"
+   }
+  },
+  {
+   "texto": "En España votas concejales cada 4 años, como se hizo en mayo de 2023.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Mayo de 2023"
+   }
+  },
+  {
+   "texto": "Esos concejales forman el pleno, que es como el pequeño parlamento de tu ciudad.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El pleno: un pequeño parlamento",
+    "resalta": "parlamento",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Son ellos quienes eligen al alcalde en una votación interna.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ALCALDE",
+    "color": "teal",
+    "gesto": "saluda",
+    "cartel": "Elegido por concejales"
+   }
+  },
+  {
+   "texto": "Si ningún candidato logra mayoría absoluta, manda automáticamente el cabeza de la lista más votada.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Lista más votada"
+   }
+  },
+  {
+   "texto": "Pero el alcalde no hace lo que quiere: el pleno controla todas sus decisiones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONCEJAL",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Control al alcalde"
+   }
+  },
+  {
+   "texto": "Este pleno aprueba los presupuestos, las ordenanzas y fija los impuestos locales.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Presupuestos, normas e impuestos",
+    "resalta": "impuestos",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Con ese dinero pagan lo básico: alumbrado, agua potable, basuras, limpieza y pavimentación.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Servicios municipales",
+    "elementos": [
+     "Basuras",
+     "Agua potable",
+     "Alumbrado",
+     "Limpieza",
+     "Pavimentación"
+    ]
+   }
+  },
+  {
+   "texto": "¿De dónde sale? De transferencias del Estado y de tributos tuyos como el IBI o circulación.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "IBI y tasas"
+   }
+  },
+  {
+   "texto": "En España hay más de 8.100 municipios gestionando la vida diaria de sus vecinos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 8100,
+    "etiqueta": "Municipios en España",
+    "prefijo": "+",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La clave: el poder más cercano no lo decide un voto directo, sino los pactos del pleno.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El poder más cercano",
+    "resalta": "cercano",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Aunque creas que votas a tu alcalde, en las elecciones municipales solo eliges concejales. Te explicamos cómo funciona el pleno, de dónde saca el dinero tu ayuntamiento y qué servicios paga con tus impuestos.\nFuentes: Ley 7/1985 (LBRL), LOREG y RDL 2/2004.",
+ "hashtags": "#política #España #ayuntamiento #elecciones #educaciónpolítica",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDCmsfDlpVzKJC_8C2PT3dc-ALhDzMAAJaIwACmi74UM40nw6zGP6fPQQ",
+ "msg_video": 778,
+ "msg_texto": 779,
+ "enviado": "2026-12-13"
+}

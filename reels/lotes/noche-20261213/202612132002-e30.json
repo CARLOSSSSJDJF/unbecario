@@ -1,0 +1,134 @@
+{
+ "id": "202612132002-e30",
+ "tema": "e30",
+ "serie": "economia",
+ "datos_usados": [
+  "El TIN (tipo de interés nominal) es el porcentaje de interés pactado, sin más.",
+  "La TAE (tasa anual equivalente) incluye además cada cuánto se pagan o cobran los intereses y, en préstamos, las comisiones y gastos obligatorios.",
+  "Ejemplo: un TIN del 3% con intereses liquidados cada mes equivale a una TAE de alrededor del 3,04%, porque los intereses generan a su vez intereses.",
+  "Si el préstamo tiene comisión de apertura u otros gastos obligatorios, la TAE sube aunque el TIN sea el mismo.",
+  "En España los bancos están obligados a informar de la TAE, precisamente para que se puedan comparar ofertas.",
+  "Regla práctica: para comparar dos préstamos o dos depósitos, compara la TAE, no el TIN."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.0662358276644,
+ "titulo": "TIN vs TAE",
+ "beats": [
+  {
+   "texto": "Dos bancos te ofrecen un préstamo con el mismo interés… pero uno te cuesta más.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mismo interés pero distinto precio",
+    "resalta": "distinto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puedes pagar más si el interés anunciado por ambos es idéntico?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Mismo interés y pagas más?"
+   }
+  },
+  {
+   "texto": "La clave está en saber diferenciar el TIN de la TAE.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "TIN vs TAE"
+   }
+  },
+  {
+   "texto": "El TIN es el interés nominal: el porcentaje básico que pactas con el banco.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 3,
+    "etiqueta": "TIN pactado",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Es como mirar la entrada de un concierto antes de sumar los gastos de gestión.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Precio sin extras"
+   }
+  },
+  {
+   "texto": "La TAE incluye el TIN, pero suma las comisiones y los gastos obligatorios.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La TAE suma los gastos",
+    "resalta": "TAE",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Además, la TAE tiene en cuenta cada cuánto tiempo se pagan esos intereses.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Plazos de pago"
+   }
+  },
+  {
+   "texto": "Con un TIN del 3% mensual, los intereses generan nuevos intereses aumentando el coste.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BANCO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Interés acumulado"
+   }
+  },
+  {
+   "texto": "Si el préstamo suma comisión de apertura, la TAE sube aunque el TIN no cambie.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "+ comisión apertura"
+   }
+  },
+  {
+   "texto": "En España los bancos están obligados a publicar la TAE para que puedas comparar.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Obligatorio por ley",
+    "resalta": "ley",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Para elegir hipoteca, préstamo o depósito, compara siempre la TAE y olvídate del TIN.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "rojo",
+    "gesto": "contento",
+    "cartel": "Compara la TAE"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El TIN solo refleja una parte del coste; la TAE recoge el precio real al incluir comisiones, gastos y la periodicidad de los pagos. Por eso la ley obliga a las entidades a mostrarla para poder comparar ofertas de forma justa. Divulgación, no asesoramiento financiero.\nFuentes: Orden EHA/2899/2011; Banco de España.",
+ "hashtags": "#finanzas #economía #educaciónfinanciera #dinero #bancos",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDDGsfDl0z77qqxCOx2XoTL9FP5C04AAJbIwACmi74ULGxI_5loKsxPQQ",
+ "msg_video": 780,
+ "msg_texto": 781,
+ "enviado": "2026-12-13"
+}
