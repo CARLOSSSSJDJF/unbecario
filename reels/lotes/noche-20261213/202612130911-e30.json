@@ -1,0 +1,132 @@
+{
+ "id": "202612130911-e30",
+ "tema": "e30",
+ "serie": "economia",
+ "datos_usados": [
+  "El TIN (tipo de interés nominal) es el porcentaje de interés pactado, sin más.",
+  "La TAE (tasa anual equivalente) incluye además cada cuánto se pagan o cobran los intereses y, en préstamos, las comisiones y gastos obligatorios.",
+  "Ejemplo: un TIN del 3% con intereses liquidados cada mes equivale a una TAE de alrededor del 3,04%, porque los intereses generan a su vez intereses.",
+  "Si el préstamo tiene comisión de apertura u otros gastos obligatorios, la TAE sube aunque el TIN sea el mismo.",
+  "En España los bancos están obligados a informar de la TAE, precisamente para que se puedan comparar ofertas.",
+  "Regla práctica: para comparar dos préstamos o dos depósitos, compara la TAE, no el TIN."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.8827664399093,
+ "titulo": "TIN vs TAE",
+ "beats": [
+  {
+   "texto": "Dos préstamos tienen el mismo interés del 3%, pero uno te cuesta más caro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mismo interés pero distinto precio",
+    "resalta": "distinto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo es posible pagar de más si el porcentaje es exactamente idéntico?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Mismo interés y pagas más?"
+   }
+  },
+  {
+   "texto": "El banco suele anunciarte el TIN, que es solo el interés pactado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BANCO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "TIN: interés pactado"
+   }
+  },
+  {
+   "texto": "Pero el TIN no incluye comisiones ni cada cuánto pagas las cuotas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Gastos fuera"
+   }
+  },
+  {
+   "texto": "Para saber el coste real existe la TAE, la tasa anual equivalente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La TAE muestra el coste real",
+    "resalta": "real",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Con un TIN del 3% liquidado cada mes, la TAE siempre resulta superior.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 3,
+    "etiqueta": "TIN de partida",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Ocurre porque cada mes los intereses cobrados generan a su vez nuevos intereses.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Interés sobre interés"
+   }
+  },
+  {
+   "texto": "Además, si el préstamo añade comisiones de apertura u otros gastos, la TAE sube.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Gastos extra"
+   }
+  },
+  {
+   "texto": "Por eso en España los bancos están obligados a informar siempre de la TAE.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Norma obligatoria"
+   }
+  },
+  {
+   "texto": "Este indicador reúne todos los costes para que puedas comparar préstamos o depósitos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "La TAE incluye",
+    "elementos": [
+     "Tipo de interés",
+     "Frecuencia de pago",
+     "Comisiones",
+     "Gastos obligatorios"
+    ]
+   }
+  },
+  {
+   "texto": "La regla de oro: para comparar ofertas de bancos, mira la TAE y no el TIN.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Compara siempre la TAE",
+    "resalta": "TAE",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando pides un préstamo o contratas un depósito, el banco suele destacar el TIN, pero lo que realmente vas a pagar o cobrar lo marca la TAE. Te explicamos por qué este indicador incluye gastos que el TIN pasa por alto. Aviso: contenido divulgativo, no constituye asesoramiento financiero.\n\nFuentes: Orden EHA/2899/2011 de transparencia bancaria y Portal del Cliente Bancario del Banco de España.",
+ "hashtags": "#economía #educaciónfinanciera #préstamos #bancos #finanzaspersonales",
+ "modelo": "gemini-flash-latest"
+}

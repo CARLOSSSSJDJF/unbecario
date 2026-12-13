@@ -1,0 +1,136 @@
+{
+ "id": "202612130910-p16",
+ "tema": "p16",
+ "serie": "politica",
+ "datos_usados": [
+  "En España hay más de 8.100 municipios.",
+  "Los vecinos eligen a los concejales cada cuatro años; las últimas municipales fueron en mayo de 2023.",
+  "El alcalde lo eligen los concejales: si nadie logra mayoría absoluta, es alcalde el cabeza de la lista más votada.",
+  "El pleno (todos los concejales) aprueba presupuestos, ordenanzas e impuestos locales y controla al alcalde.",
+  "Servicios típicamente municipales: alumbrado, recogida de basuras, limpieza viaria, agua potable, pavimentación y cementerios (Ley de Bases de Régimen Local).",
+  "Ingresos propios: IBI, impuesto de circulación, impuesto de actividades económicas, impuesto de construcciones y plusvalía municipal, además de tasas y transferencias del Estado."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.43063492063492,
+ "titulo": "Cómo funciona tu ayuntamiento",
+ "beats": [
+  {
+   "texto": "Votas en las elecciones municipales, pero tú nunca eliges directamente al alcalde.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "ELECCIONES MUNICIPALES"
+   }
+  },
+  {
+   "texto": "¿Cómo llega entonces a gobernar quien manda en tu pueblo o ciudad?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿CÓMO SE ELIGE AL ALCALDE?"
+   }
+  },
+  {
+   "texto": "Cada 4 años, los vecinos votan únicamente la lista de concejales.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONCEJALES",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "ELEGIDOS POR LOS VECINOS"
+   }
+  },
+  {
+   "texto": "Son esos concejales electos quienes eligen después al alcalde en el pleno.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Los concejales eligen al alcalde",
+    "resalta": "alcalde",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Si nadie logra mayoría absoluta, es alcalde el cabeza de la lista más votada.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "LISTA MÁS VOTADA"
+   }
+  },
+  {
+   "texto": "El pleno municipal funciona como un parlamento: aprueba normas, presupuestos y tributos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EL PLENO",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "CONTROLA Y APRUEBA"
+   }
+  },
+  {
+   "texto": "También garantiza los servicios básicos: basuras, alumbrado público, agua o asfaltado.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "SERVICIOS BÁSICOS",
+    "elementos": [
+     "Agua potable",
+     "Basuras",
+     "Alumbrado",
+     "Pavimentación"
+    ]
+   }
+  },
+  {
+   "texto": "¿De dónde saca tu ayuntamiento los ingresos para pagar todo eso?",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "INGRESOS MUNICIPALES"
+   }
+  },
+  {
+   "texto": "De tributos como el IBI, el impuesto de circulación, obras o plusvalías.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "IMPUESTOS LOCALES",
+    "elementos": [
+     "IBI",
+     "Circulación",
+     "Construcciones",
+     "Plusvalía"
+    ]
+   }
+  },
+  {
+   "texto": "Y además recibe transferencias de dinero enviadas directamente por el Estado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Fondos directos del Estado",
+    "resalta": "Fondos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "En España hay más de 8.100 municipios, y tu ayuntamiento decide lo más cercano.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 8100,
+    "etiqueta": "municipios en España",
+    "prefijo": "+",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Aunque votamos cada cuatro años en las municipales, los ciudadanos no votamos directamente al alcalde: elegimos a los concejales del pleno. Te explicamos cómo funciona el poder local, qué servicios pagan y de dónde salen sus ingresos.\nFuentes: Ley 7/1985 de Bases del Régimen Local y Ley Orgánica del Régimen Electoral General.",
+ "hashtags": "#política #España #ayuntamiento #municipales #educacióncívica",
+ "modelo": "gemini-flash-latest"
+}
