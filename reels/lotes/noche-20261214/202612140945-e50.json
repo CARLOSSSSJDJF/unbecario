@@ -1,0 +1,131 @@
+{
+ "id": "202612140945-e50",
+ "tema": "e50",
+ "serie": "economia",
+ "datos_usados": [
+  "Paso 1: saber cuánto entra y cuánto sale cada mes.",
+  "Paso 2: crear un fondo de emergencia, normalmente de 3 a 6 meses de gastos.",
+  "Paso 3: pagar primero las deudas más caras (tarjetas revolving, préstamos al consumo).",
+  "Paso 4: fijar objetivos con plazo (viaje, entrada de un piso, jubilación).",
+  "Paso 5: invertir solo lo que no necesitarás a corto plazo y revisar el plan una vez al año."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.32163265306122,
+ "titulo": "Plan financiero en 5 pasos",
+ "beats": [
+  {
+   "texto": "Cobras la nómina el día 1… y a mitad de mes no sabes dónde se ha ido.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cobras y el dinero vuela",
+    "resalta": "vuela",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo organizas tu dinero si nadie te lo ha enseñado en el colegio?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo ordeno mi dinero?"
+   }
+  },
+  {
+   "texto": "Con un plan financiero personal: una guía sencilla para mandar sobre tus ingresos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "HOJA DE RUTA"
+   }
+  },
+  {
+   "texto": "El primer paso es saber con exactitud cuánto entra y cuánto sale cada mes.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "1. Control de gastos"
+   }
+  },
+  {
+   "texto": "El segundo, crear un colchón de emergencia de 3 a 6 meses de gastos fijos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "meses de gastos",
+    "prefijo": "3 a ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Así, si surge cualquier imprevisto grave, no tendrás que pedir préstamos para sobrevivir.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "FONDO DE RESERVA"
+   }
+  },
+  {
+   "texto": "El tercer paso es liquidar cuanto antes deudas caras, como tarjetas revolving o préstamos al consumo.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "3. DEUDAS CARAS",
+    "elementos": [
+     "Tarjetas revolving",
+     "Préstamos consumo"
+    ]
+   }
+  },
+  {
+   "texto": "El cuarto consiste en fijar metas con plazo: un viaje, una casa o tu jubilación.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "4. Metas y plazos"
+   }
+  },
+  {
+   "texto": "El quinto paso es invertir únicamente el dinero que no vayas a necesitar pronto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "INVERSIÓN FUTURA"
+   }
+  },
+  {
+   "texto": "Revisa este plan una vez al año; es divulgación básica, no asesoramiento financiero.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "revisión al año",
+    "prefijo": "",
+    "sufijo": " vez",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "El secreto no es ganar más, sino decidir tú el destino de cada euro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Manda tú sobre tu dinero",
+    "resalta": "tú",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Organizar tu dinero no es cuestión de ganar mucho, sino de tener un orden claro. Estos son los 5 pasos básicos recomendados para construir tu plan personal. Recuerda que este contenido es divulgativo y no constituye asesoramiento financiero.\n\nFuentes: Banco de España y CNMV, Plan de Educación Financiera (Finanzas para todos).",
+ "hashtags": "#economía #finanzaspersonales #ahorro #dinero #educaciónfinanciera",
+ "modelo": "gemini-flash-latest"
+}

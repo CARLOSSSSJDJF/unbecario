@@ -1,0 +1,118 @@
+{
+ "id": "202612140945-p17",
+ "tema": "p17",
+ "serie": "politica",
+ "datos_usados": [
+  "Las diputaciones provinciales gobiernan la provincia y su función principal es ayudar a los municipios, sobre todo a los pequeños, a prestar servicios (Ley 7/1985 de Bases del Régimen Local).",
+  "Sus diputados no se eligen en urna directamente: los eligen los concejales de los ayuntamientos de la provincia a partir de los resultados de las elecciones municipales.",
+  "En Canarias ese papel lo hacen los cabildos (uno por isla) y en Baleares los consells insulars.",
+  "Las comunidades autónomas de una sola provincia (como Madrid, Asturias, Cantabria, La Rioja, Murcia o Navarra) no tienen diputación: sus funciones las asume la comunidad.",
+  "Hay quien defiende su papel para los pueblos pequeños y quien propone suprimirlas o reformarlas por duplicar funciones."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.56167800453516,
+ "titulo": "Qué son las diputaciones y para qué sirven",
+ "beats": [
+  {
+   "texto": "Tienen millones de presupuesto, pero tú nunca has metido su papeleta en la urna.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tienen presupuesto sin tu voto",
+    "resalta": "voto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo funciona un nivel de gobierno al que la ciudadanía no vota directamente?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién elige a las diputaciones?"
+   }
+  },
+  {
+   "texto": "Hablamos de las diputaciones provinciales, creadas para gobernar la provincia y apoyar a los ayuntamientos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "DIPUTACIÓN PROVINCIAL"
+   }
+  },
+  {
+   "texto": "Funcionan como un respaldo para pueblos pequeños que necesitan ayuda para carreteras o servicios básicos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MUNICIPIO",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Pueblos pequeños"
+   }
+  },
+  {
+   "texto": "Sus diputados no salen de tu papeleta: los eligen los concejales según las elecciones municipales.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Elección indirecta"
+   }
+  },
+  {
+   "texto": "En las islas este papel cambia: en Canarias son cabildos y en Baleares son consells.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "En las islas",
+    "elementos": [
+     "Canarias: Cabildos",
+     "Baleares: Consells"
+    ]
+   }
+  },
+  {
+   "texto": "En comunidades de una sola provincia, como Madrid o Asturias, la autonomía asume sus funciones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AUTONOMÍA",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Asume competencias"
+   }
+  },
+  {
+   "texto": "Sus defensores sostienen que son imprescindibles para que los pueblos más pequeños puedan sobrevivir.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Apoyo rural básico"
+   }
+  },
+  {
+   "texto": "Sus detractores proponen suprimirlas o reformarlas por duplicar competencias y gastos con las autonomías.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CRÍTICOS",
+    "color": "rojo",
+    "gesto": "piensa",
+    "cartel": "Piden suprimirlas"
+   }
+  },
+  {
+   "texto": "La clave: una administración intermedia pensada para equilibrar el territorio, pero en constante debate.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un nivel en debate",
+    "resalta": "debate",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Sabías que no votas directamente a quienes gobiernan las diputaciones? Te explicamos cómo se eligen, qué funciones tienen en los pueblos pequeños y por qué su existencia genera debate político en España.\n\nFuentes: Ley 7/1985, de Bases del Régimen Local; LOREG, arts. 204-206.",
+ "hashtags": "#política #España #diputaciones #ayuntamientos #aprender",
+ "modelo": "gemini-flash-latest"
+}
