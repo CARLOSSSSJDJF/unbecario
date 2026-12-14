@@ -1,0 +1,121 @@
+{
+ "id": "202612142002-p17",
+ "tema": "p17",
+ "serie": "politica",
+ "datos_usados": [
+  "Las diputaciones provinciales gobiernan la provincia y su función principal es ayudar a los municipios, sobre todo a los pequeños, a prestar servicios (Ley 7/1985 de Bases del Régimen Local).",
+  "Sus diputados no se eligen en urna directamente: los eligen los concejales de los ayuntamientos de la provincia a partir de los resultados de las elecciones municipales.",
+  "En Canarias ese papel lo hacen los cabildos (uno por isla) y en Baleares los consells insulars.",
+  "Las comunidades autónomas de una sola provincia (como Madrid, Asturias, Cantabria, La Rioja, Murcia o Navarra) no tienen diputación: sus funciones las asume la comunidad.",
+  "Hay quien defiende su papel para los pueblos pequeños y quien propone suprimirlas o reformarlas por duplicar funciones."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 48.88349206349206,
+ "titulo": "Qué son las diputaciones",
+ "beats": [
+  {
+   "texto": "Pagas sus sueldos con tus impuestos, pero nunca has visto su papeleta.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas sueldos que nunca votas",
+    "resalta": "nunca",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Qué son las diputaciones y por qué nadie las vota directamente?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué es una diputación?"
+   }
+  },
+  {
+   "texto": "Son el escalón de gobierno intermedio entre tu ayuntamiento y tu comunidad autónoma.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Nivel intermedio"
+   }
+  },
+  {
+   "texto": "Su misión principal es ayudar a los municipios pequeños a prestar servicios básicos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AYUNTAMIENTO",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Pueblos pequeños"
+   }
+  },
+  {
+   "texto": "Funcionan como un respaldo económico para costear basuras, carreteras o alumbrado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Servicios básicos"
+   }
+  },
+  {
+   "texto": "Y no se eligen en urna: los concejales votan a los diputados provinciales.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Elección indirecta"
+   }
+  },
+  {
+   "texto": "En Canarias esa labor la hacen los cabildos y en Baleares los consells insulars.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "En las islas",
+    "elementos": [
+     "Cabildos (Canarias)",
+     "Consells (Baleares)"
+    ]
+   }
+  },
+  {
+   "texto": "Si vives en Madrid, Asturias o Murcia no existen: sus tareas las asume la comunidad.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin diputación en uniprovinciales",
+    "resalta": "Sin",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Unos las defienden como salvavidas rural y otros piden suprimirlas por duplicar funciones.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "El debate"
+   }
+  },
+  {
+   "texto": "La clave: administran los recursos de los pueblos mediante una elección indirecta.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CIUDADANO",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Voto indirecto"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Las diputaciones provinciales son una de las administraciones más desconocidas de España. No se votan de forma directa en las urnas y su función clave es sostener los servicios de los municipios más pequeños.\n\nFuentes: Ley 7/1985, de Bases del Régimen Local; LOREG, arts. 204-206.",
+ "hashtags": "#política #España #municipios #diputaciones #educacióncívica",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDHWsgX9pMBFDjBhvUrKdw2-pohAmnAAINIQACmi4AAVH9L-nACop5mT0E",
+ "msg_video": 797,
+ "msg_texto": 798,
+ "enviado": "2026-12-14"
+}

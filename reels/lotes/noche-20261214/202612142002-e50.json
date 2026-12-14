@@ -1,0 +1,146 @@
+{
+ "id": "202612142002-e50",
+ "tema": "e50",
+ "serie": "economia",
+ "datos_usados": [
+  "Paso 1: saber cuánto entra y cuánto sale cada mes.",
+  "Paso 2: crear un fondo de emergencia, normalmente de 3 a 6 meses de gastos.",
+  "Paso 3: pagar primero las deudas más caras (tarjetas revolving, préstamos al consumo).",
+  "Paso 4: fijar objetivos con plazo (viaje, entrada de un piso, jubilación).",
+  "Paso 5: invertir solo lo que no necesitarás a corto plazo y revisar el plan una vez al año."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 51.844467120181406,
+ "titulo": "Tu plan financiero en 5 pasos",
+ "beats": [
+  {
+   "texto": "Cobras tu sueldo a principio de mes y la cuenta siempre termina a cero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu cuenta siempre a cero",
+    "resalta": "cero",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo se organiza el dinero para dejar de vivir al día?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo organizas tu dinero?"
+   }
+  },
+  {
+   "texto": "Con un plan financiero básico: una guía para ordenar tus gastos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "PLAN FINANCIERO"
+   }
+  },
+  {
+   "texto": "El primer paso es saber exactamente cuánto entra y cuánto sale cada mes.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "PASO 1: TU PRESUPUESTO",
+    "elementos": [
+     "Ingresos mensuales",
+     "Gastos mensuales"
+    ]
+   }
+  },
+  {
+   "texto": "El segundo es crear un fondo de emergencia de 3 a 6 meses de gastos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "meses de gastos",
+    "prefijo": "3 a ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Es como llevar una rueda de repuesto en el maletero por si pinchas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu rueda de repuesto",
+    "resalta": "repuesto",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El tercero es pagar primero las deudas más caras, como las tarjetas revolving.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "PAGAR DEUDAS CARAS"
+   }
+  },
+  {
+   "texto": "El cuarto consiste en fijar metas con plazo, como comprar piso o jubilarte.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "METAS CON PLAZO",
+    "elementos": [
+     "Viaje",
+     "Entrada de piso",
+     "Jubilación"
+    ]
+   }
+  },
+  {
+   "texto": "El quinto es invertir solo lo que no vayas a necesitar a corto plazo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "INVERSIÓN A LARGO PLAZO"
+   }
+  },
+  {
+   "texto": "Y según el supervisor financiero, conviene revisar todo el plan una vez al año.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "revisión al año",
+    "prefijo": "",
+    "sufijo": " vez",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Ten en cuenta que esto es divulgación y no un asesoramiento financiero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "AVISO LEGAL"
+   }
+  },
+  {
+   "texto": "La clave: antes de poner a trabajar tu dinero, primero tienes que protegerlo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Primero protege tu dinero",
+    "resalta": "protege",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Tener un plan financiero personal no va de hacerse rico de la noche a la mañana, sino de ordenar lo que ganas para no vivir al límite. Siguiendo las pautas oficiales de educación financiera, estos son los 5 pasos básicos para gestionar tu dinero.\n\nFuentes: Banco de España y CNMV (Finanzas para todos).",
+ "hashtags": "#educaciónfinanciera #economía #finanzaspersonales #ahorro #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDH2sgX92dwLuVnOrZqW5RVqEBCrEZAAIOIQACmi4AAVER06D28bWizT0E",
+ "msg_video": 799,
+ "msg_texto": 800,
+ "enviado": "2026-12-14"
+}
