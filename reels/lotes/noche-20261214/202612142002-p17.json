@@ -114,8 +114,9 @@
  "descripcion": "Las diputaciones provinciales son una de las administraciones más desconocidas de España. No se votan de forma directa en las urnas y su función clave es sostener los servicios de los municipios más pequeños.\n\nFuentes: Ley 7/1985, de Bases del Régimen Local; LOREG, arts. 204-206.",
  "hashtags": "#política #España #municipios #diputaciones #educacióncívica",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIDHWsgX9pMBFDjBhvUrKdw2-pohAmnAAINIQACmi4AAVH9L-nACop5mT0E",
- "msg_video": 797,
- "msg_texto": 798,
- "enviado": "2026-12-14"
+ "file_id": "BAACAgQAAxkDAAIDSmshsWhjbyq0RrJVcww3w16lo1_DAAINIQACmi4AAVH9L-nACop5mT0E",
+ "msg_video": 842,
+ "msg_texto": 843,
+ "enviado": "2026-12-14",
+ "reenvios": 1
 }

@@ -1,0 +1,135 @@
+{
+ "id": "202612152055-p88",
+ "tema": "p88",
+ "serie": "politica",
+ "datos_usados": [
+  "El artículo 20.1.d de la Constitución Española consagra el derecho fundamental a comunicar libremente información veraz y garantiza el secreto profesional para no revelar las fuentes periodísticas.",
+  "El artículo 466 del Código Penal castiga a jueces, fiscales o funcionarios que filtren actuaciones judiciales declaradas secretas con penas de 1 a 4 años de prisión e inhabilitación de hasta 12 años.",
+  "El artículo 301 de la Ley de Enjuiciamiento Criminal fija que las diligencias de investigación son reservadas y sanciona las revelaciones indebidas por parte de particulares con multas de 500 a 10.000 euros.",
+  "La Sentencia 30/2022 del Tribunal Constitucional blindó el secreto profesional al anular la incautación judicial de teléfonos a periodistas de Europa Press y Diario de Mallorca que investigaban el caso Cursach.",
+  "La doctrina del Tribunal Constitucional en resoluciones como la STC 21/2000 determina que la veracidad informativa no exige una verdad absoluta, sino una diligencia reforzada del periodista en el contraste riguroso de los datos.",
+  "El artículo 24.2 de la Constitución y reiterados informes del Consejo General del Poder Judicial advierten del riesgo de los juicios paralelos mediáticos, que lesionan la presunción de inocencia antes de que exista un fallo judicial."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.5526530612245,
+ "titulo": "Filtraciones y juicios paralelos",
+ "beats": [
+  {
+   "texto": "Un juez declara una investigación secreta… y al día siguiente está en portada.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigación judicial secreta en portada",
+    "resalta": "secreta",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Es delito filtrar esa información o es libertad de prensa?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Delito o libertad de prensa?"
+   }
+  },
+  {
+   "texto": "Filtrar un sumario judicial sí es delito para quien custodia el expediente.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Sumario judicial reservado"
+   }
+  },
+  {
+   "texto": "El Código Penal castiga al funcionario filtrador con hasta 4 años de prisión.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 4,
+    "etiqueta": "años de prisión por filtrar",
+    "prefijo": "Hasta ",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Pero el periodista tiene el derecho constitucional a no revelar su fuente.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PERIODISTA",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "Secreto profesional"
+   }
+  },
+  {
+   "texto": "En 2022, el Tribunal Constitucional blindó este secreto anulando requisar móviles a periodistas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Constitucional protege fuentes"
+   }
+  },
+  {
+   "texto": "Aviso: proteger a la fuente no te exime de comprobar la información.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Obligación de contrastar las filtraciones",
+    "resalta": "contrastar",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "El Constitucional exige diligencia reforzada: contrastar de forma independiente lo recibido.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Criterios del Constitucional",
+    "elementos": [
+     "Diligencia reforzada",
+     "Verificar los hechos",
+     "Fuentes fiables"
+    ]
+   }
+  },
+  {
+   "texto": "Porque una filtración interesada puede crear un juicio paralelo y manipular al público.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Riesgo de juicio paralelo"
+   }
+  },
+  {
+   "texto": "Y la Constitución garantiza a todo el mundo la presunción de inocencia.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CIUDADANO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "El periodismo debe vigilar al poder, pero contrastar evita condenar antes de tiempo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La verdad contrastada protege derechos",
+    "resalta": "contrastada",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Hasta dónde llega el derecho a informar cuando se filtra una investigación judicial? Explicamos la diferencia entre proteger el secreto profesional de las fuentes y el deber periodístico de contrastar para no vulnerar la presunción de inocencia.\n\nFuentes: Constitución Española (arts. 20.1.d y 24.2), Código Penal (art. 466), LECrim y jurisprudencia del Tribunal Constitucional (STC 21/2000 y STC 30/2022).",
+ "hashtags": "#justicia #periodismo #España #derecho #tribunales",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDNGshsVuhjjPzYNg0Io-bMyeoJL04AAI6HgACoscQUTjXI7AwUW1qPQQ",
+ "msg_video": 820,
+ "msg_texto": 821,
+ "enviado": "2026-12-15"
+}

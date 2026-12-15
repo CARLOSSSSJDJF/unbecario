@@ -1,0 +1,134 @@
+{
+ "id": "202612152055-e02",
+ "tema": "e02",
+ "serie": "economia",
+ "datos_usados": [
+  "El IVA (Impuesto sobre el Valor Añadido) es un impuesto indirecto sobre el consumo: lo pagas al comprar casi cualquier producto o servicio.",
+  "Lo paga el consumidor final; las empresas lo cobran en el precio y lo ingresan a Hacienda.",
+  "En España hay tres tipos: general del 21% (ropa, móviles, peluquería), reducido del 10% (hostelería, transporte y muchos alimentos) y superreducido del 4% (pan, leche, libros, medicamentos). Algunos productos tienen el 0%.",
+  "Ejemplo: algo que cuesta 100 euros antes de impuestos se queda en 121 euros con el 21% de IVA.",
+  "El IVA llegó a España en 1986, con la entrada en la Comunidad Económica Europea. Lo regula la Ley 37/1992."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 57.19600907029478,
+ "titulo": "Cómo funciona el IVA",
+ "beats": [
+  {
+   "texto": "Pagas impuestos cada día… aunque no tengas ni un euro de sueldo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas impuestos sin tener sueldo",
+    "resalta": "sueldo",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo pagas a Hacienda si ni siquiera tienes una nómina? Con el IVA.",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo pagas sin nómina?"
+   }
+  },
+  {
+   "texto": "Es el Impuesto sobre el Valor Añadido: un tributo que grava lo que compras.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "EL IVA"
+   }
+  },
+  {
+   "texto": "Tú lo pagas como consumidor final, pero la tienda solo actúa como intermediaria.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "CONSUMIDOR"
+   }
+  },
+  {
+   "texto": "El comercio te lo cobra en el ticket y luego se lo ingresa a Hacienda.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "LA TIENDA LO INGRESA"
+   }
+  },
+  {
+   "texto": "Por ejemplo, si algo cuesta 100 euros antes de impuestos, pagas 121 euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 121,
+    "etiqueta": "precio en ticket",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Esos 21 euros extra son el tipo general del 21%, como en ropa o móviles.",
+   "escena": "titular",
+   "datos": {
+    "texto": "21% tipo general de IVA",
+    "resalta": "general",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Pero hay tres tipos: el 10% reducido en hostelería y transporte, y el 4% superreducido.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "TRAMOS DE IVA",
+    "elementos": [
+     "21% General",
+     "10% Hostelería",
+     "4% Superreducido"
+    ]
+   }
+  },
+  {
+   "texto": "Ese 4% se reserva para productos básicos como pan, leche, libros o medicamentos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "BIENES BÁSICOS"
+   }
+  },
+  {
+   "texto": "Llegó a España en 1986 al entrar en Europa para gravar todo el consumo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "saluda",
+    "cartel": "DESDE 1986"
+   }
+  },
+  {
+   "texto": "La clave: en cada compra pagas el producto y, a la vez, tu parte al Estado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cada ticket financia el Estado",
+    "resalta": "financia",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El IVA es el impuesto que pagas cada vez que compras algo, aunque no tengas ingresos. Las tiendas no se quedan ese dinero: actúan como intermediarias para ingresarlo en Hacienda. En España conviven tres tramos según la necesidad del producto: el 21%, el 10% y el 4% superreducido.\n\nFuentes: Agencia Tributaria y Ley 37/1992 del IVA.",
+ "hashtags": "#economía #impuestos #España #IVA #consumo #finanzas",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDNmshsV6JJb-H9qiQFBfsd6Gn9eicAAI7HgACoscQUfSirmjGsK9hPQQ",
+ "msg_video": 822,
+ "msg_texto": 823,
+ "enviado": "2026-12-15"
+}

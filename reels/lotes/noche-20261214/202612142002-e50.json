@@ -139,8 +139,9 @@
  "descripcion": "Tener un plan financiero personal no va de hacerse rico de la noche a la mañana, sino de ordenar lo que ganas para no vivir al límite. Siguiendo las pautas oficiales de educación financiera, estos son los 5 pasos básicos para gestionar tu dinero.\n\nFuentes: Banco de España y CNMV (Finanzas para todos).",
  "hashtags": "#educaciónfinanciera #economía #finanzaspersonales #ahorro #España",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIDH2sgX92dwLuVnOrZqW5RVqEBCrEZAAIOIQACmi4AAVER06D28bWizT0E",
- "msg_video": 799,
- "msg_texto": 800,
- "enviado": "2026-12-14"
+ "file_id": "BAACAgQAAxkDAAIDSGshsWec6F7byXXwtHYTGxEYUk30AAIOIQACmi4AAVER06D28bWizT0E",
+ "msg_video": 840,
+ "msg_texto": 841,
+ "enviado": "2026-12-14",
+ "reenvios": 1
 }
