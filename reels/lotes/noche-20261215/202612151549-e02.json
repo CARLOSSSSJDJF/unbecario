@@ -1,0 +1,144 @@
+{
+ "id": "202612151549-e02",
+ "tema": "e02",
+ "serie": "economia",
+ "datos_usados": [
+  "El IVA (Impuesto sobre el Valor Añadido) es un impuesto indirecto sobre el consumo: lo pagas al comprar casi cualquier producto o servicio.",
+  "Lo paga el consumidor final; las empresas lo cobran en el precio y lo ingresan a Hacienda.",
+  "En España hay tres tipos: general del 21% (ropa, móviles, peluquería), reducido del 10% (hostelería, transporte y muchos alimentos) y superreducido del 4% (pan, leche, libros, medicamentos). Algunos productos tienen el 0%.",
+  "Ejemplo: algo que cuesta 100 euros antes de impuestos se queda en 121 euros con el 21% de IVA.",
+  "El IVA llegó a España en 1986, con la entrada en la Comunidad Económica Europea. Lo regula la Ley 37/1992."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 58.36886621315194,
+ "titulo": "Cómo funciona el IVA",
+ "beats": [
+  {
+   "texto": "Pagas este impuesto todos los días sin pisar una oficina de Hacienda.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas impuestos en cada compra",
+    "resalta": "impuestos",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede cobrarte el Estado si ni siquiera sabe qué has comprado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién se queda tu dinero?"
+   }
+  },
+  {
+   "texto": "Hablamos del IVA, el impuesto indirecto sobre el consumo que llegó en 1986.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Impuesto sobre el Valor Añadido"
+   }
+  },
+  {
+   "texto": "La tienda actúa de intermediaria: te lo cobra a ti y se lo ingresa a Hacienda.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TIENDA",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Cobra e ingresa"
+   }
+  },
+  {
+   "texto": "Si compras un producto de 100 euros, en la caja pagas 121 euros.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Base: 100€ | Total: 121€"
+   }
+  },
+  {
+   "texto": "Esa diferencia de 21 euros corresponde al tipo general del impuesto.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 21,
+    "etiqueta": "IVA general",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Pero no todo paga lo mismo: en España existen tres tramos distintos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Tipos de IVA",
+    "elementos": [
+     "Superreducido: 4%",
+     "Reducido: 10%",
+     "General: 21%"
+    ]
+   }
+  },
+  {
+   "texto": "El superreducido es del 4% para bienes esenciales como pan, leche o medicamentos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 4,
+    "etiqueta": "Pan, leche o medicinas",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El reducido sube al 10% en hostelería, transporte y muchos otros alimentos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "10% en transporte y hostelería",
+    "resalta": "10%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y el general es del 21% para móviles, ropa o ir a la peluquería.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 21,
+    "etiqueta": "Ropa, tecnología o servicios",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La norma busca proteger lo básico: a producto más necesario, menor porcentaje de impuesto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Proteger bienes esenciales"
+   }
+  },
+  {
+   "texto": "Al final, la empresa solo recauda; quien siempre paga el IVA eres tú.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Consumidor final"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El IVA lo pagamos en casi cada compra, pero el dinero no va directo de tu bolsillo a Hacienda. Te explicamos cómo funciona este impuesto indirecto, quién lo recauda y por qué pagas un 4%, un 10% o un 21% según el producto.\nFuentes: Agencia Tributaria y Ley 37/1992 del IVA.",
+ "hashtags": "#economía #impuestos #IVA #España #finanzas",
+ "modelo": "gemini-flash-latest"
+}

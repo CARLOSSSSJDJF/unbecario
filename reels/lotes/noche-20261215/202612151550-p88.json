@@ -1,0 +1,139 @@
+{
+ "id": "202612151550-p88",
+ "tema": "p88",
+ "serie": "politica",
+ "datos_usados": [
+  "El artículo 20.1.d de la Constitución Española consagra el secreto profesional de los periodistas para amparar el anonimato de sus fuentes.",
+  "El artículo 4 del Reglamento Europeo de Libertad de Medios (Reglamento UE 2024/1083) prohíbe forzar judicialmente a redactores a revelar fuentes reservadas salvo delitos graves tasados.",
+  "El artículo 301 de la Ley de Enjuiciamiento Criminal establece multas de 500 a 10.000 euros por revelaciones indebidas de actuaciones judiciales de instrucción.",
+  "El artículo 466 del Código Penal castiga con inhabilitación de hasta tres años y penas de prisión a funcionarios o intervinientes que filtren diligencias bajo secreto procesal.",
+  "La Ley 2/2023, de 20 de febrero, blinda frente a represalias a los informantes corporativos o ciudadanos que denuncien corrupción e irregularidades normativas.",
+  "La jurisprudencia del Tribunal Constitucional (fijada en fallos como la STC 21/2000) exige un deber de diligencia profesional de contraste previo para proteger la veracidad informativa.",
+  "El Código Deontológico de la Federación de Asociaciones de Periodistas de España (FAPE) impone contrastar los datos con múltiples fuentes y frenar juicios paralelos que erosionen el derecho a la presunción de inocencia."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 55.73743764172336,
+ "titulo": "Secreto profesional y juicios paralelos",
+ "beats": [
+  {
+   "texto": "Un periodista publica un sumario judicial secreto... y la ley le ampara.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Publicó un sumario secreto judicial",
+    "resalta": "secreto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede ser legal difundir documentos confidenciales de un juzgado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Es legal difundir secretos judiciales?"
+   }
+  },
+  {
+   "texto": "La clave está en el secreto profesional del artículo 20 de la Constitución.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Artículo 20 Constitución"
+   }
+  },
+  {
+   "texto": "Es como una caja fuerte que guarda el anonimato de tus fuentes.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PERIODISTA",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Secreto profesional"
+   }
+  },
+  {
+   "texto": "El Reglamento Europeo prohíbe forzar a un redactor a revelarlas, salvo delitos graves.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Europa blinda las fuentes periodísticas",
+    "resalta": "blinda",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Además, la ley de 2023 blinda contra represalias a quien denuncia corrupción.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INFORMANTE",
+    "color": "ocre",
+    "gesto": "saluda",
+    "cartel": "Protegido por ley"
+   }
+  },
+  {
+   "texto": "Pero cuidado: quien saca los papeles del juzgado sí comete delito.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Filtrar sumarios es delito"
+   }
+  },
+  {
+   "texto": "El Código Penal castiga al funcionario filtrador con hasta 3 años de inhabilitación.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 3,
+    "etiqueta": "Años inhabilitación",
+    "prefijo": "Hasta ",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El periodista no es el autor del delito de filtración al difundirlo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Difundir no es ser autor",
+    "resalta": "autor",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Pero el Tribunal Constitucional le impone la obligación de contrastar siempre la noticia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Deber de contraste"
+   }
+  },
+  {
+   "texto": "Sin comprobación rigurosa, se crea un juicio paralelo y se anula su protección legal.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVESTIGADO",
+    "color": "malva",
+    "gesto": "triste",
+    "cartel": "Presunción inocencia"
+   }
+  },
+  {
+   "texto": "El periodismo puede vigilar al poder, pero la inocencia no se juzga en portadas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Fiscalizar al poder con rigor",
+    "resalta": "rigor",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El periodismo de investigación tiene amparo constitucional para proteger a sus fuentes y fiscalizar al poder. Sin embargo, publicar filtraciones judiciales exige un estricto deber de diligencia y contraste previo: si se vulnera la presunción de inocencia con un juicio paralelo sin verificar, decae el escudo de la libertad de información.\n\nFuentes: Constitución Española (art. 20.1), Reglamento UE 2024/1083, Código Penal y doctrina del Tribunal Constitucional (STC 21/2000).",
+ "hashtags": "#periodismo #justicia #derecho #constitución #España",
+ "modelo": "gemini-flash-latest"
+}
