@@ -1,0 +1,142 @@
+{
+ "id": "202612160959-e28",
+ "tema": "e28",
+ "serie": "economia",
+ "datos_usados": [
+  "Un fondo de emergencia es un dinero apartado solo para imprevistos: una avería, una factura médica, quedarte sin trabajo.",
+  "La recomendación habitual en educación financiera es guardar entre 3 y 6 meses de tus gastos básicos.",
+  "Ejemplo: si tus gastos básicos son de 900 euros al mes, el fondo iría de 2.700 a 5.400 euros.",
+  "Debe estar disponible al momento y sin riesgo: por ejemplo, en una cuenta bancaria. No en inversiones que puedan bajar justo cuando lo necesitas.",
+  "En España, el Fondo de Garantía de Depósitos protege hasta 100.000 euros por titular y por banco si la entidad quiebra."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.80501133786848,
+ "titulo": "El fondo de emergencia explicado",
+ "beats": [
+  {
+   "texto": "Tener dinero quieto en el banco suele ser un error. Salvo en un caso.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero quieto en el banco",
+    "resalta": "quieto",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué los expertos recomiendan tener miles de euros sin invertir?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué no invertirlo todo?"
+   }
+  },
+  {
+   "texto": "Para crear tu fondo de emergencia: un dinero reservado exclusivamente para imprevistos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Fondo de emergencia"
+   }
+  },
+  {
+   "texto": "Es como llevar una rueda de repuesto en el maletero del coche.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Rueda de repuesto"
+   }
+  },
+  {
+   "texto": "La recomendación habitual en educación financiera es guardar entre 3 y 6 meses de gastos básicos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "meses de gastos básicos",
+    "prefijo": "3 a ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Si gastas 900 euros al mes, tu colchón ideal va de 2.700 a 5.400 euros.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Gasto mensual: 900€",
+    "izq": {
+     "nombre": "3 MESES",
+     "valor": 2700,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "6 MESES",
+     "valor": 5400,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Sirve para afrontar una avería, una factura médica o quedarte sin trabajo.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Imprevistos cubiertos",
+    "elementos": [
+     "Avería del coche",
+     "Factura médica",
+     "Pérdida de empleo"
+    ]
+   }
+  },
+  {
+   "texto": "Ese dinero debe estar disponible al momento y sin riesgo de perder valor.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Disponible y sin riesgo",
+    "resalta": "riesgo",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Por eso no se invierte en productos que puedan bajar justo cuando lo necesitas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Sin riesgo de mercado"
+   }
+  },
+  {
+   "texto": "En España, el Fondo de Garantía de Depósitos protege hasta 100.000 euros por banco.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 100000,
+    "etiqueta": "protegidos por titular y banco",
+    "prefijo": "Hasta ",
+    "sufijo": "€",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "La clave: este fondo no busca hacerte ganar dinero, busca darte tranquilidad.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Tranquilidad"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Cuánto dinero deberías tener guardado en el banco antes de empezar a invertir? Te explicamos cómo calcular tu fondo de emergencia y por qué las guías financieras recomiendan tener entre 3 y 6 meses de gastos básicos cubiertos.\n\nFuentes: Banco de España (portal de educación financiera) y Fondo de Garantía de Depósitos (Real Decreto 2606/1996). Contenido divulgativo, no constituye asesoramiento financiero.",
+ "hashtags": "#economía #finanzaspersonales #ahorro #educacionfinanciera #fondodeemergencia #España",
+ "modelo": "gemini-flash-latest"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "202612161000-p42",
+ "tema": "p42",
+ "serie": "politica",
+ "datos_usados": [
+  "La actividad económica de las formaciones políticas se rige por la Ley Orgánica 8/2007 sobre financiación de los partidos políticos, reforzada tras la reforma anticorrupción de 2015.",
+  "Según los informes de fiscalización del Tribunal de Cuentas, los fondos públicos suponen de media entre el 70% y el 80% de los ingresos totales de las formaciones parlamentarias.",
+  "Las subvenciones estatales ordinarias se sufragan con los Presupuestos Generales del Estado y se asignan en función del número de escaños y votos obtenidos en las elecciones al Congreso.",
+  "El artículo 5 de la Ley Orgánica 8/2007 prohíbe totalmente que las empresas u otras personas jurídicas hagan donaciones directas o indirectas a los partidos políticos.",
+  "Las donaciones privadas sólo pueden realizarlas personas físicas identificadas, con un tope legal infranqueable de 50.000 euros anuales por aportante y quedando prohibidas las anónimas o finalistas.",
+  "Los ingresos privados mayoritarios proceden de las cuotas periódicas de los afiliados y de las aportaciones voluntarias o estatutarias que ceden sus cargos públicos electos.",
+  "El control externo y la auditoría obligatoria de todas las cuentas, créditos bancarios e ingresos de las organizaciones políticas corresponden en exclusiva al Tribunal de Cuentas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 55.48680272108843,
+ "titulo": "Cómo se financian los partidos políticos",
+ "beats": [
+  {
+   "texto": "Una gran empresa española no puede donar ni un solo euro a un partido político.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cero euros de empresas",
+    "resalta": "Cero",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿De dónde sale entonces el dinero que gastan en mítines y carteles?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién paga las campañas?"
+   }
+  },
+  {
+   "texto": "Casi todo sale directamente de tus impuestos, a través de subvenciones públicas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Subvenciones públicas"
+   }
+  },
+  {
+   "texto": "Según el Tribunal de Cuentas, el 80% de los ingresos de los partidos son fondos públicos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 80,
+    "etiqueta": "fondos públicos",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El Estado reparte ese dinero según los votos y los escaños que consiguen.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Criterios de reparto",
+    "elementos": [
+     "Escaños en el Congreso",
+     "Votos obtenidos"
+    ]
+   }
+  },
+  {
+   "texto": "La parte privada viene sobre todo de las cuotas periódicas de sus afiliados.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AFILIADO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Cuota periódica"
+   }
+  },
+  {
+   "texto": "Los ciudadanos particulares también pueden donar, pero con un tope de 50.000 euros al año.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 50000,
+    "etiqueta": "tope por persona al año",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Las donaciones anónimas están prohibidas para que siempre se sepa quién pone el dinero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Donantes identificados"
+   }
+  },
+  {
+   "texto": "Ojo: las empresas tienen vetado pagar a partidos, pero sí pueden donar a sus fundaciones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRESA",
+    "color": "malva",
+    "gesto": "piensa",
+    "cartel": "Solo a fundaciones"
+   }
+  },
+  {
+   "texto": "El sistema se diseñó así para evitar que las grandes fortunas compren favores a los gobiernos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Evitar tratos de favor",
+    "resalta": "favor",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La clave: en España los partidos dependen de los votos, no de los cheques millonarios.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "El poder del voto"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "En España las empresas tienen vetado financiar directamente a partidos políticos y las donaciones privadas están muy limitadas. Cerca del 80% de los fondos de las formaciones proceden de subvenciones públicas reguladas según sus resultados electorales.\n\nFuentes: Ley Orgánica 8/2007 de financiación de partidos políticos y Tribunal de Cuentas.",
+ "hashtags": "#política #España #economía #educación #democracia",
+ "modelo": "gemini-flash-latest"
+}
