@@ -1,0 +1,154 @@
+{
+ "id": "202612162003-p42",
+ "tema": "p42",
+ "serie": "politica",
+ "datos_usados": [
+  "La Ley Orgánica 8/2007 sobre financiación de los partidos políticos establece que las formaciones se nutren de fondos públicos (subvenciones ordinarias y electorales) y privados (cuotas y donaciones).",
+  "Las subvenciones estatales ordinarias se distribuyen anualmente reservando un tercio en proporción a los escaños del Congreso y dos tercios según los votos logrados por las formaciones con representación.",
+  "El Tribunal de Cuentas constató en su informe sobre los ejercicios 2021 y 2022 que los partidos fiscalizados recibieron 350 millones de euros en fondos públicos frente a 138 millones en recursos privados.",
+  "El artículo 5 de la citada ley prohíbe por completo las donaciones anónimas, las finalistas y cualquier aportación económica procedente de personas jurídicas (empresas) o gobiernos extranjeros.",
+  "Un particular solo puede aportar a un partido un máximo de 50.000 euros anuales en concepto de donación ordinaria, debiendo ser siempre nominativa e ingresada en cuenta bancaria.",
+  "Desde la reforma de la Ley Orgánica 3/2015, los bancos y entidades de crédito tienen legalmente prohibida cualquier condonación de deuda a las formaciones políticas.",
+  "Las cuotas de afiliados y aportaciones de cargos electos no están sujetas al límite de 50.000 euros de las donaciones, pero deben ser nominativas y ajustarse a los estatutos del partido."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 59.59115646258504,
+ "titulo": "Financiación de partidos en España",
+ "beats": [
+  {
+   "texto": "Una empresa con millones no puede donarle ni un solo euro a un partido.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cero euros de empresas",
+    "resalta": "Cero",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo se pagan entonces las sedes, los mítines o los sueldos políticos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién paga a los partidos?"
+   }
+  },
+  {
+   "texto": "Principalmente con dinero público, es decir, salido de nuestros impuestos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Fondos públicos"
+   }
+  },
+  {
+   "texto": "Entre 2021 y 2022, ingresaron 350 millones públicos frente a 138 privados.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Millones de euros (2021-2022)",
+    "izq": {
+     "nombre": "PÚBLICO",
+     "valor": 350,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "PRIVADO",
+     "valor": 138,
+     "color": "ocre"
+    }
+   }
+  },
+  {
+   "texto": "Las ayudas estatales se reparten por ley: un tercio por escaños y dos por votos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Reparto público",
+    "elementos": [
+     "Un tercio por escaños",
+     "Dos tercios por votos"
+    ]
+   }
+  },
+  {
+   "texto": "En la parte privada están las cuotas fijas que pagan sus afiliados.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AFILIADO",
+    "color": "malva",
+    "gesto": "contento",
+    "cartel": "Cuotas periódicas"
+   }
+  },
+  {
+   "texto": "Y si tú quieres donar como particular, el tope son 50.000 euros anuales.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 50000,
+    "etiqueta": "Tope anual particular",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Aviso: durante una campaña electoral, el límite aplicable es todavía más estricto.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Tope en campaña"
+   }
+  },
+  {
+   "texto": "Las donaciones deben llevar nombre y apellidos: nada de sobres anónimos ni empresas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Prohibido por ley",
+    "elementos": [
+     "Empresas",
+     "Gobiernos extranjeros",
+     "Donaciones anónimas"
+    ]
+   }
+  },
+  {
+   "texto": "Tampoco los bancos pueden perdonarles deudas desde una reforma en 2015.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Prohibido perdonar deuda"
+   }
+  },
+  {
+   "texto": "La norma busca evitar que los grandes capitales compren decisiones políticas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PARTIDO",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Independencia"
+   }
+  },
+  {
+   "texto": "En España, quien financia la política es el ciudadano, vote a quien vote.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Financiados por el ciudadano",
+    "resalta": "ciudadano",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿De dónde sale el dinero de los partidos políticos en España? La inmensa mayoría de sus ingresos proviene de subvenciones públicas reguladas según los votos y escaños obtenidos. La ley prohíbe donaciones de empresas, aportaciones anónimas o condonaciones bancarias de deuda para blindar su independencia.\n\nFuentes: BOE (Ley Orgánica 8/2007) y Tribunal de Cuentas (Informe de fiscalización 2021-2022).",
+ "hashtags": "#política #España #dinero #Congreso #educación",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDT2sjAtswzk96SjNewU_M1I_tkQi-AAITJAACuv4YUSExxZ_IwUbCPQQ",
+ "msg_video": 847,
+ "msg_texto": 848,
+ "enviado": "2026-12-16"
+}

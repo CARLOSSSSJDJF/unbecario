@@ -1,0 +1,142 @@
+{
+ "id": "202612162003-e28",
+ "tema": "e28",
+ "serie": "economia",
+ "datos_usados": [
+  "Un fondo de emergencia es un dinero apartado solo para imprevistos: una avería, una factura médica, quedarte sin trabajo.",
+  "La recomendación habitual en educación financiera es guardar entre 3 y 6 meses de tus gastos básicos.",
+  "Ejemplo: si tus gastos básicos son de 900 euros al mes, el fondo iría de 2.700 a 5.400 euros.",
+  "Debe estar disponible al momento y sin riesgo: por ejemplo, en una cuenta bancaria. No en inversiones que puedan bajar justo cuando lo necesitas.",
+  "En España, el Fondo de Garantía de Depósitos protege hasta 100.000 euros por titular y por banco si la entidad quiebra."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.098548752834475,
+ "titulo": "El fondo de emergencia",
+ "beats": [
+  {
+   "texto": "Hay un dinero que debes guardar esperando no usarlo jamás.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Guardar dinero para no usarlo",
+    "resalta": "no usarlo",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Para qué vas a apartar miles de euros si no piensas gastarlos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Ahorrar sin gastar?"
+   }
+  },
+  {
+   "texto": "Se llama fondo de emergencia y funciona como tu propio salvavidas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Fondo de emergencia"
+   }
+  },
+  {
+   "texto": "Sirve para imprevistos gordos: una avería del coche o quedarte sin trabajo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Gastos imprevistos"
+   }
+  },
+  {
+   "texto": "La regla general es tener ahorrados entre 3 y 6 meses de gastos básicos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "meses de gastos",
+    "prefijo": "Hasta ",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Si necesitas 900 euros al mes para vivir, tu meta son entre 2.700 y 5.400 euros.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "3 a 6 meses",
+    "izq": {
+     "nombre": "MÍNIMO",
+     "valor": 2700,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "ÓPTIMO",
+     "valor": 5400,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Este colchón debe estar siempre disponible al momento y sin ningún riesgo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Disponible al instante y seguro",
+    "resalta": "seguro",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Por eso no debes invertirlo: si la bolsa cae cuando lo necesitas, perderás dinero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Cero riesgo"
+   }
+  },
+  {
+   "texto": "Lo ideal es dejarlo en el banco, donde están protegidos hasta 100.000 euros por titular.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 100000,
+    "etiqueta": "garantizados por banco",
+    "prefijo": "Hasta ",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Recuerda que esto es divulgación y cada persona tiene su propia situación.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AVISO",
+    "color": "malva",
+    "gesto": "senala",
+    "cartel": "Divulgación básica"
+   }
+  },
+  {
+   "texto": "El objetivo de este fondo no es hacerte rico, sino evitar que te endeudes.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Evita caer en deudas",
+    "resalta": "deudas",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Cuánto dinero deberías tener guardado en el banco por si vienen malas épocas? Te explicamos cómo se calcula un fondo de emergencia y por qué nunca deberías invertirlo. Información divulgativa, no constituye asesoramiento financiero.\n\nFuentes: Banco de España y Fondo de Garantía de Depósitos (Real Decreto 2606/1996).",
+ "hashtags": "#economía #finanzaspersonales #ahorro #educacionfinanciera #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDUWsjAt-Q5kCpjKx6msyjPEuiNuJUAAIUJAACuv4YUSrKBtFslDJFPQQ",
+ "msg_video": 849,
+ "msg_texto": 850,
+ "enviado": "2026-12-16"
+}
