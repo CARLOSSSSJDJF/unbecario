@@ -1,0 +1,156 @@
+{
+ "id": "202612170203-e65",
+ "tema": "e65",
+ "serie": "economia",
+ "datos_usados": [
+  "El TER o 'gastos corrientes' es el porcentaje anual que cuesta un fondo (gestión, depósito y otros gastos). No se paga aparte: se descuenta cada día del valor del fondo.",
+  "Aparece en el documento de datos fundamentales que el fondo entrega antes de invertir.",
+  "Ejemplo: 10.000 euros durante 20 años con una rentabilidad bruta del 6% anual. Sin costes, se convertirían en unos 32.071 euros.",
+  "Con unos costes del 0,2% al año, el resultado sería de unos 30.883 euros.",
+  "Con unos costes del 1,8% al año, el resultado sería de unos 22.770 euros: unos 8.113 euros menos que con el 0,2%.",
+  "Las comisiones funcionan como el interés compuesto al revés: se restan cada año sobre un dinero que va creciendo."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.47367346938775,
+ "titulo": "El coste oculto de los fondos",
+ "beats": [
+  {
+   "texto": "Inviertes 10.000 euros al 6% anual… y dejas de ganar 8.113 euros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Ganas un 6% y pierdes dinero",
+    "resalta": "pierdes",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo vas a perder tanto dinero si nadie te ha cobrado nada?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Dónde se ha ido mi dinero?"
+   }
+  },
+  {
+   "texto": "La clave está en los gastos corrientes: el porcentaje anual del fondo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Gastos corrientes o TER"
+   }
+  },
+  {
+   "texto": "No te lo cobran aparte: se descuenta cada día de tu inversión.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Se descuenta cada día",
+    "resalta": "descuenta",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Imagina que inviertes 10.000 euros a 20 años con un 6% anual.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "10.000 € a 20 años"
+   }
+  },
+  {
+   "texto": "Sin costes, al final tendrías unos 32.071 euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 32071,
+    "etiqueta": "Sin costes (6% anual)",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Con unos costes del 0,2% al año, tendrías unos 30.883 euros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Con 0,2%: unos 30.883 €",
+    "resalta": "30.883",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero con costes del 1,8%, te quedarías en unos 22.770 euros.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Resultado a 20 años",
+    "izq": {
+     "nombre": "COSTE 0,2%",
+     "valor": 30883,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "COSTE 1,8%",
+     "valor": 22770,
+     "color": "rojo"
+    }
+   }
+  },
+  {
+   "texto": "Son 8.113 euros menos únicamente por esa diferencia de comisiones.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 8113,
+    "etiqueta": "Menos de ganancia",
+    "prefijo": "-",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Ocurre porque las comisiones funcionan como el interés compuesto al revés.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Efecto acumulado"
+   }
+  },
+  {
+   "texto": "Se restan cada año sobre un dinero que va creciendo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Pagas sobre el total"
+   }
+  },
+  {
+   "texto": "Este porcentaje aparece en el documento de datos fundamentales antes de invertir.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Datos fundamentales"
+   }
+  },
+  {
+   "texto": "Antes de invertir un solo euro, mira los costes: un 1% cambia todo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un 1% cambia tu ahorro",
+    "resalta": "1%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando inviertes en un fondo, las comisiones no llegan en una factura a final de mes: se descuentan a diario de tu dinero. Con los años, una diferencia de solo un punto porcentual en los gastos corrientes (TER) puede restar miles de euros a tus ahorros debido al efecto compuesto.\n\nFuentes: CNMV, guías del inversor sobre fondos de inversión; cálculo propio con interés compuesto. Aviso: el 6% se usa solo como ejemplo didáctico; las rentabilidades pasadas no garantizan rendimientos futuros. Contenido divulgativo, no constituye asesoramiento financiero.",
+ "hashtags": "#economía #finanzas #inversión #fondosdeinversión #educaciónfinanciera #ahorro",
+ "modelo": "gemini-flash-latest"
+}

@@ -1,0 +1,131 @@
+{
+ "id": "202612170203-p23",
+ "tema": "p23",
+ "serie": "politica",
+ "datos_usados": [
+  "La oposición son los grupos parlamentarios que no forman parte del Gobierno. Su papel es controlarlo y proponer alternativas.",
+  "Herramientas de control: preguntas e interpelaciones al Gobierno (en el Congreso hay sesión de control semanal), comisiones de investigación y peticiones de comparecencia.",
+  "La herramienta más fuerte es la moción de censura, que obliga a proponer un candidato alternativo y necesita 176 votos.",
+  "La oposición también presenta proposiciones de ley y enmiendas a las leyes del Gobierno.",
+  "Una oposición puede ser de bloqueo (votar en contra casi siempre) o constructiva (pactar algunas leyes); depende de la estrategia de cada partido."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.49126984126984,
+ "titulo": "El papel de la oposición",
+ "beats": [
+  {
+   "texto": "Pierden las elecciones… pero su verdadero trabajo empieza justo al día siguiente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pierden pero vigilan cada paso",
+    "resalta": "vigilan",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Qué hace exactamente la oposición si no forma parte del Gobierno?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué hace la oposición?"
+   }
+  },
+  {
+   "texto": "Son los grupos parlamentarios que no están dentro del Ejecutivo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Grupos parlamentarios"
+   }
+  },
+  {
+   "texto": "Su misión constitucional es vigilar de cerca al poder y proponer alternativas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Controlar y proponer alternativas",
+    "resalta": "controlar",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Su herramienta más habitual es la sesión de control semanal en el Congreso.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "Control semanal"
+   }
+  },
+  {
+   "texto": "Allí interpelan a los ministros, crean comisiones de investigación y exigen comparecencias.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Herramientas de control",
+    "elementos": [
+     "Preguntas semanales",
+     "Interpelaciones",
+     "Comisiones de investigación",
+     "Peticiones de comparecencia"
+    ]
+   }
+  },
+  {
+   "texto": "Además, presentan proposiciones de ley propias y enmiendas a los textos del Gobierno.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Enmiendas a leyes"
+   }
+  },
+  {
+   "texto": "Su instrumento más contundente contra el presidente es la moción de censura.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La moción de censura",
+    "resalta": "censura",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Para triunfar, obliga a presentar un candidato alternativo y reunir 176 votos a favor.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 176,
+    "etiqueta": "Mayoría absoluta",
+    "prefijo": "",
+    "sufijo": " votos",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Cada partido decide si aplica un bloqueo casi total o pacta leyes puntuales.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Estrategias",
+    "elementos": [
+     "Oposición de bloqueo",
+     "Oposición constructiva"
+    ]
+   }
+  },
+  {
+   "texto": "Porque en democracia, vigilar al que manda es tan decisivo como gobernar.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Control al poder"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "No forman parte del Gobierno, pero su función resulta imprescindible en el Congreso. La oposición cuenta con mecanismos constitucionales para exigir explicaciones al Ejecutivo, investigar su gestión y proponer vías alternativas.\n\nFuentes: Constitución Española (arts. 66, 108-113) y Reglamento del Congreso de los Diputados.",
+ "hashtags": "#política #España #Congreso #democracia #oposición",
+ "modelo": "gemini-flash-latest"
+}
