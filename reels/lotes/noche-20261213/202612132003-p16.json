@@ -137,9 +137,9 @@
  "descripcion": "Aunque creas que votas a tu alcalde, en las elecciones municipales solo eliges concejales. Te explicamos cómo funciona el pleno, de dónde saca el dinero tu ayuntamiento y qué servicios paga con tus impuestos.\nFuentes: Ley 7/1985 (LBRL), LOREG y RDL 2/2004.",
  "hashtags": "#política #España #ayuntamiento #elecciones #educaciónpolítica",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIDYWsjAu-i7PHP2vM2OvehVv9F-JvmAAJaIwACmi74UM40nw6zGP6fPQQ",
- "msg_video": 865,
- "msg_texto": 866,
+ "file_id": "BAACAgQAAxkDAAIDgGskVGvGnC6vpDC87LNFMzmb90iqAAJaIwACmi74UM40nw6zGP6fPQQ",
+ "msg_video": 896,
+ "msg_texto": 897,
  "enviado": "2026-12-13",
- "reenvios": 3
+ "reenvios": 4
 }

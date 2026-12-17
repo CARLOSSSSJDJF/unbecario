@@ -1,0 +1,135 @@
+{
+ "id": "202612172003-p23",
+ "tema": "p23",
+ "serie": "politica",
+ "datos_usados": [
+  "La oposición son los grupos parlamentarios que no forman parte del Gobierno. Su papel es controlarlo y proponer alternativas.",
+  "Herramientas de control: preguntas e interpelaciones al Gobierno (en el Congreso hay sesión de control semanal), comisiones de investigación y peticiones de comparecencia.",
+  "La herramienta más fuerte es la moción de censura, que obliga a proponer un candidato alternativo y necesita 176 votos.",
+  "La oposición también presenta proposiciones de ley y enmiendas a las leyes del Gobierno.",
+  "Una oposición puede ser de bloqueo (votar en contra casi siempre) o constructiva (pactar algunas leyes); depende de la estrategia de cada partido."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 50.09126984126985,
+ "titulo": "Qué hace la oposición",
+ "beats": [
+  {
+   "texto": "Pierden las elecciones… pero tienen el poder de vigilar cada paso del presidente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pierden pero vigilan al presidente",
+    "resalta": "vigilan",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Qué hace exactamente la oposición cuando no está gobernando?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué hace la oposición?"
+   }
+  },
+  {
+   "texto": "Son todos los grupos del Congreso que no forman parte del Gobierno.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Fuera del Gobierno"
+   }
+  },
+  {
+   "texto": "Su función es ser el contrapeso: fiscalizar decisiones y proponer alternativas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "OPOSICIÓN",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Control al poder"
+   }
+  },
+  {
+   "texto": "Cada semana tienen una sesión de control con preguntas directas a los ministros.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sesión de control semanal",
+    "resalta": "semanal",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "También pueden exigir comparecencias y abrir comisiones de investigación.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Herramientas de control",
+    "elementos": [
+     "Preguntas",
+     "Comparecencias",
+     "Comisiones"
+    ]
+   }
+  },
+  {
+   "texto": "Además, pueden registrar proposiciones de ley y enmiendas para modificarlas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Leyes y enmiendas"
+   }
+  },
+  {
+   "texto": "Y guardan su herramienta más potente: la moción de censura.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La moción de censura",
+    "resalta": "censura",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Esta obliga a proponer a otro presidente y necesita 176 votos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 176,
+    "etiqueta": "Votos necesarios",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Cada partido decide si ejerce una oposición de bloqueo o si pacta reformas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "DIPUTADO",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "¿Bloqueo o pacto?"
+   }
+  },
+  {
+   "texto": "En democracia, quien no gobierna no desaparece: es el contrapeso del poder.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Contrapeso necesario"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "No estar en el Gobierno no significa no tener poder en el Congreso. La oposición dispone de mecanismos clave para fiscalizar al Ejecutivo, desde las sesiones semanales de control hasta la moción de censura. Su papel como contrapeso es fundamental para el funcionamiento democrático.\n\nFuentes: Constitución española, arts. 66, 108-113; Reglamento del Congreso.",
+ "hashtags": "#política #España #Congreso #oposición #democracia",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDbmskVFu8pdwHfNmYkG-z7FQ2Zr_vAAJaHgACuv4oUcVMtQVZw1yxPQQ",
+ "msg_video": 878,
+ "msg_texto": 879,
+ "enviado": "2026-12-17"
+}

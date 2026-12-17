@@ -1,0 +1,142 @@
+{
+ "id": "202612172003-e65",
+ "tema": "e65",
+ "serie": "economia",
+ "datos_usados": [
+  "El TER o 'gastos corrientes' es el porcentaje anual que cuesta un fondo (gestión, depósito y otros gastos). No se paga aparte: se descuenta cada día del valor del fondo.",
+  "Aparece en el documento de datos fundamentales que el fondo entrega antes de invertir.",
+  "Ejemplo: 10.000 euros durante 20 años con una rentabilidad bruta del 6% anual. Sin costes, se convertirían en unos 32.071 euros.",
+  "Con unos costes del 0,2% al año, el resultado sería de unos 30.883 euros.",
+  "Con unos costes del 1,8% al año, el resultado sería de unos 22.770 euros: unos 8.113 euros menos que con el 0,2%.",
+  "Las comisiones funcionan como el interés compuesto al revés: se restan cada año sobre un dinero que va creciendo."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 59.868956916099776,
+ "titulo": "El coste invisible de los fondos de inversión",
+ "beats": [
+  {
+   "texto": "Inviertes ganando un 6% anual... y dejas de ganar 8.113 euros sin enterarte.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pierdes 8.113 € sin enterarte",
+    "resalta": "8.113 €",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puedes perder tanto dinero si nadie te ha cobrado nada?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo pierdes ese dinero?"
+   }
+  },
+  {
+   "texto": "La explicación se llama gastos corrientes o TER, el coste anual del fondo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Gastos corrientes (TER)"
+   }
+  },
+  {
+   "texto": "No te llega una factura: esa comisión se descuenta cada día de tu inversión.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Descuento diario"
+   }
+  },
+  {
+   "texto": "Imagina que inviertes 10.000 euros durante 20 años con una rentabilidad de ejemplo del 6%.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "10.000 € a 20 años"
+   }
+  },
+  {
+   "texto": "Con un fondo de comisiones bajas, del 0,2% al año, alcanzarías 30.883 euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 30883,
+    "etiqueta": "Con coste del 0,2%",
+    "prefijo": "",
+    "sufijo": " €",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero con un fondo con un 1,8% de costes, te quedas en 22.770 euros.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Mismo dinero tras 20 años",
+    "izq": {
+     "nombre": "FONDO 0,2%",
+     "valor": 30883,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "FONDO 1,8%",
+     "valor": 22770,
+     "color": "rojo"
+    }
+   }
+  },
+  {
+   "texto": "Son 8.113 euros menos por culpa de apenas un punto y medio de comisión.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 8113,
+    "etiqueta": "Diferencia acumulada",
+    "prefijo": "",
+    "sufijo": " €",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Ocurre porque las comisiones funcionan como el interés compuesto, pero al revés.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Interés compuesto inverso"
+   }
+  },
+  {
+   "texto": "Ese 1,8% no se resta de tus 10.000 iniciales, sino del total que va creciendo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTORA",
+    "color": "ocre",
+    "gesto": "contento",
+    "cartel": "Cobra sobre el total"
+   }
+  },
+  {
+   "texto": "Antes de contratar un fondo, revisa siempre los gastos corrientes en su folleto.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Revisa siempre los gastos corrientes",
+    "resalta": "gastos corrientes",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Una comisión del 1,8% al año puede parecer pequeña, pero a largo plazo se come una cuarta parte de tus ahorros. Los gastos corrientes (TER) no se cobran en tu cuenta bancaria: se descuentan a diario del valor del fondo. Revisa siempre el folleto informativo antes de poner tu dinero.\n\nFuentes: CNMV y guías del inversor sobre fondos de inversión.",
+ "hashtags": "#finanzas #economía #inversión #fondosdeinversión #educaciónfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDcGskVF74rvDyhuGRWV0HUgH2Or23AAJbHgACuv4oUY5B14tp94OmPQQ",
+ "msg_video": 880,
+ "msg_texto": 881,
+ "enviado": "2026-12-17"
+}
