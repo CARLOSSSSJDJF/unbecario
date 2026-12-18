@@ -1,0 +1,145 @@
+{
+ "id": "202612180003-p80",
+ "tema": "p80",
+ "serie": "politica",
+ "datos_usados": [
+  "El artículo 301 del Código Penal español castiga el blanqueo de bienes procedentes de un delito con penas de seis meses a seis años de prisión y multas de hasta el triplo de su valor.",
+  "El Grupo de Acción Financiera Internacional (GAFI) y la Sala de lo Penal del Tribunal Supremo estructuran criminológicamente este delito en tres etapas: colocación, estratificación e integración.",
+  "La fase de colocación consiste en introducir el dinero en efectivo de origen ilícito en el sistema financiero ordinario o en el comercio legal mediante técnicas como ingresos fraccionados.",
+  "La fase de estratificación implica distanciar los fondos de su origen criminal encadenando transferencias, sociedades pantalla y transacciones complejas para dificultar el rastreo de los inspectores.",
+  "La fase de integración reincorpora el dinero en la economía real con apariencia de legalidad a través de inversiones patrimoniales, préstamos simulados o actividades mercantiles.",
+  "La Ley 10/2010 obliga a bancos, notarios e inmobiliarias a identificar a sus clientes y remitir informes de operaciones sospechosas al Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias (Sepblac).",
+  "La Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC) estima que el blanqueo de capitales mueve entre el 2% y el 5% del Producto Interior Bruto mundial anual."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.5881179138322,
+ "titulo": "Las tres fases del blanqueo",
+ "beats": [
+  {
+   "texto": "Un criminal con millones en efectivo no puede comprarse una casa legalmente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tener millones puede ser un problema",
+    "resalta": "problema",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo consiguen que dinero de origen delictivo parezca completamente limpio?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo limpian el dinero delictivo?"
+   }
+  },
+  {
+   "texto": "Se llama blanqueo de capitales y los tribunales lo estructuran en tres etapas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Fases del blanqueo",
+    "elementos": [
+     "1. Colocación",
+     "2. Estratificación",
+     "3. Integración"
+    ]
+   }
+  },
+  {
+   "texto": "La primera es la colocación: meter el efectivo negro al banco mediante ingresos fraccionados.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "1. Colocación en bancos"
+   }
+  },
+  {
+   "texto": "La segunda es la estratificación: encadenar transferencias y sociedades pantalla para despistar a los inspectores.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Rastro oculto"
+   }
+  },
+  {
+   "texto": "Es como mezclar agua sucia en un lago enorme hasta que nadie distinga el origen.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Borrar el origen del dinero",
+    "resalta": "origen",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La tercera es la integración: comprar inmuebles o negocios legales con ese dinero ya camuflado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "3. Integración patrimonial"
+   }
+  },
+  {
+   "texto": "La ONU calcula que este proceso mueve entre el 2% y el 5% del PIB mundial.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 5,
+    "etiqueta": "Máximo del PIB mundial anual",
+    "prefijo": "Hasta ",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Por eso, la ley obliga a bancos y notarios a avisar de operaciones sospechosas al Sepblac.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Obligados a avisar",
+    "elementos": [
+     "Bancos",
+     "Notarios",
+     "Inmobiliarias"
+    ]
+   }
+  },
+  {
+   "texto": "El artículo 301 del Código Penal lo castiga con hasta 6 años de prisión.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "Años de prisión máxima",
+    "prefijo": "Hasta ",
+    "sufijo": " años",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y suma multas que pueden alcanzar el triplo de todo el valor blanqueado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Multa del triplo"
+   }
+  },
+  {
+   "texto": "Porque para la ley, esconder el dinero sucio es tan grave como cometer el delito inicial.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Ocultar el delito también se castiga",
+    "resalta": "castiga",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El blanqueo de capitales no consiste solo en esconder dinero, sino en insertarlo en el circuito legal a través de colocación, estratificación e integración. En España, el artículo 301 del Código Penal sanciona estas prácticas con penas de prisión de hasta 6 años y multas de hasta el triplo del valor blanqueado.\n\nFuentes: BOE (Código Penal, artículo 301; Ley 10/2010), Tribunal Supremo (Sentencia 685/2013), GAFI y UNODC.",
+ "hashtags": "#economía #derecho #tribunales #España #finanzas",
+ "modelo": "gemini-flash-latest"
+}
