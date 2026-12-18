@@ -1,0 +1,154 @@
+{
+ "id": "202612182002-e89",
+ "tema": "e89",
+ "serie": "economia",
+ "datos_usados": [
+  "Los beneficios de vender acciones o fondos, los intereses y los dividendos van a la base del ahorro del IRPF.",
+  "Solo se tributa por la ganancia, no por lo invertido.",
+  "Los tramos estatales y autonómicos sumados van del 19% para los primeros 6.000 € hasta el 30% a partir de 300.000 €.",
+  "Las pérdidas se pueden compensar con ganancias, con límites, durante cuatro años.",
+  "Ejemplo inventado: si compras por 1.000 € y vendes por 1.500 €, tributas por 500 €; al 19%, pagas 95 €."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 59.44072562358278,
+ "titulo": "Impuestos al invertir: la base del ahorro",
+ "beats": [
+  {
+   "texto": "Ganas 1.500 euros vendiendo acciones y Hacienda solo mira 500.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Ganas 1.500 euros y Hacienda mira 500",
+    "resalta": "500",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Por qué no pagas impuestos por todo el dinero que recibes?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué no tributas todo?"
+   }
+  },
+  {
+   "texto": "Porque al invertir solo tributas por la ganancia, nunca por lo que pusiste al principio.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Solo por la ganancia"
+   }
+  },
+  {
+   "texto": "Y ese dinero no se mezcla con tu sueldo: va directo a la base del ahorro.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "Base del ahorro"
+   }
+  },
+  {
+   "texto": "Ahí entran los beneficios de acciones, fondos, intereses de cuentas o dividendos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Base del ahorro",
+    "elementos": [
+     "Acciones",
+     "Fondos de inversión",
+     "Intereses bancarios",
+     "Dividendos"
+    ]
+   }
+  },
+  {
+   "texto": "Por ejemplo: compras acciones por 1.000 euros y más tarde las vendes por 1.500.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Inversión inicial"
+   }
+  },
+  {
+   "texto": "Tu beneficio real son 500 euros, y Hacienda solo calcula sobre esa parte.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Total recibido vs Beneficio",
+    "izq": {
+     "nombre": "VENTA",
+     "valor": 1500,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "BENEFICIO",
+     "valor": 500,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Los primeros 6.000 euros de ganancia tributan al 19%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 19,
+    "etiqueta": "Primer tramo IRPF",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Es decir, de tus 500 euros de beneficio pagarías 95 euros de IRPF.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Pagas 95 €"
+   }
+  },
+  {
+   "texto": "La escala sube por tramos hasta el 30% a partir de 300.000 euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 30,
+    "etiqueta": "Máximo desde 300.000 €",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Además, si pierdes dinero, puedes compensar esas pérdidas con futuras ganancias durante 4 años.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "4 años para compensar"
+   }
+  },
+  {
+   "texto": "En las inversiones, Hacienda solo se lleva una parte de lo que ganas, no de lo que arriesgas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Solo tributas lo que ganas",
+    "resalta": "ganas",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando vendes acciones o cobras intereses, tus ganancias tributan en la base del ahorro del IRPF. Solo pagas impuestos por el beneficio neto, no por el capital que invertiste al principio, con tipos que van del 19% al 30%. Si tienes pérdidas, puedes compensarlas durante cuatro ejercicios.\n\nFuentes: Ley 35/2006 del IRPF; Agencia Tributaria; Cálculo propio",
+ "hashtags": "#economía #impuestos #IRPF #inversiones #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDk2slpd8iTXj0useHzusJCLCsKZvoAAI9KQACSmIwUbFczFTjRnxaPQQ",
+ "msg_video": 915,
+ "msg_texto": 916,
+ "enviado": "2026-12-18"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "202612182002-p80",
+ "tema": "p80",
+ "serie": "politica",
+ "datos_usados": [
+  "El artículo 301 de la Ley Orgánica 10/1995 del Código Penal castiga el blanqueo de capitales con penas de seis meses a seis años de prisión y multas de hasta el triplo del valor de los bienes.",
+  "El Grupo de Acción Financiera Internacional (GAFI) define la colocación como la introducción material del dinero en efectivo de origen delictivo en el sistema financiero o comercial.",
+  "La estratificación consiste en ejecutar múltiples transferencias bancarias o movimientos societarios sucesivos para cortar el rastro documental del capital ilícito.",
+  "La integración reincorpora los fondos al circuito legal mediante inversiones, adquisición de inmuebles o reparto de dividendos aparentemente legítimos.",
+  "Ejemplo inventado: una persona deposita 90.000 euros en efectivo en ingresos fraccionados de 2.500 euros (colocación), los mueve entre cuentas de empresas pantalla en el extranjero (estratificación) y compra una vivienda a su nombre (integración).",
+  "La Sala de lo Penal del Tribunal Supremo determinó en su sentencia firme 685/2013, de 24 de septiembre de 2013, que las tres fases son un esquema criminológico y que no resulta obligatorio consumar el ciclo completo para cometer el delito.",
+  "La Ley 10/2010, de 28 de abril, obliga a entidades de crédito, notarías e inmobiliarias a reportar operativas sospechosas al Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de Capitales (Sepblac)."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 58.24671201814059,
+ "titulo": "Cómo se blanquea dinero",
+ "beats": [
+  {
+   "texto": "Compró una casa con dinero del delito y parecía totalmente legal.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero negro con apariencia legal",
+    "resalta": "legal",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo entra una fortuna en efectivo en el banco sin levantar sospechas?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo entra al banco?"
+   }
+  },
+  {
+   "texto": "Blanquear dinero es camuflar fondos ilícitos para darles apariencia formal y poder gastarlos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Blanqueo de capitales"
+   }
+  },
+  {
+   "texto": "El proceso técnico tiene tres fases: colocación, estratificación e integración.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Las tres fases",
+    "elementos": [
+     "Colocación",
+     "Estratificación",
+     "Integración"
+    ]
+   }
+  },
+  {
+   "texto": "En la colocación, se ingresa el efectivo; por ejemplo, 90.000 euros repartidos en 2.500 euros.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 90000,
+    "etiqueta": "Efectivo fraccionado",
+    "prefijo": "",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La estratificación mueve ese saldo entre cuentas y sociedades pantalla para cortar su rastro.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SOCIEDADES",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Borrar el rastro"
+   }
+  },
+  {
+   "texto": "En la integración, el dinero vuelve limpio comprando inmuebles o repartiendo dividendos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Inversión formal"
+   }
+  },
+  {
+   "texto": "Para frenarlo, bancos, notarías e inmobiliarias deben reportar movimientos sospechosos al Sepblac.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SEPBLAC",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "Supervisión antiblanqueo"
+   }
+  },
+  {
+   "texto": "Además, el Tribunal Supremo fijó que no hace falta completar las tres fases para delinquir.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Sentencia 685/2013"
+   }
+  },
+  {
+   "texto": "El Código Penal castiga estas conductas con penas de hasta 6 años de cárcel.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 6,
+    "etiqueta": "Años de prisión máxima",
+    "prefijo": "Hasta ",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "La clave: ocultar el origen de un solo euro ilícito ya consuma el delito.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un solo euro basta",
+    "resalta": "basta",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El blanqueo de capitales no requiere culminar todo el circuito para considerarse delito. El Código Penal y la doctrina del Tribunal Supremo castigan cualquier fase dirigida a camuflar el origen del dinero ilícito, mientras entidades financieras, notarías e inmobiliarias deben reportar operativas sospechosas al Sepblac.\n\nFuentes: Código Penal (BOE), Ley 10/2010 de prevención del blanqueo de capitales, Tribunal Supremo (STS 685/2013) y GAFI.",
+ "hashtags": "#economía #derecho #justicia #tribunalsupremo #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDkWslpds6zX440PMr5R8UlDIQzTqlAAI8KQACSmIwUeDcZWWugImyPQQ",
+ "msg_video": 913,
+ "msg_texto": 914,
+ "enviado": "2026-12-18"
+}

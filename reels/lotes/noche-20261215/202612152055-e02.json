@@ -127,9 +127,9 @@
  "descripcion": "El IVA es el impuesto que pagas cada vez que compras algo, aunque no tengas ingresos. Las tiendas no se quedan ese dinero: actúan como intermediarias para ingresarlo en Hacienda. En España conviven tres tramos según la necesidad del producto: el 21%, el 10% y el 4% superreducido.\n\nFuentes: Agencia Tributaria y Ley 37/1992 del IVA.",
  "hashtags": "#economía #impuestos #España #IVA #consumo #finanzas",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIDhmskVHC4xzPKkoFJGIT75xZnP8kfAAI7HgACoscQUfSirmjGsK9hPQQ",
- "msg_video": 902,
- "msg_texto": 903,
+ "file_id": "BAACAgQAAxkDAAIDqWslpfTaS5jJYQ_AwA7YyMmygVjQAAI7HgACoscQUfSirmjGsK9hPQQ",
+ "msg_video": 937,
+ "msg_texto": 938,
  "enviado": "2026-12-15",
- "reenvios": 2
+ "reenvios": 3
 }
