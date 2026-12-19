@@ -1,0 +1,137 @@
+{
+ "id": "202612190004-p27",
+ "tema": "p27",
+ "serie": "politica",
+ "datos_usados": [
+  "La Constitución Española de 1978 define en su artículo 1.1 a España como un «Estado social y democrático de Derecho», integrando principios de libertad individual y protección social.",
+  "El liberalismo defiende la primacía de las libertades individuales y la limitación del poder estatal, principio plasmado en España desde la Constitución de Cádiz de 1812 y en el artículo 38 de la Carta Magna de 1978 con la libertad de empresa.",
+  "El conservadurismo moderno tiene como texto fundacional las «Reflexiones sobre la Revolución francesa», publicadas en 1790 por el parlamentario Edmund Burke, que prioriza la continuidad institucional, la prudencia y la cohesión social frente a rupturas drásticas.",
+  "La socialdemocracia europea moderna fijó su marco en noviembre de 1959 con el Programa de Bad Godesberg del Partido Socialdemócrata de Alemania (SPD), donde abandonó el marxismo para abrazar la economía de mercado regulada y el Estado del bienestar universal.",
+  "El populismo se define en ciencia política desde la formulación académica de Cas Mudde en 2004 como una ideología que contrapone de forma antagónica a «el pueblo puro» frente a «la élite corrupta», pudiendo manifestarse tanto en la izquierda como en la derecha.",
+  "El Centro de Investigaciones Sociológicas (CIS) utiliza en sus barómetros mensuales una escala numérica del 1 (extrema izquierda) al 10 (extrema derecha) para registrar cómo se autoubican los votantes frente a estas etiquetas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 62.21655328798186,
+ "titulo": "Guía básica de ideologías",
+ "beats": [
+  {
+   "texto": "España se define como Estado social y a la vez protege el libre mercado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "ESTADO SOCIAL Y LIBRE MERCADO",
+    "resalta": "MERCADO",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Cómo encajan en una misma ley ideas que nacieron totalmente enfrentadas?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿CÓMO CONVIVEN EN LA LEY?"
+   }
+  },
+  {
+   "texto": "Las ideologías son como mapas: formas distintas de decidir cómo repartir recursos y poder.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "REPARTO DE PODER"
+   }
+  },
+  {
+   "texto": "El liberalismo busca limitar el poder estatal y blindar las libertades individuales.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CIUDADANO",
+    "color": "azul",
+    "gesto": "saluda",
+    "cartel": "LIBERTAD INDIVIDUAL"
+   }
+  },
+  {
+   "texto": "Llegó a España en 1812 y hoy sostiene la libertad de empresa del artículo 38.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1812,
+    "etiqueta": "Constitución de Cádiz",
+    "prefijo": "AÑO ",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "El conservadurismo moderno, formulado por Edmund Burke en 1790, prioriza la estabilidad frente a rupturas drásticas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BURKE",
+    "color": "malva",
+    "gesto": "piensa",
+    "cartel": "PRUDENCIA Y TRADICIÓN"
+   }
+  },
+  {
+   "texto": "La socialdemocracia asumió el mercado en Bad Godesberg en 1959 para costear el bienestar universal.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1959,
+    "etiqueta": "Congreso de Bad Godesberg",
+    "prefijo": "AÑO ",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El populismo, formulado por Cas Mudde en 2004, enfrenta al pueblo puro contra la élite corrupta.",
+   "escena": "titular",
+   "datos": {
+    "texto": "PUEBLO PURO CONTRA ÉLITE CORRUPTA",
+    "resalta": "ÉLITE",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "En la práctica, casi ningún partido aplica una etiqueta pura: la mayoría combina varias tradiciones.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "TRADICIONES MEZCLADAS",
+    "elementos": [
+     "Liberalismo",
+     "Conservadurismo",
+     "Socialdemocracia",
+     "Populismo"
+    ]
+   }
+  },
+  {
+   "texto": "Por eso el CIS mide el voto con una escala sencilla: del 1 al 10.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 10,
+    "etiqueta": "Escala ideológica CIS",
+    "prefijo": "1 A ",
+    "sufijo": "",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Conocer las etiquetas te ayuda a saber qué modelo de país estás votando realmente.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "TU VOTO"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Qué defiende realmente cada ideología política? Desglosamos las bases del liberalismo, el conservadurismo, la socialdemocracia y el populismo para entender qué proponen y cómo conviven en nuestra democracia.\n\nFuentes: BOE (Constitución Española de 1978), CIS, SPD (Bad Godesberg 1959) y Cas Mudde (2004).",
+ "hashtags": "#política #España #democracia #ideologías #educacióncívica",
+ "modelo": "gemini-flash-latest"
+}
