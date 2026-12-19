@@ -1,0 +1,135 @@
+{
+ "id": "202612192003-e05",
+ "tema": "e05",
+ "serie": "economia",
+ "datos_usados": [
+  "El Impuesto sobre Sociedades grava los beneficios de las empresas, no sus ventas.",
+  "El tipo general es del 25%; las empresas de nueva creación pagan un 15% los primeros años con beneficios.",
+  "Desde 2022 existe un tipo mínimo del 15% para grandes grupos, y la UE aplica un mínimo global del 15% a multinacionales.",
+  "Lo regula la Ley 27/2014.",
+  "Las deducciones y bonificaciones hacen que el tipo efectivo que pagan muchas empresas sea menor que el nominal."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.07244897959183,
+ "titulo": "Cómo funciona el Impuesto sobre Sociedades",
+ "beats": [
+  {
+   "texto": "Una empresa puede facturar muchísimo dinero y no pagar nada de este impuesto.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Facturar mucho y pagar cero",
+    "resalta": "cero",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puedes tener tantas ventas y no pagar nada a Hacienda?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué no pagan?"
+   }
+  },
+  {
+   "texto": "Porque el Impuesto sobre Sociedades no grava tus ventas, sino tus beneficios.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Ventas vs Beneficios"
+   }
+  },
+  {
+   "texto": "Es como tu bolsillo: no cuenta lo que entra, sino lo que no gastas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Ingresos vs Ahorro"
+   }
+  },
+  {
+   "texto": "Si tus gastos igualan a tus ingresos, no hay beneficios y no tributas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Sin beneficio no tributas"
+   }
+  },
+  {
+   "texto": "Regulado por la Ley de 2014, el tipo general en España es del 25%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 25,
+    "etiqueta": "Tipo general",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Las empresas de nueva creación pagan un 15% sus primeros años con beneficios.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRENDEDOR",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "15% primeros años"
+   }
+  },
+  {
+   "texto": "Además, las deducciones y bonificaciones reducen el tipo efectivo que pagan muchas empresas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Reducen la cuota",
+    "elementos": [
+     "Deducciones",
+     "Bonificaciones"
+    ]
+   }
+  },
+  {
+   "texto": "Por eso, desde 2022 existe un tipo mínimo del 15% para grandes grupos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 15,
+    "etiqueta": "Mínimo grandes grupos",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Un suelo del 15% que la Unión Europea aplica también a las multinacionales.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Mínimo global UE"
+   }
+  },
+  {
+   "texto": "La clave: en los negocios no tributas por facturar, sino por ganar.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tributas por lo que ganas",
+    "resalta": "ganas",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El Impuesto sobre Sociedades grava el beneficio real de las empresas y no sus ingresos brutos. Su tipo general es del 25%, con tipos reducidos para empresas nuevas y un tipo mínimo del 15% para grandes grupos empresariales.\nFuentes: Ley 27/2014; Agencia Tributaria.",
+ "hashtags": "#economía #impuestos #empresas #España #educaciónfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDumsm939v512OG5es_6ahjc84OQPLAAK0HwACUxk4UQUeaOnGRaHgPQQ",
+ "msg_video": 954,
+ "msg_texto": 955,
+ "enviado": "2026-12-19"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "202612192003-p27",
+ "tema": "p27",
+ "serie": "politica",
+ "datos_usados": [
+  "El uso político de la palabra «liberal» surgió en las Cortes de Cádiz de 1812 para nombrar a los diputados que defendían la soberanía nacional y la división de poderes frente a la monarquía absoluta.",
+  "El conservadurismo institucional español se consolidó con Antonio Cánovas del Castillo y la Constitución de 1876, priorizando la estabilidad institucional, el orden civil y la continuidad histórica de la Corona.",
+  "El PSOE formalizó su renuncia expresa al marxismo doctrinario para consolidarse en la socialdemocracia europea durante su 28º Congreso Extraordinario celebrado en septiembre de 1979.",
+  "El artículo 1.1 de la Constitución Española de 1978 sintetiza principios liberales y socialdemócratas al proclamar a España como un «Estado social y democrático de Derecho».",
+  "En la ciencia política contemporánea de referencia, Cas Mudde define el populismo como una ideología tenue que estructura el debate exclusivamente entre «el pueblo puro» y «la élite corrupta».",
+  "La Real Academia Española recoge el populismo como una tendencia política que apela a las aspiraciones de las clases populares frente a los poderes constituidos, sin asociarse por sí misma a un modelo de mercado concreto."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 64.32664399092971,
+ "titulo": "Las cuatro grandes etiquetas políticas",
+ "beats": [
+  {
+   "texto": "Se lanzan estas cuatro palabras como insultos, pero casi nadie sabe qué significan.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cuatro etiquetas mal usadas",
+    "resalta": "mal",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Qué diferencia de verdad a un liberal, un conservador, un socialdemócrata y un populista?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué significan de verdad?"
+   }
+  },
+  {
+   "texto": "El término liberal nació en las Cortes de Cádiz de 1812.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1812,
+    "etiqueta": "Cortes de Cádiz",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Buscaban limitar el poder del rey mediante leyes y división de poderes.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "División de poderes"
+   }
+  },
+  {
+   "texto": "El conservadurismo español lo consolidó Cánovas del Castillo en 1876.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CÁNOVAS",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Constitución de 1876"
+   }
+  },
+  {
+   "texto": "Su prioridad era garantizar el orden civil, la estabilidad y la Corona.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Prioridades 1876",
+    "elementos": [
+     "Orden civil",
+     "Estabilidad institucional",
+     "Continuidad de la Corona"
+    ]
+   }
+  },
+  {
+   "texto": "La socialdemocracia busca reducir desigualdades con servicios públicos dentro de la democracia.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Vía democrática"
+   }
+  },
+  {
+   "texto": "En España, el PSOE adoptó este modelo en 1979 al abandonar el marxismo.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1979,
+    "etiqueta": "Renuncia al marxismo",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Nuestra Constitución une ambas corrientes proclamando un Estado social y democrático de Derecho.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Estado de Derecho"
+   }
+  },
+  {
+   "texto": "El populismo, en cambio, no propone un modelo económico fijo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin modelo económico fijo",
+    "resalta": "económico",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Según la ciencia política, divide todo entre el pueblo puro y la élite corrupta.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MUDDE",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Cas Mudde"
+   }
+  },
+  {
+   "texto": "Hoy ningún partido es puro ni estas etiquetas deberían usarse como descalificación.",
+   "escena": "titular",
+   "datos": {
+    "texto": "No son bloques puros",
+    "resalta": "puros",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Entender su historia te permite juzgar propuestas reales y no eslóganes vacíos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Criterio propio"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Liberal, conservador, socialdemócrata y populista: cuatro palabras que escuchas a diario pero que rara vez se explican desde su origen histórico. Analizamos qué significa cada una y cómo conviven en nuestro marco constitucional.\n\nFuentes: Congreso de los Diputados, Boletín Oficial del Estado (BOE), Fundación Pablo Iglesias y Real Academia Española.",
+ "hashtags": "#política #España #historia #democracia #UnBecario",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIDuGsm91vQ8fYxt7npF3dCfDCwOhaRAAKzHwACUxk4UQaPcp8wLR1UPQQ",
+ "msg_video": 952,
+ "msg_texto": 953,
+ "enviado": "2026-12-19"
+}
