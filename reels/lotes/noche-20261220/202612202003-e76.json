@@ -1,0 +1,134 @@
+{
+ "id": "202612202003-e76",
+ "tema": "e76",
+ "serie": "economia",
+ "datos_usados": [
+  "Una burbuja ocurre cuando el precio de un activo sube muy por encima de su valor real porque se espera que siga subiendo.",
+  "Fases típicas: novedad, euforia, entrada masiva de pequeños inversores, pánico y caída.",
+  "Ejemplos históricos: los tulipanes en Holanda (siglo XVII), las puntocom (2000) y la vivienda en España antes de 2008.",
+  "El IBEX 35 cayó un 39,4% en 2008, con el estallido de la crisis financiera.",
+  "El miedo a quedarse fuera (FOMO) es uno de los motores de las burbujas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 51.67621315192744,
+ "titulo": "Cómo estalla una burbuja financiera",
+ "beats": [
+  {
+   "texto": "En el siglo XVII, una flor llegó a costar lo mismo que una mansión.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una flor al precio de mansión",
+    "resalta": "mansión",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Por qué alguien pagaría una fortuna por algo que se marchita?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué pagar tanto?"
+   }
+  },
+  {
+   "texto": "Porque estaba en una burbuja financiera: pagar de más esperando venderlo aún más caro.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Burbuja financiera"
+   }
+  },
+  {
+   "texto": "Es como el juego de la patata caliente, pero jugando con tus ahorros.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Pasar el riesgo"
+   }
+  },
+  {
+   "texto": "Primero surge una novedad y el entusiasmo inicial contagia a todo el mundo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Novedad y euforia desatada",
+    "resalta": "euforia",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Luego entra el miedo a quedarse fuera, empujando a miles de pequeños inversores.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AHORRADOR",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Miedo a perderlo (FOMO)"
+   }
+  },
+  {
+   "texto": "Pasó con los tulipanes en Holanda, con las puntocom en 2000 o con la vivienda.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Grandes burbujas",
+    "elementos": [
+     "Tulipanes (s. XVII)",
+     "Puntocom (2000)",
+     "Vivienda (2008)"
+    ]
+   }
+  },
+  {
+   "texto": "Todos compran no porque lo valga, sino porque creen que seguirá subiendo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Precio inflado"
+   }
+  },
+  {
+   "texto": "Pero cuando ya no queda nadie dispuesto a pagar más, se desata el pánico.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Nadie compra: llega el pánico",
+    "resalta": "pánico",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "En 2008, con el estallido de la crisis financiera, el IBEX 35 se desplomó.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MERCADO",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Desplome en 2008"
+   }
+  },
+  {
+   "texto": "En los mercados, cuando los precios suben solo por pura euforia, siempre acaban pinchando.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "El valor real manda"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "¿Cómo se infla una burbuja financiera y por qué siempre termina estallando? Desde la fiebre de los tulipanes en el siglo XVII hasta el crash de 2008, la euforia colectiva y el miedo a quedarse fuera han provocado desplomes históricos. Entender estas fases es fundamental para no caer en la trampa.\n\nFuentes: Banco de España y BME.",
+ "hashtags": "#economía #finanzas #educacionfinanciera #ibex35 #inversion",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAID5WsoSNxHCokmJ87PTdTRzxIm0K1BAAJLJAACUxlAURO_RyuRc0O6PQQ",
+ "msg_video": 997,
+ "msg_texto": 998,
+ "enviado": "2026-12-20"
+}

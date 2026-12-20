@@ -1,0 +1,145 @@
+{
+ "id": "202612202002-p53",
+ "tema": "p53",
+ "serie": "politica",
+ "datos_usados": [
+  "El Tribunal de Cuentas fiscaliza las cuentas y la gestión económica del Estado y del sector público (artículo 136 de la Constitución).",
+  "Depende de las Cortes, a las que envía un informe anual.",
+  "Tiene 12 consejeros, elegidos 6 por el Congreso y 6 por el Senado por mayoría de tres quintos, para nueve años.",
+  "También fiscaliza las cuentas de los partidos políticos.",
+  "Además de auditar, juzga la 'responsabilidad contable': puede obligar a devolver dinero público mal gastado.",
+  "No es un tribunal penal: no condena a prisión. Si ve indicios de delito, lo comunica a la Fiscalía."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.408798185941045,
+ "titulo": "Qué hace el Tribunal de Cuentas",
+ "beats": [
+  {
+   "texto": "Se llama tribunal y juzga gastos, pero nunca te mandará a prisión.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un tribunal sin cárcel",
+    "resalta": "cárcel",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Quién vigila entonces en qué se gasta cada euro de tus impuestos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién vigila el dinero público?"
+   }
+  },
+  {
+   "texto": "Es el Tribunal de Cuentas, el auditor oficial de todo el sector público.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Auditoría pública"
+   }
+  },
+  {
+   "texto": "Funciona como un revisor gigante que comprueba que nadie desvíe fondos del Estado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AUDITOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Revisa cada factura"
+   }
+  },
+  {
+   "texto": "Fiscaliza las cuentas de ministerios, comunidades, ayuntamientos y también de los partidos políticos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "A quién fiscaliza",
+    "elementos": [
+     "Ministerios",
+     "Comunidades",
+     "Ayuntamientos",
+     "Partidos políticos"
+    ]
+   }
+  },
+  {
+   "texto": "Lo forman 12 consejeros elegidos en las Cortes para un mandato de 9 años.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 12,
+    "etiqueta": "consejeros elegidos",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Requieren mayoría de tres quintos: 6 los elige el Congreso y 6 el Senado.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Elección de consejeros",
+    "izq": {
+     "nombre": "CONGRESO",
+     "valor": 6,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "SENADO",
+     "valor": 6,
+     "color": "rojo"
+    }
+   }
+  },
+  {
+   "texto": "Si detecta fondos mal gestionados, puede exigir por ley su devolución íntegra.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Devolver fondos"
+   }
+  },
+  {
+   "texto": "Esto se llama responsabilidad contable: pagar de tu bolsillo lo que gastaste indebidamente.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Paga de su bolsillo"
+   }
+  },
+  {
+   "texto": "Pero si sospechan que existe delito, remiten las pruebas directamente a la Fiscalía.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Aviso directo a Fiscalía",
+    "resalta": "Fiscalía",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Su función no es encarcelar a nadie, sino recuperar el dinero de todos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Recuperar el dinero"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El Tribunal de Cuentas es el órgano supremo fiscalizador del dinero público en España. Aunque juzga la responsabilidad contable y obliga a devolver fondos mal usados, no es un tribunal penal ni impone penas de cárcel.\n\nFuentes: Constitución Española (art. 136); Ley Orgánica 2/1982 del Tribunal de Cuentas.",
+ "hashtags": "#política #España #TribunalDeCuentas #dinéropúblico #economía #Congreso",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAID42soSNqCGXjedJCHIMWeAixsDxKGAAJKJAACUxlAUXL_HpY64rxfPQQ",
+ "msg_video": 995,
+ "msg_texto": 996,
+ "enviado": "2026-12-20"
+}
