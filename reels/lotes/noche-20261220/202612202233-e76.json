@@ -1,0 +1,133 @@
+{
+ "id": "202612202233-e76",
+ "tema": "e76",
+ "serie": "economia",
+ "datos_usados": [
+  "Una burbuja ocurre cuando el precio de un activo sube muy por encima de su valor real porque se espera que siga subiendo.",
+  "Fases típicas: novedad, euforia, entrada masiva de pequeños inversores, pánico y caída.",
+  "Ejemplos históricos: los tulipanes en Holanda (siglo XVII), las puntocom (2000) y la vivienda en España antes de 2008.",
+  "El IBEX 35 cayó un 39,4% en 2008, con el estallido de la crisis financiera.",
+  "El miedo a quedarse fuera (FOMO) es uno de los motores de las burbujas."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.4704761904762,
+ "titulo": "Burbujas financieras: cómo nacen y explotan",
+ "beats": [
+  {
+   "texto": "Una sola flor llegó a costar lo mismo que una mansión entera.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una flor por una mansión",
+    "resalta": "mansión",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede dispararse el precio de algo muy por encima de su valor real?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué pagaron tanto?"
+   }
+  },
+  {
+   "texto": "Eso es exactamente una burbuja financiera.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Burbuja financiera"
+   }
+  },
+  {
+   "texto": "Ocurre cuando el precio de un activo sube solo porque todos esperan que siga subiendo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El precio sube sin freno",
+    "resalta": "freno",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "No compras algo porque lo necesites, sino únicamente para revenderlo más caro.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Comprar para revender"
+   }
+  },
+  {
+   "texto": "El motor suele ser el miedo a quedarse fuera viendo a otros ganar dinero fácil.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Miedo a quedarse fuera"
+   }
+  },
+  {
+   "texto": "Las fases son siempre idénticas: novedad, euforia y la entrada masiva de pequeños inversores.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Fases de una burbuja",
+    "elementos": [
+     "Novedad",
+     "Euforia",
+     "Entrada masiva",
+     "Pánico",
+     "Caída"
+    ]
+   }
+  },
+  {
+   "texto": "Pasó con los tulipanes en Holanda, las puntocom en 2000 y el ladrillo en España.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Burbujas en la historia"
+   }
+  },
+  {
+   "texto": "Pero cuando ya nadie quiere pagar más caro, la euforia se transforma de golpe en pánico.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "MERCADO",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Nadie quiere comprar"
+   }
+  },
+  {
+   "texto": "En 2008, con el estallido de la crisis financiera, el IBEX 35 se desplomó.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Desplome del IBEX 35"
+   }
+  },
+  {
+   "texto": "En economía, cuando compras solo porque todos compran, el último siempre paga la fiesta.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El último paga la fiesta",
+    "resalta": "fiesta",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Desde los tulipanes en el siglo XVII hasta el ladrillo antes de 2008, las burbujas financieras repiten siempre el mismo patrón. Cuando el precio de un bien sube solo por la expectativa de que siga subiendo, el pánico final es inevitable.\n\nFuentes: Banco de España (informes sobre la crisis de 2008) y BME (histórico del IBEX 35).",
+ "hashtags": "#economía #educaciónfinanciera #inversión #crisis2008 #ibex35",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEE2soSmiEDYF9cr4Zvl3D-OR4wU43AAJQJAACUxlAUfkQcOT0avBGPQQ",
+ "msg_video": 1043,
+ "msg_texto": 1044,
+ "enviado": "2026-12-20"
+}

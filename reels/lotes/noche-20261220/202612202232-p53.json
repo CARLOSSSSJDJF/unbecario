@@ -1,0 +1,133 @@
+{
+ "id": "202612202232-p53",
+ "tema": "p53",
+ "serie": "politica",
+ "datos_usados": [
+  "El Tribunal de Cuentas fiscaliza las cuentas y la gestión económica del Estado y del sector público (artículo 136 de la Constitución).",
+  "Depende de las Cortes, a las que envía un informe anual.",
+  "Tiene 12 consejeros, elegidos 6 por el Congreso y 6 por el Senado por mayoría de tres quintos, para nueve años.",
+  "También fiscaliza las cuentas de los partidos políticos.",
+  "Además de auditar, juzga la 'responsabilidad contable': puede obligar a devolver dinero público mal gastado.",
+  "No es un tribunal penal: no condena a prisión. Si ve indicios de delito, lo comunica a la Fiscalía."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.16294784580499,
+ "titulo": "Tribunal de Cuentas",
+ "beats": [
+  {
+   "texto": "Se llama tribunal y dicta sentencias… pero no puede mandar a nadie a la cárcel.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Un tribunal sin cárcel",
+    "resalta": "cárcel",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Para qué sirve entonces el Tribunal de Cuentas?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Para qué sirve?"
+   }
+  },
+  {
+   "texto": "Es el gran auditor del Estado: revisa cómo se gasta hasta el último euro público.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "DINERO PÚBLICO"
+   }
+  },
+  {
+   "texto": "Vigila a ministerios, ayuntamientos y también las cuentas de los partidos políticos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "QUÉ FISCALIZA",
+    "elementos": [
+     "Ministerios",
+     "Ayuntamientos",
+     "Sector público",
+     "Partidos políticos"
+    ]
+   }
+  },
+  {
+   "texto": "Tiene 12 consejeros elegidos para nueve años: 6 por el Congreso y 6 por el Senado.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 12,
+    "etiqueta": "consejeros elegidos",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Para elegirlos hace falta un acuerdo amplio: mayoría de tres quintos en las Cortes.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Mayoría de 3/5"
+   }
+  },
+  {
+   "texto": "Cada año envían a las Cortes Generales un informe con todo lo que han revisado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "INFORME ANUAL"
+   }
+  },
+  {
+   "texto": "Pero además tienen una función única: juzgar la responsabilidad contable.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Juzga la responsabilidad contable",
+    "resalta": "contable",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Si un cargo público malgasta fondos, le obligan a devolver el dinero de su bolsillo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "ocre",
+    "gesto": "triste",
+    "cartel": "Toca devolverlo"
+   }
+  },
+  {
+   "texto": "Eso sí, no juzgan delitos penales: si ven indicios, avisan directamente a la Fiscalía.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "AVISO A FISCALÍA"
+   }
+  },
+  {
+   "texto": "La clave: su objetivo no es encarcelar, sino recuperar el dinero que es de todos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Recuperar el dinero público",
+    "resalta": "recuperar",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El Tribunal de Cuentas es el órgano encargado de fiscalizar la gestión económica del sector público y de los partidos políticos en España. Aunque dicta resoluciones y puede exigir la devolución del dinero malgastado, no impone penas de prisión. Si detecta indicios de delito, los remite a los tribunales ordinarios a través de la Fiscalía.\n\nFuentes: Constitución Española (art. 136) y Ley Orgánica 2/1982 del Tribunal de Cuentas.",
+ "hashtags": "#política #España #TribunalDeCuentas #dinéropúblico #Congreso",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEEWsoSmX0axANJY0i-AadA28pfi4hAAJPJAACUxlAURlPtqehZR4qPQQ",
+ "msg_video": 1041,
+ "msg_texto": 1042,
+ "enviado": "2026-12-20"
+}
