@@ -127,8 +127,9 @@
  "descripcion": "¿Cómo se infla una burbuja financiera y por qué siempre termina estallando? Desde la fiebre de los tulipanes en el siglo XVII hasta el crash de 2008, la euforia colectiva y el miedo a quedarse fuera han provocado desplomes históricos. Entender estas fases es fundamental para no caer en la trampa.\n\nFuentes: Banco de España y BME.",
  "hashtags": "#economía #finanzas #educacionfinanciera #ibex35 #inversion",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAID5WsoSNxHCokmJ87PTdTRzxIm0K1BAAJLJAACUxlAURO_RyuRc0O6PQQ",
- "msg_video": 997,
- "msg_texto": 998,
- "enviado": "2026-12-20"
+ "file_id": "BAACAgQAAxkDAAIEbmspmoBu1Y9C-iP8cwOrKzLAT7N6AAJLJAACUxlAURO_RyuRc0O6PQQ",
+ "msg_video": 1134,
+ "msg_texto": 1135,
+ "enviado": "2026-12-20",
+ "reenvios": 1
 }

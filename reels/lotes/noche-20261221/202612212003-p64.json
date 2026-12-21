@@ -1,0 +1,147 @@
+{
+ "id": "202612212003-p64",
+ "tema": "p64",
+ "serie": "politica",
+ "datos_usados": [
+  "El caso Kitchen se instruyó en el Juzgado Central de Instrucción 6 de la Audiencia Nacional como la pieza 7 de la macrocausa Tándem, relativa a un operativo parapolicial desplegado entre 2013 y 2015 para arrebatar información sobre la contabilidad opaca del Partido Popular al extesorero Luis Bárcenas.",
+  "La Fiscalía Anticorrupción acusó a los procesados de delitos de descubrimiento y revelación de secretos, malversación de caudales públicos mediante el uso ilícito de fondos reservados del Estado y encubrimiento.",
+  "El 15 de diciembre de 2026, la Sección Cuarta de la Sala de lo Penal de la Audiencia Nacional dictó sentencia condenatoria de 12 años de prisión contra el exministro del Interior Jorge Fernández Díaz y su exsecretario de Estado de Seguridad Francisco Martínez por revelación de secretos, malversación y encubrimiento.",
+  "El tribunal impuso penas de 11 años y 11 meses de cárcel al ex director adjunto operativo policial Eugenio Pino, al excomisario José Manuel Villarejo y al mando policial Andrés Gómez Gordo, así como 9 años y 3 meses de prisión al exchófer del extesorero, Sergio Ríos.",
+  "El fallo de la Audiencia Nacional absolvió de todas las acusaciones a los cuatro exmandos policiales restantes que se sentaron en el banquillo: Marcelino Martín Blas, José Luis Olivera, Bonifacio Díez Sevillano y José Ángel Fuentes Gago.",
+  "La sentencia fija una indemnización conjunta de 57.943 euros en favor de la Administración General del Estado por el desvío de fondos reservados, además de 50.000 euros a Luis Bárcenas y 25.000 euros a Rosalía Iglesias por invasión de su intimidad."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 63.5138775510204,
+ "titulo": "Sentencia del caso Kitchen",
+ "beats": [
+  {
+   "texto": "El Ministerio del Interior usó fondos públicos reservados para espiar a su propio extesorero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Espionaje con fondos públicos reservados",
+    "resalta": "reservados",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo acabó la antigua cúpula de seguridad condenada a prisión por la Audiencia Nacional?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿La cúpula a prisión?"
+   }
+  },
+  {
+   "texto": "Es el caso Kitchen, un operativo parapolicial secreto organizado entre 2013 y 2015.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Operativo 2013-2015"
+   }
+  },
+  {
+   "texto": "Buscaban arrebatar a Luis Bárcenas documentos sobre la contabilidad opaca del Partido Popular.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BÁRCENAS",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Extesorero del PP"
+   }
+  },
+  {
+   "texto": "Para lograrlo, pagaron con dinero público reservado al chófer de la familia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Fondos reservados"
+   }
+  },
+  {
+   "texto": "El tribunal condena a 12 años de cárcel al exministro Jorge Fernández Díaz.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FERNÁNDEZ DÍAZ",
+    "color": "azul",
+    "gesto": "triste",
+    "cartel": "Exministro del Interior"
+   }
+  },
+  {
+   "texto": "Y fija la misma pena de 12 años para su exsecretario de Estado, Francisco Martínez.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 12,
+    "etiqueta": "años de prisión",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "También condena a mandos policiales como Villarejo o Eugenio Pino a casi 12 años.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Mandos policiales condenados",
+    "elementos": [
+     "Eugenio Pino",
+     "José Manuel Villarejo",
+     "Gómez Gordo",
+     "Sergio Ríos"
+    ]
+   }
+  },
+  {
+   "texto": "En cambio, la Audiencia Nacional absuelve a otros cuatro mandos policiales del operativo.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 4,
+    "etiqueta": "mandos absueltos",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Los condenados deberán devolver 57.943 euros al Estado por los fondos públicos desviados.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "57.943 € al Estado"
+   }
+  },
+  {
+   "texto": "La sentencia no es firme y las defensas pueden recurrir ante el Tribunal Supremo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sentencia pendiente de recurso",
+    "resalta": "recurso",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "En democracia, el poder del Estado nunca puede utilizarse al margen de la ley.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Estado de derecho"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "La Audiencia Nacional dicta la primera sentencia del caso Kitchen y condena a 12 años de prisión al exministro Jorge Fernández Díaz y a su exsecretario de Estado por revelación de secretos, malversación y encubrimiento. El fallo impone penas de casi 12 años a mandos policiales como Eugenio Pino o Villarejo, y absuelve a otros cuatro mandos. La resolución no es firme al admitir recurso de casación ante el Tribunal Supremo, por lo que rige la presunción de inocencia.\n\nFuentes: Audiencia Nacional (Sentencia de 15/12/2026), Fiscalía Anticorrupción y Agencia EFE.",
+ "hashtags": "#política #justicia #España #AudienciaNacional #casoKitchen",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEQGspmlu3yAJKWarcqLYfJss2_FBwAAL9IgAC-5lQUUIOy_te558UPQQ",
+ "msg_video": 1088,
+ "msg_texto": 1089,
+ "enviado": "2026-12-21"
+}

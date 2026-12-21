@@ -1,0 +1,137 @@
+{
+ "id": "202612212002-e73",
+ "tema": "e73",
+ "serie": "economia",
+ "datos_usados": [
+  "Vender en corto es apostar a que un activo va a bajar: pides prestadas acciones, las vendes y esperas a recomprarlas más baratas para devolverlas.",
+  "Ejemplo: vendes prestada una acción a 100 euros; si baja a 70, la recompras y ganas 30 (menos costes).",
+  "Si sube a 150, tienes que recomprarla y pierdes 50. Como el precio puede subir sin límite, la pérdida máxima también es ilimitada.",
+  "Además se paga por el préstamo de las acciones mientras dura la operación.",
+  "Los supervisores pueden prohibirla temporalmente en crisis: la CNMV lo hizo en marzo de 2020, al inicio de la pandemia."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.04956916099774,
+ "titulo": "Cómo funciona la venta en corto",
+ "beats": [
+  {
+   "texto": "Una empresa se hunde en bolsa y tú ganas dinero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una empresa se hunde",
+    "resalta": "hunde",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo se puede ganar cuando a un negocio le va mal?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Ganar si la bolsa cae?"
+   }
+  },
+  {
+   "texto": "Con la venta en corto: apostar a que una acción va a perder valor.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Venta en corto"
+   }
+  },
+  {
+   "texto": "Pides prestadas unas acciones, las vendes hoy y prometes recomprarlas después para devolverlas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "El mecanismo",
+    "elementos": [
+     "1. Pides acciones prestadas",
+     "2. Las vendes en el mercado",
+     "3. Esperas a que bajen",
+     "4. Recompras y devuelves"
+    ]
+   }
+  },
+  {
+   "texto": "Imagina que te prestan una acción y la vendes por 100 euros.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "azul",
+    "gesto": "contento",
+    "cartel": "Vendes a 100 €"
+   }
+  },
+  {
+   "texto": "Si el precio cae a 70, la recompras barata y te quedas 30 euros de beneficio.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 30,
+    "etiqueta": "Beneficio si cae a 70 €",
+    "prefijo": "+",
+    "sufijo": "€",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Eso sí, pagas un interés a quien te prestó el activo mientras dura la jugada.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Coste del préstamo"
+   }
+  },
+  {
+   "texto": "Pero si la empresa sube a 150 euros, tienes que recomprarla igual y pierdes 50.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 50,
+    "etiqueta": "Pérdida si sube a 150 €",
+    "prefijo": "-",
+    "sufijo": "€",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Una acción solo cae hasta cero, pero hacia arriba no tiene límite: tu pérdida teórica es infinita.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Pérdida sin techo"
+   }
+  },
+  {
+   "texto": "Por su alto riesgo, la CNMV llegó a prohibir temporalmente las ventas en corto en marzo de 2020.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Freno de la CNMV"
+   }
+  },
+  {
+   "texto": "En bolsa se puede ganar cuando todo cae, pero arriesgándote a perder sin ningún techo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Hacia arriba no hay techo",
+    "resalta": "techo",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Vender en corto permite obtener rentabilidad si una acción pierde valor, pero su funcionamiento entraña un riesgo extremo. Si la cotización se dispara, las pérdidas potenciales no tienen un tope máximo fijado. Contenido divulgativo, no constituye recomendación financiera.\n\nFuentes: CNMV; Reglamento (UE) 236/2012 sobre ventas en corto.",
+ "hashtags": "#economía #bolsa #finanzas #CNMV #educacionfinanciera",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEQmspml4F5DLOJGvR7JeMNZCG8Wk6AAL-IgAC-5lQUfbGRVgSA9ptPQQ",
+ "msg_video": 1090,
+ "msg_texto": 1091,
+ "enviado": "2026-12-21"
+}
