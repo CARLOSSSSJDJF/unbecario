@@ -1,0 +1,141 @@
+{
+ "id": "202612220252-p35",
+ "tema": "p35",
+ "serie": "politica",
+ "datos_usados": [
+  "El 19 de noviembre de 2024, el Consejo de Ministros aprobó el nuevo Reglamento de la Ley de Extranjería impulsado por la ministra Elma Saiz, reduciendo el arraigo de 3 a 2 años y proyectando regularizar a una media de 300.000 personas al año durante un trienio.",
+  "El Pleno del Congreso de los Diputados admitió a trámite el 9 de abril de 2024 la Iniciativa Legislativa Popular respaldada por más de 600.000 firmas para regularizar a unos 500.000 migrantes, con 310 votos a favor (incluidos PSOE y PP) y 33 en contra (Vox).",
+  "El PSOE defiende la migración circular vinculada al empleo mediante convenios bilaterales de contratación en origen con países como Mauritania, Senegal y Gambia firmados en agosto de 2024, además del cumplimiento del Pacto Europeo sobre Migración y Asilo.",
+  "El Partido Popular de Alberto Núñez Feijóo propone un visado por puntos para cubrir vacantes laborales, la exigencia de un 'contrato de integración', el despliegue de Frontex en costas y la expulsión de extranjeros que incurran en multirreincidencia delictiva.",
+  "Sumar reclama la aprobación urgente y sin recortes de la regularización extraordinaria de la ILP, la apertura de vías legales para solicitar asilo en embajadas de origen y el cierre progresivo de los Centros de Internamiento de Extranjeros (CIE).",
+  "Vox, presidido por Santiago Abascal, exige la expulsión inmediata de todos los inmigrantes en situación irregular, el bloqueo naval con intervención de las Fuerzas Armadas, la retirada de ayudas públicas a personas sin permiso de residencia y la repatriación de todos los menores no acompañados."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 62.33587301587301,
+ "titulo": "El debate sobre la inmigración en España",
+ "beats": [
+  {
+   "texto": "El Congreso aprobó tramitar la regularización de 500.000 migrantes, pero nadie coincide en la solución.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El debate migratorio en España",
+    "resalta": "migratorio",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Qué plantea cada formación según las actas parlamentarias y sus programas oficiales?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué propone cada partido?"
+   }
+  },
+  {
+   "texto": "La política migratoria determina los requisitos de entrada, residencia y trabajo de los extranjeros.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Normativa migratoria"
+   }
+  },
+  {
+   "texto": "El Gobierno de Pedro Sánchez redujo en noviembre el arraigo laboral de 3 a 2 años.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2,
+    "etiqueta": "años de arraigo",
+    "prefijo": "",
+    "sufijo": " años",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Con esa reforma reglamentaria, el Ejecutivo calcula incorporar a 300.000 personas al año.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SAIZ",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "300.000 al año"
+   }
+  },
+  {
+   "texto": "Sumar exige validar la regularización ciudadana sin recortes y cerrar los centros de internamiento.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Sumar",
+    "elementos": [
+     "Regularización ILP",
+     "Asilo en embajadas",
+     "Cierre de CIE"
+    ]
+   }
+  },
+  {
+   "texto": "El Partido Popular apoyó tramitar esa iniciativa, aunque luego exigió analizar cada caso individualmente.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Revisión caso a caso"
+   }
+  },
+  {
+   "texto": "La votación parlamentaria registró 310 votos favorables frente a 33 en contra de Vox.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Votación ILP",
+    "izq": {
+     "nombre": "A FAVOR",
+     "valor": 310,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "VOX",
+     "valor": 33,
+     "color": "oliva"
+    }
+   }
+  },
+  {
+   "texto": "Vox defiende el bloqueo naval militar y la expulsión inmediata de todos los inmigrantes irregulares.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ABASCAL",
+    "color": "oliva",
+    "gesto": "senala",
+    "cartel": "Bloqueo y expulsión"
+   }
+  },
+  {
+   "texto": "La discrepancia divide la regularización con empleo frente a los filtros estrictos y las repatriaciones.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Modelos opuestos"
+   }
+  },
+  {
+   "texto": "En España coexisten propuestas opuestas sobre cómo gestionar las fronteras del país.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Modelos enfrentados para el futuro",
+    "resalta": "enfrentados",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El debate migratorio marca la agenda política española con propuestas muy alejadas entre sí. Mientras el Gobierno apuesta por regularizaciones ligadas al empleo y Sumar por vías de asilo, el PP reclama filtros estrictos y Vox plantea el cierre fronterizo y expulsiones.\n\nFuentes: Boletín Oficial del Estado (RD 1155/2024), Diario de Sesiones del Congreso de los Diputados, Ministerio de Inclusión y programas electorales de PP y Vox.",
+ "hashtags": "#política #España #Congreso #inmigración #actualidad",
+ "modelo": "gemini-flash-latest"
+}

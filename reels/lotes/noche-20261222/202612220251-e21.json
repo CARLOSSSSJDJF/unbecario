@@ -1,0 +1,130 @@
+{
+ "id": "202612220251-e21",
+ "tema": "e21",
+ "serie": "economia",
+ "datos_usados": [
+  "El Banco Central Europeo fija los tipos de interés oficiales para toda la zona euro.",
+  "Su objetivo principal es que la inflación se mantenga en el 2% a medio plazo.",
+  "Si sube los tipos, los créditos se encarecen, se gasta menos y la inflación tiende a bajar.",
+  "Si los baja, el dinero es más barato, se anima el consumo y la inversión.",
+  "Entre julio de 2022 y septiembre de 2023 el BCE subió los tipos diez veces seguidas para frenar la inflación."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.44333333333334,
+ "titulo": "Por qué el BCE sube o baja los tipos",
+ "beats": [
+  {
+   "texto": "Una reunión en Fráncfort puede encarecer tu hipoteca de golpe.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu hipoteca depende de Fráncfort",
+    "resalta": "Fráncfort",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué un banco central decide si tu dinero vale más o menos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué mueven los tipos?"
+   }
+  },
+  {
+   "texto": "El Banco Central Europeo fija el precio oficial del dinero en toda la eurozona.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BCE",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Banco Central"
+   }
+  },
+  {
+   "texto": "El tipo de interés es como el alquiler que pagas por pedir dinero prestado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Precio del dinero"
+   }
+  },
+  {
+   "texto": "Su misión principal es lograr que la inflación se mantenga en el 2%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2,
+    "etiqueta": "Objetivo de inflación",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Si los precios suben demasiado, eleva los tipos para encarecer todos los créditos.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Créditos más caros",
+    "resalta": "caros",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Al costar más endeudarse, la gente consume menos y las tiendas contienen sus precios.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Menos gasto"
+   }
+  },
+  {
+   "texto": "Entre julio de 2022 y septiembre de 2023, encadenó subidas para frenar la inflación.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Subidas 2022 a 2023"
+   }
+  },
+  {
+   "texto": "Cuando la economía se frena, los baja para que pedir prestado vuelva a abaratarse.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero más barato",
+    "resalta": "barato",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Con dinero más barato, las familias vuelven a consumir y las empresas a invertir.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Con dinero barato",
+    "elementos": [
+     "Más consumo",
+     "Más inversión"
+    ]
+   }
+  },
+  {
+   "texto": "El tipo de interés es el freno y el acelerador de toda la economía europea.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Freno y acelerador"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El Banco Central Europeo sube o baja los tipos de interés para regular el coste del dinero y mantener la inflación en el 2%. Cuando suben los tipos, los créditos se encarecen y se frena el gasto; cuando bajan, se estimula la inversión y el consumo.\nFuentes: Banco Central Europeo, Banco de España.",
+ "hashtags": "#economía #BCE #inflación #hipotecas #finanzas",
+ "modelo": "gemini-flash-latest"
+}
