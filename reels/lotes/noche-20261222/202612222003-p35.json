@@ -1,0 +1,140 @@
+{
+ "id": "202612222003-p35",
+ "tema": "p35",
+ "serie": "politica",
+ "datos_usados": [
+  "El Gobierno del PSOE aprobó el Real Decreto 1155/2024 de reforma del Reglamento de Extranjería para simplificar las figuras de arraigo laboral, social y socioformativo, priorizando la migración circular regulada.",
+  "El Congreso de los Diputados admitió a trámite en abril de 2024 la Iniciativa Legislativa Popular avalada por más de 600.000 firmas ciudadanas para la regularización extraordinaria de unas 500.000 personas, con el voto a favor de PSOE, PP y Sumar, y el voto en contra en solitario de Vox.",
+  "El PP propone prohibir por ley las regularizaciones masivas, limitar el arraigo como vía excepcional e instaurar cupos anuales de empleo según las necesidades del mercado y acuerdos de retorno con países de origen.",
+  "En fronteras y seguridad, el PP plantea resolver la identificación y devolución de llegadas irregulares en un plazo máximo de 7 días, apoyado por las Fuerzas Armadas si es necesario, y expulsar de forma obligatoria a extranjeros condenados o multirreincidentes.",
+  "Vox defiende el bloqueo total a la inmigración irregular, la supresión del arraigo en la Ley Orgánica 4/2000, la expulsión inmediata de delincuentes extranjeros y la devolución de los menores no acompañados a sus países de procedencia bajo el concepto de remigración.",
+  "Sumar y la izquierda defienden habilitar la petición de asilo en embajadas y consulados en el exterior, el cierre de los Centros de Internamiento de Extranjeros (CIE) y la derogación de las devoluciones sumarias en frontera."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 64.2650566893424,
+ "titulo": "Inmigración: qué propone cada partido",
+ "beats": [
+  {
+   "texto": "Cuatro partidos en el Congreso defienden cuatro modelos completamente opuestos sobre inmigración.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cuatro recetas para la inmigración",
+    "resalta": "inmigración",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "¿Qué propone exactamente cada uno en sus programas y leyes?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Qué defiende cada partido?"
+   }
+  },
+  {
+   "texto": "En abril de 2024, una iniciativa con 600.000 firmas pidió regularizar a 500.000 personas.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 500000,
+    "etiqueta": "personas a regularizar",
+    "prefijo": "",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "PSOE, PP y Sumar votaron a favor de tramitarla, frente al rechazo en solitario de Vox.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Trámite en el Congreso"
+   }
+  },
+  {
+   "texto": "Para gestionar llegadas, el PSOE aprobó flexibilizar el arraigo laboral mediante un real decreto.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "SÁNCHEZ",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "RD 1155/2024"
+   }
+  },
+  {
+   "texto": "A su izquierda, Sumar defiende tramitar asilo en embajadas y cerrar los centros de internamiento.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Sumar",
+    "elementos": [
+     "Asilo en embajadas",
+     "Cierre de CIE",
+     "Fin de devoluciones en frontera"
+    ]
+   }
+  },
+  {
+   "texto": "En la oposición, el PP propone fijar cupos de empleo y resolver devoluciones en 7 días.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 7,
+    "etiqueta": "días límite para devolución",
+    "prefijo": "",
+    "sufijo": "días",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "El PP también exige prohibir por ley regularizaciones masivas y expulsar a condenados multirreincidentes.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FEIJÓO",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Plan del PP"
+   }
+  },
+  {
+   "texto": "Por su parte, Vox defiende bloquear fronteras, suprimir el arraigo y devolver a menores extranjeros.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Vox",
+    "elementos": [
+     "Bloqueo fronterizo",
+     "Suprimir arraigo",
+     "Devolución de menores"
+    ]
+   }
+  },
+  {
+   "texto": "Pero aviso: cambiar arraigos o expulsiones exige reformar la Ley Orgánica 4/2000 por mayoría absoluta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Ley Orgánica 4/2000"
+   }
+  },
+  {
+   "texto": "La clave: ningún plan saldrá adelante en solitario sin pactar con el resto de la cámara.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Todo depende de pactar",
+    "resalta": "pactar",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "La política migratoria divide al Congreso en cuatro modelos distintos. Desde la reforma del arraigo laboral impulsada por el Gobierno hasta las restricciones fronterizas de PP y Vox o las vías de asilo propuestas por Sumar, repasamos qué defiende cada grupo parlamentario con sus datos clave.\n\nFuentes: Boletín Oficial del Estado (Real Decreto 1155/2024), Diario de Sesiones del Congreso de los Diputados y programas oficiales de PSOE, PP, Vox y Sumar.",
+ "hashtags": "#política #España #Congreso #inmigración #actualidad",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEd2sq69u4UVIylrZ0pNVDsrFGsiDjAALcIwACy4ZZUf-LeBHeN2fKPQQ",
+ "msg_video": 1143,
+ "msg_texto": 1144,
+ "enviado": "2026-12-22"
+}

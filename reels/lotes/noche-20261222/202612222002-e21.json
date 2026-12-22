@@ -1,0 +1,130 @@
+{
+ "id": "202612222002-e21",
+ "tema": "e21",
+ "serie": "economia",
+ "datos_usados": [
+  "El Banco Central Europeo fija los tipos de interés oficiales para toda la zona euro.",
+  "Su objetivo principal es que la inflación se mantenga en el 2% a medio plazo.",
+  "Si sube los tipos, los créditos se encarecen, se gasta menos y la inflación tiende a bajar.",
+  "Si los baja, el dinero es más barato, se anima el consumo y la inversión.",
+  "Entre julio de 2022 y septiembre de 2023 el BCE subió los tipos diez veces seguidas para frenar la inflación."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.79192743764173,
+ "titulo": "Por qué suben y bajan los tipos",
+ "beats": [
+  {
+   "texto": "Pagas más por tu hipoteca sin que tu banco haya cambiado tu contrato.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "tu hipoteca"
+   }
+  },
+  {
+   "texto": "¿Cómo puede decidir alguien en Frankfurt lo que te cuesta un préstamo?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién decide tu cuota?"
+   }
+  },
+  {
+   "texto": "La clave está en los tipos de interés del Banco Central Europeo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BCE",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Banco Central"
+   }
+  },
+  {
+   "texto": "El tipo oficial es, básicamente, el precio al que los bancos compran el dinero.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "precio del dinero"
+   }
+  },
+  {
+   "texto": "Es como el grifo del dinero: si lo cierran, pedir un crédito cuesta más.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El grifo del dinero",
+    "resalta": "grifo",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "El gran objetivo del BCE es mantener la inflación siempre en el 2%.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2,
+    "etiqueta": "objetivo inflación",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Si los precios se disparan, sube los tipos para que pedir prestado sea más caro.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "precios al alza"
+   }
+  },
+  {
+   "texto": "Así la gente compra menos, las empresas frenan el gasto y la inflación baja.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "menos gasto"
+   }
+  },
+  {
+   "texto": "Por eso, entre julio de 2022 y septiembre de 2023 encadenó subidas seguidas para frenar la inflación.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "2022 a 2023"
+   }
+  },
+  {
+   "texto": "Al revés, cuando la economía se apaga, los baja para que vuelva a circular dinero.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero más barato",
+    "resalta": "barato",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La clave: tipos altos para frenar precios y tipos bajos para reactivar el consumo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "equilibrio económico"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "El Banco Central Europeo fija el precio al que presta dinero a los bancos de la eurozona. Si la inflación sube por encima del 2%, encarece el crédito para enfriar el consumo; si la economía se frena, baja los tipos para reactivarla.\n\nFuentes: Banco Central Europeo, Banco de España.",
+ "hashtags": "#economía #BCE #hipotecas #inflación #España",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEeWsq6-NK0OGx3a6X9uIS7NuYyfhpAALdIwACy4ZZUVpzHjGaRHO0PQQ",
+ "msg_video": 1145,
+ "msg_texto": 1146,
+ "enviado": "2026-12-22"
+}

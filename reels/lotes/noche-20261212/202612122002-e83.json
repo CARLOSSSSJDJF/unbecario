@@ -132,9 +132,9 @@
  "descripcion": "¿Sabes realmente dónde están tus criptomonedas cuando compras en internet? Las monedas nunca salen de la blockchain: lo que posees son las claves que dan acceso a ellas. Si las dejas en una plataforma o exchange, la custodia no es tuya, con el riesgo de perderlo todo si quiebra.\n\nFuentes: Banco de España y CNMV (advertencias sobre criptoactivos); Reglamento (UE) 2023/1114 (MiCA).",
  "hashtags": "#economía #criptomonedas #bitcoin #educacionfinanciera #finanzas #España",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIETGspmmgkASPDjgYMqjJeOxU1NDrgAAKsJgACVJrxUJHpQjdK9jSSPQQ",
- "msg_video": 1100,
- "msg_texto": 1101,
+ "file_id": "BAACAgQAAxkDAAIEg2sq6_DXJ7tfrXJllWxnjYmDA80pAAKsJgACVJrxUJHpQjdK9jSSPQQ",
+ "msg_video": 1155,
+ "msg_texto": 1156,
  "enviado": "2026-12-12",
- "reenvios": 10
+ "reenvios": 11
 }
