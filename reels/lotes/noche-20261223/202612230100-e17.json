@@ -1,0 +1,136 @@
+{
+ "id": "202612230100-e17",
+ "tema": "e17",
+ "serie": "economia",
+ "datos_usados": [
+  "El Estado del bienestar es el conjunto de servicios y prestaciones públicas que protegen frente a la enfermedad, la vejez, el paro o la dependencia.",
+  "Las pensiones contributivas se pagan con las cotizaciones de quienes trabajan hoy: es un sistema de reparto.",
+  "La sanidad y la educación públicas las gestionan sobre todo las comunidades autónomas y se pagan con impuestos.",
+  "La prestación por desempleo depende de lo cotizado; los subsidios cubren a quienes no tienen derecho a ella o la agotan.",
+  "La Ley de Dependencia de 2006 creó ayudas para personas que no pueden valerse por sí mismas.",
+  "Las pensiones son la mayor partida de gasto de los Presupuestos del Estado."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.626916099773254,
+ "titulo": "Qué pagas con tus impuestos",
+ "beats": [
+  {
+   "texto": "Cada mes te quitan dinero de tu nómina, pero nadie lo está ahorrando para ti.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu sueldo no se ahorra",
+    "resalta": "ahorra",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿A dónde va realmente todo ese dinero que pagas al Estado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿A dónde van tus impuestos?"
+   }
+  },
+  {
+   "texto": "Va al Estado del bienestar: una red pública para protegerte en los peores momentos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Red de protección"
+   }
+  },
+  {
+   "texto": "Es como un seguro colectivo para la vejez, la enfermedad o el desempleo.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Pilares públicos",
+    "elementos": [
+     "Pensiones",
+     "Sanidad",
+     "Educación",
+     "Desempleo",
+     "Dependencia"
+    ]
+   }
+  },
+  {
+   "texto": "De hecho, las pensiones son la mayor partida de gasto de los presupuestos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "Mayor gasto público",
+    "prefijo": "Nº ",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Funciona por reparto: las cotizaciones de los trabajadores actuales pagan a los jubilados de hoy.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TRABAJADOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "Paga hoy"
+   }
+  },
+  {
+   "texto": "La sanidad y la educación se pagan con impuestos y las gestionan las comunidades autónomas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sanidad y educación autonómicas",
+    "resalta": "autonómicas",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Si pierdes el empleo, cobras una prestación según el tiempo que hayas cotizado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PARADO",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Según cotizado"
+   }
+  },
+  {
+   "texto": "Y si la agotas, hay subsidios públicos para quienes no tienen derecho a ella.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Subsidio público"
+   }
+  },
+  {
+   "texto": "Además, la Ley de Dependencia de 2006 ayuda a quienes no pueden valerse solos.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2006,
+    "etiqueta": "Ley de Dependencia",
+    "prefijo": "Año ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "No ahorras en una hucha personal: pagas hoy el país que te cuidará mañana.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagas hoy para mañana",
+    "resalta": "mañana",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿A dónde va el dinero que te retienen cada mes? El Estado del bienestar funciona como un seguro colectivo: tus cotizaciones e impuestos sostienen pensiones, hospitales, colegios y subsidios.\n\nFuentes: Constitución Española (arts. 41, 43 y 50), Ley 39/2006 de Dependencia y Ministerio de Hacienda.",
+ "hashtags": "#economía #impuestos #España #pensiones #educación #sanidad",
+ "modelo": "gemini-flash-latest"
+}

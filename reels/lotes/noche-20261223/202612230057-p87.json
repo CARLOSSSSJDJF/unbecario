@@ -1,0 +1,138 @@
+{
+ "id": "202612230057-p87",
+ "tema": "p87",
+ "serie": "politica",
+ "datos_usados": [
+  "Antes de gastar, un interventor revisa que el gasto sea legal y tenga crédito presupuestario: es el control interno, que en el Estado dirige la Intervención General de la Administración del Estado (IGAE).",
+  "Después, la IGAE hace auditorías y control financiero de organismos y empresas públicas.",
+  "El control externo lo hace el Tribunal de Cuentas, que depende de las Cortes, y en las comunidades sus órganos de cuentas.",
+  "Fallos frecuentes: contratos troceados para no superar umbrales, procedimientos de emergencia con menos controles y fiscalizaciones que llegan años después.",
+  "El Tribunal de Cuentas no es un tribunal penal: si detecta indicios de delito, los traslada a la Fiscalía."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 59.45573696145125,
+ "titulo": "Por qué fallan los controles del dinero público",
+ "beats": [
+  {
+   "texto": "Cada euro público tiene inspectores vigilando. Y aun así desaparecen millones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "VIGILADOS PERO SE PIERDEN MILLONES",
+    "resalta": "PIERDEN",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede haber irregularidades si el dinero está hipercontrolado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué fallan los controles?"
+   }
+  },
+  {
+   "texto": "Antes de gastar un euro, un funcionario llamado interventor revisa las cuentas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INTERVENTOR",
+    "color": "teal",
+    "gesto": "senala",
+    "cartel": "CONTROL PREVIO"
+   }
+  },
+  {
+   "texto": "Es como un árbitro: comprueba que el gasto es legal y tiene presupuesto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "LEGAL Y CON FONDOS"
+   }
+  },
+  {
+   "texto": "En el Estado dirige la IGAE, que además audita a las empresas públicas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Control interno IGAE",
+    "elementos": [
+     "Filtro antes de pagar",
+     "Auditoría posterior"
+    ]
+   }
+  },
+  {
+   "texto": "Después entra el control externo con el Tribunal de Cuentas, dependiente de las Cortes.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CUENTAS",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "CONTROL EXTERNO"
+   }
+  },
+  {
+   "texto": "Pero el sistema tiene trampas, como trocear contratos en cantidades pequeñas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "EL TRUCO DEL TROCEO",
+    "resalta": "TROCEO",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Así se esquiva el concurso público y la revisión previa del interventor.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "SIN CONCURSO PÚBLICO"
+   }
+  },
+  {
+   "texto": "O los procedimientos de emergencia, pensados para urgencias pero con muchos menos filtros.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "GESTOR",
+    "color": "malva",
+    "gesto": "piensa",
+    "cartel": "VÍA DE EMERGENCIA"
+   }
+  },
+  {
+   "texto": "Para colmo, las fiscalizaciones externas suelen publicarse varios años después del gasto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "AÑOS DESPUÉS"
+   }
+  },
+  {
+   "texto": "Además, el Tribunal de Cuentas no juzga delitos: solo los traslada a la Fiscalía.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FISCALÍA",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "VÍA PENAL"
+   }
+  },
+  {
+   "texto": "La clave: los controles existen, pero la corrupción aprovecha siempre sus atajos legales.",
+   "escena": "titular",
+   "datos": {
+    "texto": "LOS ATAJOS BURLAN EL CONTROL",
+    "resalta": "ATAJOS",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El dinero público pasa por interventores y auditorías del Tribunal de Cuentas, pero no siempre es suficiente para frenar irregularidades. Trampas como el troceo de contratos, las vías de emergencia o informes que llegan años tarde explican por qué fallan los filtros.\n\nFuentes: Ley 47/2003, General Presupuestaria; Constitución Española, art. 136.",
+ "hashtags": "#política #España #economía #dinéropúblico #corrupción",
+ "modelo": "gemini-flash-latest"
+}
