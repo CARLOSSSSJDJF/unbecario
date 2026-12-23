@@ -1,0 +1,142 @@
+{
+ "id": "202612232019-p87",
+ "tema": "p87",
+ "serie": "politica",
+ "datos_usados": [
+  "Antes de gastar, un interventor revisa que el gasto sea legal y tenga crédito presupuestario: es el control interno, que en el Estado dirige la Intervención General de la Administración del Estado (IGAE).",
+  "Después, la IGAE hace auditorías y control financiero de organismos y empresas públicas.",
+  "El control externo lo hace el Tribunal de Cuentas, que depende de las Cortes, y en las comunidades sus órganos de cuentas.",
+  "Fallos frecuentes: contratos troceados para no superar umbrales, procedimientos de emergencia con menos controles y fiscalizaciones que llegan años después.",
+  "El Tribunal de Cuentas no es un tribunal penal: si detecta indicios de delito, los traslada a la Fiscalía."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.581859410430845,
+ "titulo": "Cómo se vigila el dinero público y por qué falla",
+ "beats": [
+  {
+   "texto": "El Estado revisa cada factura antes de pagarla. Y aun así hay fraudes millonarios.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cada factura pública se revisa",
+    "resalta": "revisa",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Cómo puede escapar dinero público con tantos filtros?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo fallan los controles?"
+   }
+  },
+  {
+   "texto": "El primer muro es el interventor: revisa que cada gasto sea legal y tenga presupuesto.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INTERVENTOR",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Control previo"
+   }
+  },
+  {
+   "texto": "Es el control interno previo, dirigido a nivel estatal por la IGAE.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "IGAE y presupuesto"
+   }
+  },
+  {
+   "texto": "Después de gastar, la propia IGAE audita los organismos y empresas públicas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "AUDITOR",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Control posterior"
+   }
+  },
+  {
+   "texto": "Por encima está el Tribunal de Cuentas, el órgano de las Cortes que audita desde fuera.",
+   "escena": "icono",
+   "datos": {
+    "icono": "congreso",
+    "texto": "Tribunal de Cuentas"
+   }
+  },
+  {
+   "texto": "Pero el sistema tiene tres grietas conocidas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Grietas del sistema",
+    "elementos": [
+     "Contratos troceados",
+     "Vía de emergencia",
+     "Retraso temporal"
+    ]
+   }
+  },
+  {
+   "texto": "La primera: trocear contratos grandes en pequeños para esquivar controles.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Contratos troceados"
+   }
+  },
+  {
+   "texto": "La segunda: el uso de trámites de emergencia, que relajan las revisiones previas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ADMINISTRACIÓN",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Vía de emergencia"
+   }
+  },
+  {
+   "texto": "Y la tercera: que muchas fiscalizaciones llegan años después del gasto.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "Años de retraso"
+   }
+  },
+  {
+   "texto": "Si el Tribunal de Cuentas ve delito, no condena: lo remite a la Fiscalía.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "FISCALÍA",
+    "color": "malva",
+    "gesto": "senala",
+    "cartel": "Vía penal"
+   }
+  },
+  {
+   "texto": "La clave: el control deja constancia de las trampas, pero casi siempre a toro pasado.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El control llega a toro pasado",
+    "resalta": "pasado",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "El gasto público cuenta con filtros internos y externos para evitar irregularidades, desde los interventores de la IGAE hasta el Tribunal de Cuentas. Sin embargo, vías como el fraccionamiento de contratos o los trámites de emergencia dificultan frenar las irregularidades a tiempo.\n\nFuentes: Ley 47/2003, General Presupuestaria; Constitución Española, art. 136.",
+ "hashtags": "#política #economía #España #dinéropúblico #tribunaldecuentas",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEsmssPVnp2MJgf-A5wk-o30ZvYcGQAAKvIQACy4ZpURDoQszAqZqPPQQ",
+ "msg_video": 1202,
+ "msg_texto": 1203,
+ "enviado": "2026-12-23"
+}

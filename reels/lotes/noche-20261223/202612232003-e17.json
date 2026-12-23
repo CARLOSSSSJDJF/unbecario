@@ -1,0 +1,136 @@
+{
+ "id": "202612232003-e17",
+ "tema": "e17",
+ "serie": "economia",
+ "datos_usados": [
+  "El Estado del bienestar es el conjunto de servicios y prestaciones públicas que protegen frente a la enfermedad, la vejez, el paro o la dependencia.",
+  "Las pensiones contributivas se pagan con las cotizaciones de quienes trabajan hoy: es un sistema de reparto.",
+  "La sanidad y la educación públicas las gestionan sobre todo las comunidades autónomas y se pagan con impuestos.",
+  "La prestación por desempleo depende de lo cotizado; los subsidios cubren a quienes no tienen derecho a ella o la agotan.",
+  "La Ley de Dependencia de 2006 creó ayudas para personas que no pueden valerse por sí mismas.",
+  "Las pensiones son la mayor partida de gasto de los Presupuestos del Estado."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.346916099773246,
+ "titulo": "Qué pagas con tus impuestos",
+ "beats": [
+  {
+   "texto": "Trabajas todo el mes… y una parte de tu sueldo no llega a tu cuenta.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una parte de tu sueldo desaparece",
+    "resalta": "desaparece",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿A dónde va exactamente todo ese dinero que te retienen?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿A dónde va tu dinero?"
+   }
+  },
+  {
+   "texto": "Va al Estado del bienestar: servicios públicos que protegen frente a la vejez, la enfermedad o el paro.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "ESTADO DEL BIENESTAR"
+   }
+  },
+  {
+   "texto": "La mayor partida de los Presupuestos del Estado va directa a las pensiones.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 1,
+    "etiqueta": "Mayor gasto del Estado",
+    "prefijo": "Nº ",
+    "sufijo": "",
+    "color": "azul"
+   }
+  },
+  {
+   "texto": "Tienen un sistema de reparto: se pagan con las cotizaciones de quienes trabajan hoy.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TRABAJADOR",
+    "color": "teal",
+    "gesto": "normal",
+    "cartel": "PAGA PENSIONES HOY"
+   }
+  },
+  {
+   "texto": "La sanidad y la educación se pagan con impuestos y las gestionan las comunidades autónomas.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "GESTIÓN AUTONÓMICA",
+    "elementos": [
+     "Sanidad pública",
+     "Educación pública"
+    ]
+   }
+  },
+  {
+   "texto": "Si te quedas sin trabajo, la prestación por desempleo te cubre según lo que hayas cotizado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "PARO POR COTIZACIÓN"
+   }
+  },
+  {
+   "texto": "Y si la agotas o no tienes derecho, existen subsidios para cubrirte.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "SUBSIDIOS BÁSICOS"
+   }
+  },
+  {
+   "texto": "La Ley de Dependencia de 2006 sumó ayudas para personas que no pueden valerse solas.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 2006,
+    "etiqueta": "Ley de Dependencia",
+    "prefijo": "AÑO ",
+    "sufijo": "",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Es como un seguro colectivo: aportas cada mes para que nadie quede desprotegido.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "SEGURO COLECTIVO"
+   }
+  },
+  {
+   "texto": "La clave: no pagas solo por lo que usas hoy, sino por la red que te sostendrá mañana.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Tu red para mañana",
+    "resalta": "mañana",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Pensiones, sanidad, colegios, paro o dependencia. Gran parte de lo que aportas cada mes financia el Estado del bienestar, un sistema diseñado para protegerte en las distintas etapas de la vida.\n\nFuentes: Constitución Española (arts. 41, 43 y 50), Ley 39/2006 de Dependencia y Ministerio de Hacienda.",
+ "hashtags": "#economía #impuestos #España #educación #pensiones",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIEtGssPVzr0H1kXNcegNZbXy4AAYB2EgACsCEAAsuGaVHK42deCke0nz0E",
+ "msg_video": 1204,
+ "msg_texto": 1205,
+ "enviado": "2026-12-23"
+}

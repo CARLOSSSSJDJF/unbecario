@@ -123,8 +123,9 @@
  "descripcion": "El Banco Central Europeo fija el precio al que presta dinero a los bancos de la eurozona. Si la inflación sube por encima del 2%, encarece el crédito para enfriar el consumo; si la economía se frena, baja los tipos para reactivarla.\n\nFuentes: Banco Central Europeo, Banco de España.",
  "hashtags": "#economía #BCE #hipotecas #inflación #España",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIEeWsq6-NK0OGx3a6X9uIS7NuYyfhpAALdIwACy4ZZUVpzHjGaRHO0PQQ",
- "msg_video": 1145,
- "msg_texto": 1146,
- "enviado": "2026-12-22"
+ "file_id": "BAACAgQAAxkDAAIE6mssPXX6X222BN-M0n1PyRDYXcYAA90jAALLhllRWnMeMZpEc7Q9BA",
+ "msg_video": 1258,
+ "msg_texto": 1259,
+ "enviado": "2026-12-22",
+ "reenvios": 1
 }
