@@ -1,0 +1,157 @@
+{
+ "id": "202612240052-p49",
+ "tema": "p49",
+ "serie": "politica",
+ "datos_usados": [
+  "En 1981, los psicólogos Daniel Kahneman y Amos Tversky publicaron en la revista Science el experimento seminal del «efecto marco», demostrando que el 72 % elegía un tratamiento presentado como «200 personas salvadas» frente a solo el 22 % cuando el idéntico resultado se formulaba como «400 personas morirán».",
+  "El concepto contemporáneo de *spin doctor* (asesor que aplica un giro interpretativo a la información) fue acuñado en prensa por The New York Times en su editorial del 21 de octubre de 1984 tras el debate electoral entre Ronald Reagan y Walter Mondale.",
+  "El lingüista cognitivo George Lakoff conceptualizó en su obra de 2004 *No pienses en un elefante* que los marcos mentales son estructuras neuronales inconscientes que rechazan los datos objetivos si estos entran en conflicto con la cosmovisión del receptor.",
+  "El Centro de Investigaciones Sociológicas (CIS) refleja habitualmente en sus barómetros mensuales discrepancias de más de 30 puntos en la percepción de un mismo dato económico objetivo según el recuerdo de voto del encuestado (bloque de gobierno versus bloque de oposición).",
+  "Ejemplo inventado: Comunicar una medida fiscal diciendo que «el 85 % de los contribuyentes mantiene o baja su cuota» activa aprobación, mientras que informar exactamente del mismo cambio fiscal titulando «el 15 % sufrirá una subida impositiva» genera rechazo social inmediato."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 62.090839002267586,
+ "titulo": "Marcos mentales y el spin",
+ "beats": [
+  {
+   "texto": "Dos personas leen el mismo dato real y llegan a conclusiones opuestas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mismo dato, conclusiones opuestas",
+    "resalta": "opuestas",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede cambiar tu opinión sin que varíe ni una sola cifra?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué cambia tu juicio?"
+   }
+  },
+  {
+   "texto": "Se llama efecto marco: la forma de presentar los hechos condiciona cómo los juzgas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "malva",
+    "gesto": "piensa",
+    "cartel": "Efecto marco"
+   }
+  },
+  {
+   "texto": "Si dicen que una reforma beneficia al 85 %, despierta aprobación.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 85,
+    "etiqueta": "Mantiene o baja impuestos",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero si titulan que el 15 % pagará más, genera rechazo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El 15 % pagará más",
+    "resalta": "más",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "En 1981, Kahneman y Tversky publicaron este fenómeno en Science.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Science 1981"
+   }
+  },
+  {
+   "texto": "El 72 % eligió la opción formulada como 200 personas salvadas.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 72,
+    "etiqueta": "200 personas salvadas",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Pero cayó al 22 % cuando se describía como 400 personas morirán.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Mismo resultado médico",
+    "izq": {
+     "nombre": "SALVADAS",
+     "valor": 72,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "MUERTES",
+     "valor": 22,
+     "color": "rojo"
+    }
+   }
+  },
+  {
+   "texto": "En 1984, The New York Times llamó spin doctors a estos estrategas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ASESOR",
+    "color": "azul",
+    "gesto": "saluda",
+    "cartel": "Spin doctor"
+   }
+  },
+  {
+   "texto": "En 2004, George Lakoff explicó que el cerebro rechaza datos contrarios a su visión.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Marcos inconscientes"
+   }
+  },
+  {
+   "texto": "Por eso el CIS detecta diferencias de 30 puntos ante la misma economía.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 30,
+    "etiqueta": "Brecha según voto",
+    "prefijo": "+",
+    "sufijo": " pts",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "Y ojo: usar estos marcos no implica falsificar los datos brutos.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "El dato es real"
+   }
+  },
+  {
+   "texto": "La clave: en política no manda el dato, sino el marco con el que lo miras.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El marco manda",
+    "resalta": "marco",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Un mismo dato puede generar aplausos o indignación según cómo te lo cuenten. En comunicación política, los llamados «marcos mentales» y el «spin» determinan la reacción del cerebro sin necesidad de alterar una sola cifra.\n\nFuentes: Revista Science (Kahneman y Tversky, 1981); The New York Times (1984); George Lakoff ('No pienses en un elefante', 2004); Centro de Investigaciones Sociológicas (CIS).",
+ "hashtags": "#política #comunicación #psicología #economía #España",
+ "modelo": "gemini-flash-latest"
+}

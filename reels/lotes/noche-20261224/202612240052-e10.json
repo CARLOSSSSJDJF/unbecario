@@ -1,0 +1,149 @@
+{
+ "id": "202612240052-e10",
+ "tema": "e10",
+ "serie": "economia",
+ "datos_usados": [
+  "Una retención es un adelanto del IRPF: la empresa descuenta una parte de tu nómina cada mes y la ingresa directamente a Hacienda.",
+  "El porcentaje de retención depende de cuánto ganas y de tu situación personal y familiar.",
+  "Los autónomos profesionales aplican en sus facturas una retención general del 15% (7% durante los primeros años de actividad).",
+  "En la declaración de la renta se compara lo que ya te retuvieron con lo que te toca pagar de verdad: si te retuvieron de más, Hacienda te devuelve; si de menos, pagas la diferencia.",
+  "Ejemplo: si te retuvieron 3.000 euros en el año y tu impuesto final es de 2.700, te devuelven 300."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.646643990929704,
+ "titulo": "Por qué Hacienda cobra antes que tú",
+ "beats": [
+  {
+   "texto": "Trabajas todo el mes, pero Hacienda cobra antes que tú.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Hacienda cobra antes que tú",
+    "resalta": "antes",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué te descuentan dinero de la nómina antes de que llegue a tu cuenta?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Por qué cobran antes?"
+   }
+  },
+  {
+   "texto": "Ese dinero que no ves en tu banco se llama retención.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "RETENCIÓN"
+   }
+  },
+  {
+   "texto": "No es un cobro extra, sino un adelanto de tu impuesto sobre la renta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Adelanto de IRPF"
+   }
+  },
+  {
+   "texto": "Es como pagar una factura a plazos para no abonarla entera de golpe.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Pagar impuestos a plazos",
+    "resalta": "plazos",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Cada mes, la empresa aparta ese porcentaje y lo ingresa directamente a Hacienda.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRESA",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Ingreso directo"
+   }
+  },
+  {
+   "texto": "Ese porcentaje depende de lo que ganas y de tu situación personal o familiar.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "El porcentaje depende de:",
+    "elementos": [
+     "Cuánto ganas",
+     "Situación personal",
+     "Hijos o cargas"
+    ]
+   }
+  },
+  {
+   "texto": "A los autónomos les pasa igual: aplican un 15% en facturas, o un 7% al empezar.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 15,
+    "etiqueta": "Retención en facturas",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "ocre"
+   }
+  },
+  {
+   "texto": "El ajuste definitivo llega al año siguiente con la declaración de la renta.",
+   "escena": "icono",
+   "datos": {
+    "icono": "calendario",
+    "texto": "Declaración de la renta"
+   }
+  },
+  {
+   "texto": "Si te retuvieron 3.000 euros y tu impuesto son 2.700, te devuelven 300.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Ajuste anual en euros",
+    "izq": {
+     "nombre": "RETENIDO",
+     "valor": 3000,
+     "color": "azul"
+    },
+    "der": {
+     "nombre": "IMPUESTO",
+     "valor": 2700,
+     "color": "teal"
+    }
+   }
+  },
+  {
+   "texto": "Pero si te retuvieron de menos, serás tú quien deba pagar la diferencia.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "ocre",
+    "gesto": "piensa",
+    "cartel": "Toca pagar"
+   }
+  },
+  {
+   "texto": "La retención no te quita más dinero: solo reparte el pago durante todo el año.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Repartir el pago anual",
+    "resalta": "Repartir",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Ver que en tu nómina cobras menos de tu sueldo bruto puede sorprender, pero tiene una explicación: las retenciones de IRPF. Son un adelanto que la empresa o tus clientes ingresan directamente a Hacienda para que luego no tengas que pagar todo de golpe en la renta.\n\nFuentes: Agencia Tributaria; Ley 35/2006 del IRPF.",
+ "hashtags": "#economía #impuestos #Hacienda #IRPF #nómina #España",
+ "modelo": "gemini-flash-latest"
+}
