@@ -1,0 +1,152 @@
+{
+ "id": "202612242003-p49",
+ "tema": "p49",
+ "serie": "politica",
+ "datos_usados": [
+  "El término «spin doctor» fue consagrado en prensa el 21 de octubre de 1984 en un editorial de The New York Times para definir a los asesores de imagen que moldeaban la cobertura periodística del debate entre Ronald Reagan y Walter Mondale.",
+  "Los psicólogos Amos Tversky y Daniel Kahneman demostraron en 1981 en la revista Science que reformular un mismo escenario en términos de ganancias o de pérdidas modifica drásticamente las decisiones racionales del receptor.",
+  "El sociólogo Erving Goffman formalizó en 1974 la teoría del encuadre («frame analysis»), que postula que la mente humana utiliza estructuras preconcebidas para procesar y filtrar la información social.",
+  "El lingüista cognitivo George Lakoff publicó en 2004 «No pienses en un elefante», donde demuestra que rebatir el argumento de un adversario utilizando su propio vocabulario activa y refuerza el marco mental de quien impuso la agenda.",
+  "Ejemplo inventado: Ante una tasa de paro del 12%, un portavoz oficial enfatizará que el 88% de la población activa está empleada con éxito, mientras la oposición denunciará el drama social del 12% sin trabajo.",
+  "En la legislación española, el personal directivo de gabinetes y asesorías de comunicación gubernamental ejerce como personal eventual de confianza política amparado en el artículo 12 del Estatuto Básico del Empleado Público (BOE-A-2015-11719)."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.10675736961452,
+ "titulo": "El truco del spin político",
+ "beats": [
+  {
+   "texto": "Dos políticos miran la misma cifra oficial y describen dos países opuestos.",
+   "escena": "duelo",
+   "datos": {
+    "etiqueta": "Mismo dato",
+    "izq": {
+     "nombre": "GOBIERNO",
+     "valor": 88,
+     "color": "teal"
+    },
+    "der": {
+     "nombre": "OPOSICIÓN",
+     "valor": 12,
+     "color": "azul"
+    }
+   }
+  },
+  {
+   "texto": "¿Cómo pueden tener razón los dos sin inventarse nada?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Quién dice la verdad?"
+   }
+  },
+  {
+   "texto": "Se llama «spin»: moldear un dato real para dirigir tu opinión.",
+   "escena": "titular",
+   "datos": {
+    "texto": "El arte de girar datos",
+    "resalta": "girar",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "El sociólogo Erving Goffman lo llamó encuadre: elegir qué marco le pones a la realidad.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Teoría del encuadre"
+   }
+  },
+  {
+   "texto": "Por ejemplo: con un 12% de paro, el Gobierno celebra que el 88% trabaja.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PORTAVOZ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "88% trabajando"
+   }
+  },
+  {
+   "texto": "Y la oposición denuncia la tragedia de ese 12% sin empleo.",
+   "escena": "cifra",
+   "datos": {
+    "valor": 12,
+    "etiqueta": "tasa de paro",
+    "prefijo": "",
+    "sufijo": "%",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "En 1981, Tversky y Kahneman probaron que hablar de ganancias o pérdidas cambia tus decisiones.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Ganancias vs pérdidas"
+   }
+  },
+  {
+   "texto": "The New York Times bautizó en 1984 a estos asesores como «spin doctors».",
+   "escena": "titular",
+   "datos": {
+    "texto": "1984: nacen los spin doctors",
+    "resalta": "spin",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "En España trabajan en gabinetes como personal de confianza política por ley.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Asesores en España",
+    "elementos": [
+     "Personal eventual",
+     "De confianza política",
+     "Artículo 12 EBEP"
+    ]
+   }
+  },
+  {
+   "texto": "George Lakoff avisó en 2004: si usas las palabras de tu rival, refuerzas su marco.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "LAKOFF",
+    "color": "ocre",
+    "gesto": "senala",
+    "cartel": "No pienses en un elefante"
+   }
+  },
+  {
+   "texto": "El spin no es difundir bulos, sino iluminar solo la parte de la verdad que conviene.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Dato real, foco sesgado"
+   }
+  },
+  {
+   "texto": "La clave: en política, quien fija el marco de la conversación, ya ha ganado el debate.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Quien fija el marco gana",
+    "resalta": "marco",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "En política, los datos casi nunca te llegan en bruto: se encuadran para activar emociones concretas. El spin no consiste en inventar noticias falsas, sino en recortar y enfocar la realidad para guiar tu juicio. Entender cómo funciona es la mejor defensa para no dejar que elijan por ti.\n\nFuentes: The New York Times, Science (Tversky & Kahneman, 1981), George Lakoff (2004) y BOE (Estatuto Básico del Empleado Público).",
+ "hashtags": "#política #comunicación #España #educación #actualidad",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIE8WstjtriuosSS1T9KWMsepQmhmKuAAI9JgAC7-ppUROB_CeMCBRQPQQ",
+ "msg_video": 1265,
+ "msg_texto": 1266,
+ "enviado": "2026-12-24"
+}

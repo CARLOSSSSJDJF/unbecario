@@ -129,8 +129,9 @@
  "descripcion": "Pensiones, sanidad, colegios, paro o dependencia. Gran parte de lo que aportas cada mes financia el Estado del bienestar, un sistema diseñado para protegerte en las distintas etapas de la vida.\n\nFuentes: Constitución Española (arts. 41, 43 y 50), Ley 39/2006 de Dependencia y Ministerio de Hacienda.",
  "hashtags": "#economía #impuestos #España #educación #pensiones",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIEtGssPVzr0H1kXNcegNZbXy4AAYB2EgACsCEAAsuGaVHK42deCke0nz0E",
- "msg_video": 1204,
- "msg_texto": 1205,
- "enviado": "2026-12-23"
+ "file_id": "BAACAgQAAxkDAAIFLWstjwSj3oGapsrjfLmAZ_PxoRvnAAKwIQACy4ZpUcrjZ14KR7SfPQQ",
+ "msg_video": 1325,
+ "msg_texto": 1326,
+ "enviado": "2026-12-23",
+ "reenvios": 1
 }

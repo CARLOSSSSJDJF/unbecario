@@ -135,9 +135,9 @@
  "descripcion": "¿Cuánto dinero deberías tener guardado en el banco por si vienen malas épocas? Te explicamos cómo se calcula un fondo de emergencia y por qué nunca deberías invertirlo. Información divulgativa, no constituye asesoramiento financiero.\n\nFuentes: Banco de España y Fondo de Garantía de Depósitos (Real Decreto 2606/1996).",
  "hashtags": "#economía #finanzaspersonales #ahorro #educacionfinanciera #España",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIEzmssPWlyFjlzKDAoKxqeiXXk9qcWAAIUJAACuv4YUSrKBtFslDJFPQQ",
- "msg_video": 1230,
- "msg_texto": 1231,
+ "file_id": "BAACAgQAAxkDAAIFDWstjvCsNjOTCcp3c2peqvi8wMy8AAIUJAACuv4YUSrKBtFslDJFPQQ",
+ "msg_video": 1293,
+ "msg_texto": 1294,
  "enviado": "2026-12-16",
- "reenvios": 8
+ "reenvios": 9
 }
