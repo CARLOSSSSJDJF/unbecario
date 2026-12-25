@@ -1,0 +1,138 @@
+{
+ "id": "202612250047-p82",
+ "tema": "p82",
+ "serie": "politica",
+ "datos_usados": [
+  "Desde la reforma de la Ley de Enjuiciamiento Criminal de 2015 (Ley Orgánica 13/2015), ya no se dice 'imputado'.",
+  "'Investigado' es quien está siendo investigado por un juez en la fase de instrucción: no significa que vaya a ser juzgado.",
+  "'Encausado' es quien ya tiene una acusación formal y va camino del juicio.",
+  "'Condenado' es quien ha recibido una sentencia condenatoria; la condena es firme cuando ya no cabe recurso.",
+  "Hasta entonces rige la presunción de inocencia (artículo 24.2 de la Constitución)."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 61.891111111111115,
+ "titulo": "Investigado, encausado o condenado",
+ "beats": [
+  {
+   "texto": "Un juez te llama a declarar por un delito y sigues siendo totalmente inocente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Llamado a declarar pero aún inocente",
+    "resalta": "inocente",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Por qué en las noticias se mezclan palabras judiciales con significados tan distintos?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Es lo mismo investigar que condenar?"
+   }
+  },
+  {
+   "texto": "En 2015, la ley eliminó el término imputado para evitar juicios populares anticipados.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Reforma penal de 2015"
+   }
+  },
+  {
+   "texto": "El primer paso ahora es ser investigado: el juez solo averigua qué ha pasado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVESTIGADO",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Fase de instrucción"
+   }
+  },
+  {
+   "texto": "Estar investigado no asegura un juicio: muchas causas terminan archivándose sin consecuencias.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigar no asegura un juicio",
+    "resalta": "no",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Si el juez encuentra indicios sólidos de delito, pasas a ser encausado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ENCAUSADO",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Acusación formal"
+   }
+  },
+  {
+   "texto": "Ahí el escenario cambia por completo: hay una acusación formal y vas camino del juicio.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Camino al banquillo"
+   }
+  },
+  {
+   "texto": "Solo tras celebrarse ese juicio, si el tribunal dicta culpabilidad, eres condenado.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "CONDENADO",
+    "color": "rojo",
+    "gesto": "triste",
+    "cartel": "Sentencia condenatoria"
+   }
+  },
+  {
+   "texto": "Y esa condena únicamente es definitiva cuando ya no caben recursos y es firme.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Solo es definitiva sin recursos",
+    "resalta": "definitiva",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "El motivo está en el artículo 24.2 de la Constitución: la presunción de inocencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "Es como un escudo legal: para la ley nadie es culpable mientras no se demuestre.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Fases de un proceso",
+    "elementos": [
+     "1. Investigado: se indaga",
+     "2. Encausado: va a juicio",
+     "3. Condenado: hay sentencia"
+    ]
+   }
+  },
+  {
+   "texto": "La clave: investigar consiste en resolver dudas, pero condenar exige pruebas definitivas.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigar es dudar, condenar exige certeza",
+    "resalta": "certeza",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "No todo el que pisa un juzgado acaba en prisión ni es culpable. En el sistema penal español, las palabras marcan momentos procesales completamente distintos garantizados por la Constitución.\n\nFuentes: Ley Orgánica 13/2015; Constitución Española, art. 24.2.",
+ "hashtags": "#justicia #derecho #España #tribunales #ley",
+ "modelo": "gemini-flash-latest"
+}

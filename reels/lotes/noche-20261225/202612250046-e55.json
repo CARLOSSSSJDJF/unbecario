@@ -1,0 +1,128 @@
+{
+ "id": "202612250046-e55",
+ "tema": "e55",
+ "serie": "economia",
+ "datos_usados": [
+  "El dividendo es una parte del beneficio que la empresa reparte en efectivo entre sus accionistas.",
+  "La recompra consiste en que la empresa compra sus propias acciones y las amortiza.",
+  "Con menos acciones en circulación, cada una representa una parte mayor de la empresa.",
+  "En España los dividendos tributan en la base del ahorro del IRPF al cobrarlos.",
+  "Una empresa no está obligada a pagar dividendos: puede reinvertir el beneficio."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 52.28702947845805,
+ "titulo": "Dividendos frente a recompras",
+ "beats": [
+  {
+   "texto": "Eres dueño de una empresa, gana millones y tú no ves un euro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Gana millones y tú nada",
+    "resalta": "nada",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo te devuelve el dinero una compañía cuando inviertes en ella?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo recuperas tu dinero?"
+   }
+  },
+  {
+   "texto": "Una empresa no está obligada a repartir beneficios: puede decidir reinvertirlos.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRESA",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "Reinvertir beneficio"
+   }
+  },
+  {
+   "texto": "Si decide premiar al accionista, utiliza sobre todo dos métodos distintos.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Vías de remuneración",
+    "elementos": [
+     "Dividendo",
+     "Recompra"
+    ]
+   }
+  },
+  {
+   "texto": "El primero es el dividendo: entregarte parte de las ganancias directamente en efectivo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Reparto en efectivo"
+   }
+  },
+  {
+   "texto": "En España, ese ingreso tributa al momento en la base del ahorro del IRPF.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "Base del ahorro"
+   }
+  },
+  {
+   "texto": "El segundo es la recompra: la empresa compra sus propias acciones y las amortiza.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Recompra de acciones"
+   }
+  },
+  {
+   "texto": "Amortizar significa eliminarlas del mercado para que dejen de existir.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Amortizar es eliminar acciones",
+    "resalta": "eliminar",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "Al haber menos acciones en circulación, cada una pasa a representar una porción mayor.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Mayor porcentaje"
+   }
+  },
+  {
+   "texto": "Tu inversión gana valor automáticamente, pero no pagas impuestos hasta que decidas vender.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Tributas al vender"
+   }
+  },
+  {
+   "texto": "El dividendo te da liquidez hoy; la recompra hace crecer tu parte para mañana.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Dinero hoy o valor mañana",
+    "resalta": "mañana",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Cuando una empresa cotizada genera beneficios, no está obligada a repartirlos. Si lo hace, puede ingresar efectivo mediante dividendos o recomprar sus propios títulos para destruirlos, aumentando el porcentaje de cada accionista restante. La fiscalidad y el destino del dinero marcan la diferencia entre ambas opciones.\n\nFuentes: CNMV; Ley 35/2006 del IRPF.",
+ "hashtags": "#economía #inversión #dividendos #bolsa #educaciónfinanciera",
+ "modelo": "gemini-flash-latest"
+}
