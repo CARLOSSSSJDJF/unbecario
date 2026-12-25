@@ -1,0 +1,141 @@
+{
+ "id": "202612252003-e55",
+ "tema": "e55",
+ "serie": "economia",
+ "datos_usados": [
+  "El dividendo es una parte del beneficio que la empresa reparte en efectivo entre sus accionistas.",
+  "La recompra consiste en que la empresa compra sus propias acciones y las amortiza.",
+  "Con menos acciones en circulación, cada una representa una parte mayor de la empresa.",
+  "En España los dividendos tributan en la base del ahorro del IRPF al cobrarlos.",
+  "Una empresa no está obligada a pagar dividendos: puede reinvertir el beneficio."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 56.392789115646266,
+ "titulo": "Dividendo vs Recompra",
+ "beats": [
+  {
+   "texto": "Inviertes en dos empresas: una te ingresa dinero y la otra ni un euro.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Una te paga, la otra no",
+    "resalta": "no",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede ser rentable una empresa que no te paga nada?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Cómo ganas dinero?"
+   }
+  },
+  {
+   "texto": "Cuando una compañía gana dinero, no está obligada a repartirlo: puede reinvertirlo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Reinvertir beneficio"
+   }
+  },
+  {
+   "texto": "Pero si decide premiar a sus inversores, tiene dos opciones principales.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Opciones de la empresa",
+    "elementos": [
+     "Dividendo directo",
+     "Recompra de acciones"
+    ]
+   }
+  },
+  {
+   "texto": "La primera es el dividendo: un reparto directo de efectivo entre los accionistas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Reparto en efectivo"
+   }
+  },
+  {
+   "texto": "Es dinero en tu cuenta bancaria, aunque en España tributa en el IRPF al cobrarlo.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "senala",
+    "cartel": "IRPF del ahorro"
+   }
+  },
+  {
+   "texto": "La segunda opción que utilizan las empresas es la recompra de acciones.",
+   "escena": "titular",
+   "datos": {
+    "texto": "La recompra de acciones",
+    "resalta": "recompra",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "La compañía compra sus propios títulos en el mercado y después los amortiza.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "EMPRESA",
+    "color": "azul",
+    "gesto": "normal",
+    "cartel": "Compra sus acciones"
+   }
+  },
+  {
+   "texto": "Amortizar significa destruirlos para que dejen de existir en circulación.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Acciones destruidas"
+   }
+  },
+  {
+   "texto": "Al haber menos acciones en total, cada una representa una parte mayor del negocio.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Mayor parte del negocio",
+    "resalta": "Mayor",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Es como repartir una tarta: si sois menos comensales, tu porción se vuelve más grande.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "TÚ",
+    "color": "oliva",
+    "gesto": "contento",
+    "cartel": "Tu porción crece"
+   }
+  },
+  {
+   "texto": "La clave: el dividendo te da liquidez inmediata y la recompra aumenta tu participación.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Liquidez o participación"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Cuando una empresa decide retribuir a sus accionistas suele elegir entre pagar dividendos en efectivo o recomprar sus propias acciones para amortizarlas. Ambas fórmulas benefician al inversor de manera distinta, con diferente impacto fiscal en España.\n\nFuentes: CNMV; Ley 35/2006 del IRPF",
+ "hashtags": "#economía #inversión #bolsa #educaciónfinanciera #dividendos",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIFNmsu4F3MpfE6nmqW_Pa_nD42YhKcAAJSIAAClWJ5UTBlF2w9Ky1YPQQ",
+ "msg_video": 1334,
+ "msg_texto": 1335,
+ "enviado": "2026-12-25"
+}

@@ -146,8 +146,9 @@
  "descripcion": "¿Por qué cobras menos de lo que pone en tu contrato bruto? Las retenciones de IRPF son un adelanto mensual para no pagar todos tus impuestos de golpe al final del año. En la declaración de la renta se ajustan las cuentas: si te quitaron de más, te devuelven la diferencia.\n\nFuentes: Agencia Tributaria; Ley 35/2006 del IRPF.",
  "hashtags": "#economía #impuestos #IRPF #nómina #autónomos #renta",
  "modelo": "gemini-flash-latest",
- "file_id": "BAACAgQAAxkDAAIE82stjt3VMvksF1PI_kYEP-NP5xVXAAI-JgAC7-ppUVKMZl73p3NFPQQ",
- "msg_video": 1267,
- "msg_texto": 1268,
- "enviado": "2026-12-24"
+ "file_id": "BAACAgQAAxkDAAIFdGsu4IctH48wNVe0-Sp5fnEuiLwtAAI-JgAC7-ppUVKMZl73p3NFPQQ",
+ "msg_video": 1396,
+ "msg_texto": 1397,
+ "enviado": "2026-12-24",
+ "reenvios": 1
 }

@@ -1,0 +1,131 @@
+{
+ "id": "202612252002-p82",
+ "tema": "p82",
+ "serie": "politica",
+ "datos_usados": [
+  "Desde la reforma de la Ley de Enjuiciamiento Criminal de 2015 (Ley Orgánica 13/2015), ya no se dice 'imputado'.",
+  "'Investigado' es quien está siendo investigado por un juez en la fase de instrucción: no significa que vaya a ser juzgado.",
+  "'Encausado' es quien ya tiene una acusación formal y va camino del juicio.",
+  "'Condenado' es quien ha recibido una sentencia condenatoria; la condena es firme cuando ya no cabe recurso.",
+  "Hasta entonces rige la presunción de inocencia (artículo 24.2 de la Constitución)."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 49.662675736961454,
+ "titulo": "Diferencia entre investigado, encausado y condenado",
+ "beats": [
+  {
+   "texto": "Puedes pasar años investigado por un juez y ser completamente inocente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigado no significa culpable",
+    "resalta": "culpable",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Por qué usamos palabras tan distintas como investigado, encausado o condenado?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿En qué se diferencian?"
+   }
+  },
+  {
+   "texto": "En un proceso penal, cada término marca un paso diferente hacia el juicio.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "Fases penales",
+    "elementos": [
+     "1. Investigado",
+     "2. Encausado",
+     "3. Condenado"
+    ]
+   }
+  },
+  {
+   "texto": "Desde la reforma legal de 2015, en España ya no se dice imputado.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Reforma de 2015"
+   }
+  },
+  {
+   "texto": "Investigado es quien está en la fase inicial, mientras el juez recopila pruebas.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVESTIGADO",
+    "color": "teal",
+    "gesto": "piensa",
+    "cartel": "Fase de instrucción"
+   }
+  },
+  {
+   "texto": "Es como una revisión de equipaje: que miren no significa que lleves nada ilegal.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "Revisión de pruebas"
+   }
+  },
+  {
+   "texto": "El siguiente escalón es encausado: cuando ya existe una acusación formal.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "ENCAUSADO",
+    "color": "ocre",
+    "gesto": "normal",
+    "cartel": "Camino al juicio"
+   }
+  },
+  {
+   "texto": "Condenado solo es quien recibe una sentencia de culpabilidad del tribunal.",
+   "escena": "icono",
+   "datos": {
+    "icono": "mazo",
+    "texto": "Sentencia judicial"
+   }
+  },
+  {
+   "texto": "Y esa condena solo es firme cuando ya no cabe ningún recurso.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Condena firme sin recurso",
+    "resalta": "firme",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "El motivo es que hasta entonces rige siempre la presunción de inocencia.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Presunción de inocencia"
+   }
+  },
+  {
+   "texto": "La clave: investigar no es juzgar, y juzgar no es condenar.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Investigar no es condenar",
+    "resalta": "condenar",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "¿Sabías que la palabra 'imputado' dejó de usarse en España en 2015? En las noticias se suelen mezclar términos penales muy distintos, pero cada uno marca una fase diferente del proceso judicial.\n\nFuentes: Ley Orgánica 13/2015 y Constitución Española.",
+ "hashtags": "#justicia #España #derecho #tribunales #política",
+ "modelo": "gemini-flash-latest",
+ "file_id": "BAACAgQAAxkDAAIFNGsu4Foao_szTnJ902PbSsOsSOfqAAJRIAAClWJ5UZuY25ctAVBEPQQ",
+ "msg_video": 1332,
+ "msg_texto": 1333,
+ "enviado": "2026-12-25"
+}
