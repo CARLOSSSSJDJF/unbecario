@@ -1,0 +1,124 @@
+{
+ "id": "202612260034-p55",
+ "tema": "p55",
+ "serie": "politica",
+ "datos_usados": [
+  "El Gobierno cesa tras unas elecciones generales, si pierde la confianza del Congreso o por dimisión o fallecimiento de su presidente; sigue 'en funciones' hasta que toma posesión el nuevo (artículo 101 de la Constitución).",
+  "En funciones, se limita al despacho ordinario de los asuntos públicos, salvo urgencias o razones de interés general (artículo 21 de la Ley del Gobierno).",
+  "El presidente en funciones no puede disolver las Cortes, plantear una cuestión de confianza ni proponer un referéndum consultivo.",
+  "El Gobierno en funciones no puede aprobar los Presupuestos Generales del Estado ni presentar proyectos de ley."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 53.03818594104309,
+ "titulo": "Qué puede hacer un Gobierno en funciones",
+ "beats": [
+  {
+   "texto": "Un presidente pierde las elecciones, pero sigue gobernando al día siguiente.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sigue gobernando tras perder",
+    "resalta": "gobernando",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "¿Cómo puede mandar alguien a quien los ciudadanos acaban de votar en contra?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Gobernar sin votos?"
+   }
+  },
+  {
+   "texto": "Porque entra en juego una figura legal: el Gobierno en funciones.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PRESIDENTE",
+    "color": "azul",
+    "gesto": "piensa",
+    "cartel": "EN FUNCIONES"
+   }
+  },
+  {
+   "texto": "Es como dejar el país en piloto automático para que los servicios no paren.",
+   "escena": "icono",
+   "datos": {
+    "icono": "reloj",
+    "texto": "Piloto automático"
+   }
+  },
+  {
+   "texto": "Ocurre tras votar en elecciones, si el Congreso retira su confianza o si el presidente dimite.",
+   "escena": "urna",
+   "datos": {
+    "etiqueta": "Fin de mandato"
+   }
+  },
+  {
+   "texto": "Durante ese tiempo, la ley solo le permite gestionar el día a día.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Despacho ordinario"
+   }
+  },
+  {
+   "texto": "Tiene prohibido presentar nuevos proyectos de ley o aprobar los Presupuestos Generales del Estado.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "PROHIBIDO",
+    "elementos": [
+     "Aprobar Presupuestos",
+     "Presentar proyectos de ley"
+    ]
+   }
+  },
+  {
+   "texto": "Su presidente tampoco puede disolver las Cortes ni convocar un referéndum.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "PRESIDENTE",
+    "color": "azul",
+    "gesto": "triste",
+    "cartel": "PODER LIMITADO"
+   }
+  },
+  {
+   "texto": "Solo puede actuar más allá del despacho ordinario ante una urgencia o por interés general.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Urgencia o interés general"
+   }
+  },
+  {
+   "texto": "La Constitución lo diseñó así para evitar decisiones irreversibles sin el apoyo del nuevo Parlamento.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Sin tomar decisiones irreversibles",
+    "resalta": "irreversibles",
+    "color": "tinta"
+   }
+  },
+  {
+   "texto": "La clave: el Estado nunca para, pero un Gobierno saliente solo cuida la casa.",
+   "escena": "icono",
+   "datos": {
+    "icono": "casa",
+    "texto": "Cuidar la casa"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "titular",
+   "datos": {
+    "texto": "¿Web con IA? Hablemos",
+    "resalta": "IA",
+    "color": "teal"
+   }
+  }
+ ],
+ "descripcion": "Cuando se celebran elecciones o cae un presidente, el Ejecutivo no desaparece de un día para otro. Pasa a estar en funciones para garantizar que el Estado siga en marcha, pero con límites legales muy estrictos sobre lo que puede aprobar.\n\nFuentes: Constitución Española (art. 101) y Ley 50/1997, del Gobierno (art. 21).",
+ "hashtags": "#política #España #elecciones #Constitución #Congreso #Gobierno",
+ "modelo": "gemini-flash-latest"
+}

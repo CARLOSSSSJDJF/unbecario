@@ -1,0 +1,136 @@
+{
+ "id": "202612260034-e62",
+ "tema": "e62",
+ "serie": "economia",
+ "datos_usados": [
+  "Un ETF es un fondo de inversión que cotiza en bolsa: se compra y se vende como una acción, durante toda la sesión.",
+  "La mayoría replican un índice, como el S&P 500 o el IBEX 35.",
+  "Suelen tener comisiones bajas porque no hay un gestor eligiendo empresas.",
+  "Diferencia fiscal en España: los traspasos entre fondos no tributan, pero vender un ETF para comprar otro sí tributa.",
+  "Se necesita una cuenta de valores en un bróker o banco para comprarlos."
+ ],
+ "reserva": false,
+ "estado": "pendiente",
+ "duracion": 54.202358276644,
+ "titulo": "Qué es un ETF y cómo funciona",
+ "beats": [
+  {
+   "texto": "Compró acciones de 500 empresas a la vez sin tener millones en el banco.",
+   "escena": "titular",
+   "datos": {
+    "texto": "500 empresas en un clic",
+    "resalta": "500",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "¿Cómo puedes invertir en medio mundo con una sola compra?",
+   "escena": "pregunta",
+   "datos": {
+    "texto": "¿Invertir en medio mundo?"
+   }
+  },
+  {
+   "texto": "Con un ETF, un fondo de inversión que cotiza en bolsa.",
+   "escena": "icono",
+   "datos": {
+    "icono": "grafico",
+    "texto": "Fondo en bolsa"
+   }
+  },
+  {
+   "texto": "Es como una cesta precocinada con un trocito de cada gran empresa.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "INVERSOR",
+    "color": "teal",
+    "gesto": "contento",
+    "cartel": "Cesta de acciones"
+   }
+  },
+  {
+   "texto": "La mayoría se limitan a replicar un índice, como el IBEX 35 o el S&P 500.",
+   "escena": "lista",
+   "datos": {
+    "titulo": "ÍNDICES QUE REPLICAN",
+    "elementos": [
+     "IBEX 35",
+     "S&P 500"
+    ]
+   }
+  },
+  {
+   "texto": "Como no hay un gestor eligiendo empresas a mano, cobran comisiones muy bajas.",
+   "escena": "icono",
+   "datos": {
+    "icono": "billetes",
+    "texto": "Comisiones muy bajas"
+   }
+  },
+  {
+   "texto": "Y a diferencia de otros fondos, se compran y venden al segundo en bolsa.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Cotizan como una acción",
+    "resalta": "acción",
+    "color": "teal"
+   }
+  },
+  {
+   "texto": "Para empezar solo necesitas abrir una cuenta de valores en un banco o bróker.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "BRÓKER",
+    "color": "azul",
+    "gesto": "senala",
+    "cartel": "Cuenta de valores"
+   }
+  },
+  {
+   "texto": "Pero en España tienen una diferencia fiscal clave frente a los fondos tradicionales.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Normativa fiscal"
+   }
+  },
+  {
+   "texto": "En un fondo normal puedes cambiarte a otro fondo diferente sin tributar.",
+   "escena": "personaje",
+   "datos": {
+    "nombre": "HACIENDA",
+    "color": "rojo",
+    "gesto": "normal",
+    "cartel": "Traspaso sin tributar"
+   }
+  },
+  {
+   "texto": "Con un ETF, vender para comprar otro se considera venta y Hacienda te cobra.",
+   "escena": "icono",
+   "datos": {
+    "icono": "balanza",
+    "texto": "Tributas al vender"
+   }
+  },
+  {
+   "texto": "La clave: inviertes al segundo en cientos de empresas, pero pagas impuestos si cambias.",
+   "escena": "titular",
+   "datos": {
+    "texto": "Fácil comprar, ojo al vender",
+    "resalta": "vender",
+    "color": "rojo"
+   }
+  },
+  {
+   "texto": "Y ya sabes: si necesitas soluciones web con inteligencia artificial, escríbenos por mensaje directo.",
+   "escena": "icono",
+   "datos": {
+    "icono": "documento",
+    "texto": "Escríbenos por DM"
+   }
+  }
+ ],
+ "descripcion": "Un ETF te permite diversificar en cientos de empresas con una sola orden en bolsa y costes bajos. Sin embargo, en España no disfrutan de la ventaja del traspaso fiscal de los fondos tradicionales.\nFuentes: CNMV, Guía de fondos cotizados; Ley 35/2006 del IRPF, art. 94.",
+ "hashtags": "#economía #finanzas #inversión #bolsa #España",
+ "modelo": "gemini-flash-latest"
+}
